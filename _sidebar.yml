@@ -30,7 +30,7 @@ website:
         href: u01_foundations/l04_exercises_neural_coding_evidence.qmd
       - text: <span class="nav-lnum">L04 · </span>Lab
         href: u01_foundations/l04_lab_neural_coding_evidence.md
-    - section: Unit II — Perception, Attention, and Sensory Integration (L05)
+    - section: Unit II — Perception, Attention, and Sensory Integration (L05–L06)
       contents:
       - text: L05 · Visual pathways and perception
         href: u02_perception/l05_concept_visual_pathways_perception.qmd
@@ -38,3 +38,9 @@ website:
         href: u02_perception/l05_exercises_visual_pathways_perception.qmd
       - text: <span class="nav-lnum">L05 · </span>Lab
         href: u02_perception/l05_lab_visual_pathways_perception.md
+      - text: L06 · Recognition and Capgras
+        href: u02_perception/l06_concept_recognition_prosopagnosia_capgras.qmd
+      - text: <span class="nav-lnum">L06 · </span>Exercises
+        href: u02_perception/l06_exercises_recognition_prosopagnosia_capgras.qmd
+      - text: <span class="nav-lnum">L06 · </span>Lab
+        href: u02_perception/l06_lab_recognition_prosopagnosia_capgras.md

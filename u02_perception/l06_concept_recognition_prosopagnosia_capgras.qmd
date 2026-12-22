@@ -1,0 +1,427 @@
+---
+title: "Recognition, Prosopagnosia, and Capgras: Knowing Who, Feeling Who"
+unit: "II"
+lesson: 6
+type: concept
+tags: [face recognition, familiarity, visual agnosia, prosopagnosia, skin conductance, hidden recognition, Capgras delusion, two-factor account]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Use** a model of recognition: (a) compute the match of a face with stored faces, and decide by a criterion; (b) predict what is lost, from the face and from the voice, when one step is cut. *(Apply)*
+- **Analyze** a failure of recognition: (a) from what is lost and what is kept, find the steps where one damage can be; (b) from people's scores with faces and with objects, tell what a dissociation supports, and what stays contested. *(Analyze)*
+- **Analyze** hidden recognition: (a) from answers and skin responses, tell open, hidden and absent recognition apart; (b) tell which findings one weakened route can explain and which it cannot. *(Analyze)*
+- **Compute** a belief from odds: (a) how probable an impostor is when the feeling is missing; (b) what has to change in the computation for the impostor to win. *(Apply)*
+- **Evaluate** a claim about a disorder of recognition: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 5 followed light to a percept, a best guess about what is there. This lesson takes the next step: from a face that is seen well to the person it belongs to, and to the feeling that it is that person.
+
+> **Practice:** [Lab — Recognition, Prosopagnosia, and Capgras](l06_lab_recognition_prosopagnosia_capgras.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u02_perception/l06_lab_recognition_prosopagnosia_capgras.ipynb) ·
+> [Exercises with solutions](l06_exercises_recognition_prosopagnosia_capgras.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with Steps 1 and 2 of the lab where the page calls for them, and closes with the
+> **Key points**. Section 5, the closing sections from **To read later** on, Steps 3 to 5, the lab's two exercises and the exercise page are for studying on your own. This page works every small
+> example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+Three ideas of Lessons 1, 3 and 5 come back here. Answer before you open the box.
+
+1. From Lesson 5: a detector's criterion is lowered. What can happen to its misses, and to its false alarms?
+2. From Lesson 3: someone has lost test A and kept test B. What simple explanation is left, besides two separate needs?
+3. From Lesson 1: what is the difference between a syndrome and its etiology?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. The misses never grow, and the false alarms never shrink.
+2. One shared resource, of which A needs more than B.
+3. The syndrome is the named set of symptoms and signs. The etiology is its cause.
+:::
+
+## Why this matters {#why-this-matters}
+
+Two invented people look at a photograph of their own wife. One says: "I have no idea who this is", and the skin of his palms responds as it does to no stranger. The other says: "She looks exactly like my wife. She is not my wife", and his skin does nothing.
+
+**Which of the two has lost her face?** Choose before you read on.
+
+We call the first one P and the second one K. Both patterns have been reported in real people. One of the two men lacks an answer, and the other lacks a response of the body. So knowing who it is and feeling who it is are two things, and this lesson takes them apart. Section 3 returns to P and K with numbers, and section 4 to what K believes.
+
+## 1. From a face to a person
+
+### Close enough to someone you know {#c1-match}
+
+A friend is never seen twice in the same way: the light, the angle and the hair change. So to recognize is to compare, and then to decide whether the likeness is good enough.
+
+Take an invented toy. A face is described by six **features**, always in this order: eyes apart, nose long, mouth wide, forehead high, chin round, eyebrows thick. A $+$ means more than in the average face, and a $-$ means less. Three people are known, that is, their faces are stored:
+
+- Ana: $(+, +, -, -, +, -)$
+- Ben: $(-, -, +, +, +, -)$
+- Cruz: $(+, +, +, +, -, +)$
+
+To compare a seen face with a **stored face**, multiply them feature by feature and add. The sum is their **match**. This is [Lesson 4's unit](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c2-unit) without its bias or its curve, one unit for each known person: the stored face is its weights. For a seen face $x$ and a stored face $w$,
+
+$$
+m = \sum_i w_i x_i .
+$$
+
+Two equal signs give $+1$ and two different signs give $-1$. So with features of $+1$ and $-1$, the match is the number of features that agree minus the number that differ. Ana's own face against her stored one agrees in all six, a match of 6. Against Ben, two features agree and four differ, so the match is $-2$; against Cruz it is $-2$ too.
+
+Now a new view of Ana, $(+, +, -, -, -, -)$, in which her chin does not look round:
+
+$$
+\begin{aligned}
+m_{\text{Ana}} &= 1 + 1 + 1 + 1 - 1 + 1 = 4 \\
+m_{\text{Ben}} &= -1 - 1 - 1 - 1 - 1 + 1 = -4 \\
+m_{\text{Cruz}} &= 1 + 1 - 1 - 1 + 1 - 1 = 0
+\end{aligned}
+$$
+
+The best match is Ana's. Is it good enough? That needs a **criterion**, as for Lesson 5's detector. With a criterion of 4, the new view reaches it, and Ana is recognized. Here it is again, with three more looks:
+
+| The look | Features | Match with Ana, Ben, Cruz | With a criterion of 4 |
+|---|---|---|---|
+| Ana, a new view | $(+, +, -, -, -, -)$ | 4, $-4$, 0 | Ana |
+| Dora, a stranger | $(+, +, +, -, +, +)$ | 2, $-2$, 2 | nobody: right |
+| a stranger who looks like Ana | $(+, +, -, +, +, -)$ | 4 with Ana | Ana: a false alarm |
+| Ana, in a poor view | $(-, +, -, -, -, -)$ | 2 with Ana | nobody: a miss |
+
+![The best match of five looks with the three stored faces. Only the looks that reach the dashed line, the criterion of 4, are taken for someone known.](assets/l06_match.svg){#fig-match width="100%" fig-alt="Bar chart of the best match, on an axis from 0 to 6, with a dashed line at the criterion, 4. Three blue bars for a known person: Ana 6, her new view 4, her poor view 2. Two gray bars for strangers: Dora 2, the look-alike 4."}
+
+The two bars that end at 4 belong to a known person and to a stranger. The two that end at 2 do as well. So no criterion sorts these five looks, Ana's own face included, without an error. At 2, Ana is found in the poor view, and Dora is taken for someone too. In general, a lower criterion never gives more misses, and never fewer strangers taken for someone known.
+
+A published model has such a decision too: whether the match is close enough to be recognition, or is only a resemblance [supported]{.evidence key="c02"} ([Bruce and Young, 1986](https://doi.org/10.1111/j.2044-8295.1986.tb02199.x)).
+
+**Run [Step 1 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#step-1-who-is-it) now; predict its (a) first.** Later, [Step 4 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#step-4-recognize-a-place-in-a-photograph) does the same with photographs.
+
+### Two roads from a face {#c1-steps}
+
+A match says "this is close to a stored face". It has two uses: who it is, and what it feels like.
+
+Influential models describe face recognition in stages. A **face percept** is built, it is matched with stored faces, and the match gives access to the person's facts and name; some hold that it also produces the feeling of **familiarity** [supported]{.evidence key="c01"} ([review of prosopagnosia](https://doi.org/10.2147/eb.s92838)). Later versions add other sources, such as the voice [supported]{.evidence key="c03"} ([same review](https://doi.org/10.2147/eb.s92838)).
+
+This lesson uses a simplified model after them, with seven places: face percept, face store, person link, feeling link, person, feeling, and voice store. "Person" stands for the facts and the name, and "feeling" for a response of the body to someone known.
+
+```{mermaid}
+%%| label: fig-model
+%%| fig-cap: "The lesson's model. From the face store, one link leads to the person and another to the feeling. The two dotted arrows are the voice's: it reaches both without the face's steps."
+%%| fig-alt: "A diagram read from left to right. A face leads to the face percept, and this to the face store. Two solid arrows leave the face store: one labeled person link, to person (facts and name), and one labeled feeling link, to feeling. Below, a voice leads to the voice store, and from it one dotted arrow goes to person and one to feeling."
+%%{init: {"flowchart": {"nodeSpacing": 45, "rankSpacing": 50, "padding": 8}}}%%
+flowchart LR
+  F(["a face"]) --> FP["face percept"]
+  FP --> FS["face store"]
+  FS -- "person link" --> P["person:<br>facts and name"]
+  FS -- "feeling link" --> E["feeling"]
+  V(["a voice"]) --> VS["voice store"]
+  VS -.-> P
+  VS -.-> E
+```
+
+Five abilities can be tested in it: to tell two strangers apart, to name from the face, to feel from the face, to name from the voice, and to feel from the voice. To tell two strangers apart, only the face percept is needed, since no stored face is. Now cut one place at a time, and follow the arrows that are left:
+
+| Cut | What is lost |
+|---|---|
+| face percept | telling strangers apart; name and feeling from the face |
+| face store | name and feeling from the face |
+| person link | the name from the face |
+| feeling link | the feeling from the face |
+| person | the name, from face and voice |
+| feeling | the feeling, from face and voice |
+| voice store | name and feeling from the voice |
+
+Read the table backward, as you did with lesions in Lessons 1 and 5. Someone has lost the name and the feeling from the face, still tells strangers apart, and gets both from the voice. The face percept works, because strangers are told apart. The person and the feeling work, because the voice reaches them. What is left is the face store, or both of its links together. The abilities alone cannot tell these two apart.
+
+**Run [Step 2 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#step-2-cut-the-road) now; predict its (a) first.**
+
+### A network for faces {#c1-brain}
+
+The model's places are steps, not spots in the brain. Where could such steps run?
+
+With functional MRI, a part of the fusiform gyrus is more active for faces than for common objects; it was found in 12 of 15 people [established]{.evidence key="c04"} ([1997 study](https://doi.org/10.1523/jneurosci.17-11-04302.1997)). It is called the *fusiform face area*. It is one of several areas that respond to faces, in both hemispheres and more strongly in the right [established]{.evidence key="c05"} ([review of prosopagnosia](https://doi.org/10.2147/eb.s92838)).
+
+::: {#brain-l06-faces .brain-explorer regions="fusiform:network IOG:network TP:network amygdala:debated orbitofrontal:debated" view=below others=20}
+![Places of the network for faces, seen from below.](figures/l06_faces.png)
+
+The brain from below, front at the top, with the person's right side at the left of the picture. The fusiform gyrus runs along the underside; the inferior occipital gyrus lies behind it, and the temporal pole in front. Two places are marked as debated, for the feeling: the amygdala, and the orbital part of the frontal lobe. The model does not name the fusiform face area, which is a small part of the fusiform gyrus. Its two halves are mirrored, so the stronger right side cannot be seen here.
+:::
+
+Activity shows that a place is involved. Is it needed? In one person, electrical stimulation of the right fusiform face area stopped her for a moment from recognizing famous faces, but not written names or buildings [supported]{.evidence key="c06"} ([stimulation study](https://doi.org/10.1016/j.neuropsychologia.2023.108705)). In her, that speaks for a need.
+
+But of 44 published lesions that caused a loss of face recognition, only 29 touched that area [supported]{.evidence key="c07"} ([2020 study of lesions](https://doi.org/10.1093/brain/awz332)). The other 15 caused the loss from elsewhere. The study places all 44 in one network, and its method is criticized: it can give very similar networks for very different conditions [contested]{.evidence key="c08"} ([2026 analysis](https://doi.org/10.1038/s41593-025-02196-7)). What we can keep is this: a place that prefers faces is part of a network, not the whole of it.
+
+## 2. When faces do not tell who
+
+### Seen, and not recognized {#c2-agnosia}
+
+Someone looks at a thing and cannot say what it is. Before we blame recognition, we have to exclude the eyes, the memory and the words.
+
+A **visual agnosia** is a loss of recognition by sight that is not explained by poor sight or by another loss, such as one of memory [established]{.evidence key="c14"} ([review of visual agnosia](https://doi.org/10.1016/j.neurol.2017.07.009)). Four checks come before the word is used:
+
+| Check | What it can exclude |
+|---|---|
+| sight and visual field, as in Lesson 5 | that the thing is not seen well enough |
+| the thing's name, from touch or from its sound | if the name comes, the thing and its word are known |
+| a description of its use, from sight | if it is described, the thing was recognized and only the word was missing |
+| memory for other things | that the loss is one of memory in general |
+
+An invented example: a person looks at a key, draws a good copy of it, and says "a long thing with teeth". It jingles, and she names it at once. The drawing speaks against poor sight. The name, once it jingles, shows that the key and its word are known. So recognition by sight is lost, and the rest is kept. The place to look is the [ventral stream of Lesson 5](l05_concept_visual_pathways_perception.qmd#c2-streams).
+
+### Prosopagnosia {#c2-proso}
+
+In one kind of visual agnosia, a face is seen as a face, and it does not say whose it is.
+
+In **prosopagnosia**, a person cannot tell whose a face is, or whether it was seen before, and no more general problem with sight, with recognizing things or with memory explains it [established]{.evidence key="c09"} ([review of prosopagnosia](https://doi.org/10.2147/eb.s92838)). [Lesson 1's four questions](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words) keep the parts of that sentence apart:
+
+| | Prosopagnosia |
+|---|---|
+| **Symptoms and signs** | The person does not recognize known people by the face, sometimes not even their own face in a mirror. They rely on hair, gait and voice, and make mistakes when these change [established]{.evidence key="c11"} ([same review](https://doi.org/10.2147/eb.s92838)). Scores in tests of familiar faces are low. |
+| **Syndrome** | Prosopagnosia, *acquired* or *developmental*. |
+| **Etiology** | Acquired: a brain injury, such as a stroke, trauma, encephalitis, a tumor or degeneration. Developmental: no obvious lesion; it can run in families [established]{.evidence key="c10"} ([same review](https://doi.org/10.2147/eb.s92838)). |
+| **Mechanism** | *Apperceptive*: differences between faces are not seen well. *Associative*: they are seen, and the stored faces are not reached. The distinction is relative [supported]{.evidence key="c12"} ([same review](https://doi.org/10.2147/eb.s92838)). |
+
+In the lesson's model, the apperceptive kind is a damaged face percept. The associative kind is a damaged face store, or its person link. When the lesion of the acquired form is on one side only, it is far more often on the right [established]{.evidence key="c13"} ([same review](https://doi.org/10.2147/eb.s92838)).
+
+What if the voice does not tell who it is either? Then it is another trouble. In the model, one cut that takes the name from the face and from the voice is the person, not the face.
+
+How common is the developmental form? That depends on where the line is drawn, and [Exercise 11 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-11-advanced) shows by how much.
+
+### Only faces? {#c2-objects}
+
+Is there something in us for faces alone? People who lost one skill and kept the other are the evidence, and this is what they show:
+
+| Who | Faces | Objects |
+|---|---|---|
+| CK, a man with a head injury [supported]{.evidence key="c15"} ([nineteen experiments](https://doi.org/10.1162/jocn.1997.9.5.555)) | as well as the controls, if the face is upright and whole | object agnosia |
+| some people with prosopagnosia [contested]{.evidence key="c16"} ([review of the debate](https://doi.org/10.2147/eb.s92838)) | lost | other objects reported as normal |
+| other people with prosopagnosia (the same review) | lost | impaired too |
+
+Read it with [Lesson 3's rules](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people). CK alone is a single dissociation: objects lost, faces kept. One resource of which objects need more is not excluded.
+
+The second row would complete a double dissociation. But its people are the disputed ones. In one test with cars, which took into account how much each person knows about cars, nine of ten people with acquired prosopagnosia were impaired ([the same review](https://doi.org/10.2147/eb.s92838)). And in prosopagnosia without brain damage, 80.3% of 238 people had trouble with faces and with objects [supported]{.evidence key="c17"} ([review of cases](https://doi.org/10.1080/02643294.2017.1392295)).
+
+::: {.callout-important title="How far the evidence goes"}
+"Faces and objects depend on needs that are at least partly separate" is as far as it goes. "There is a system for faces alone" is contested. A clear pair of cases can show that two things come apart, not that each has a place of its own.
+:::
+
+## 3. Recognition without knowing it
+
+### The skin knows {#c3-hidden}
+
+"I do not know her" is an answer. It is not a measurement of everything that happens when a face is seen.
+
+Palms sweat a little when something matters, and then the skin conducts electricity better. This change is the **skin conductance response** (SCR), and it reflects the activity of the sympathetic nervous system [established]{.evidence key="c21"} ([review of skin responses](https://doi.org/10.1177/107385840200800209)). That system is the part of the [peripheral nervous system (Lesson 1)](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c1-parts) that readies the body for action. The skin's response tells that something mattered, not what.
+
+So there are two measures. Recognition is **open** (*overt*) when the person can say that a face is known. It is **hidden** (*covert*) when only an indirect measure, such as the skin, tells familiar faces from unfamiliar ones. When neither does, it is **absent**, as far as the tests tell.
+
+Back to P and K, with invented numbers. Each sees 30 familiar faces, and we count the names that he gives. A face that P or K does not name, he also calls not known. The skin's difference is the mean response to familiar faces minus the mean response to strangers' faces. The strangers' response is taken away because a skin that responds to every face alike does not tell which ones are familiar.
+
+| | Healthy people | P | K |
+|---|---|---|---|
+| Names, of 30 | mean 27, SD 2 | 6 | 28 |
+| Skin's difference, in microsiemens | mean 0.40, SD 0.10 | 0.33 | 0.02 |
+
+[Lesson 3's score](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms) says how far each is from healthy people:
+
+$$
+z = \frac{\text{score} - \text{mean}}{\text{SD}}
+$$
+
+$$
+\begin{aligned}
+z_{\text{names, P}} &= \frac{6 - 27}{2} = -10.5 \\[6pt]
+z_{\text{skin, P}} &= \frac{0.33 - 0.40}{0.10} = -0.7 \\[6pt]
+z_{\text{names, K}} &= \frac{28 - 27}{2} = 0.5 \\[6pt]
+z_{\text{skin, K}} &= \frac{0.02 - 0.40}{0.10} = -3.8
+\end{aligned}
+$$
+
+The rule is Lesson 3's: a score is lost at $z \le -2$, preserved at $z \ge -1$, and undecided between them. In this lesson's toys, that rule also decides the words above: recognition is **hidden** when the names are lost and the skin's difference is preserved, and **absent** when both are lost. So "absent" can leave a small difference, far below healthy people's.
+
+P has lost the names and preserved the skin's difference: **hidden recognition**. K is the reverse, open recognition without the response.
+
+![P and K against healthy people. P is far to the left and near the top: names lost, the skin's difference preserved. K is at the right and lower down: names preserved, the difference lost.](assets/l06_two.svg){#fig-two width="100%" fig-alt="A plane with the z of naming across and the z of the skin's difference up, both from -12 to 2, and lines at -2 and -1 on each axis. P is at -10.5 across and -0.7 up; K at 0.5 across and -3.8 up; the healthy mean at 0 on both."}
+
+Real people have shown each pattern. The two studies asked only whether the skin tells the two kinds of face apart, not how close it is to healthy people's.
+
+- Two people with prosopagnosia had large skin responses to faces that they had known and could no longer recognize, and not to unfamiliar faces [supported]{.evidence key="c22"} ([1985 study](https://doi.org/10.1126/science.4012303)).
+- Four people with damage low and in the middle of both frontal lobes (the *ventromedial* part) recognized familiar faces, and their skin did not tell these from others [supported]{.evidence key="c23"} ([1995 study](https://doi.org/10.1162/jocn.1995.7.4.425)).
+
+Where is the damage in the model? P lacks the name and keeps the feeling, so one cut would be the person link or the person. K has the name and lacks the feeling: the feeling link or the feeling. A voice, which was not tested, would decide in both cases.
+
+And the question of the beginning, which of the two has lost her face? P has: from the face, he has lost who she is. K has lost the feeling, not the face.
+
+### One road, or two? {#c3-routes}
+
+P has no name for a face, and his skin responds to it. Must there be two roads, one for each? P alone does not show it: a weakened road can fail to give a name and still move the skin.
+
+Take one invented route of strength $r$, which is 1 when healthy. It gives a name when $r$ is at least 0.8. On average it gives a skin difference of $0.40 \times r$. Healthy people's mean and SD are those of the last table.
+
+| Strength $r$ | Name? | Skin's difference | Its $z$ | Recognition |
+|---|---|---|---|---|
+| 1 | yes | 0.40 | 0.0 | open, with the response |
+| 0.75 | no | 0.30 | $-1.0$: preserved | hidden |
+| 0.4 | no | 0.16 | $-2.4$: lost | absent |
+
+At 0.75 the route is too weak for a name, and strong enough for the skin. That is P's pattern, from one route.
+
+Can some other strength give K's pattern, the name without the response? A name needs $r \ge 0.8$. So with a name, the difference is at least
+
+$$
+0.40 \times 0.8 = 0.32, \qquad z = \frac{0.32 - 0.40}{0.10} = -0.8 .
+$$
+
+That is preserved. In this route, whoever has the name has the response as well, and K's pattern never comes out.
+
+A route in which the skin needed more than the name could give K's pattern. But then it could never give P's. So one weakened route can give either pattern, and never both. This is [Lesson 3's double dissociation](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people): the two patterns together speak for needs that are at least partly separate.
+
+The literature has both readings. In a model network, damage to one face system was enough for hidden recognition in three tasks [contested]{.evidence key="c25"} ([1993 model](https://doi.org/10.1037/0033-295x.100.4.571)). The authors of the 1995 study put their four people beside those with hidden recognition, and argue for two parallel systems, one for the facts about a face and one for its emotional value [contested]{.evidence key="c24"} ([1995 study](https://doi.org/10.1162/jocn.1995.7.4.425)).
+
+Later, [Step 3 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#step-3-one-weakened-road) weakens a road step by step.
+
+## 4. The right face, the wrong person
+
+### The Capgras delusion {#c4-capgras}
+
+K says that the woman in the photograph looks exactly like his wife, and that she is someone else. In the usual case the face is recognized; it is the person who is denied.
+
+The **Capgras delusion** is the belief that another person, often a partner or a family member, has been replaced by an identical or nearly identical impostor [established]{.evidence key="c26"} ([study of 34 cases](https://doi.org/10.1080/13546805.2019.1584098)). A *delusion* here is a firm belief that the evidence others give does not move. Lesson 17 returns to delusions.
+
+| | The Capgras delusion |
+|---|---|
+| **Symptoms and signs** | "She looks like my wife, and she is not." In five people tested, the skin did not respond more to familiar faces than to others, and its responses to tones were normal [supported]{.evidence key="c31"} ([1997 study](https://doi.org/10.1098/rspb.1997.0150)). The tones matter: normal responses to them show that the skin itself can respond, so the result with faces does not come from a skin that responds to nothing. |
+| **Syndrome** | The Capgras delusion. It is itself found within several illnesses. |
+| **Etiology** | Of 204 people at one clinic, 69% had a neurodegenerative disease, most often dementia with Lewy bodies, and 9% a psychotic disorder; no case was put down to a single stroke [supported]{.evidence key="c27"} ([clinic's records](https://doi.org/10.1093/brain/awaf378)). Another study collected 17 cases, after a lesion, of *delusional misidentification*, the group of beliefs that the Capgras delusion belongs to, and proposes that a single lesion can be enough [contested]{.evidence key="c28"} ([study of lesions](https://doi.org/10.1093/brain/aww288)). |
+| **Mechanism** | Proposed: the response that hidden recognition shows is the one that is missing, so the delusion would be a mirror image of prosopagnosia [supported]{.evidence key="c34"} ([1990 proposal](https://doi.org/10.1192/bjp.157.2.239)). This is debated. |
+
+The label in the last row says that the proposal was made, not that it is right.
+
+Does the delusion belong to sight? For a man called DS, his parents were impostors when he looked at them, and not when he spoke with them on the telephone [supported]{.evidence key="c32"} ([case DS](https://doi.org/10.1098/rspb.1997.0062)). But a blind woman believed that her cat had been replaced by a replica [supported]{.evidence key="c33"} ([case MN](https://doi.org/10.1155/1993/342378)). So damage to sight alone cannot be the basis of every case.
+
+Nor is it always about the family. In 7 of 34 people in London, the one replaced was, or was also, someone outside it [supported]{.evidence key="c30"} ([same 34 cases](https://doi.org/10.1080/13546805.2019.1584098)). In this series, 6 people had been verbally hostile to the supposed impostor, and none was reported as physically violent [supported]{.evidence key="c29"} ([same 34 cases](https://doi.org/10.1080/13546805.2019.1584098)).
+
+### No feeling, so an impostor? {#c4-belief}
+
+K's skin does nothing when he sees his wife. Suppose that this is how it feels to him: something that should be there is missing. Is "an impostor" a reasonable conclusion? Strange evidence is not enough: it meets what was believable before.
+
+We use Lesson 4's odds, with invented numbers. Before looking, an impostor against the real wife is 1 to 10,000, which is generous to the impostor. No feeling comes in 90% of looks at an impostor, and in 1% of looks at the real wife. So the likelihood ratio of "no feeling" is 90 to 1.
+
+$$
+\text{odds after} = \text{likelihood ratio} \times \text{odds before},
+\qquad
+\text{probability} = \frac{\text{odds}}{1 + \text{odds}}
+$$
+
+The odds after are 90 to 10,000, and the probability of an impostor is
+
+$$
+\frac{90}{90 + 10{,}000} \approx 0.0089 .
+$$
+
+An impostor is now more probable than before, because the feeling is missing more often with an impostor than with her. It is still less than 1 in 100. The missing feeling alone does not make the impostor win.
+
+**For the impostor to win, something else must change.** Suppose that what was believable before counts for less: the 1 to 10,000 is weighed as only 1 to 10. Then the odds after are 90 to 10:
+
+$$
+\frac{90}{90 + 10} = 0.90 .
+$$
+
+(That it equals the 90% of looks is a coincidence of these numbers.)
+
+Is the weakened prior enough without the missing feeling? The feeling comes in 10% of looks at an impostor and in 99% of looks at the real wife, a ratio of $\frac{0.10}{0.99}$. With odds of 1 to 10 before, the probability of an impostor is about 0.01. So here are the four cases:
+
+| Probability of an impostor | Prior in full, 1 to 10,000 | Prior weakened, 1 to 10 |
+|---|---|---|
+| **Feeling present** | 0.000010 | 0.01 |
+| **Feeling missing** | 0.0089 | 0.90 |
+
+![The probability of an impostor in the four cases. Only one bar passes one half: the feeling is missing and the prior is weakened.](assets/l06_belief.svg){#fig-belief width="100%" fig-alt="Four bars on an axis of probability from 0 to 1, with a line at 0.5. Feeling present and prior in full, 0.000010; feeling missing and prior in full, 0.0089; feeling present and prior weakened, 0.01; feeling missing and prior weakened, 0.90. Only the last one is above the line."}
+
+One cell of the four gives the belief, and it needs both changes. That is the shape of the **two-factor account**: a missing response, and a second change, in how beliefs are weighed [contested]{.evidence key="c35"} ([2010 account, with Bayes' rule](https://doi.org/10.1080/13546800903439120)). Its argument comes from section 3. The people with frontal damage lack the skin's response too, and they do not have the Capgras delusion [supported]{.evidence key="c36"} ([study of case J.R.](https://doi.org/10.1016/j.nicl.2016.01.006)).
+
+What is contested? What the second factor is, and whether every case has two. Some of the cases outside the family are a problem as well: the one replaced was a person they did not know, so no missing feeling for known people explains them ([the 34 cases](https://doi.org/10.1080/13546805.2019.1584098)).
+
+Later, [Step 5 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#step-5-how-probable-is-an-impostor) computes these beliefs, and [Exercise 2 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#exercise-2-two-changes-or-one) asks how weak the prior has to be.
+
+## 5. Judge what the screen says
+
+### Two lectures on the screen {#c5-screen}
+
+*Read later.* You do not need the episodes to follow this part. In two episodes of the television series *Perception*, a lecturer explains prosopagnosia and the Capgras delusion. The drama may be right about the pattern, and too sure of the cause. The verdicts are Lesson 3's:
+
+- **fits the evidence:** the sentence claims no more than the evidence shows;
+- **too strong:** a weaker version of the same claim fits it;
+- **not supported:** the evidence goes against it, or is no evidence for it, and no such version is left.
+
+**Faces: where his trouble comes from.** A man does not recognize a woman he has met. Damage to the fusiform gyrus can cause this, says the lecturer, but he had never been good with faces, so it is probably congenital [fictional]{.evidence key="c43"} ([transcript of Faces](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e02)). *Fits the evidence.* Both forms exist, and a lifelong trouble speaks for the developmental one. His "probably" matters.
+
+**Faces: how people manage.** Most people with prosopagnosia, he says, develop unconscious strategies: the way others dress, the context, the voice [fictional]{.evidence key="c44"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e02)). *Too strong.* That people use other cues, the voice among them, fits what section 2 reports. But our sources do not count how many do, and do not call it unconscious. Rewritten: "They use other cues, such as hair, gait and voice."
+
+**Alienation: what was cut.** In the Capgras delusion, he says, the pathway from the visual cortex to the amygdala has been severed [fictional]{.evidence key="c45"} ([transcript of Alienation](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e02)). *Not supported.* Our sources show that a response is missing. They do not show that this pathway is cut, in everyone or in some. [Exercise 10 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-10-advanced) looks at such a tract in one man.
+
+**Alienation: the voice in the dark.** When Ellen only hears her husband, he says, she still gets the warm feeling that tells her it is him [fictional]{.evidence key="c46"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e02)). *Fits the evidence*, as it is said of her alone. DS had his parents back on the telephone, and for another man his son was an impostor only when seen [supported]{.evidence key="c47"} ([2020 case](https://doi.org/10.1016/j.cortex.2020.04.025)). As a rule for everyone it would be too strong: the blind woman could not see her cat, and still believed that it had been replaced. So not seeing the one who is denied does not always take the belief away.
+
+## To read later {#to-read-later}
+
+What do the toys of this lesson leave out?
+
+- **Building the features.** A real face changes with light, angle, age and expression. The toy's features come ready made, and building them is the hard part. [Step 4 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#step-4-recognize-a-place-in-a-photograph) shows how a small shift of a photograph lowers its match.
+- **Links back.** The model's arrows go one way, and real networks have links back. And prosopagnosia is a family of troubles, not one cut.
+- **What odds describe.** They describe what a belief should do, not what cells do or what the person lives through. Other explanations of delusions do not use them.
+- **Other beliefs about who people are.** The Capgras delusion is one of several, which are studied together as *delusional misidentification* ([study of lesions](https://doi.org/10.1093/brain/aww288)).
+
+## Common errors {#common-errors}
+
+- **"Prosopagnosia is poor sight."** The faces are seen, and seen as faces. What they do not tell is whose they are.
+- **"It is forgetting people."** The voice still tells who it is. The person is there; the road from the face is not.
+- **"His skin responded, so he knows her and will not say."** There is no lie. The answer and the skin use different steps, or a trace is too weak for a name and strong enough for the skin.
+- **"In the Capgras delusion the face is not recognized."** In the usual case it is: she "looks exactly like" his wife. What is denied is that she is his wife.
+- **"The ratio is 90 to 1, so an impostor has a probability of 0.99."** That leaves the prior out. With 1 to 10,000 before, the probability is 0.0089.
+
+## A frequent question {#a-frequent-question}
+
+**"I am bad with faces. Do I have prosopagnosia?"** Nothing on this page can tell, and nothing here is a test. A bad memory for faces is not a diagnosis. In a sample of 3,116 adults, the ability was continuous, with no natural line between good and poor [supported]{.evidence key="c20"} ([study of 3,116 adults](https://doi.org/10.1016/j.cortex.2022.12.014)). Studies draw the line in different places, and their counts differ with it [supported]{.evidence key="c18"} ([same study](https://doi.org/10.1016/j.cortex.2022.12.014)). Someone whose life it troubles can ask a professional.
+
+## Exercises
+
+- **Use a model of recognition:** [Exercise 1 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-1-basic), Lena or Marc; [Exercise 2 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-2-intermediate), a criterion at the door; [Exercise 3 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-3-basic), from the cut to the loss; and [Exercise 1 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#exercise-1-a-new-hairstyle), a new hairstyle.
+- **Analyze a failure of recognition:** [Exercise 4 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-4-intermediate), from the loss to the step; and [Exercise 5 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-5-intermediate), faces and tools.
+- **Analyze hidden recognition:** [Exercise 6 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-6-basic), answers and palms; and [Exercise 7 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-7-advanced), what one road can give.
+- **Compute a belief from odds:** [Exercise 8 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-8-basic), the brother at the station; [Exercise 9 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-9-advanced), four looks and another explanation; and [Exercise 2 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#exercise-2-two-changes-or-one), two changes or one.
+- **Evaluate a claim about a disorder of recognition:** [Exercise 10 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-10-advanced), a case file, which asks you to find the step too; [Exercise 11 on the exercise page](l06_exercises_recognition_prosopagnosia_capgras.qmd#exercise-11-advanced), how many people; and the claims to judge in both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|---|
+| **Feature, stored face, match** | to decide whether a face is known | $m=\sum_i w_i x_i$, recognized from the criterion up; a lower criterion never gives more misses, nor fewer strangers taken for someone known |
+| **Face percept, familiarity** | to go from a cut to a loss, and back | percept, store, then two links: to the person (facts and name) and to the feeling; the voice leads to both without the face's steps |
+| **Visual agnosia** | when a thing is seen and not recognized | a loss of recognition by sight that neither poor sight nor another loss, such as one of memory, explains |
+| **Prosopagnosia, acquired, developmental** | when faces do not tell who | other cues, such as the voice, can still help; after a brain injury, or with no obvious lesion; whether it affects faces alone is contested |
+| **Open and hidden recognition, SCR** | to read an answer beside a skin response | open: the person can say it; hidden: only an indirect measure tells familiar from unfamiliar; absent: neither does, as far as the tests tell. In the toys, hidden is names lost and the difference preserved, and absent is both lost, by $z=\frac{\text{score}-\text{mean}}{\text{SD}}$ |
+| **One weakened route** | to judge whether two roads are needed | it can give hidden recognition if a name needs more than the skin; the same route cannot give the opposite pattern too |
+| **Capgras delusion** | when the face is recognized and the person denied | the belief that a person, often a close one, was replaced by an identical or nearly identical impostor; in the few tested, no larger skin response to familiar faces |
+| **Two-factor account** | to ask what a missing feeling can explain | odds after: likelihood ratio times odds before; $\text{probability}=\frac{\text{odds}}{1+\text{odds}}$; a second change, in how the belief is weighed, is contested |
+
+## Key points {#key-points}
+
+- A face is recognized when it matches a stored face well enough: a lower criterion misses fewer known people, or as many, and never takes fewer strangers for them.
+- The name from a face, the name from a voice and the feeling depend on partly different steps, so what is lost together with what is kept tells where the damage can be.
+- In prosopagnosia faces do not tell who someone is, and poor sight or memory does not explain it; whether faces alone are affected is contested.
+- Some people respond with their skin to faces they cannot recognize; one weakened route can explain that, but the same route cannot explain the opposite pattern too, a face recognized without the response.
+- A feeling missing more often with an impostor than with the real person makes an impostor more probable than before, and still improbable if impostors are rare enough.
+- A missing response alone does not explain the Capgras delusion, because other people lack the response and have no delusion; what else is needed is contested.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Prosopagnosia:** [Prosopagnosia: current perspectives](https://doi.org/10.2147/eb.s92838), a review with the models, the two forms and the debate about objects.
+- **How common it is:** [What is the prevalence of developmental prosopagnosia?](https://doi.org/10.1016/j.cortex.2022.12.014), on the lines that studies draw. Read it after Exercise 11 on the exercise page, which uses it.
+- **One case in full:** [Testing the connections within face processing circuitry in Capgras delusion](https://doi.org/10.1016/j.nicl.2016.01.006), with skin responses, images and tracts. Read it after Exercise 10 on the exercise page.
+- **Thirty-four cases:** [Cognitive neuropsychiatric analysis of an additional large Capgras delusion case series](https://doi.org/10.1080/13546805.2019.1584098), on who is replaced, and how the people around are treated.

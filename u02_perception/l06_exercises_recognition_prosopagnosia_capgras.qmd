@@ -1,0 +1,705 @@
+---
+title: "Recognition, Prosopagnosia, and Capgras: exercises"
+unit: "II"
+lesson: 6
+type: exercises
+tags: [face recognition, prosopagnosia, visual agnosia, hidden recognition, skin response, Capgras delusion, odds, evidence]
+difficulty: introductory
+---
+
+# Recognition, Prosopagnosia, and Capgras: exercises
+
+> **Concept page:** [Recognition, Prosopagnosia, and Capgras: Knowing Who, Feeling Who](l06_concept_recognition_prosopagnosia_capgras.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, faces, scores and odds of Exercises 1 to 9
+are invented. The case of Exercise 10 and the study of Exercise 11 are real.
+
+**The match of two faces** ([section 1 of the concept page](l06_concept_recognition_prosopagnosia_capgras.qmd#c1-match)). Each feature of a face is $+$ (more
+than in the average face) or $-$ (less). The match is the number of features that agree minus the number that differ. With $+$ as $+1$ and $-$ as $-1$, the match of
+a seen face $x$ with a stored face $w$ is
+
+$$
+m = \sum_i w_i x_i
+$$
+
+The best match counts as recognition only if it reaches the criterion.
+
+A label such as *established* or *contested* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of L01](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+**The model** ([section 1 of the concept page](l06_concept_recognition_prosopagnosia_capgras.qmd#c1-steps)) has seven places:
+
+1. the **face percept** leads to the **face store**;
+2. from the face store, the **person link** leads to the **person**: facts and name;
+3. from the face store, the **feeling link** leads to the **feeling**, the body's response to someone known;
+4. the **voice store** leads straight to both, the person and the feeling.
+
+It has five abilities: it tells two strangers apart, which needs the face percept only; it gets names from the face, the feeling from the face, names from the voice,
+and the feeling from the voice. "Names" stands for name and facts. A cut takes a whole place away.
+
+This is the lesson's simplified model. In the published ones a face percept is built and matched with stored faces, and a match gives access to the facts and the name; some
+hold that the match also produces the feeling of familiarity [supported]{.evidence key="c01"} ([a review of prosopagnosia](https://doi.org/10.2147/eb.s92838)). Later versions add
+other sources, such as the voice [supported]{.evidence key="c03"} (the same review).
+
+**A person's score,** as in [section 2 of the concept page of L03](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms), is compared with the
+norms: $z = \frac{\text{score} - \text{mean}}{\text{SD}}$. Higher is better. A test is **lost** at $z \le -2$, **preserved** at $z \ge -1$, and **undecided**
+between them.
+
+**Odds,** as in Lesson 4:
+
+$$
+\text{odds after} = \text{likelihood ratio} \times \text{odds before},
+\qquad \text{probability} = \frac{\text{odds}}{1 + \text{odds}}
+$$
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, or is no evidence for it, and no such weaker version is left.
+
+## From a face to a person
+
+#### Exercise 1 (Basic)
+
+**Lena or Marc?** An invented memory holds two faces of five features: Lena $(+, -, +, +, -)$ and Marc $(-, -, +, -, +)$. Its criterion is 3.
+
+**(a)** Three looks give X $(+, -, +, -, -)$, Y $(-, +, -, -, +)$ and Z $(+, -, +, -, +)$. Compute the match of each look with Lena and with Marc, and say what the memory decides.
+
+**(b)** Z was Lena, seen badly. How many of her features were turned? What kind of error is this?
+
+**(c)** What would a criterion of 5 change?
+
+::: {.solucion}
+**Answer:** (a) Matches with (Lena, Marc): X $(3, 1)$, Lena; Y $(-5, 1)$, nobody; Z $(1, 3)$, Marc. (b) Two; a wrong person, not a miss. (c) Only a perfect view counts: X, Y and Z are all nobody.
+
+**(a)** X with Lena, feature by feature. Four agree and one differs:
+
+$$
+\begin{aligned}
+&(1)(1) + (-1)(-1) + (1)(1) + (1)(-1) + (-1)(-1) \\
+&\quad = 1 + 1 + 1 - 1 + 1 \\
+&\quad = 3
+\end{aligned}
+$$
+
+The others the same way, by counting:
+
+| Look | With Lena: agree, differ, match | With Marc: agree, differ, match | Best match | Decision |
+|---|---|---|---|---|
+| X | 4, 1, $3$ | 3, 2, $1$ | Lena, 3 | Lena |
+| Y | 0, 5, $-5$ | 3, 2, $1$ | Marc, 1 | nobody: 1 is under the criterion |
+| Z | 3, 2, $1$ | 4, 1, $3$ | Marc, 3 | Marc |
+
+For Y, Marc is the best match, but the best match is not enough: it must also reach the criterion.
+
+**(b)** Z differs from Lena in the fourth and the fifth feature: two. With them turned, the face is closer to Marc's. The memory does not say "nobody", which would be a miss. It names a wrong
+person.
+
+**(c)** With five features, a match of 5 means that all five agree. None of the three looks is a perfect view, so all three are nobody. The wrong name for Z is gone, and so is the right name for X.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**At the door.** An invented doorman knows the residents of a building by their faces. His memory holds faces of eight features. He lets a person in when the best match reaches his criterion.
+
+**(a)** With a criterion of 4, how many features of a known face can be turned and still pass?
+
+**(b)** He takes 50 looks at residents and 50 at strangers. This is how many looks had each best match:
+
+| Best match | 8 | 6 | 4 | 2 | 0 |
+|---|---|---|---|---|---|
+| residents | 14 | 16 | 11 | 6 | 3 |
+| strangers | 0 | 2 | 9 | 17 | 22 |
+
+How many residents are recognized, and how many strangers are let in, with a criterion of 4? And with a criterion of 6?
+
+**(c)** A stranger let in costs 5 and a resident stopped costs 1. Which of the two criteria costs less? And with the costs exchanged?
+
+**(d)** Judge: "A good memory for faces needs no criterion: take the best match."
+
+::: {.solucion}
+**Answer:** (a) 2. (b) Criterion 4: 41 residents, 11 strangers. Criterion 6: 30 residents, 2 strangers. (c) For criteria 4 and 6 the costs are 64 and 30, so 6; exchanged, 56 and 102, so 4. (d) Not supported.
+
+**(a)** A turned feature stops agreeing and starts to differ, so it takes 2 from the match, not 1. From a perfect 8:
+
+$$
+\begin{aligned}
+8 - 2 \cdot 2 &= 4 && \text{two turned: it passes} \\
+8 - 2 \cdot 3 &= 2 && \text{three turned: it does not}
+\end{aligned}
+$$
+
+**(b)** Add the looks from the criterion up:
+
+$$
+\begin{aligned}
+14 + 16 + 11 &= 41 && \text{residents, criterion 4} \\
+0 + 2 + 9 &= 11 && \text{strangers, criterion 4} \\
+14 + 16 &= 30 && \text{residents, criterion 6} \\
+0 + 2 &= 2 && \text{strangers, criterion 6}
+\end{aligned}
+$$
+
+**(c)** The residents stopped are the rest of the 50: 9 with a criterion of 4, and 20 with a criterion of 6. They belong in the cost too.
+
+$$
+\begin{aligned}
+5 \cdot 11 + 1 \cdot 9 &= 64 && \text{criterion 4} \\
+5 \cdot 2 + 1 \cdot 20 &= 30 && \text{criterion 6} \\
+1 \cdot 11 + 5 \cdot 9 &= 56 && \text{criterion 4, costs exchanged} \\
+1 \cdot 2 + 5 \cdot 20 &= 102 && \text{criterion 6, costs exchanged}
+\end{aligned}
+$$
+
+The faces are the same in both cases. Which criterion is better depends on what each error costs.
+
+**(d)** Not supported. Every stranger also has a best match, so without a criterion all 50 would be let in.
+:::
+
+#### Exercise 3 (Basic)
+
+**From the cut to the loss.** Which of the model's five abilities are lost when these places are cut?
+
+**(a)** The face percept.
+
+**(b)** The feeling.
+
+**(c)** The person link and the voice store, together.
+
+**(d)** The feeling link and the person, together.
+
+**(e)** After the cuts of (c), does any road still show that someone is familiar?
+
+::: {.solucion}
+**Answer:** (a) Telling strangers apart, and the name and the feeling from the face. (b) The feeling, from the face and from the voice. (c) The name from the face; the name and the feeling from the voice. (d) The feeling from the face;
+the name from the face and from the voice. (e) Yes: the feeling from the face.
+
+For each ability, follow its road from start to end. It is lost if one of its places is cut.
+
+| Ability | Its road | (a) | (b) | (c) | (d) |
+|---|---|---|---|---|---|
+| tells two strangers apart | face percept | lost | kept | kept | kept |
+| names from the face | face percept, face store, person link, person | lost | kept | lost | lost |
+| feeling from the face | face percept, face store, feeling link, feeling | lost | lost | kept | lost |
+| names from the voice | voice store, person | kept | kept | lost | lost |
+| feeling from the voice | voice store, feeling | kept | lost | lost | kept |
+
+**(b)** and **(d)** differ in one word. The *feeling* is where both roads end, so the voice loses it too. The *feeling link* is on the road from the face only.
+
+**(e)** The road face percept, face store, feeling link, feeling is whole. The body responds to a known face, although no name comes.
+
+Cut the same places in [Step 2 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#step-2-cut-the-road).
+:::
+
+## When faces do not tell who
+
+#### Exercise 4 (Intermediate)
+
+**From the loss to the step.** Five invented people have lost some of the model's five abilities. The abilities that are not named are kept.
+
+| Person | Lost |
+|---|---|
+| A | the name and the feeling from faces |
+| B | the feeling from faces |
+| C | the name, from the face and from the voice |
+| D | what A has lost, and cannot tell two strangers apart |
+| E | the name from faces |
+
+**(a)** For each person, find every single place of the model that explains the loss alone.
+
+**(b)** For whom do two damaged places also explain it, with no more lost? Name one such pair.
+
+**(c)** Who fits prosopagnosia? Who does not, although faces bring no name?
+
+**(d)** F gets no name from faces and no feeling from voices, and nothing else is lost. Which single place explains F?
+
+::: {.solucion}
+**Answer:** (a) A: the face store. B: the feeling link. C: the person. D: the face percept. E: the person link. (b) For A: the person link and the feeling link. Also for C and D, if you add a place whose losses are
+already there. (c) A, D and E fit; C does not. (d) None.
+
+**(a)** Cut each place in turn, and compare what is lost with what the person has lost:
+
+| Place cut | What is lost | Who |
+|---|---|---|
+| face percept | strangers apart, name and feeling from the face | D |
+| face store | name and feeling from the face | A |
+| person link | name from the face | E |
+| feeling link | feeling from the face | B |
+| person | name from the face and from the voice | C |
+| feeling | feeling from the face and from the voice | nobody here |
+| voice store | name and feeling from the voice | nobody here |
+
+**(b)** For A, one cut takes the name from faces and another takes the feeling from faces: the person link and the feeling link. So "one place" is a simple explanation of A, not the only one.
+For D, the face percept and the face store together lose no more than the face percept alone. For C, the same holds of the person and the person link.
+
+**(c)** In prosopagnosia faces do not tell who someone is, and other roads, such as the voice, still can
+([section 2 of the concept page](l06_concept_recognition_prosopagnosia_capgras.qmd#c2-proso)). That is A, D and E. For C the voice does not help either: the trouble is with the person, not with the face.
+
+**(d)** No row of the table in (a) has these two losses and no other. Several cuts together do not give them either. The feeling from voices is lost only with the voice store, which takes
+the name from voices too, or with the feeling, which takes the feeling from faces too.
+:::
+
+#### Exercise 5 (Intermediate)
+
+**Faces and tools.** Three invented people take two tests of recognition by sight. The faces test has a mean of 50 and an SD of 5; the tools test has a mean of 40 and an SD of 4.
+
+| Person | Faces | Tools |
+|---|---|---|
+| F | 35 | 42 |
+| G | 52 | 28 |
+| H | 38 | 34 |
+
+**(a)** Compute the $z$ scores, and say whether each test is lost, preserved or undecided.
+
+**(b)** Which two people form a double dissociation?
+
+**(c)** Judge each sentence, and rewrite it if it is too strong:
+
+1. "Recognizing faces and recognizing tools depend on needs that are at least partly separate."
+2. "So the brain has a system for faces and for nothing else."
+3. "H's trouble is with faces only."
+4. "Real people with prosopagnosia are normal with everything else."
+
+::: {.solucion}
+**Answer:** (a) (faces, tools): F $(-3, 0.5)$, lost and preserved; G $(0.4, -3)$, preserved and lost; H $(-2.4, -1.5)$, lost and undecided. (b) F and G. (c) 1 fits the evidence; 2, 3 and 4 are too strong.
+
+**(a)**
+
+$$
+\begin{aligned}
+\frac{35 - 50}{5} &= -3 && \text{F, faces: lost} \\[6pt]
+\frac{42 - 40}{4} &= 0.5 && \text{F, tools: preserved} \\[6pt]
+\frac{52 - 50}{5} &= 0.4 && \text{G, faces: preserved} \\[6pt]
+\frac{28 - 40}{4} &= -3 && \text{G, tools: lost} \\[6pt]
+\frac{38 - 50}{5} &= -2.4 && \text{H, faces: lost} \\[6pt]
+\frac{34 - 40}{4} &= -1.5 && \text{H, tools: undecided}
+\end{aligned}
+$$
+
+**(b)** F has lost the faces and kept the tools. G is the reverse.
+
+**(c)**
+
+1. Fits the evidence, for these two tests. If one shared need explained both results, with one test asking more of it, one of the two patterns could not occur.
+2. Too strong. Faces were compared with tools only, and tools do not stand for every object. What fits is sentence 1.
+3. Too strong. Undecided is not preserved. What fits: "H lost the faces; the tools do not decide."
+4. Too strong. What fits: "Some studies report it; others find trouble with other things too." Studies disagree on whether prosopagnosia affects faces alone
+   [contested]{.evidence key="c16"} ([the review](https://doi.org/10.2147/eb.s92838)). In a review of prosopagnosia without brain damage, of 238 cases with enough data, 80.3% had trouble with faces and with objects, and
+   19.7% with faces only [supported]{.evidence key="c17"} ([that review](https://doi.org/10.1080/02643294.2017.1392295)).
+:::
+
+## Hidden recognition
+
+A skin response is measured in microsiemens. **The skin's difference** is the mean response to familiar faces minus the mean response to strangers'. In these exercises whoever gives a face no name also says that
+it is not known. So, with the rule for lost and preserved:
+
+- **hidden** recognition: names lost, the skin's difference preserved;
+- the opposite pattern: names preserved, the skin's difference lost;
+- **absent** recognition: both lost.
+
+Recognition is **open** when the person can say that the face is known
+([section 3 of the concept page](l06_concept_recognition_prosopagnosia_capgras.qmd#c3-hidden)).
+
+#### Exercise 6 (Basic)
+
+**Answers and palms.** Four invented people see 30 familiar faces and also faces of strangers. The norms are a mean of 26 names with an SD of 2, and for the skin's difference a mean of 0.36 with an SD of 0.10. The skin
+responses are means, in microsiemens.
+
+| Person | Names, of 30 | Skin, familiar faces | Skin, strangers |
+|---|---|---|---|
+| A | 7 | 0.47 | 0.13 |
+| B | 25 | 0.16 | 0.14 |
+| C | 9 | 0.12 | 0.12 |
+| D | 27 | 0.60 | 0.22 |
+
+**(a)** Compute both $z$ scores for each person.
+
+**(b)** Whose recognition is open, whose is hidden, and whose is absent? Who recognizes without the response?
+
+**(c)** For A and for B, find every single place of the model that explains the pattern. What would decide between them?
+
+**(d)** Judge: "C's skin does not tell the faces apart, so C has no hidden recognition." What test would you add first?
+
+::: {.solucion}
+**Answer:** (a) (names, difference): A $(-9.5, -0.2)$; B $(-0.5, -3.4)$; C $(-8.5, -3.6)$; D $(0.5, 0.2)$. (b) A hidden; B open, without the response; C absent; D open, with the
+response. (c) A: the person link or the person. B: the feeling link or the feeling. The voice would decide. (d) Too strong; first a loud tone.
+
+**(a)** For A, first the names, then the skin's difference, then its $z$:
+
+$$
+\begin{aligned}
+\frac{7 - 26}{2} &= -9.5 && \text{names} \\[6pt]
+0.47 - 0.13 &= 0.34 && \text{the skin's difference} \\[6pt]
+\frac{0.34 - 0.36}{0.10} &= -0.2 && \text{its } z
+\end{aligned}
+$$
+
+D, the same way:
+
+$$
+\begin{aligned}
+0.60 - 0.22 &= 0.38 && \text{the skin's difference} \\[6pt]
+\frac{27 - 26}{2} &= 0.5 && \text{names} \\[6pt]
+\frac{0.38 - 0.36}{0.10} &= 0.2 && \text{the difference's } z
+\end{aligned}
+$$
+
+All four:
+
+| Person | Names, $z$ | Skin's difference | Its $z$ |
+|---|---|---|---|
+| A | $-9.5$, lost | 0.34 | $-0.2$, preserved |
+| B | $-0.5$, preserved | 0.02 | $-3.4$, lost |
+| C | $-8.5$, lost | 0.00 | $-3.6$, lost |
+| D | $0.5$, preserved | 0.38 | $0.2$, preserved |
+
+**(b)** Read the two $z$ scores with the rule above. A's hidden recognition is not pretending: A says that the faces are not known, and the skin tells them apart.
+
+**(c)** A's skin tells the faces apart, so the road to the feeling is whole, the face percept and the face store included. The name is lost at the person link or at the person. B gets the names, so the
+loss is at the feeling link or at the feeling. Nobody has tested the voice yet. If it brings what the face does not (the name for A, the response for B), the end of the road works, and the damage is in the link.
+
+**(d)** Too strong. What fits: "C's skin shows none in this test." First try a loud tone, to see that C's skin responds at all. If it does not, its silence says nothing about faces.
+:::
+
+#### Exercise 7 (Advanced)
+
+**What one road can give.** One invented route has a strength $r$ from 0 to 1. It gives a name if $r$ is at least 0.9. On average it gives a skin difference of $0.50\,r$ microsiemens. The norm of the difference is a mean of
+0.50 with an SD of 0.10.
+
+**(a)** For $r$ of 1, 0.8 and 0.5: does a name come? What are the difference and its $z$, and is the difference lost or preserved?
+
+**(b)** For which $r$ is recognition hidden, with the name lost and the difference preserved?
+
+**(c)** Show that no $r$ gives a name with the difference lost.
+
+**(d)** Which of these two findings can this route explain?
+
+- Two people with prosopagnosia had large skin responses to faces that they had known and could no longer recognize, and not to unfamiliar faces [supported]{.evidence key="c22"}
+  ([the study of 1985](https://doi.org/10.1126/science.4012303)).
+- Four people with damage to both sides of the ventromedial frontal lobe recognized familiar faces normally, and their skin did not tell them from others [supported]{.evidence key="c23"}
+  ([the study of 1995](https://doi.org/10.1162/jocn.1995.7.4.425)).
+
+**(e)** Judge: "Then hidden recognition is explained: it is one weakened route."
+
+::: {.solucion}
+**Answer:** (a) $r = 1$: 0.50, $z = 0.0$, name and preserved. $r = 0.8$: 0.40, $z = -1.0$, no name and preserved. $r = 0.5$: 0.25, $z = -2.5$, no name and lost. (b) From 0.8 up to, not including,
+0.9. (c) Lost needs a strength of at most 0.6, and a name at least 0.9. (d) The first, not the second. (e) Too strong.
+
+**(a)** For $r = 0.8$, which is under 0.9, so no name comes:
+
+$$
+\begin{aligned}
+0.50 \cdot 0.8 &= 0.40 && \text{the difference} \\[6pt]
+\frac{0.40 - 0.50}{0.10} &= -1.0 && \text{preserved: at the limit}
+\end{aligned}
+$$
+
+**(b)** Preserved is $z \ge -1$, a difference of at least 0.40, so a strength of at least 0.8. No name means a strength under 0.9. Both hold from 0.8 up to, not including, 0.9.
+
+**(c)** Lost is $z \le -2$, not $z < -1$. The difference at that limit, and the strength that gives it:
+
+$$
+\begin{aligned}
+0.50 - 2 \cdot 0.10 &= 0.30 && \text{the largest difference that counts as lost} \\[6pt]
+\frac{0.30}{0.50} &= 0.6 && \text{the largest strength that gives it}
+\end{aligned}
+$$
+
+So the difference is lost only if $r \le 0.6$. A name needs $r \ge 0.9$. No $r$ does both.
+
+**(d)** The first: a route too weak for a name can still give a larger response to known faces. The second is the pattern of (c), names without the skin's difference, and no strength gives it. The real studies ask only whether the
+skin tells the two kinds of face apart, not whether the difference is close to healthy people's.
+
+**(e)** Too strong. What fits: "One weakened route can explain it." Two routes can explain it too, and both findings together need more than this one route. To be able to explain a finding is not yet to be its explanation.
+
+Try other strengths in [Step 3 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#step-3-one-weakened-road).
+:::
+
+## Belief
+
+#### Exercise 8 (Basic)
+
+**The brother at the station.** An invented woman sees her brother at a station and feels nothing. Before she looked, the odds of an impostor against her brother were 1 to 2,000. No feeling comes in 80% of looks at an impostor, and in 4% of
+looks at the brother.
+
+**(a)** Compute the likelihood ratio of "no feeling", the odds after it, and the probability of an impostor.
+
+**(b)** Compute the same if she had thought both equally probable before.
+
+**(c)** Which odds before make both equally probable after?
+
+**(d)** Judge: "Feeling nothing says nothing about who he is."
+
+::: {.solucion}
+**Answer:** (a) 20 to 1; 1 to 100; 0.0099. (b) 20 to 1; 20 to 1; 0.95. (c) 1 to 20. (d) Not supported.
+
+**(a)**
+
+$$
+\begin{aligned}
+\frac{0.80}{0.04} &= 20 && \text{likelihood ratio} \\[6pt]
+20 \cdot \frac{1}{2000} &= \frac{1}{100} && \text{odds after} \\[6pt]
+\frac{0.01}{1 + 0.01} &\approx 0.0099 && \text{probability of an impostor}
+\end{aligned}
+$$
+
+The 80% is how often no feeling comes *if* he is an impostor. It is not the probability that he is one.
+
+**(b)** The likelihood ratio is the same, 20. The odds before are 1 to 1, so the odds after are 20 to 1:
+
+$$
+\begin{aligned}
+\frac{20}{1 + 20} &\approx 0.95
+\end{aligned}
+$$
+
+**(c)** Equally probable after means odds of 1 to 1. The odds before, times 20, must be 1, so they were 1 to 20.
+
+**(d)** Not supported. Feeling nothing makes an impostor 20 times as probable in odds. From so rare a start, that is still little
+([section 4 of the concept page](l06_concept_recognition_prosopagnosia_capgras.qmd#c4-belief)).
+:::
+
+#### Exercise 9 (Advanced)
+
+**Four looks, and another explanation.** Another invented observer looks at her sister and feels nothing. Before, the odds of an impostor against the real sister were 1 to 3,000. No feeling is 60 times as probable with an impostor.
+
+**(a)** What is the probability of an impostor after one look?
+
+**(b)** She looks four times, feels nothing each time, and multiplies four ratios. What probability does she get? What is wrong?
+
+**(c)** Take a third explanation: "it is my sister, and my feeling for faces no longer comes". Before, its odds against "all is in order" were 1 to 300. It also predicts no feeling 60 times as well as "all is in order" does. What are its odds after one
+look, against "all is in order"? How many times those of the impostor are they?
+
+**(d)** Name one observation that tells the two apart, and say what each of them predicts.
+
+**(e)** Judge: "After four looks without a feeling, believing in an impostor is what the evidence asks for."
+
+::: {.solucion}
+**Answer:** (a) 0.02. (b) 0.9998; the looks are not independent. (c) 0.2 to 1, 10 times those of the impostor. (d) For example, another relative's face. (e) Not supported.
+
+**(a)**
+
+$$
+\begin{aligned}
+60 \cdot \frac{1}{3000} &= 0.02 && \text{odds after one look} \\[6pt]
+\frac{0.02}{1 + 0.02} &\approx 0.02 && \text{probability of an impostor}
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+\frac{60^{4}}{3000} &= 4320 && \text{odds after four ratios} \\[6pt]
+\frac{4320}{1 + 4320} &\approx 0.9998
+\end{aligned}
+$$
+
+Ratios can be multiplied when the looks are independent. These are not: one cause can explain all four. If her feeling did not come at the first look because it no longer comes, it will not come at the other three either.
+
+**(c)**
+
+$$
+\begin{aligned}
+60 \cdot \frac{1}{300} &= 0.2 && \text{odds of the third explanation} \\[6pt]
+\frac{0.2}{0.02} &= 10 && \text{times those of the impostor}
+\end{aligned}
+$$
+
+Both explanations predict the missing feeling equally well. The third one started 10 times as probable, and it stays so.
+
+**(d)** For example, another relative's face. If her feeling no longer comes, she feels nothing there either. If only the sister was replaced, the usual feeling comes.
+
+**(e)** Not supported. Counted once, the evidence leaves an impostor improbable, and there is a better rival. The large number of (b) comes from counting one cause four times.
+
+[Step 5 of the lab](l06_lab_recognition_prosopagnosia_capgras.md#step-5-how-probable-is-an-impostor) does the same computation with other odds.
+:::
+
+## Case file
+
+#### Exercise 10 (Advanced)
+
+**Case file: a father of 71.** This is a published case, J.R. ([the published report](https://doi.org/10.1016/j.nicl.2016.01.006); open it last, it gives the results away). He came to believe that a policeman had replaced his daughter. He was
+convinced that she was identical in every way to the real one, and a different person. Later the belief took in his sons and grandsons too. He was 71 at the time of the study [supported]{.evidence key="c37"} (the same report).
+
+**(1)** Write your hypothesis: which place of the model fails, or is it none? Which result would change it?
+
+Then open the four results one at a time. After each one, decide whether it changes your hypothesis, and only then open the reply to it.
+
+::: {.solucion title="Result 1: recognizing faces"}
+He reports no problem in recognizing faces or in saying whose they are. The belief is still there [supported]{.evidence key="c38"} (the same report).
+
+**Does it change your hypothesis?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It should, if you chose a place on the road from a face to a name. With no trouble in recognizing, it is not the face percept, the face store, the person link or the person.
+:::
+
+::: {.solucion title="Result 2: his skin"}
+His skin responses to familiar faces were not significantly different from those to unfamiliar ones. In people of similar age the familiar faces give the larger response. This study measured nobody else's skin
+[supported]{.evidence key="c39"} (the same report).
+
+**Does it change your hypothesis?** Before you open the reply, list the places of the model that fit: that is the first half of question (2).
+:::
+
+::: {.solucion title="Reply to result 2"}
+It points to the road to the feeling: he recognizes the faces, and his skin gives no larger response to the familiar ones.
+:::
+
+::: {.solucion title="Result 3: the MRI, against ten men of his age"}
+He has less gray matter mainly in the frontal lobes, with larger clusters in the right orbital frontal gyri and the left olfactory gyrus. The damage hardly touches the areas that prefer faces
+[supported]{.evidence key="c40"} (the same report).
+
+**Does it change your hypothesis?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It agrees with Result 1: the areas that prefer faces are almost untouched. It also adds something that the model does not have, damage in the frontal lobes.
+:::
+
+::: {.solucion title="Result 4: the tracts"}
+The tract from the occipital to the frontal lobe is reduced, on the left only. The tract from the occipital to the temporal lobe, the one with branches to the amygdala, is like the controls' on both sides
+[supported]{.evidence key="c41"} (the same report).
+
+**Does it change your hypothesis?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 4"}
+It should, if you had put a cut on the way to the amygdala. That tract is like the controls'. The one that is reduced goes to the frontal lobe.
+:::
+
+**(2)** After Result 2, which places of the model fit? What would you ask about the voice?
+
+His history: it suggested, with the findings, a degenerative dementia, whose kind remained uncertain. He had also abused alcohol, and had taken antipsychotic drugs for 4 years [supported]{.evidence key="c42"} (the same report).
+
+**(3)** Judge: "The path to the amygdala was cut, so he believed in impostors."
+
+**(4)** Judge: "The missing response caused the belief."
+
+**(5)** Fill four rows for his case: symptoms and signs; syndrome; etiology; mechanism.
+
+::: {.solucion}
+**Answer:** (1) Open. (2) The feeling link or the feeling; ask whether a relative is an impostor on the telephone too. (3) Not supported. (4) Too strong. (5) The table below.
+
+**(1)** Any place is a fair start, and so is "none", if you wrote what would change it. The belief is not in itself a failure to recognize: he held that the woman was identical to his daughter.
+
+**(2)** He recognizes the faces, so the road to the person is whole. What is missing is the response, so the feeling link or the feeling fits. The voice would decide. If a relative is no impostor on the telephone, the voice still brings
+the feeling, and the link from the face is the place. If the relative is an impostor there too, the feeling itself fits better. The paper does not say.
+
+**(3)** Not supported. The tract with branches to the amygdala was like the controls'.
+
+**(4)** Too strong. What fits: "The response was missing in a man with the belief." Three things stand between the two sentences:
+
+- Other people lack the response and have no such belief: those with ventromedial frontal damage [supported]{.evidence key="c36"} (the same report).
+- His frontal damage could be a second factor, beside the missing response. One case does not show it.
+- He had taken antipsychotic drugs. This case does not exclude that they changed his skin's responses.
+
+**(5)**
+
+| Row | His case |
+|---|---|
+| **symptoms and signs** | symptom: his daughter seems replaced by someone identical; sign: no larger skin response to familiar faces |
+| **syndrome** | the Capgras delusion |
+| **etiology** | a degenerative dementia was suggested; its kind is uncertain |
+| **mechanism** | proposed, not settled: a missing response to familiar faces, perhaps with a second factor |
+
+This is one case. It does not say what is found in other people with the same belief.
+:::
+
+## Judge a number
+
+#### Exercise 11 (Advanced)
+
+**How many people?** A real study gave tests of face recognition to 3,116 adults, who had not been chosen for any difficulty, and applied to them the lines that earlier studies had drawn to say who has developmental prosopagnosia
+([the study](https://doi.org/10.1016/j.cortex.2022.12.014)). On a bell curve, 2.275% of people score below $z = -2$.
+
+**(a)** How many of 3,116 people is that, on one test?
+
+**(b)** Now take two tests, and ask for a score that low on both. How many people is that if the tests were independent? And if the second were a copy of the first?
+
+**(c)** The most common rule asks for a score in that lowest share on both tests, and for the person's own report of difficulties [supported]{.evidence key="c19"} (the same study). It gave 0.45%. How many people is that? What does
+it say about the two tests?
+
+**(d)** Judge:
+
+1. "Whatever a test measures, if its scores follow a bell curve, about 2 in 100 people fall below $z = -2$."
+2. "So about 2 in 100 people have developmental prosopagnosia."
+3. "The line is arbitrary, so the condition is not real."
+
+::: {.solucion}
+**Answer:** (a) About 71. (b) About 1.6, so 1 or 2; about 71. (c) About 14: a low score on one test goes with a low score on the other. (d) 1 fits the evidence; 2 and 3 are not supported.
+
+**(a)**
+
+$$
+\begin{aligned}
+0.02275 \cdot 3116 &\approx 71
+\end{aligned}
+$$
+
+**(b)** If the tests were independent, the shares are multiplied:
+
+$$
+\begin{aligned}
+0.02275 \cdot 0.02275 \cdot 3116 &\approx 1.6
+\end{aligned}
+$$
+
+If the second test were a copy of the first, the same people would be low on both: about 71 again.
+
+**(c)**
+
+$$
+\begin{aligned}
+0.0045 \cdot 3116 &\approx 14
+\end{aligned}
+$$
+
+That is more than the 1 or 2 of independent tests, even after the person's own report leaves some out. So the two tests are not independent: a low score on one goes with a low score on the other.
+
+**(d)**
+
+1. Fits the evidence. The share belongs to the bell curve and to the line, not to what the test measures.
+2. Not supported. That share comes from where the line is drawn, not from the people. A line at $z = -2$ gives the same share for any test whose scores follow a bell curve. By the lines in use, the study found from 0.64% to 5.42% by $z$ scores
+   [supported]{.evidence key="c18"} (the same study).
+3. Not supported. In that sample the ability was continuous, with no natural group of very poor recognizers [supported]{.evidence key="c20"} (the same study). A line drawn on a continuous ability is a convention. The difficulties of the
+   people below it are no less real.
+:::
+
+## Special cases and common errors
+
+**A match of 0** is not "no information". It means that as many features agree as differ.
+
+::: {.error-comun}
+**The agreements alone** (Exercise 1). "X and Lena agree in four features, so their match is 4."
+
+Incorrect: the feature that differs was not taken away. The match is the number that agree minus the number that differ.
+
+Right: $4 - 1 = 3$.
+:::
+
+::: {.error-comun}
+**The familiar faces alone** (Exercise 6). "A's skin response is 0.47, so $z = \frac{0.47 - 0.36}{0.10} = 1.1$."
+
+Incorrect: the norm is for the difference, and the response to strangers' faces was not taken away. Skin that responds to every face alike would pass for recognition.
+
+Right: $0.47 - 0.13 = 0.34$, and $\frac{0.34 - 0.36}{0.10} = -0.2$.
+:::
+
+::: {.error-comun}
+**The odds before left out** (Exercise 8). "No feeling is 20 times as probable with an impostor, so the probability of an impostor is $\frac{20}{1 + 20} \approx 0.95$."
+
+Incorrect: this takes both as equally probable before. They were not: the odds of an impostor were 1 to 2,000.
+
+Right: the odds after are $20 \cdot \frac{1}{2000} = 0.01$, and the probability is $\frac{0.01}{1 + 0.01} \approx 0.0099$.
+:::
+
+::: {.error-comun}
+**One explanation taken for the only one** (Exercise 4). "A gets no name and no feeling from faces, so the face store is damaged."
+
+Incorrect: the face store explains A, but two damaged places, the person link and the feeling link, lose exactly the same.
+
+Right: "The face store alone explains A, and so do the two links together."
+:::
