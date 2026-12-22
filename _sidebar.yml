@@ -4,7 +4,7 @@ website:
     contents:
     - text: Home
       href: index.qmd
-    - section: Unit I — Foundations and Methods of Neuroscience (L01–L02)
+    - section: Unit I — Foundations and Methods of Neuroscience (L01–L03)
       contents:
       - text: L01 · Functional neuroanatomy
         href: u01_foundations/l01_concept_functional_neuroanatomy.qmd
@@ -18,3 +18,9 @@ website:
         href: u01_foundations/l02_exercises_neurons_synapses_plasticity.qmd
       - text: <span class="nav-lnum">L02 · </span>Lab
         href: u01_foundations/l02_lab_neurons_synapses_plasticity.md
+      - text: L03 · Brain networks and methods
+        href: u01_foundations/l03_concept_brain_networks_methods.qmd
+      - text: <span class="nav-lnum">L03 · </span>Exercises
+        href: u01_foundations/l03_exercises_brain_networks_methods.qmd
+      - text: <span class="nav-lnum">L03 · </span>Lab
+        href: u01_foundations/l03_lab_brain_networks_methods.md

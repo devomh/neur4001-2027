@@ -1,0 +1,689 @@
+---
+title: "Brain Networks and Methods: exercises"
+unit: "I"
+lesson: 3
+type: exercises
+tags: [brain networks, neuropsychological testing, double dissociation, lesion-symptom mapping, EEG, fMRI, evidence]
+difficulty: introductory
+---
+
+# Brain Networks and Methods: exercises
+
+> **Concept page:** [Brain Networks and Methods: What Each Kind of Evidence Can Show](l03_concept_brain_networks_methods.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The networks, tests, scores and weights of
+Exercises 1 to 5 are invented. The recordings, the case and the studies of the later exercises are real.
+
+**The $z$ of a score** ([section 2 of the concept page](l03_concept_brain_networks_methods.qmd#c2-norms)) counts how many standard deviations (SD) it
+lies from the mean of comparable healthy people:
+
+$$
+z = \frac{\text{score} - \text{mean}}{\text{SD}}
+$$
+
+In this lesson a higher score is always better. A score is
+
+- **lost** if $z$ is at or under $-2$;
+- **preserved** if $z$ is at or over $-1$;
+- **undecided** between them: the test does not decide.
+
+Two tests are **associated** in a person if both are lost, and **dissociated** if one is lost and the other preserved. A **double
+dissociation** is two people with opposite single dissociations.
+
+Some exercises ask you to judge a sentence, with the three verdicts of Lesson 1:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, and no such weaker version is left.
+
+A label such as *established* or *supported* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of L01](l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Networks
+
+#### Exercise 1 (Intermediate)
+
+**A spare route.** This is another invented network. Its task goes in at `in` and works if its signal reaches `out`.
+
+```{mermaid}
+%%| label: fig-spare-route
+%%| fig-cap: "An invented network of five places. The signal travels along the arrows."
+%%| fig-alt: "Five boxes joined by arrows, from left to right. The place in has an arrow to p and an arrow to q. The place p has an arrow to out. The place q has an arrow to out and an arrow to side."
+%%{init: {"flowchart": {"nodeSpacing": 30, "rankSpacing": 45, "padding": 8}}}%%
+flowchart LR
+  I["in"] --> P["p"]
+  I --> Q["q"]
+  P --> O["out"]
+  Q --> O
+  Q --> S["side"]
+```
+
+**(a)** Which places does the task need? Damage each one alone.
+
+**(b)** Which places are active with `p` damaged? And with `q` damaged?
+
+**(c)** What does damage to `p` and `q` together cost? And a cut of two links, the one from `in` to `p` and the one from `q` to `out`?
+
+**(d)** A person with `p` damaged does the task well. Does that show that `p` takes no part in it?
+
+::: {.solucion}
+**Answer:** (a) `in` and `out`. (b) With `p` damaged: `in`, `q`, `out`, `side`. With `q` damaged: `in`, `p`, `out`. (c) The task,
+both times. (d) No.
+
+**(a)** Damage one place at a time and follow the signal from `in`:
+
+| Damaged place | Way left to `out` | Does the task work? |
+|---|---|---|
+| `in` | none: the signal does not start | no |
+| `p` | through `q` | yes |
+| `q` | through `p` | yes |
+| `out` | none: the signal cannot arrive | no |
+| `side` | through `p`, and through `q` | yes |
+
+The task needs `in` and `out`. It does not need `p`, `q` or `side`, each taken alone.
+
+**(b)** A place is active if the signal reaches it.
+
+- With `p` damaged, the signal goes from `in` to `q`, and from there to `out` and to `side`. Do not leave `side` out: it gets a copy of
+  the signal, although the task does not use it.
+- With `q` damaged, the signal goes from `in` to `p` to `out`. Now `side` is silent, because its only link comes from `q`.
+
+**(c)** With `p` and `q` both damaged, neither route is left, so the task is lost.
+
+With the two links cut, the signal still reaches `q` and `side`, but it cannot go on to `out`. The task is lost again, and this time no
+place is damaged: `p` and `out` are intact, and silent.
+
+**(d)** No. In the undamaged network `p` is active and carries the signal to `out`. When `p` is gone, `q` does its work. "Not needed" is not
+the same as "takes no part".
+
+[Step 1 of the lab](l03_lab_brain_networks_methods.md#step-1-break-a-small-network) damages a network with code.
+:::
+
+## Scores after damage
+
+#### Exercise 2 (Basic)
+
+**Four people, two tests.** Two invented tests have these norms, from healthy people:
+
+| Test | Mean | SD |
+|---|---|---|
+| Remembering a story | 24 | 4 |
+| Copying a drawing | 40 | 2.5 |
+
+Four invented people score:
+
+| Person | Story | Copying |
+|---|---|---|
+| K | 12 | 39 |
+| L | 22 | 33 |
+| M | 15 | 34 |
+| N | 16 | 37 |
+
+**(a)** Compute the eight $z$.
+
+**(b)** By the rule at the top of this page, what is the pattern of each person?
+
+**(c)** Which two people make a double dissociation?
+
+**(d)** L's 33 is a much higher number than K's 12. Which of the two scores is lost?
+
+**(e)** What is the highest copying score that counts as lost?
+
+::: {.solucion}
+**Answer:** (a) The table below. (b) K and L: single dissociations. M: an association. N: undecided. (c) K and L. (d) Both. (e) 35.
+
+**(a)** Each score minus the mean of its own test, over the SD of that test:
+
+$$
+\begin{aligned}
+\frac{12 - 24}{4} &= -3.00 && \text{K, story} \\[6pt]
+\frac{39 - 40}{2.5} &= -0.40 && \text{K, copying} \\[6pt]
+\frac{22 - 24}{4} &= -0.50 && \text{L, story} \\[6pt]
+\frac{33 - 40}{2.5} &= -2.80 && \text{L, copying} \\[6pt]
+\frac{15 - 24}{4} &= -2.25 && \text{M, story} \\[6pt]
+\frac{34 - 40}{2.5} &= -2.40 && \text{M, copying} \\[6pt]
+\frac{16 - 24}{4} &= -2.00 && \text{N, story} \\[6pt]
+\frac{37 - 40}{2.5} &= -1.20 && \text{N, copying}
+\end{aligned}
+$$
+
+**(b)**
+
+| Person | $z$, story | $z$, copying | Pattern |
+|---|---|---|---|
+| K | $-3.00$: lost | $-0.40$: preserved | single dissociation |
+| L | $-0.50$: preserved | $-2.80$: lost | single dissociation |
+| M | $-2.25$: lost | $-2.40$: lost | association |
+| N | $-2.00$: lost | $-1.20$: undecided | undecided |
+
+N's story is lost, because $-2$ itself counts as lost. N's copying is neither lost nor preserved, so N is not a single dissociation:
+that needs one test lost and the other preserved.
+
+**(c)** K and L. K lost the story and kept copying; L lost copying and kept the story.
+
+**(d)** Both. Each score is far under its own norm: K's 12 is 3 SD under the mean of the story test, and L's 33 is 2.8 SD under the mean of
+the copying test. The numbers 33 and 12 come from different tests, so comparing them says nothing.
+
+**(e)** The score whose $z$ is exactly $-2$:
+
+$$
+\begin{aligned}
+40 - 2 \cdot 2.5 &= 35
+\end{aligned}
+$$
+
+A score of 35 or less counts as lost.
+:::
+
+#### Exercise 3 (Advanced)
+
+**Could it be one resource?** In this model two tests, A and B, draw on one shared resource, counted in units. Each test needs a fixed
+number of units, the same in everyone. Each unit missing from a test's need lowers its $z$ by 1. If nothing is missing, its $z$ is 0.
+
+Four invented people have these $z$:
+
+| Person | Test A | Test B |
+|---|---|---|
+| R | $-1$ | $-5$ |
+| T | $0$ | $-2$ |
+| U | $-4$ | $0$ |
+| W | $-3$ | $-5$ |
+
+**(a)** Test A needs 2 units. Find B's need from R. Then find the units left in R and in T.
+
+**(b)** Can those needs, or any others, give both R and U? Why?
+
+**(c)** Can any needs give both R and W? Is one of the two never higher than the other, in either test? What would you conclude?
+
+**(d)** Suppose that R and U were real people, and that both patterns came back on a second testing. What does the second testing add, and
+what is still open?
+
+::: {.solucion}
+**Answer:** (a) B needs 6 units; R has 1 unit left and T has 4. (b) No. (c) No needs give both, but W is never higher than R, so this rejects
+the model's steps of 1 and not every single resource. (d) It makes chance a weaker rival; what the two needs are, and where, stays open.
+
+**(a)** R's $z$ in A is $-1$, so R is 1 unit short of the 2 that A needs. R's $z$ in B is $-5$, so B needs 5 units more than R has. T's $z$ in B is $-2$,
+so T is 2 units short of B's need:
+
+$$
+\begin{aligned}
+2 - 1 &= 1 && \text{units left in R} \\
+1 + 5 &= 6 && \text{B's need} \\
+6 - 2 &= 4 && \text{units left in T}
+\end{aligned}
+$$
+
+T checks: 4 units cover the 2 that A needs, so T's $z$ in A is 0.
+
+**(b)** No. With fixed needs, the test that needs more never has the higher $z$, in anyone. In R the lower test is B, so B would need
+more. In U it is A, so A would need more. Both cannot hold.
+
+R and U are a double dissociation: R lost B and kept A, and U lost A and kept B.
+
+**(c)** No. In R and in W both tests are under their needs, so the gap between a person's two $z$ is the difference between the two needs:
+
+$$
+\begin{aligned}
+-1 - (-5) &= 4 && \text{in R} \\
+-3 - (-5) &= 2 && \text{in W}
+\end{aligned}
+$$
+
+One pair of needs cannot differ by 4 and by 2.
+
+But look at the order. W is lower than R in A, and no higher than R in B. So W may simply have less of one resource that acts in another way, not
+in steps of 1, as long as less of it never helps. The pair R and W rejects this model, not every single resource. It is not a double
+dissociation either: W lost both tests.
+
+**(d)** **What it adds:** chance is now a weaker rival. In
+[Exercise 1 of the lab](l03_lab_brain_networks_methods.md#exercise-1-can-chance-make-two-opposite-people), few of the opposite patterns that chance made
+with one resource came back on the second testing.
+
+**What is still open:**
+
+- whether the two needs are wholly separate or only partly. A computer network with no separable parts has given a double dissociation when it was
+  damaged [supported]{.evidence key="c06"} ([Double dissociation without modularity](https://doi.org/10.1080/01688639508405124));
+- which places in the brain the two needs involve. Scores alone do not name a place.
+
+The model is in [section 2 of the concept page](l03_concept_brain_networks_methods.qmd#c2-resource).
+:::
+
+## Lesion maps
+
+#### Exercise 4 (Intermediate)
+
+**Which place does the test need?** Eight invented people have place A and place B damaged (1) or spared (0), and a score on one test:
+
+| Person | A | B | Score |
+|---|---|---|---|
+| 1 | 1 | 1 | 22 |
+| 2 | 1 | 1 | 20 |
+| 3 | 1 | 0 | 24 |
+| 4 | 0 | 1 | 36 |
+| 5 | 0 | 0 | 35 |
+| 6 | 0 | 0 | 37 |
+| 7 | 0 | 0 | 36 |
+| 8 | 0 | 1 | 34 |
+
+**(a)** For A, compute the mean score of the people with A damaged minus the mean of the people with A spared. Do the same for B.
+
+**(b)** A place is marked if its difference is at least 4 points lower, that is, at or under $-4$. Which places are marked?
+
+**(c)** Compute B's difference again, only among the people with A spared. Which place does the test need, as far as this table goes?
+
+**(d)** Call a score under 30 low. For B: of the people with a low score, how many have B damaged? Of the people with B damaged, how many have
+a low score? Answer the same two questions for A.
+
+::: {.solucion}
+**Answer:** (a) $-13.6$ for A and $-5.0$ for B. (b) Both. (c) $-1.0$; the test needs A, among the places looked at. (d) B: 2 of 3, and 2 of 4. A: 3 of 3,
+and 3 of 3.
+
+**(a)** For A, persons 1 to 3 against persons 4 to 8:
+
+$$
+\begin{aligned}
+\frac{22 + 20 + 24}{3} &= 22 && \text{A damaged} \\[6pt]
+\frac{36 + 35 + 37 + 36 + 34}{5} &= 35.6 && \text{A spared} \\[6pt]
+22 - 35.6 &= -13.6
+\end{aligned}
+$$
+
+For B, persons 1, 2, 4 and 8 against persons 3, 5, 6 and 7. The comparison is with the people whose B is spared, not with everybody:
+
+$$
+\begin{aligned}
+\frac{22 + 20 + 36 + 34}{4} &= 28 && \text{B damaged} \\[6pt]
+\frac{24 + 35 + 37 + 36}{4} &= 33 && \text{B spared} \\[6pt]
+28 - 33 &= -5.0
+\end{aligned}
+$$
+
+**(b)** Both differences are under $-4$, so both places are marked.
+
+**(c)** Persons 4 to 8 have A spared. Among them, B is damaged in 4 and 8:
+
+$$
+\begin{aligned}
+\frac{36 + 34}{2} &= 35 && \text{B damaged, A spared} \\[6pt]
+\frac{35 + 37 + 36}{3} &= 36 && \text{B spared, A spared} \\[6pt]
+35 - 36 &= -1.0
+\end{aligned}
+$$
+
+With A spared, B's difference does not reach the limit. In the whole table B was marked because two of the four people with B damaged have A
+damaged too. And person 3, with A damaged and B spared, still scores only 24, under everyone with A spared: a low score does not take damage to both. As far as this table goes, the test needs A. A place that nobody recorded could still matter.
+
+**(d)** Persons 1, 2 and 3 have a low score.
+
+| Place | Of those with a low score, place damaged | Of those with the place damaged, low score |
+|---|---|---|
+| A | 3 of 3 | 3 of 3 |
+| B | 2 of 3 | 2 of 4 |
+
+The two shares of B differ. Most of the low scorers have B damaged, and only half of the people with B damaged score low. Read one share as
+the other and B looks more important than it is.
+:::
+
+## Signals
+
+#### Exercise 5 (Intermediate)
+
+**What each signal loses.** Two electrodes pick up three sources. Each electrode records the sum of the sources' activities, each times its
+weight. The weights are invented:
+
+| | Source 1 | Source 2 | Source 3 |
+|---|---|---|---|
+| Electrode 1 | 3 | 1 | 0 |
+| Electrode 2 | 0 | 1 | 3 |
+
+**(a)** The three sources have activities 2, 0, 2. What are the two voltages? Which activity of source 2 alone gives the same?
+
+**(b)** A source's activity is negative when its current points the other way: its voltages have the opposite sign. The activities are now
+1, $-3$, 1. What are the voltages? What would you see on the scalp?
+
+**(c)** The activities are 2, 0, 1. Can source 2 alone give these voltages?
+
+**(d)** Now fMRI. The signal after one brief event, with an image every 2 s, is 0, 1, 4, 5, 2, 0. The signals of two events add. Write the signal of two
+events 2 s apart, and of two events 8 s apart. In which can you count the events?
+
+**(e)** Two places become active 50 milliseconds apart. Which of the two methods can show the order, and what does it leave open?
+
+::: {.solucion}
+**Answer:** (a) $(6, 6)$; source 2 alone with activity 6. (b) $(0, 0)$: nothing. (c) No: the voltages are $(6, 3)$. (d) 0, 1, 5, 9, 7, 2, 0, and
+0, 1, 4, 5, 2, 1, 4, 5, 2, 0; in the second. (e) EEG, if both reach the scalp; which places they are stays open.
+
+**(a)**
+
+$$
+\begin{aligned}
+3 \cdot 2 + 1 \cdot 0 + 0 \cdot 2 &= 6 && \text{electrode 1} \\
+0 \cdot 2 + 1 \cdot 0 + 3 \cdot 2 &= 6 && \text{electrode 2}
+\end{aligned}
+$$
+
+Source 2 has weight 1 at both electrodes. Alone, with activity 6, it gives 6 and 6 too. From these two voltages you cannot tell the two cases apart.
+
+**(b)**
+
+$$
+\begin{aligned}
+3 \cdot 1 + 1 \cdot (-3) + 0 \cdot 1 &= 0 && \text{electrode 1} \\
+0 \cdot 1 + 1 \cdot (-3) + 3 \cdot 1 &= 0 && \text{electrode 2}
+\end{aligned}
+$$
+
+You would see nothing at these two electrodes, with three active sources. Their voltages cancel.
+
+**(c)**
+
+$$
+\begin{aligned}
+3 \cdot 2 + 1 \cdot 0 + 0 \cdot 1 &= 6 && \text{electrode 1} \\
+0 \cdot 2 + 1 \cdot 0 + 3 \cdot 1 &= 3 && \text{electrode 2}
+\end{aligned}
+$$
+
+No. Source 2 reaches both electrodes equally, so alone it gives two equal voltages, and 6 and 3 are not equal. The voltages exclude some answers, but
+not all but one.
+
+**(d)** Shift the second copy, then add. Two seconds are one image, and eight seconds are four.
+
+Two events 2 s apart:
+
+| Time (s) | 0 | 2 | 4 | 6 | 8 | 10 | 12 |
+|---|---|---|---|---|---|---|---|
+| First event | 0 | 1 | 4 | 5 | 2 | 0 | |
+| Second event | | 0 | 1 | 4 | 5 | 2 | 0 |
+| **Signal** | **0** | **1** | **5** | **9** | **7** | **2** | **0** |
+
+Two events 8 s apart:
+
+| Time (s) | 0 | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 |
+|----------|---|---|---|---|---|---|---|---|---|---|
+| First event | 0 | 1 | 4 | 5 | 2 | 0 | | | | |
+| Second event | | | | | 0 | 1 | 4 | 5 | 2 | 0 |
+| **Signal** | **0** | **1** | **4** | **5** | **2** | **1** | **4** | **5** | **2** | **0** |
+
+In the first, the two events blend into one rise. In the second there are two rises, so you can count the events.
+
+**(e)** EEG, which follows activity in milliseconds, if the activity of both places reaches the scalp. In the fMRI signal, 50 milliseconds are lost
+between two images 2 s apart, in a response that lasts seconds. EEG leaves open which places they are: by (a), different sources can give the same
+voltages.
+
+[Step 4 of the lab](l03_lab_brain_networks_methods.md#step-4-two-signals-by-hand) does both sums with code.
+:::
+
+#### Exercise 6 (Advanced)
+
+**Nine more people close their eyes.** The concept page shows one person's recording
+([section 3 of the concept page](l03_concept_brain_networks_methods.qmd#c3-rhythm)). These are persons 2 to 10 of the same data, the
+[EEG Motor Movement/Imagery Dataset](https://doi.org/10.13026/C28G6P) (Schalk, 2009; PhysioNet; Open Data Commons Attribution License 1.0). Each number is the power of the rhythm from 8 to 12 cycles a second
+with the eyes closed, divided by its power with the eyes open. Oz is an electrode at the back of the head, and Fz one at the front.
+
+| Person | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|
+| Oz (back) | 9.3 | 14.8 | 22.2 | 1.3 | 1.0 | 2.9 | 5.5 | 3.5 | 10.5 |
+| Fz (front) | 3.3 | 2.4 | 4.3 | 1.1 | 0.6 | 2.1 | 2.4 | 1.2 | 3.7 |
+
+**(a)** In how many of the nine did the power at least double at Oz?
+
+**(b)** Judge each sentence with the three verdicts, and rewrite the ones that are too strong.
+
+1. "In each of the nine, the ratio is higher at Oz than at Fz."
+2. "Closing the eyes at least doubles this rhythm at the back of anyone's head."
+3. "Person 6's brain does not make this rhythm."
+4. "In most of these people the rhythm grew more at the front than at the back."
+
+::: {.solucion}
+**Answer:** (a) In 7 of the nine. (b) 1 fits the evidence; 2 and 3 are too strong; 4 is not supported.
+
+**(a)** A ratio of 2 or more means that the power at least doubled. At Oz only persons 5 and 6 are under 2, with 1.3 and 1.0.
+
+**(b)**
+
+1. **Fits the evidence.** Compare the two rows, person by person: Oz is higher in all nine columns.
+2. **Too strong.** Persons 5 and 6 are far under twice. Seven that agree do not remove two that do not. Rewritten: "It at least doubled in seven of
+   these nine."
+3. **Too strong.** Rewritten: "In this recording, at Oz, person 6's rhythm was about as strong with the eyes closed as with them open." A ratio near 1
+   compares two powers and does not say how large they are: it can come from two strong rhythms as well as from two weak ones. And sources can cancel
+   on the scalp, as in Exercise 5.
+4. **Not supported.** By sentence 1, it grew more at the front in none of the nine. And a ratio under 1 is a fall: at Fz, person 6's 0.6 means less power with
+   the eyes closed than with them open.
+:::
+
+## Case file
+
+#### Exercise 7 (Advanced)
+
+**Case file: a woman of 72.** This is a published case
+([the published report](https://doi.org/10.12659/AJCR.921643); its title gives the answer away, so open it last).
+A woman of 72 is brought to the emergency department with confusion and aphasia, a loss of language: she no
+longer speaks, has difficulty following commands, and had no dementia before [supported]{.evidence key="c25"}. Her doctors find:
+
+- she is awake, moves all her limbs, and has no droop of the face;
+- no convulsions are seen [supported]{.evidence key="c26"} (the same report).
+
+She had been given an antibiotic, cefepime, for four weeks, and she has an acute kidney injury (the same report).
+
+**(1)** Write a hypothesis: what could take her speech away? Write also the method you would ask for first.
+
+Then open the three results one at a time. After each one, decide whether it changes your answer, and only then open the reply to it.
+
+::: {.solucion title="Result 1: the scans of the tissue"}
+A CT of the brain, with images of its blood vessels (angiography), is normal. An MRI shows no acute stroke, and nothing abnormal in the left
+frontal or temporal lobes [supported]{.evidence key="c27"} (the same report).
+
+**Does it change your answer?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+A stroke is now much less likely. But these scans show tissue. They do not show activity, so the question of what her neurons are doing is open.
+:::
+
+::: {.solucion title="Result 2: the EEG"}
+Her EEG shows a rhythmic pattern of spikes and waves, 1.5 to 2.5 a second, strongest over both frontal regions. No convulsion is visible
+[supported]{.evidence key="c28"} (the same report). In an EEG, a "spike" is a sharp peak in the recording, not the spike of one neuron.
+
+**Does it change your answer?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+Yes: her brain's activity is abnormal, without a lesion that the scans can see. This points to seizures without convulsions.
+:::
+
+::: {.solucion title="Result 3: the treatment and what followed"}
+Cefepime was stopped, and she was given two anticonvulsant drugs, one of them twice. The seizure pattern ended. Afterwards she spoke in full
+sentences and followed commands, still mildly confused [supported]{.evidence key="c29"} (the same report).
+
+**Does it change your answer?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It supports the answer of result 2. Her speech came back once the pattern had ended, which fits seizures and not a lost place. Several things were
+changed, so the part that each one played is not known.
+:::
+
+**(2)** Judge each sentence with the three verdicts, and rewrite it if it is too strong: "The MRI showed nothing, so nothing was wrong in her brain", and
+"The EEG shows that the seizures started in the frontal lobes."
+
+**(3)** Fill a table of four rows for her: symptoms and signs, syndrome, etiology, mechanism. Where the results do not settle a row, say so.
+
+::: {.solucion}
+**Answer:** (1) A stroke is a reasonable first answer, and a scan of the tissue a reasonable first method. (2) The first is not supported; the second
+is too strong. (3) The table below.
+
+**(1)** Her doctors were concerned about a stroke too. A stroke can damage places that language needs, and a scan of the tissue can look
+for that. The results then moved the answer from the tissue to the activity.
+
+**(2)**
+
+- **"The MRI showed nothing, so nothing was wrong in her brain": not supported.** The EEG showed abnormal activity, which the MRI does not record. A
+  normal MRI is not a normal brain.
+- **"The EEG shows that the seizures started in the frontal lobes": too strong.** Rewritten: "The pattern was strongest at the electrodes over both
+  frontal regions." Very many different sets of sources can give the same voltages on the scalp [established]{.evidence key="c15"}
+  ([a practical review of EEG source imaging](https://doi.org/10.3389/fneur.2019.00325)).
+
+**(3)**
+
+| Question | Her answer |
+|-------|---------------------|
+| **Symptoms and signs** | confusion; aphasia: she no longer speaks and has difficulty following commands. She is awake, moves all her limbs, has no droop of the face, and no convulsions are seen |
+| **Syndrome** | nonconvulsive status epilepticus: a continuous state of seizures without convulsions, or repeated ones without full recovery between them [supported]{.evidence key="c32"} (the same report) |
+| **Etiology** | likely cefepime, with the acute kidney injury, by the judgement of the report's authors [supported]{.evidence key="c30"} (the same report) |
+| **Mechanism** | not well defined. The drug is thought to block the action of GABA as it builds up in the central nervous system [supported]{.evidence key="c31"} (the same report) |
+
+The results alone do not settle the last two rows: what they say here comes from the report's authors, so "not settled" is a right answer there.
+
+The drug's name is the etiology, not the mechanism. The mechanism says how the drug could cause seizures. Our reading: with GABA blocked there is
+less inhibition, and the balance of excitation and inhibition of
+[section 3 of the concept page of L02](l02_concept_neurons_synapses_plasticity.qmd#c3-balance) tips toward excitation.
+:::
+
+## Choose and judge
+
+#### Exercise 8 (Intermediate)
+
+**Five questions, five methods.** The methods are testing people with lesions, structural MRI, EEG, fMRI, and PET.
+
+**(a)** For each question choose one method, give the reason, and name one thing that it leaves open.
+
+1. How many hundredths of a second after a word appears does the brain's response to it change?
+2. Which part of the tissue did this person's stroke damage?
+3. Does naming pictures need place X?
+4. Which places, to a few millimeters, are more active when healthy people name pictures than when they rest?
+5. How much of one kind of receptor is there in each region?
+
+**(b)** A team wants to answer question 1 and plans fMRI. A colleague says: "Take smaller blocks: sharper images will give you the time." Judge the
+sentence, and propose a better plan. Say what your plan leaves open.
+
+::: {.solucion}
+**Answer:** (a) 1 EEG; 2 structural MRI; 3 testing people with lesions; 4 fMRI; 5 PET. (b) Not supported. Better: EEG, with the moment of each word marked in
+the recording; which places gave the response stays open.
+
+**(a)**
+
+1. **EEG.** It has a resolution of milliseconds [established]{.evidence key="c34"}
+   ([Overview of functional magnetic resonance imaging](https://doi.org/10.1016/j.nec.2010.11.001), which compares the two). Open: where the response comes
+   from.
+2. **Structural MRI.** It shows the brain's tissue and damage in it [established]{.evidence key="c19"}
+   ([NIBIB, Magnetic Resonance Imaging](https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri)). Open: what the damage costs
+   the person.
+3. **Testing people with lesions.** Lesion studies can show that a region is needed, and methods that record activity cannot tell the regions involved from those
+   needed [established]{.evidence key="c07"}
+   ([Lesion Studies in Contemporary Neuroscience](https://doi.org/10.1016/j.tics.2019.05.009)). Open: the part of the neighbors and the links that were damaged
+   together with X.
+4. **fMRI.** Its usual signal follows changes in the blood's oxygen that come after neural activity [established]{.evidence key="c16"}, typically
+   in blocks of 3 to 4 mm a side [established]{.evidence key="c18"}
+   ([the same overview](https://doi.org/10.1016/j.nec.2010.11.001) for both). Open: whether naming needs those places, and the fine order in time.
+5. **PET,** with a tracer that goes to that receptor. Some tracers go to one kind of molecule [established]{.evidence key="c20"}
+   ([NIBIB, Nuclear Medicine](https://www.nibib.nih.gov/science-education/science-topics/nuclear-medicine)). Open: changes over seconds, because PET follows
+   changes in time worse than fMRI [established]{.evidence key="c21"}
+   ([a review of PET](https://doi.org/10.3389/fnins.2019.00775)).
+
+**(b)** **Not supported.** Smaller blocks sharpen the place, not the time. After a brief stimulus the signal still peaks about 5 to 6 seconds later
+[established]{.evidence key="c17"} ([the same overview](https://doi.org/10.1016/j.nec.2010.11.001)), so hundredths of a second are lost.
+
+A better plan is EEG, with the moment of each word marked in the recording. It leaves open which places gave the response, as in
+Exercise 5. The methods are side by side in
+[section 4 of the concept page](l03_concept_brain_networks_methods.qmd#c4-choose).
+:::
+
+#### Exercise 9 (Advanced)
+
+**A place for planning speech?** Apraxia of speech is trouble planning the movements of speech. Three real studies looked for the damage that goes
+with it:
+
+- **1996** ([A new brain region for coordinating speech articulation](https://doi.org/10.1038/384159a0)). 25 people with this disorder, long after a
+  stroke, and 19 people who also had brain lesions, but not the disorder. One region of the left insula was damaged in all 25 and spared in all 19 [supported]{.evidence key="c10"}.
+- **2004** ([Re-examining the brain regions crucial for orchestrating speech articulation](https://doi.org/10.1093/brain/awh172)). People with an acute stroke of
+  the left hemisphere, 40 with damage to the insula and 40 without. The study found no association between the disorder and lesions of the left insula. The disorder
+  went with damage or low blood flow in the left posterior inferior frontal gyrus [supported]{.evidence key="c11"}.
+- **2020** ([Apraxia of speech involves lesions of dorsal arcuate fasciculus and insula](https://doi.org/10.1212/cpj.0000000000000699)). 52 people with long-lasting
+  aphasia. The disorder went with lesions of several places, part of the insula among them.
+
+**(a)** In 1996, compute both shares: of the people with the disorder, how many had the region damaged; and of the people with the region damaged, how many had
+the disorder.
+
+**(b)** Judge each sentence with the three verdicts, and rewrite the ones that are too strong.
+
+1. "In the 44 people of 1996, the damage and the disorder always went together."
+2. "Damage to this region causes apraxia of speech in anyone."
+3. "The 2004 study shows that the insula has no part in speech."
+4. "In 1996 the region was marked only because strokes often reach it."
+5. "The three studies agree on the place."
+
+**(c)** Name two differences between the studies of 1996 and 2004 that could explain their results.
+
+::: {.solucion}
+**Answer:** (a) 25 of 25, and 25 of 25. (b) 1 fits the evidence; 2, 3, 4 and 5 are too strong. (c) How the people were chosen, and how long after the stroke
+they were studied.
+
+**(a)** All 25 people with the disorder had the region damaged: 25 of 25. Nobody else had it damaged, because it was spared in the 19 without the disorder. So
+of the 25 people with the region damaged, 25 had the disorder.
+
+**(b)**
+
+1. **Fits the evidence.** It speaks only of these 44 people, and both shares are complete.
+2. **Too strong.** Rewritten: "In these 44 people, all with the damage had the disorder." The study of 2004 found no such link in its people.
+3. **Too strong.** Rewritten: "In these people with acute strokes of the left hemisphere, the disorder was not associated with damage to the left insula." No
+   association with one disorder, in one group, is not "no part in speech".
+4. **Too strong.** Rewritten: "The link of 1996 might come from how easily strokes damage the insula." The authors of 2004 suggest it as a possibility for people with
+   chronic strokes [supported]{.evidence key="c12"} ([the study of 2004](https://doi.org/10.1093/brain/awh172)).
+5. **Too strong.** Rewritten: "Two of the three, 1996 and 2020, name part of the insula." Researchers disagree on whether damage to the left insula
+   causes the disorder [contested]{.evidence key="c13"} ([the study of 2020](https://doi.org/10.1212/cpj.0000000000000699)). The newest study is one more result, not the
+   verdict.
+
+**(c)**
+
+- **How the people were chosen.** In 1996, by the disorder: with it or without it. In 2004, by the damage: with the insula damaged or spared.
+- **How long after the stroke.** In 1996 the strokes were chronic, and in 2004 they were acute.
+
+How a place can be marked only because it is damaged together with another is in
+[section 2 of the concept page](l03_concept_brain_networks_methods.qmd#c2-map).
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**Active taken for needed** (Exercise 1). "`p` is active, so the task needs it."
+
+Incorrect: active says that the signal reaches `p`, and needed says that the task fails without it.
+
+Right: damage `p` and look at the task. The signal still reaches `out` through `q`, so the task does not need `p`.
+:::
+
+::: {.error-comun}
+**Scores of two tests compared** (Exercise 2). "L's 33 is higher than K's 12, so L did better."
+
+Incorrect: the two numbers come from two tests with different norms.
+
+Right: compare each score with its own norm. K's $z$ in the story is $-3.00$ and L's in copying is $-2.80$: both are lost.
+:::
+
+::: {.error-comun}
+**A marked place taken for a needed one** (Exercise 4). "B's difference is $-5.0$, so the test needs B."
+
+Incorrect: in the whole table, B is often damaged together with A.
+
+Right: look at the people with A spared. There B's difference is $-1.0$, which does not reach the limit.
+:::
+
+::: {.error-comun}
+**No voltage taken for no activity** (Exercise 5). "There is 0 at both electrodes, so no source is active."
+
+Incorrect: the activities 1, $-3$, 1 give 0 at both electrodes too.
+
+Right: "at these two electrodes the sources add up to 0". They can all be silent, or they can cancel.
+:::
+
+::: {.error-comun}
+**Two events added with no shift** (Exercise 5). "Two events 2 s apart give 0, 2, 8, 10, 4, 0: one rise, twice as high."
+
+Incorrect: that is the signal of two events at the same moment.
+
+Right: the second copy starts one image later, and the sum is 0, 1, 5, 9, 7, 2, 0.
+:::
+
+**A special case: two places damaged together in everybody.** Suppose that in a table each person has A and B both damaged or both spared. Then the two
+columns are the same, and so are the two differences. With A spared there is nobody with B damaged, so the comparison of Exercise 4 (c) cannot be made. No
+table of those people tells the two places apart. It takes someone with only one of them damaged.

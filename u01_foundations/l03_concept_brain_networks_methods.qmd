@@ -1,0 +1,417 @@
+---
+title: "Brain Networks and Methods: What Each Kind of Evidence Can Show"
+unit: "I"
+lesson: 3
+type: concept
+tags: [network, disconnection, neuropsychological testing, double dissociation, lesion-symptom mapping, EEG, fMRI, PET]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Trace** a task through a small network: (a) predict what damage to a place or to a link costs; (b) tell the places that are active in the task from those it needs. *(Apply)*
+- **Analyze** test scores after brain damage: (a) compare each with its norms and name the pattern, up to a double dissociation; (b) decide whether one shared resource could give it, and what it leaves open. *(Analyze)*
+- **Compute** a lesion-symptom map from a table of people, and tell a place that is marked because the task needs it from one marked because it is damaged together with another. *(Analyze)*
+- **Compute** (a) what two electrodes record from given sources and (b) the fMRI signal of brief events, and use them to say what each method loses. *(Apply)*
+- **Evaluate** evidence about the brain: (a) choose the method that can answer a question and say what it leaves open; (b) judge a sentence against the result it rests on, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 1 went from a finding to a place, and Lesson 2 into one cell and its synapses. This lesson asks what each way of studying a whole brain can show, and what it leaves out. It uses sets, averages and small matrices.
+
+> **Practice:** [Lab — Brain Networks and Methods](l03_lab_brain_networks_methods.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u01_foundations/l03_lab_brain_networks_methods.ipynb) ·
+> [Exercises with solutions](l03_exercises_brain_networks_methods.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with Steps 1 to 4 of the lab where the page
+> calls for them. **To read later**, the common errors, the frequent question, Step 5, the lab's two exercises and the exercise page are for studying
+> on your own. This page works each small example by hand and prints the numbers of a real recording, so you can follow it without the lab.
+
+## Before you start {#before-you-start}
+
+Three ideas of Lessons 1 and 2 come back here. Answer before you open the box.
+
+1. A synapse opens channels that reverse at $-65$ mV, and the neuron's threshold is $-55$ mV. By Lesson 2's simple rule, does the synapse excite or inhibit?
+2. In the six-wire model of Lesson 1, movement is lost on the right side of the body and the face on the left. Where can one lesion be?
+3. A function is lost after damage at a place. What does that show?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. It inhibits: it pushes the voltage toward $-65$ mV, which is below the threshold.
+2. In the left pons. The facial nerve leaves there for its own side, and the movement tract is still above its crossing, so it serves the right side of the body.
+3. That the function depended on something there: cells, or a tract passing through.
+:::
+
+Today's question is what other methods add to that third answer.
+
+## Why this matters {#why-this-matters}
+
+**One could say it, the other's body knew it.** Two real people took part in one published study. A picture or a sound was paired with another stimulus, and the body can learn such a pairing: it comes to react to the picture or the sound itself. A reaction learned from a pairing is called *conditioned*.
+
+The key claims on this page carry the labels of Lesson 1 (*established*, *supported*, *contested*), defined in [section 4 of Lesson 1's concept page](l01_concept_functional_neuroanatomy.qmd#c4-center). The first one is for what the study found.
+
+One person could say afterwards which pictures and sounds had been paired, but this person's body did not react to them. The other person's body reacted, but that person could not say which had been paired [supported]{.evidence key="c04"} ([the study](https://doi.org/10.1126/science.7652558)). One had damage to the amygdala on both sides, the other to the hippocampus on both sides.
+
+::: {#brain-l03-pair .brain-explorer regions="amygdala hippocampus" view=left others=0 zoom=1.8}
+![The amygdala and the hippocampus, seen from the left.](figures/l03_pair.png)
+
+The person's left side, front at the left of the picture, with the rest of the brain hidden. The amygdala is the smaller shape in front, and the hippocampus runs from just behind it backward and up. Both lie inside the temporal lobe. Behind each one, a part of its twin on the right side shows. One person had damage to the first structure on both sides, the other to the second. The colors only tell the two apart. The right half of the model is the left one mirrored, and the boundaries are those of one atlas.
+:::
+
+What does this pair show that neither person shows alone? Write down a guess now. Section 2 answers it, and says which person had which damage.
+
+This course diagnoses nobody. The two people are here for what they teach about evidence, not as a guide to anyone's health.
+
+## 1. A task runs on a network
+
+### Active is not the same as needed {#c1-network}
+
+A place can take part in a task that does not need it. To see how, we have to look at more than one place at a time.
+
+Many researchers now hold that cognition comes from areas that interact in large networks, not from single areas on their own [supported]{.evidence key="c01"} ([review of brain networks](https://doi.org/10.1016/j.tics.2010.04.004)). A **network** is a set of places joined by links. Here is an invented one, small enough to follow with a finger. None of its places is a named part of the brain.
+
+```{mermaid}
+%%| label: fig-network
+%%| fig-cap: "An invented network of five places and four links. The dashed place gets a copy of the signal and sends nothing on."
+%%| fig-alt: "Five boxes joined by arrows, from left to right. See and hear each have an arrow to join. Join has one arrow to speak and one to watch. The box watch has a dashed border."
+%%{init: {"flowchart": {"nodeSpacing": 30, "rankSpacing": 60, "padding": 10}}}%%
+flowchart LR
+  S["see"] --> J["join"]
+  H["hear"] --> J
+  J --> K["speak"]
+  J --> W["watch"]
+  style W stroke-dasharray: 6 4
+```
+
+It does two tasks. *Read a word aloud* goes in at `see`; *repeat a heard word* goes in at `hear`. The signal follows the arrows, and a task works if its signal reaches `speak`.
+
+- A place is **active** in a task if the task's signal reaches it.
+- A place is **needed** for a task if the task fails without it.
+
+Follow the arrows of @fig-network from `see`. Reading makes `see`, `join`, `speak` and `watch` active. It needs `see`, `join` and `speak`. The difference is `watch`: it gets a copy of the signal, and nothing waits for what it does.
+
+Now damage one place at a time and try both tasks:
+
+| Damage to | Read a word aloud | Repeat a heard word |
+|---|---|---|
+| `see` | lost | works |
+| `hear` | works | lost |
+| `join` | lost | lost |
+| `speak` | lost | lost |
+| `watch` | works | works |
+
+One person with damage to `see` and another with damage to `hear` have opposite losses. Damage to `join` costs both tasks. Damage to `watch` costs neither, although `watch` is active in both.
+
+A link can be damaged too. Cut the one from `see` to `join`. Reading is lost, yet every place is intact. And in reading only `see` is active now: `join`, `speak` and `watch` fall silent, because no other route brings them the signal. The damage is in one spot and its effect in others. A loss that comes from a cut connection is called a **disconnection**, and real brains have them [established]{.evidence key="c02"} ([review of disconnection syndromes](https://doi.org/10.1093/brain/awh622)).
+
+So the place of a lesion and the place of the trouble can differ: a symptom can come from regions that are connected to the lesion [established]{.evidence key="c03"} ([study of lesions and their networks](https://doi.org/10.1093/brain/awv228)).
+
+Run [Step 1 of the lab](l03_lab_brain_networks_methods.md#step-1-break-a-small-network) now; predict its (a) first.
+
+## 2. What a loss shows
+
+### Low compared with whom? {#c2-norms}
+
+In the network a task works or is lost. A real person gets a score, and a score does not say by itself whether it is low. Compare it with its norms, never with the score of another test.
+
+A **neuropsychological test** measures what a person can do, such as name pictures or repeat sentences. The person's score is compared with those of a sample of comparable healthy people, the test's **norms**, to estimate how unusual it is [established]{.evidence key="c23"} ([study of single cases](https://doi.org/10.1016/s0028-3932%2801%2900224-x)). Two numbers sum up the norms: the mean of the healthy scores and their standard deviation (SD), which says how spread out they are.
+
+The **z score** counts how many standard deviations a score lies from that mean, with a minus sign if it is under it:
+
+$$z = \frac{\text{score} - \text{mean}}{\text{SD}}$$
+
+Take two invented tests, each with its mean and SD: naming pictures has $(50, 4)$ and repeating sentences has $(30, 3)$. The first of four invented people names 38 pictures and repeats 29 sentences:
+
+$$
+\begin{aligned}
+z_{\text{naming}} &= \frac{38 - 50}{4} = \frac{-12}{4} = -3.00 \\[6pt]
+z_{\text{repeating}} &= \frac{29 - 30}{3} = \frac{-1}{3} \approx -0.33
+\end{aligned}
+$$
+
+The 29 is a lower number than the 38, and it is the normal one. The 38 is three standard deviations under the mean of healthy people in naming.
+
+To name patterns we need a rule, and in this lesson a higher score is always better:
+
+::: {.callout-important title="This lesson's rule for one score"}
+A score is **lost** if its $z$ is at or under $-2$, and **preserved** if its $z$ is at or over $-1$. Between the two, the test does not decide: the score is **undecided**.
+:::
+
+Two tests are **associated** in a person if both are lost. They are **dissociated** if one is lost and the other preserved: a **single dissociation**. Here are the four people:
+
+| Person | Naming | Its $z$ | Repeating | Its $z$ | Pattern |
+|---|---|---|---|---|---|
+| 1 | 38 | $-3.00$, lost | 29 | $-0.33$, preserved | single dissociation |
+| 2 | 49 | $-0.25$, preserved | 21 | $-3.00$, lost | single dissociation |
+| 3 | 40 | $-2.50$, lost | 22 | $-2.67$, lost | association |
+| 4 | 43 | $-1.75$, undecided | 23 | $-2.33$, lost | undecided |
+
+Persons 1 and 2 have opposite single dissociations. Together they make a **double dissociation**: it takes two people, or two groups.
+
+Person 4 shows why the rule leaves a gap. One $z$ is just under $-2$ and the other just over it. If a single cut separated lost from preserved, these two almost equal results would get opposite names. So the rule asks for more: a dissociation has to cross the whole gap, from $-2$ to $-1$.
+
+The cut at $-2$ is a convention, not a border in nature. If healthy scores follow a normal curve, about 2.3% of healthy people are under it.
+
+### One resource, two tests {#c2-resource}
+
+Person 1 lost naming and kept repeating. Does naming have a place of its own, then? Not so fast: a harder test can be lost first without any place of its own.
+
+Consider the simplest rival of "two systems". Two invented tests, A and B, draw on one shared **resource**, from 0 to 10 units; attention could be one. Test A needs 3 units and test B needs 7. With enough units a test's $z$ is 0, and each missing unit lowers it by 1:
+
+$$z = \min(0,\ \text{units left} - \text{units needed})$$
+
+Suppose damage leaves 4 units. A has the 3 it needs, and B is missing 3 of its 7:
+
+$$z_A = 0, \qquad z_B = 4 - 7 = -3$$
+
+A is preserved and B is lost: a single dissociation, from one resource. Now suppose that 1 unit is left:
+
+$$z_A = 1 - 3 = -2, \qquad z_B = 1 - 7 = -6$$
+
+Both are lost.
+
+![Where one shared resource can put a person: on the blue path, and nowhere else.](assets/l03_resource.svg){#fig-resource width="70%" fig-alt="A plot of z in test B, vertical, against z in test A, horizontal, both from minus 8 to 1. A blue path starts at 0, 0, labeled 10 units, goes straight down to 0, minus 4, and then diagonally down and left to minus 3, minus 7, labeled 0 units. Two points lie on it: 4 units at 0, minus 3, and 1 unit at minus 2, minus 6. A red cross off the path, at minus 3, 0, is labeled: no amount of the resource gives this."}
+
+In @fig-resource, taking units away moves a person along the path, first straight down and then down and left. From 0 to 10 units, A is never below B. So nobody who differs from healthy people in this resource alone has A lost and B preserved. The red cross, at $(-3, 0)$, is such a person. Put that person beside the one with 4 units, at $(0, -3)$, and this resource alone cannot explain the pair.
+
+The argument does not hang on the needs 3 and 7. Suppose that less of the resource never helps, and that each test depends on it in the same way in everyone. Compare two people, one with only A lost and one with only B lost. Judging by A, the first has less of the resource than the second. Judging by B, the first has more. Both cannot be true.
+
+It also assumes that the scores are reliable, so that the pattern would come back on another day.
+
+### Two people are better than one {#c2-people}
+
+Back to the published pair. Here they are as people by tasks, with a third person of the same study, who had damage to both structures on both sides [supported]{.evidence key="c05"} ([the same study](https://doi.org/10.1126/science.7652558)):
+
+| Damage, on both sides | The reaction of the body | The facts: what was paired |
+|---|---|---|
+| amygdala | not learned | learned |
+| hippocampus | learned | not learned |
+| both | not learned | not learned |
+
+Take the first person alone. Perhaps the reaction is just harder to learn than the facts, and was lost first: the story of one resource. The second person closes that way out, because there the reaction was learned and the facts were not. The third fits both needs: with both structures damaged, neither was learned.
+
+That is the answer to the question of the opening. Alone, each person leaves open that one task is simply harder. Together, they point to needs that are at least partly separate.
+
+How far does that go? On these pages a sentence about evidence gets one of three verdicts:
+
+- it **fits the evidence**: it claims no more than the evidence shows;
+- it is **too strong**: a weaker version of the same claim fits the evidence;
+- it is **not supported**: the evidence goes against it, and no such version is left.
+
+Judge this one: *"This study proves that the amygdala and the hippocampus are two separate modules."* It is **too strong**. Rewritten: *"In these people, learning the reaction depended on something in the amygdala, and learning the facts on something in the hippocampus."*
+
+Why not modules, two boxes that work each on its own? Because a double dissociation can come without them: a computer network with no separable parts gave one when it was damaged [supported]{.evidence key="c06"} ([study of a damaged network](https://doi.org/10.1080/01688639508405124)). And each pattern in the table rests on one person.
+
+Run [Step 2 of the lab](l03_lab_brain_networks_methods.md#step-2-scores-patterns-one-resource) now; predict its (a) first.
+
+### Many people, one map {#c2-map}
+
+With many people we can ask place by place: do those whose lesion includes this place score lower than those whose lesion spares it? That is **lesion-symptom mapping**. The map marks what goes with the loss, and neighbors go together.
+
+Here are eight invented people, three places and one test. A 1 means that the place is damaged:
+
+| Person | A | B | C | Score |
+|---|---|---|---|---|
+| 1 | 1 | 1 | 1 | 12 |
+| 2 | 1 | 1 | 0 | 11 |
+| 3 | 1 | 1 | 0 | 13 |
+| 4 | 1 | 0 | 1 | 12 |
+| 5 | 0 | 1 | 0 | 20 |
+| 6 | 0 | 0 | 1 | 19 |
+| 7 | 0 | 0 | 1 | 21 |
+| 8 | 0 | 0 | 0 | 20 |
+
+For each place, take the mean score of the people with it damaged, minus the mean of those with it spared:
+
+$$
+\begin{aligned}
+\text{A:}\quad & \frac{12+11+13+12}{4} - \frac{20+19+21+20}{4} = 12 - 20 = -8.0 \\[6pt]
+\text{B:}\quad & \frac{12+11+13+20}{4} - \frac{12+19+21+20}{4} = 14 - 18 = -4.0 \\[6pt]
+\text{C:}\quad & \frac{12+12+19+21}{4} - \frac{11+13+20+20}{4} = 16 - 16 = 0.0
+\end{aligned}
+$$
+
+Set a limit: we mark a place if the people with it damaged score at least 3 points lower. A and B are marked, C is not.
+
+But we made these scores, and in making them only A matters. Why is B marked? Three of the four people with B damaged have A damaged too, and their low scores come from A.
+
+The way to check is to look where the two places differ. Keep only the people with A spared, persons 5 to 8. Person 5 has B damaged and scores 20; the other three have a mean of $\frac{19+21+20}{3} = 20$. B's difference is now $20 - 20 = 0.0$. With A out of the way, damage to B costs nothing. And person 4, with A damaged and B spared, still scores only 12: the loss does not take damage to both places.
+
+In real strokes this happens because lesions follow the tree of blood vessels, so a place that does not matter can be damaged together with one that does [established]{.evidence key="c09"} ([study of lesion maps](https://doi.org/10.1093/brain/awu164)). If each person had A and B both damaged or both spared, no table of such people could tell the two apart, however long it was.
+
+Run [Step 3 of the lab](l03_lab_brain_networks_methods.md#step-3-a-lesion-map) now; predict its (a) first.
+
+## 3. What a signal shows
+
+### When, but where? {#c3-eeg}
+
+Damage tells us what a task needed. To see what is active, we record. **Electroencephalography (EEG)** records, at the scalp, the summed electrical activity of many neurons, in the time in which it happens [established]{.evidence key="c14"} ([review of EEG source imaging](https://doi.org/10.3389/fneur.2019.00325)). It has a resolution of milliseconds, enough to follow responses that last only a few [established]{.evidence key="c34"} ([overview of fMRI](https://doi.org/10.1016/j.nec.2010.11.001), which compares the two). Its voltages come from the synaptic potentials of Lesson 2, those of neurons that are active together [established]{.evidence key="c35"} ([the same review of EEG](https://doi.org/10.3389/fneur.2019.00325)).
+
+So EEG says *when*. Does it say *where*? Call a group of neurons that an electrode picks up a **source**. Each electrode adds the activity of every source times a weight, which is larger when the source is nearer. An invented head has three sources and two electrodes:
+
+```{mermaid}
+%%| label: fig-electrodes
+%%| fig-cap: "Three sources and two electrodes. The number on an arrow is the weight; no arrow means a weight of 0."
+%%| fig-alt: "Three boxes on the left, source 1, source 2 and source 3, and two on the right, electrode 1 and electrode 2. Source 1 has an arrow to electrode 1 with the number 2. Source 2 has an arrow to each electrode, each with the number 1. Source 3 has an arrow to electrode 2 with the number 2."
+%%{init: {"flowchart": {"nodeSpacing": 35, "rankSpacing": 110, "padding": 10}}}%%
+flowchart LR
+  A["source 1"] -- "2" --> E["electrode 1"]
+  B["source 2"] -- "1" --> E
+  B -- "1" --> F["electrode 2"]
+  C["source 3"] -- "2" --> F
+```
+
+With $s_1, s_2, s_3$ for the activities of the sources, @fig-electrodes says
+
+$$
+\begin{aligned}
+\text{electrode 1} &= 2 s_1 + 1 s_2 + 0 s_3 \\
+\text{electrode 2} &= 0 s_1 + 1 s_2 + 2 s_3
+\end{aligned}
+$$
+
+Try two very different brains. In the first, the two outer sources are active, with activities 1, 0, 1:
+
+$$2(1) + 1(0) + 0(1) = 2, \qquad 0(1) + 1(0) + 2(1) = 2$$
+
+In the second, only the middle source is active, with activities 0, 2, 0:
+
+$$2(0) + 1(2) + 0(0) = 2, \qquad 0(0) + 1(2) + 2(0) = 2$$
+
+The electrodes record $(2, 2)$ both times: one pattern on the scalp, and more than one possible pattern inside.
+
+It can be worse. A source's activity is negative when its current points the other way: its voltages have the opposite sign. Take activities 1, $-2$, 1:
+
+$$2(1) + 1(-2) + 0(1) = 0, \qquad 0(1) + 1(-2) + 2(1) = 0$$
+
+Three active sources, and a silent scalp: $(0, 0)$.
+
+This is not a defect of our small example. In real heads too, very many different sets of sources can give the same voltages on the scalp [established]{.evidence key="c15"} ([the same review of EEG](https://doi.org/10.3389/fneur.2019.00325)). More electrodes do not settle it: a brain has far more sources than a cap has electrodes. *Source imaging* does estimate where the activity is. To choose among the possible sets it adds assumptions, and its answer rests on them.
+
+### Where, but when? {#c3-fmri}
+
+**Functional MRI (fMRI)** follows something else: the blood. When neurons in a place are active, the oxygen of the blood there changes afterwards. The usual fMRI signal, the **BOLD signal** (*blood oxygen level dependent*), follows that change [established]{.evidence key="c16"} ([overview of fMRI](https://doi.org/10.1016/j.nec.2010.11.001)). It is the blood's answer, and it is late.
+
+Typically, fMRI takes an image of the whole brain about every 2 seconds, in small blocks of 3 to 4 mm a side [established]{.evidence key="c18"} ([the same overview](https://doi.org/10.1016/j.nec.2010.11.001), of 2011). So it says *where* to a few millimeters. But after a brief stimulus the signal peaks about 5 to 6 seconds later [established]{.evidence key="c17"} ([the same overview](https://doi.org/10.1016/j.nec.2010.11.001)).
+
+What happens to two events that are close in time? Take an invented response in round numbers: after one brief event, the signal at 0, 2, 4, 6, 8 and 10 s is 0, 1, 4, 5, 2, 0. A second event comes 4 s after the first, in the same place. Images are 2 s apart, so write the second copy two images later, and add:
+
+| Time (s) | 0 | 2 | 4 | 6 | 8 | 10 | 12 | 14 |
+|---|---|---|---|---|---|---|---|---|
+| First event | 0 | 1 | 4 | 5 | 2 | 0 | 0 | 0 |
+| Second event | 0 | 0 | 0 | 1 | 4 | 5 | 2 | 0 |
+| **Signal** | 0 | 1 | 4 | 6 | 6 | 5 | 2 | 0 |
+
+![Two brief events 4 s apart, and the signal they give together.](assets/l03_bold.svg){#fig-bold width="85%" fig-alt="Signal, from 0 to 7, against time, from 0 to 16 seconds. Two light gray curves of the same shape, the second dashed and 4 seconds later, each rise to 5, at 6 and at 10 seconds. Their sum, in blue, rises once, to 6 at 6 and 8 seconds, and is back at 0 at 14 seconds."}
+
+The blue curve of @fig-bold rises once and falls once. The neurons were active twice, and the signal does not show it.
+
+Now suppose that a second place becomes active a tenth of a second after the first. With images 2 s apart, and a rise that takes seconds, fMRI would hardly show which came first. EEG has the time and not the place; fMRI has the place and not the time.
+
+Run [Step 4 of the lab](l03_lab_brain_networks_methods.md#step-4-two-signals-by-hand) now; predict its (a) first.
+
+### Close your eyes {#c3-rhythm}
+
+Now a real recording. In EEG over the back of the head there is a rhythm of 8 to 12 cycles a second. It is strong with the eyes closed and weaker with the eyes open [established]{.evidence key="c22"} ([study of the two states](https://doi.org/10.1002/hbm.24395)).
+
+One real person was recorded at rest for one minute with the eyes open and one with the eyes closed, with 64 electrodes. The recording is from the [EEG Motor Movement/Imagery Dataset](https://doi.org/10.13026/C28G6P) (version 1.0.0; Schalk, 2009; PhysioNet; Open Data Commons Attribution License 1.0). **Power** says how strong a rhythm is. Here is the power from 8 to 12 cycles a second, eyes closed divided by eyes open, at five electrodes along the middle of the head:
+
+| Electrode, front to back | Fpz | Fz | Cz | Pz | Oz |
+|---|---|---|---|---|---|
+| Closed over open | 3.0 | 3.7 | 3.9 | 5.1 | 12.2 |
+
+![Power at Oz, at the back of the head, in one person's two minutes. The band from 8 to 12 cycles a second is shaded.](assets/l03_rhythm.svg){#fig-rhythm width="85%" fig-alt="Power at electrode Oz on a logarithmic axis, against rhythm from 2 to 30 cycles a second. The band from 8 to 12 is shaded. The blue curve, eyes closed, has a tall peak in the band, highest at 10. The orange curve, eyes open, has no such peak and stays below the blue one in the band. Outside the band the two are closer, with the blue curve higher from 16 to 22, about three times on the whole."}
+
+In @fig-rhythm the vertical axis is logarithmic: each labeled step is ten times the one below. With the eyes closed, the highest point in the band is at 10.0 cycles a second.
+
+The power in the band grew at 64 of the 64 electrodes. It at least doubled at 63 of them ([Step 5 of the lab](l03_lab_brain_networks_methods.md#step-5-a-real-minute-with-the-eyes-closed) finds the other), and it grew most toward the back.
+
+Did everything grow, or this rhythm? Look at its neighbors, still at Oz: closed over open is 0.9 for 4 to 7 cycles a second and 1.5 for 13 to 19. Beside 12.2, that is little. The figure also shows a smaller rise from 16 to 22, 3.2 times; the band from 8 to 12 grew far more. Mostly this rhythm grew.
+
+So is the whole brain in this rhythm? The recording cannot say. In our invented head one source, the middle one, reaches both electrodes. A rhythm seen at every electrode does not mean a source under each.
+
+## 4. Which method for which question {#c4-choose}
+
+First the question, then the method. Two more methods complete the list. **Structural MRI** shows tissue: where a lesion is, not what is active. **PET** follows a radioactive tracer, so it can show where sugar is used, or where one kind of molecule is.
+
+| Method | What it records | Good at | Leaves open |
+|---|---|---|---|
+| **Lesion with testing** | what is lost after damage | whether a task needs something there [established]{.evidence key="c07"} [review of lesion studies](https://doi.org/10.1016/j.tics.2019.05.009) | neighbors damaged together ([section 2](#c2-map)), cut links ([section 1](#c1-network)), recovery |
+| **Structural MRI** | tissue: white matter, gray matter, damage such as a tumor [established]{.evidence key="c19"} [NIBIB on MRI](https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri) | where a lesion is | activity |
+| **EEG** | voltages at the scalp ([section 3](#c3-eeg)) | when | where; and whether the place is needed |
+| **fMRI** | the oxygen of the blood ([section 3](#c3-fmri)) | where | when; and whether the place is needed, since it shows what goes with a task, not what causes it [established]{.evidence key="c08"} [review of causal mapping](https://doi.org/10.1038/s41583-022-00583-8) |
+| **PET** | a radioactive tracer; some tracers go to one kind of molecule [established]{.evidence key="c20"} [NIBIB on nuclear medicine](https://www.nibib.nih.gov/science-education/science-topics/nuclear-medicine) | where sugar is used, or where one kind of molecule is | when: it follows changes in time worse than fMRI [established]{.evidence key="c21"} [review of PET](https://doi.org/10.3389/fnins.2019.00775); and whether the place is needed |
+
+Use the table on a plan, about the network of section 1: *"To show that reading needs `watch`, record healthy readers with fMRI, and if it is not clear, record more of them."*
+
+What could this plan find? In [section 1](#c1-network), `watch` is active in every reading. More readers would make us surer of that, and would never test the need, because in all of them `watch` is working. A person with `watch` damaged does test it.
+
+The reverse fails too. After damage to `see`, reading is lost, so reading needed something there. That does not show that `join` was working in the task as well; for that, someone has to record.
+
+::: {.callout-note title="Two answers that complete each other"}
+Recorded activity shows what is **involved** in a task. A loss after damage shows that the task **needed** something there. A review argues that the two kinds of method complement each other, weaknesses included [supported]{.evidence key="c33"} ([review of lesions and fMRI](https://doi.org/10.1038/nrn1521)).
+:::
+
+## To read later {#to-read-later}
+
+**What the network leaves out.** Our links are all or nothing, the signal never returns to a place it came from, and nothing recovers. People change after damage.
+
+**Many tests.** Give a healthy person 20 independent tests, and call each score under $-2$ low. If healthy scores follow a normal curve, the chance of at least one low score is about 37%. Real tests are not independent of each other, so that number is not theirs. Still, in a study of 5402 healthy adults, low scores on the two tests they took were common [supported]{.evidence key="c24"} ([study of low scores](https://doi.org/10.1080/87565641.2020.1863407)).
+
+**Many people.** Two people picked out of many can have opposite patterns by chance. [Exercise 1 of the lab](l03_lab_brain_networks_methods.md#exercise-1-can-chance-make-two-opposite-people) counts how often.
+
+**Changing a healthy brain.** There is another way to ask what a task needs: not to record but to intervene in healthy people, with magnetic pulses. It comes in Lesson 28.
+
+## Common errors {#common-errors}
+
+1. **"It is active, so the task needs it."** In the network, `watch` is active in both tasks, and damage to it costs neither.
+2. **"29 is worse than 38."** Each raw score has its own norms. For person 1, the 29 in repeating is preserved and the 38 in naming is lost.
+3. **"One test is lost and the other is not, so there are two systems."** Perhaps one test is just harder: one shared resource gives that pattern too.
+4. **"The map marks B, so the task needs B."** B may be marked because it is often damaged together with A. Look at the people with A spared.
+5. **"There is no signal on the scalp, so nothing is active."** Sources can cancel: activities 1, $-2$, 1 gave $(0, 0)$.
+6. **"The fMRI signal peaked at 6 s, so the neurons did."** The blood is late. In our response the event was at 0 s.
+
+## A frequent question {#a-frequent-question}
+
+**"We have scanners that show the living brain. Why study people with damage?"** Because a scan of activity shows what is involved in a task, and only a change to the brain tests whether the task needs something there. Think of the pair in [section 2](#c2-people): a scan of healthy people alone could not have told us what each of the two loses. The older method still answers what the newer ones cannot.
+
+## Exercises
+
+- **Trace a task through a network:** [Exercise 1 on the exercise page](l03_exercises_brain_networks_methods.qmd#exercise-1-intermediate), a network with a spare route.
+- **Analyze test scores after damage:** [Exercise 2 on the exercise page](l03_exercises_brain_networks_methods.qmd#exercise-2-basic), four people and two tests; [Exercise 3 on the exercise page](l03_exercises_brain_networks_methods.qmd#exercise-3-advanced), whether it could be one resource; and [Exercise 1 of the lab](l03_lab_brain_networks_methods.md#exercise-1-can-chance-make-two-opposite-people), whether chance can make two opposite people.
+- **Compute a lesion map:** [Exercise 4 on the exercise page](l03_exercises_brain_networks_methods.qmd#exercise-4-intermediate), which place the test needs; and [Exercise 2 of the lab](l03_lab_brain_networks_methods.md#exercise-2-strokes-come-in-stretches), strokes that come in stretches.
+- **Compute what each signal loses:** [Exercise 5 on the exercise page](l03_exercises_brain_networks_methods.qmd#exercise-5-intermediate), another head and other events.
+- **Evaluate evidence:** [Exercise 6 on the exercise page](l03_exercises_brain_networks_methods.qmd#exercise-6-advanced), nine more people who close their eyes; [Exercise 7 on the exercise page](l03_exercises_brain_networks_methods.qmd#exercise-7-advanced), a case file; [Exercise 8 on the exercise page](l03_exercises_brain_networks_methods.qmd#exercise-8-intermediate), five questions and five methods; and [Exercise 9 on the exercise page](l03_exercises_brain_networks_methods.qmd#exercise-9-advanced), a place for planning speech, which is about lesion maps too.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|---|
+| **Network, active, needed** | to say what a place does for a task | active: the task's signal reaches it; needed: the task fails without it; a place can be active and not needed |
+| **Disconnection** | when a task is lost and every place is intact | a cut link can cost the task, and the places after the cut fall silent if no other route reaches them |
+| **Norms, z score** | to say whether a score is low | $z=\frac{\text{score}-\text{mean}}{\text{SD}}$, with the norms of the same test |
+| **Association, single and double dissociation** | to name the pattern of two tests | lost: $z\le-2$; preserved: $z\ge-1$; both lost, association; one lost and the other preserved, single; two people with opposite singles, double |
+| **One-resource explanation** | before saying "two systems" | one resource can give a single dissociation, if one test needs more of it; it cannot give a double one if the scores are reliable, less of it never helps, and each test depends on it in the same way in everyone |
+| **Lesion-symptom mapping** | to compare many people, place by place | mean score with the place damaged minus the mean with it spared; then look at the people in whom two neighbors differ |
+| **EEG** | to know when | each electrode adds activity times weight over all sources; many sets of sources give the same voltages |
+| **fMRI, BOLD signal** | to know where | the oxygen of the blood, seconds after the activity; the signals of close events add up and blend |
+| **Structural MRI, PET** | to see a lesion; to follow a tracer | tissue, not activity; sugar use or one kind of molecule, slowly |
+| **Involved, needed** | to choose a method, or judge a sentence | recorded activity shows what is involved; a loss after damage, that the task needed something there |
+
+## Key points
+
+- A place can be active in a task and not needed for it, and a cut link can cost a task although every place is intact.
+- A score means something only beside its norms; two people with opposite patterns, each with one test lost and the other preserved, make a double dissociation.
+- One shared resource can give a single dissociation, when one test needs more of it; reliable opposite patterns point to needs that are at least partly separate, not to two modules.
+- A lesion map can mark a place only because it is often damaged together with one that the task needs; look at the people in whom the two differ.
+- EEG follows activity in milliseconds but many sets of sources give the same voltages; fMRI places it within millimeters but its signal rises seconds later and blends close events.
+- Recorded activity shows what is involved in a task, and a loss after damage that the task needed something there; a sentence should claim only what its method can show.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page.
+
+- **What studies of damage can and cannot show:** [Lesion Studies in Contemporary Neuroscience](https://doi.org/10.1016/j.tics.2019.05.009), a review.
+- **From blood to image:** [Overview of functional magnetic resonance imaging](https://doi.org/10.1016/j.nec.2010.11.001), on what fMRI records and its limits in place and time.
+- **From the scalp back to the sources:** [EEG Source Imaging: A Practical Review of the Analysis Steps](https://doi.org/10.3389/fneur.2019.00325), step by step.
