@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="491.58pt" height="126.733846pt" viewBox="0 0 491.58 126.733846" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 126.733846 
+L 491.58 126.733846 
+L 491.58 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 409.970769 90.730385 
+C 417.227644 90.730385 424.188273 87.847198 429.319658 82.715812 
+C 434.451044 77.584427 437.334231 70.623798 437.334231 63.366923 
+C 437.334231 56.110048 434.451044 49.149419 429.319658 44.018034 
+C 424.188273 38.886648 417.227644 36.003462 409.970769 36.003462 
+C 402.713894 36.003462 395.753265 38.886648 390.62188 44.018034 
+C 385.490495 49.149419 382.607308 56.110048 382.607308 63.366923 
+C 382.607308 70.623798 385.490495 77.584427 390.62188 82.715812 
+C 395.753265 87.847198 402.713894 90.730385 409.970769 90.730385 
+z
+" clip-path="url(#pa82e95dfce)" style="stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 30.530769 63.366923 
+L 59.718462 63.366923 
+" clip-path="url(#pa82e95dfce)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 45.124615 77.960769 
+L 45.124615 48.773077 
+" clip-path="url(#pa82e95dfce)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa82e95dfce">
+   <rect x="8.64" y="8.64" width="474.3" height="109.453846"/>
+  </clipPath>
+ </defs>
+</svg>

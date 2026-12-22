@@ -1,0 +1,757 @@
+---
+title: "Visual Pathways and Constructed Perception: exercises"
+unit: "II"
+lesson: 5
+type: exercises
+tags: [photoreceptor, receptive field, visual field, optic chiasm, visual streams, perception as inference, criterion, evidence]
+difficulty: introductory
+---
+
+# Visual Pathways and Constructed Perception: exercises
+
+> **Concept page:** [Visual Pathways and Constructed Perception: From Light to a Best Guess](l05_concept_visual_pathways_perception.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The cells, people, poles and looks of Exercises 1 to 7
+and 9 are invented, and so is the observer of Exercise 8. The case of Exercise 10 and the experiment of Exercise 11 are real.
+
+**The voltage a cell heads for** ([section 1 of the concept page](l05_concept_visual_pathways_perception.qmd#c1-light)) is an average of the
+equilibrium potentials, each weighted by its conductance:
+
+$$
+\frac{g_K E_K + g_{Na} E_{Na}}{g_K + g_{Na}}
+$$
+
+A label such as *established* or *contested* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of L01](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+**The wiring** ([section 2 of the concept page](l05_concept_visual_pathways_perception.qmd#c2-path)). Left and right in the field are always the person's own.
+The outer half of the field is the left half for the left eye and the right half for the right eye. The places of the model are
+
+1. for each eye, its **optic nerve**, with everything that eye sees;
+2. the **chiasm crossing**, with the outer half of each eye's field;
+3. on each side, the **optic tract** and then the **geniculate**, with the opposite half of the field, from both eyes
+   [established]{.evidence key="c07"} ([Neuroscience Online, chapter 15](https://nba.uth.tmc.edu/neuroscience/m/s2/chapter15.html));
+4. on each side, for the upper field, the **temporal radiation** and the **lower bank of V1**; for the lower field, the **parietal radiation** and the
+   **upper bank of V1** [established]{.evidence key="c08"} (the same chapter).
+
+A cut here is a whole place. A real lesion seldom is.
+
+**The best guess** ([section 3 of the concept page](l05_concept_visual_pathways_perception.qmd#c3-guess)). The estimate is an average of the measurement $m$
+and the usual value $u$. The weight of the measurement, $w$, is larger when its spread, $\text{SD}_m$, is smaller:
+
+$$
+\text{estimate} = w\,m + (1 - w)\,u,
+\qquad w = \frac{1/\text{SD}_m^2}{1/\text{SD}_m^2 + 1/\text{SD}_u^2}
+$$
+
+This is Bayes' rule when both spreads are bell-shaped (normal). For two scenes, use the odds of Lesson 4:
+
+$$
+\text{odds after} = \text{likelihood ratio} \times \text{odds before},
+\qquad \text{odds} = \frac{P}{1 - P}
+$$
+
+Odds of $o$ are a probability of $\frac{o}{1 + o}$.
+
+**A person's score,** as in [section 2 of the concept page of L03](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms), is compared with the
+norms: $z = \frac{\text{score} - \text{mean}}{\text{SD}}$. Higher is better. A test is **lost** at $z \le -2$, **preserved** at $z \ge -1$, and **undecided**
+between them.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, or is no evidence for it, and no such weaker version is left.
+
+## What the eye sends
+
+#### Exercise 1 (Basic)
+
+**A photoreceptor in two lights.** An invented photoreceptor has $E_K = -90$ mV and $E_{Na} = 60$ mV. In the dark its conductances, potassium to sodium, are
+3 to 2.
+
+**(a)** Compute the voltage it heads for in the dark, and the voltage it heads for when light closes half of the sodium channels.
+
+**(b)** In which of the two does it release more transmitter?
+
+**(c)** Two cells come after it. Its transmitter excites cell A and inhibits cell B. Which of the two is more active in light?
+
+**(d)** Judge: "In the dark the photoreceptors rest, so nothing is sent."
+
+::: {.solucion}
+**Answer:** (a) $-30$ mV in the dark and $-52.5$ mV in the light. (b) In the dark. (c) Cell B. (d) Not supported.
+
+**(a)** In the dark, 3 parts of potassium and 2 of sodium:
+
+$$
+\begin{aligned}
+\frac{3 \cdot (-90) + 2 \cdot 60}{3 + 2} &= \frac{-270 + 120}{5} && \text{each potential times its conductance} \\[6pt]
+&= \frac{-150}{5} && \text{the sum} \\[6pt]
+&= -30 && \text{divided by the total conductance}
+\end{aligned}
+$$
+
+Light closes half of the sodium channels, so the sodium conductance falls from 2 to 1, and the potassium conductance stays at 3:
+
+$$
+\begin{aligned}
+\frac{3 \cdot (-90) + 1 \cdot 60}{3 + 1} &= \frac{-270 + 60}{4} \\[6pt]
+&= \frac{-210}{4} \\[6pt]
+&= -52.5
+\end{aligned}
+$$
+
+If you got $-15$ mV for the light, you opened sodium channels (3 to 3) instead of closing them.
+
+**(b)** In the dark. The higher voltage keeps more calcium channels of its terminal open, and calcium releases the transmitter. In light the voltage falls, and
+less is released.
+
+**(c)** In light there is less transmitter. Cell A loses some of its excitation, and cell B loses some of its inhibition, so B is the more active one.
+
+**(d)** Not supported. In the dark photoreceptors release the most transmitter, and light reduces the release [established]{.evidence key="c01"}
+([Neuroscience Online, chapter 14](https://nba.uth.tmc.edu/neuroscience/m/s2/chapter14.html)). Cells like A are then excited: dark is reported too.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**Two rows of light.** Take the toy cell of [section 1 of the concept page](l05_concept_visual_pathways_perception.qmd#c1-compare), an invented one: its answer
+is the light at its point minus the mean of the two neighbors.
+
+**(a)** Compute its answers to this row, for the six inner points.
+
+~~~text
+50  50  50  80  80  80  50  50
+~~~
+
+**(b)** A row of seven points gives the five answers $0, -10, 10, 0, 0$. Its first two points have light 10. Find the row.
+
+**(c)** Another row gives the same five answers, but its first two points have light 60. Find it. What does this say about what the cells send?
+
+::: {.solucion}
+**Answer:** (a) $0, -15, 15, 0, 15, -15$. (b) $10, 10, 10, 30, 30, 30, 30$. (c) $60, 60, 60, 80, 80, 80, 80$: the answers alone do not tell how much light there is.
+
+**(a)** One line for each inner point:
+
+$$
+\begin{aligned}
+50 - \frac{50 + 50}{2} &= 0 \\[6pt]
+50 - \frac{50 + 80}{2} &= -15 && \text{the dark side of the first edge} \\[6pt]
+80 - \frac{50 + 80}{2} &= 15 && \text{its bright side} \\[6pt]
+80 - \frac{80 + 80}{2} &= 0 \\[6pt]
+80 - \frac{80 + 50}{2} &= 15 && \text{the bright side of the second edge} \\[6pt]
+50 - \frac{80 + 50}{2} &= -15 && \text{its dark side}
+\end{aligned}
+$$
+
+The two answers of 0 come from places with light 50 and light 80. An answer of 0 says "like the neighbors", not "dark".
+
+**(b)** Work from left to right. The answer is the point minus half of (left + right), so
+
+$$
+\text{right} = 2 \times \text{point} - \text{left} - 2 \times \text{answer}
+$$
+
+$$
+\begin{aligned}
+2 \cdot 10 - 10 - 2 \cdot 0 &= 10 && \text{third point} \\
+2 \cdot 10 - 10 - 2 \cdot (-10) &= 30 && \text{fourth} \\
+2 \cdot 30 - 10 - 2 \cdot 10 &= 30 && \text{fifth} \\
+2 \cdot 30 - 30 - 2 \cdot 0 &= 30 && \text{sixth, and the same for the seventh}
+\end{aligned}
+$$
+
+**(c)** The same steps from 60 and 60 give 60, 80, 80, 80 and 80. Each point has 50 more than in (b). The mean of its neighbors has 50 more too, so the
+difference does not change. The cells send where the light changes and by how much, not the amount of light.
+[Step 1 of the lab](l05_lab_visual_pathways_perception.md#step-1-more-than-around) computes such rows in code.
+:::
+
+## From the eyes to the cortex
+
+#### Exercise 3 (Basic)
+
+**A line, an edge, and one cell.** An invented cell looks at a patch of 3 by 3 points. Its weights are
+
+~~~text
+-1  -1  -1
+ 2   2   2
+-1  -1  -1
+~~~
+
+Its answer is the sum of weight times light, or 0 if that sum is negative.
+
+**(a)** Compute its answer to each of these patches. Points that are not mentioned have light 0.
+
+- a level line: light 2 in the middle row;
+- an upright line: light 2 in the middle column;
+- the lower two rows with light 1;
+- only the upper row, with light 1.
+
+**(b)** The cell answers 6. Give two different patches that it could be looking at.
+
+**(c)** Judge: "This cell answered, so there is a level line."
+
+::: {.solucion}
+**Answer:** (a) 12, 0, 3 and 0. (b) For example, a level line of light 1, or the lower two rows with light 2. (c) Too strong.
+
+**(a)** In the order of the list:
+
+$$
+\begin{aligned}
+2 \cdot 2 + 2 \cdot 2 + 2 \cdot 2 &= 12 && \text{the level line} \\
+-1 \cdot 2 + 2 \cdot 2 - 1 \cdot 2 &= 0 && \text{the upright line, one point in each row} \\
+3 \cdot 2 - 3 \cdot 1 &= 3 && \text{the middle row, minus the lower row} \\
+3 \cdot (-1) &= -3 && \text{the upper row only}
+\end{aligned}
+$$
+
+The last sum is negative, so the cell's answer is 0, not $-3$.
+
+**(b)** Halve the light of the line in (a), or double the light of the two rows:
+
+$$
+\begin{aligned}
+3 \cdot 2 \cdot 1 &= 6 && \text{a level line of light 1} \\
+3 \cdot 2 \cdot 2 - 3 \cdot 1 \cdot 2 &= 6 && \text{the lower two rows with light 2}
+\end{aligned}
+$$
+
+Other patches are right too, if their sum is 6.
+
+**(c)** Too strong. What fits: "The middle row gets more light than the mean of the other two." A line does that, and so does an edge, or even one bright point in
+the middle row. [Step 4 of the lab](l05_lab_visual_pathways_perception.md#step-4-a-cell-for-a-line) tries more patterns.
+:::
+
+#### Exercise 4 (Basic)
+
+**From the damage to the field.** Use the model of the wiring. Say what each eye loses, by quarters of the field (upper left, upper right, lower left, lower
+right), when these places are cut:
+
+**(a)** the right optic nerve;
+
+**(b)** the right optic tract;
+
+**(c)** the left and the right temporal radiation;
+
+**(d)** the chiasm crossing and the right optic tract together.
+
+::: {.solucion}
+**Answer:** (a) The left eye nothing, the right eye everything. (b) Both eyes the left half. (c) Both eyes the upper half. (d) The left eye its left half, the
+right eye everything.
+
+| Cut | The left eye loses | The right eye loses |
+|---|---|---|
+| **(a)** right optic nerve | nothing | all four quarters |
+| **(b)** right optic tract | upper left, lower left | upper left, lower left |
+| **(c)** both temporal radiations | upper left, upper right | upper left, upper right |
+| **(d)** crossing and right tract | upper left, lower left | all four quarters |
+
+**(a)** The nerve is before the chiasm, so it holds the signals of one eye only.
+
+**(b)** The tract is after the chiasm. The right one holds the left half of the field from both eyes, not the signals of "the left eye".
+
+**(c)** The temporal radiations carry the upper field, each the half opposite to it. The right one costs the upper left quarter, and the left one the upper right
+quarter, in both eyes.
+
+**(d)** Take one eye at a time, and add the two losses.
+
+- **The left eye.** Its outer half, the left one, is lost at the crossing. The right tract would have carried that same half, so nothing more is lost.
+- **The right eye.** Its outer half, the right one, is lost at the crossing. Its left half does not cross, and is lost in the right tract. Nothing is left.
+
+[Step 3 of the lab](l05_lab_visual_pathways_perception.md#step-3-cut-the-wiring) makes such cuts in code.
+:::
+
+#### Exercise 5 (Intermediate)
+
+**From the field to the damage.** These are the losses of four invented people.
+
+| Person | Loss |
+|---|---|
+| **A** | the left half, in both eyes |
+| **B** | the left half in the left eye, the right half in the right eye |
+| **C** | the upper left quarter, in both eyes |
+| **D** | everything in the left eye |
+
+For each one, find every place of the model whose cut alone gives this loss.
+
+Then comes a fifth person, E, who says: "My left eye is bad: I bump into things on the left."
+
+**(a)** Which two losses could this be?
+
+**(b)** What would you ask E to do to tell them apart, and what does each loss predict?
+
+**(c)** Which finding would mean that no single place of the model explains it: the left half lost in both eyes, or the left half lost in the right eye only?
+
+::: {.solucion}
+**Answer:** A: the right optic tract or the right geniculate. B: the chiasm crossing. C: the right temporal radiation or the right lower bank of V1. D: the left optic
+nerve. (a) The sight of the left eye, or the left half of the field in both eyes. (b) Cover one eye at a time. (c) The second.
+
+**The four people.** First ask whether both eyes lose the same part.
+
+- **A and C** lose the same part in both eyes, so the place is after the chiasm. The part is on the left, so the place is on the right. A loses upper and lower: the
+  tract or the geniculate, before the two radiations part. C loses only the upper quarter: the temporal radiation or the bank it reaches, the lower one.
+- **B** loses the outer half in each eye: the crossing.
+- **D** loses one eye: its nerve.
+
+**(a)** E's words can mean two things: the left eye, or the left side of what E sees. So E may have lost the sight of the left eye, or the left half of the field in both eyes.
+
+**(b)** Ask E to cover one eye at a time, and to look straight ahead.
+
+| Loss | Through the right eye alone | Through the left eye alone |
+|---|---|---|
+| **sight of the left eye** | all is well | sight is bad |
+| **left half in both eyes** | the left is missing | the left is missing |
+
+**(c)** The second. The left half in both eyes has two single places, those of A. The left half of the right eye's field is its inner half:
+it does not cross. In the right optic nerve it travels with the right eye's other half, and from the tract on, with the left eye's signals. So in this model no single cut
+takes it alone.
+:::
+
+#### Exercise 6 (Intermediate)
+
+**A slot and a card.** Three invented people take two tests: saying how a slot is tilted (T), and posting a card through it (P). In both tests the norms are a mean
+of 20 and an SD of 2.
+
+| Person | T, telling the tilt | P, posting the card |
+|---|---|---|
+| **V** | 8 | 19 |
+| **D** | 21 | 13 |
+| **E** | 17 | 12 |
+
+**(a)** Compute the six $z$ scores, and call each test lost, preserved or undecided.
+
+**(b)** Which two people form a double dissociation? If only V had been tested, what simpler explanation would be left?
+
+**(c)** Which visual stream would you suspect in V, and which in D?
+
+**(d)** Judge each sentence:
+
+1. "Telling the tilt and posting the card depend on needs that are at least partly separate."
+2. "So vision has two independent streams, one that sees and one that acts."
+3. "E shows the same dissociation as D."
+4. "Real people have shown both V's pattern and D's, beyond dispute."
+
+::: {.solucion}
+**Answer:** (a) V: $z = -6$, lost, and $z = -0.5$, preserved. D: $z = 0.5$, preserved, and $z = -3.5$, lost. E: $z = -1.5$, undecided, and $z = -4$, lost. (b) V and D; one shared
+resource of which T needs more. (c) The ventral stream in V, the dorsal stream in D. (d) 1 fits the evidence; 2, 3 and 4 are too strong.
+
+**(a)** The score minus 20, divided by 2:
+
+$$
+\begin{aligned}
+\frac{8 - 20}{2} &= -6 && \text{V, T: lost} \\[6pt]
+\frac{19 - 20}{2} &= -0.5 && \text{V, P: preserved} \\[6pt]
+\frac{21 - 20}{2} &= 0.5 && \text{D, T: preserved} \\[6pt]
+\frac{13 - 20}{2} &= -3.5 && \text{D, P: lost} \\[6pt]
+\frac{17 - 20}{2} &= -1.5 && \text{E, T: undecided} \\[6pt]
+\frac{12 - 20}{2} &= -4 && \text{E, P: lost}
+\end{aligned}
+$$
+
+**(b)** V lost T and kept P; D lost P and kept T. With V alone, both tests could use one shared resource, with T needing more of it: a person with little of it left
+fails T first ([section 2 of the concept page of L03](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-resource)). D goes against that, because D fails the test
+that would need less.
+
+**(c)** The ventral stream is important for recognizing things, and the dorsal one for guiding movements to them
+([section 2 of the concept page](l05_concept_visual_pathways_perception.qmd#c2-streams)). From the scores alone this is a guess, to check with an MRI scan.
+
+**(d)**
+
+1. **Fits the evidence.** V and D together show it.
+2. **Too strong.** What fits is sentence 1. A double dissociation does not show two separate modules, and how independent the two streams are is
+   disputed [contested]{.evidence key="c14"} ([a critical review](https://doi.org/10.1080/17588920903388950)).
+3. **Too strong.** What fits: "E lost the posting; T does not decide." At $z = -1.5$, T is undecided, which is not the same as preserved.
+4. **Too strong.** What fits: "One real person showed a pattern like V's; whether optic ataxia is D's pattern is disputed." The sources:
+   - A person with a profound disorder in perceiving the shape, orientation and size of objects guided her hand and fingers to those same objects accurately
+     [supported]{.evidence key="c12"} ([the published case](https://doi.org/10.1038/349154a0)).
+   - In optic ataxia, after damage to a parietal lobe, reaching is affected. A study of ten people concluded that this is a disorder of visually guided
+     movement, not of perceiving space [contested]{.evidence key="c13"} ([the study](https://doi.org/10.1093/brain/111.3.643)).
+   - A review of 2017 argues that optic ataxia does not support a dissociation between perception and action [contested]{.evidence key="c40"}
+     ([the review](https://doi.org/10.1016/j.rehab.2017.02.002)).
+:::
+
+## The best guess
+
+#### Exercise 7 (Basic)
+
+**How long is the pole?** Poles of an invented kind are usually 30 cm long, with an SD of 4 cm. One of them is seen from afar: it measures 45 cm, and the
+measurement has an SD of 8 cm.
+
+**(a)** Compute $w$ and the estimate.
+
+**(b)** From near, the measurement is again 45 cm, now with an SD of 2 cm. What is the estimate?
+
+**(c)** From afar again: how small would the SD of the measurement have to be for an estimate halfway between the two lengths?
+
+**(d)** For another observer the usual length is still 30 cm, but with an SD of 100 cm. The pole is seen from afar, as in (a). What does that observer's estimate come close
+to, and why?
+
+::: {.solucion}
+**Answer:** (a) $33$ cm, with a weight of 0.2 for the measurement. (b) $42$ cm. (c) 4 cm. (d) To the measurement: the estimate is 44.9 cm.
+
+**(a)** Each weight comes from $\frac{1}{\text{SD}^2}$:
+
+$$
+\begin{aligned}
+w &= \frac{1/8^2}{1/8^2 + 1/4^2} && \text{the measurement's share} \\[6pt]
+&= \frac{1/64}{1/64 + 1/16} \\[6pt]
+&= \frac{1}{1 + 4} && \text{above and below times 64} \\[6pt]
+&= 0.2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+0.2 \cdot 45 + 0.8 \cdot 30 &= 9 + 24 \\
+&= 33
+\end{aligned}
+$$
+
+The measurement is the noisier of the two, so the estimate stays near the usual length.
+
+**(b)** Now the measurement is the more reliable one:
+
+$$
+\begin{aligned}
+w &= \frac{1/2^2}{1/2^2 + 1/4^2} \\[6pt]
+&= 0.8
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+0.8 \cdot 45 + 0.2 \cdot 30 &= 42
+\end{aligned}
+$$
+
+**(c)** Halfway means $w = 0.5$, so the two weights are equal, and so are the two SDs. The measurement's SD would have to be 4 cm, the SD of the usual lengths.
+
+**(d)** The weight of the measurement is now close to 1:
+
+$$
+\begin{aligned}
+w &= \frac{1/8^2}{1/8^2 + 1/100^2} \\[6pt]
+&\approx 0.994
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+0.994 \cdot 45 + 0.006 \cdot 30 &\approx 44.9
+\end{aligned}
+$$
+
+What is usual says almost nothing when it is so spread. [Step 5 of the lab](l05_lab_visual_pathways_perception.md#step-5-when-does-the-best-guess-win) asks when
+such an estimate beats the plain measurement.
+:::
+
+#### Exercise 8 (Intermediate)
+
+**The mask from behind.** A mask that is hollow by any ruler looks like a face that sticks out when it is seen from beyond some distance, and hollow from near
+[supported]{.evidence key="c33"} ([a study of this illusion](https://doi.org/10.1177/0301006615599304)).
+
+Take an invented observer. Of 100 face shapes this observer has met, 1 is hollow. From afar, the image of the mask is 2 times as likely from a hollow shape as from
+one that sticks out. From near, it is 300 times as likely.
+
+**(a)** Compute the probability of "hollow", from afar and from near.
+
+**(b)** Now take another hollow shape, of a kind that this observer has met hollow as often as not. From afar, its image is again 2 times as likely from a hollow shape as from
+one that sticks out. What is the probability of "hollow"?
+
+**(c)** For the face, what ratio makes both scenes equally probable?
+
+**(d)** Judge: "The illusion shows that seeing ignores the image when it expects a face."
+
+::: {.solucion}
+**Answer:** (a) 0.02 from afar and 0.75 from near. (b) 0.67. (c) 99. (d) Too strong.
+
+**(a)** The odds of "hollow" before the image are 1 to 99. The ratio multiplies them:
+
+$$
+\begin{aligned}
+2 \cdot \frac{1}{99} &= \frac{2}{99} && \text{odds from afar} \\[6pt]
+300 \cdot \frac{1}{99} &= \frac{300}{99} && \text{odds from near}
+\end{aligned}
+$$
+
+Then the probabilities, first from afar and then from near:
+
+$$
+\begin{aligned}
+\frac{2/99}{1 + 2/99} &= \frac{2}{101} \\[6pt]
+&\approx 0.02
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{300/99}{1 + 300/99} &= \frac{300}{399} \\[6pt]
+&\approx 0.75
+\end{aligned}
+$$
+
+From afar, "it sticks out" is the better guess, though the image favors "hollow".
+
+**(b)** Now the odds before are 1, so the odds after are the ratio, 2:
+
+$$
+\begin{aligned}
+\frac{2}{1 + 2} &\approx 0.67
+\end{aligned}
+$$
+
+The same ratio, and another best guess: only what is usual has changed.
+
+**(c)** Equally probable means odds of 1:
+
+$$
+\begin{aligned}
+99 \cdot \frac{1}{99} &= 1
+\end{aligned}
+$$
+
+The ratio is 99, not 100: 1 in 100 is the probability, and the odds are 1 to 99.
+
+**(d)** Too strong. In this model the image counts at each distance, and from near it wins. What fits: "From afar, what is usual can outweigh the image."
+:::
+
+#### Exercise 9 (Advanced)
+
+**Deer at dusk.** An invented driver looks for deer at the roadside. These are 200 of her looks, 40 of them with a deer, by the number of deer-like signs in each.
+
+| Signs | 0 | 1 | 2 | 3 | Total |
+|---|---|---|---|---|---|
+| **with a deer** | 2 | 6 | 12 | 20 | 40 |
+| **without** | 100 | 40 | 16 | 4 | 160 |
+
+**(a)** Compute her hits and her false alarms, as shares with three decimals, if she says "deer" from 1 sign up, from 2 up, and from 3 up.
+
+**(b)** A miss costs 10 and a false alarm costs 1. Which of the three criteria costs least in these looks? And if both cost 1?
+
+**(c)** With the criterion at 1 sign, what share of her "deer" are real? And in a month when only 4 looks have a deer and 160 do not, with the same shares as in (a)?
+
+**(d)** Judge: "She often sees deer that are not there, so something is wrong with her sight."
+
+::: {.solucion}
+**Answer:** (a) From 1 up, 0.950 and 0.375; from 2 up, 0.800 and 0.125; from 3 up, 0.500 and 0.025. (b) From 1 up; with equal costs, from 3 up. (c) 0.39, and 0.06 in
+that month. (d) Not supported.
+
+**(a)** Hits are a share of the 40 looks with a deer. False alarms are a share of the 160 looks without one, not of all 200:
+
+| Criterion | Hits | False alarms |
+|---|---|---|
+| **from 1 up** | $\frac{38}{40} = 0.950$ | $\frac{60}{160} = 0.375$ |
+| **from 2 up** | $\frac{32}{40} = 0.800$ | $\frac{20}{160} = 0.125$ |
+| **from 3 up** | $\frac{20}{40} = 0.500$ | $\frac{4}{160} = 0.025$ |
+
+**(b)** The misses are 2, 8 and 20. With a miss at 10:
+
+$$
+\begin{aligned}
+2 \cdot 10 + 60 &= 80 && \text{from 1 up: the least} \\
+8 \cdot 10 + 20 &= 100 && \text{from 2 up} \\
+20 \cdot 10 + 4 &= 204 && \text{from 3 up}
+\end{aligned}
+$$
+
+With both at 1:
+
+$$
+\begin{aligned}
+2 + 60 &= 62 && \text{from 1 up} \\
+8 + 20 &= 28 && \text{from 2 up} \\
+20 + 4 &= 24 && \text{from 3 up: the least}
+\end{aligned}
+$$
+
+**(c)** In the 200 looks she says "deer" 38 times with a deer and 60 times without. In the other month, expect $0.950 \cdot 4 = 3.8$ hits and $0.375 \cdot 160 = 60$ false
+alarms:
+
+$$
+\begin{aligned}
+\frac{38}{38 + 60} &= \frac{38}{98} && \text{the 200 looks} \\[6pt]
+&\approx 0.39
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{3.8}{3.8 + 60} &= \frac{3.8}{63.8} && \text{the month with few deer} \\[6pt]
+&\approx 0.06
+\end{aligned}
+$$
+
+**(d)** Not supported. With these 200 looks and a miss at 10, a low criterion costs least, and it brings false alarms. When deer are rare, most of her "deer" are false
+alarms, with the same eyes. [Section 3 of the concept page](l05_concept_visual_pathways_perception.qmd#c3-faces) has the same kind of table, for faces.
+:::
+
+## Case file
+
+#### Exercise 10 (Advanced)
+
+**Case file: a woman of 46.** This is a published case ([the published report](https://doi.org/10.1097/md.0000000000027542); its title gives the answer away, so open it
+last). A woman of 46 came to an eye clinic because her sight had got worse in both eyes. Some months before, she had been treated in hospital for pneumonia, an illness of four
+weeks [supported]{.evidence key="c34"} (the same report).
+
+**(1)** Write your hypothesis: is the damage in the eyes, at the chiasm, or after it? Which result would change it?
+
+Then open the four results one at a time. After each one, decide whether it changes your hypothesis, and only then open the reply to it.
+
+::: {.solucion title="Result 1: both eyes examined"}
+Her visual acuity, the sharpness of her sight, is 0.8 in the right eye and 0.9 in the left. The back of both eyes looks normal
+[supported]{.evidence key="c35"} (the same report). On this scale, 1.0 is the usual standard.
+
+**Does it change your hypothesis?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It should make "the eyes" less probable. The examination of the eyes does not explain what she notices. "Both eyes" in a complaint does not mean that the eyes are the
+damaged place.
+:::
+
+::: {.solucion title="Result 2: the visual fields"}
+The lower right quarter of the field is lost in both eyes. The doctors find no other neurological sign [supported]{.evidence key="c36"} (the same report).
+
+**Does it change your hypothesis?** Before you open the reply, list the places of the model that fit: that is the first half of question (2).
+:::
+
+::: {.solucion title="Reply to result 2"}
+It should. The same part is lost in both eyes, so one lesion is after the chiasm. The part is on the right, so the lesion is on the left.
+:::
+
+::: {.solucion title="Result 3: a CT scan"}
+A routine CT scan of her head shows nothing abnormal [supported]{.evidence key="c37"} (the same report).
+
+**Does it change your hypothesis?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+Nothing yet. The loss in her field is still there, and it still points to the left side, after the chiasm.
+:::
+
+::: {.solucion title="Result 4: an MRI scan and an ultrasound of the arteries"}
+The MRI scan shows old damage from lack of blood in the medial cortex of the left occipital lobe. The ultrasound shows that the left posterior cerebral artery is closed
+[supported]{.evidence key="c38"} (the same report).
+
+**Does it change your hypothesis?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 4"}
+It says where: the damage is in the cortex, on the left, as the field had predicted. It also points to how: an artery is closed.
+:::
+
+**(2)** After Result 2, list every place of the model that fits. After Result 4, which one is left?
+
+**(3)** Judge: "The CT showed nothing, so her brain was not damaged."
+
+**(4)** The authors take an infection with SARS-CoV-2, the virus of COVID-19, as a risk factor for her stroke. This is what the report gives:
+
+- She had had no PCR test for the virus, and the authors report no other test that confirms the infection.
+- Tests of the heart and for rare clotting disorders found no cause.
+- D-dimer, a marker of clotting in the blood, was raised again and again [supported]{.evidence key="c39"} (the same report, for all three).
+
+Judge: "The infection caused her stroke."
+
+**(5)** Fill four rows for her case: symptoms and signs; syndrome; etiology; mechanism.
+
+::: {.solucion}
+**Answer:** (1) Open. (2) The left parietal radiation and the left upper bank of V1; after Result 4, the bank of V1. (3) Not supported. (4) Too strong. (5) The table below.
+
+**(1)** Any of the three is a fair start, if you wrote what would change it. A loss in one eye only would say "before the chiasm".
+
+**(2)** A right quarter in both eyes means a place on the left, after the chiasm. The left optic tract and the left geniculate would cost the whole right half, so they do
+not fit. The lower field passes through the parietal radiation to the upper bank of V1. The MRI scan shows the damage in the cortex, and of the two places only the bank of V1 is cortex.
+
+**(3)** Not supported. Her field already said that something was lost, and the MRI scan showed it. One scan that shows nothing does not show that nothing is there.
+
+**(4)** Too strong. The authors report no test that confirms the infection. A raised D-dimer tells of clotting, not of what started it. That other causes were not
+found does not show this one, and neither does an illness that came before. What fits: "The stroke may have come after such an infection, and no other cause was found."
+
+**(5)**
+
+| Row | Her case |
+|---|---|
+| **symptoms and signs** | symptom: worse sight in both eyes; sign: the lower right quarter of the field lost in both |
+| **syndrome** | homonymous quadrantanopia: the same quarter lost in both eyes |
+| **etiology** | a stroke; why the artery closed is not known |
+| **mechanism** | without blood, cortex that handles that quarter died |
+:::
+
+## Judge an explanation
+
+#### Exercise 11 (Advanced)
+
+**Fog on the road.** This is a real experiment ([the published study](https://doi.org/10.7554/eLife.00031); its title gives part of the answer away). In a driving
+simulator, drivers tried to reproduce target speeds that they had learned in clear air. These are the mean speeds at which they drove, in km/h
+[supported]{.evidence key="c17"} (the same study).
+
+| Scene | Moderate | Severe |
+|---|---|---|
+| **evenly pale:** each part of the scene paler by the same amount | 93.6 | 101.3 |
+| **fog:** far things paler than near ones | 77.3 | 70.9 |
+
+In a clear scene the mean was 85.1.
+
+**(a)** Use the toy of [section 3 of the concept page](l05_concept_visual_pathways_perception.qmd#c3-guess), with usual speeds around 0. What does a poorer measurement do to the
+speed one sees, and so to the speed one drives to match a learned one? Which row agrees, the evenly pale one or the fog?
+
+**(b)** Someone explains speeding in fog so: "Fog makes everything pale, pale things look slower, so drivers go faster." What does the fog row say?
+
+**(c)** Judge each sentence, and rewrite the ones that are too strong:
+
+1. "In this simulator, drivers went faster when the whole scene was equally pale."
+2. "Real fog makes drivers go faster because everything looks slower."
+3. "The evenly pale row proves that the brain combines the measurement with a prior for slow."
+
+::: {.solucion}
+**Answer:** (a) The speed one sees falls, so one drives faster; the evenly pale row agrees. (b) The drivers slowed down. (c) 1 fits the evidence, 2 is not supported, 3 is too strong.
+
+**(a)** A poorer measurement has a larger SD, so its weight $w$ is smaller, and the estimate moves toward the usual speed, 0. The road looks slower than it is. To
+see the learned speed again, one drives faster. In the evenly pale row the means are above the 85.1 of the clear scene, and the paler scene has the higher one: 93.6, then 101.3.
+
+**(b)** The fog row goes the other way: 77.3 and 70.9 are below 85.1. Where far things are paler than near ones, as in fog, these drivers slowed down. How the paleness is
+spread matters, not only how much of it there is.
+
+**(c)**
+
+1. **Fits the evidence.** It says what was measured, and where.
+2. **Not supported.** In the simulated fog the drivers went slower.
+3. **Too strong.** What fits: "The evenly pale row is what such a model predicts." A prediction that comes true is not a proof, because another explanation can predict the same.
+   Here there is one: at low contrast slow patterns look slower, but faster ones can look faster than they are, and the authors of that study explain this without a prior for slow
+   [contested]{.evidence key="c16"} ([the study](https://doi.org/10.1016/j.visres.2005.08.005)).
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**A sum taken for a voltage** (Exercise 1). "In the light the photoreceptor heads for $3 \cdot (-90) + 1 \cdot 60 = -210$ mV."
+
+Incorrect: $-210$ is the sum. It was not divided by the total conductance, 4. An average of $-90$ and 60 cannot lie below $-90$.
+
+Right: $\frac{-210}{4} = -52.5$ mV.
+:::
+
+::: {.error-comun}
+**The neighbors' sum subtracted** (Exercise 2). "The second answer is $50 - (50 + 80) = -80$."
+
+Incorrect: the cell subtracts the mean of its two neighbors, not their sum. With the sum, even light would not give 0.
+
+Right: $50 - \frac{50 + 80}{2} = -15$.
+:::
+
+::: {.error-comun}
+**Weights from the SD** (Exercise 7). "The weight is $\frac{1/8}{1/8 + 1/4} = \frac{1}{3}$, so the estimate is $\frac{1}{3} \cdot 45 + \frac{2}{3} \cdot 30 = 35$ cm."
+
+Incorrect: a weight comes from $\frac{1}{\text{SD}^2}$, not from $\frac{1}{\text{SD}}$. Here the measurement counts for too much.
+
+Right: $w = 0.2$, and the estimate is 33 cm.
+:::
+
+::: {.error-comun}
+**The prior left out** (Exercise 8). "From near, the image favors hollow by 300 to 1, so hollow is nearly certain."
+
+Incorrect: 300 is the ratio, not the odds after. The odds before, 1 to 99, are missing.
+
+Right: the odds after are $\frac{300}{99} \approx 3.03$, a probability of 0.75.
+:::
+
+**A special case: a ratio of 1.** An image that is equally likely from both scenes leaves the odds as they were, so the probability after it is the prior.

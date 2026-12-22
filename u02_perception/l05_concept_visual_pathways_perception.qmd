@@ -1,0 +1,461 @@
+---
+title: "Visual Pathways and Constructed Perception: From Light to a Best Guess"
+unit: "II"
+lesson: 5
+type: concept
+tags: [photoreceptor, receptive field, visual field, field defect, visual streams, Bayesian perception, illusion, pareidolia]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Follow** light to a signal: (a) compute the voltage a photoreceptor heads for in the dark and in light, and tell what happens to its transmitter; (b) compute the answers of cells that compare, and tell what they report and what they miss. *(Apply)*
+- **Analyze** a loss of sight: (a) from the damaged place, tell which part of the field each eye loses; (b) from the loss, find the places where one lesion can be. *(Analyze)*
+- **Analyze** the two visual streams: tell from people's scores what a dissociation supports, and what stays contested. *(Analyze)*
+- **Compute** a percept as a best guess: (a) the estimate from a measurement and what is usual; (b) which of two scenes an ambiguous image most probably shows. *(Apply)*
+- **Analyze** a detector's errors: compute its hits and false alarms, choose the criterion that costs least in given looks, and tell what this says about pareidolia. *(Analyze)*
+- **Evaluate** a claim about what we see: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 4 moved a belief from what was usual before to what a response adds. This lesson uses the same step for sight: the eyes send differences along a known wiring, and what we see is a best guess from those signals and what is usual.
+
+> **Practice:** [Lab — Visual Pathways and Constructed Perception](l05_lab_visual_pathways_perception.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u02_perception/l05_lab_visual_pathways_perception.ipynb) ·
+> [Exercises with solutions](l05_exercises_visual_pathways_perception.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 3, except the part marked "read later", with Steps 1 and 3 of the lab where the page
+> calls for them. The part marked "read later", section 4, the closing sections from **To read later** on, Steps 2, 4 and 5, the lab's two exercises and the exercise page are for studying
+> on your own. This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *fictional*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+Three ideas of Lessons 1, 2 and 4 come back here. Answer before you open the box.
+
+1. From Lesson 4: the same response, with the same likelihood ratio, comes in two situations. Why can the probability of the event after it differ?
+2. From Lesson 2: what does a spike set free at a chemical synapse, and what decides whether it excites the next cell?
+3. From Lesson 1: a tract is cut above its crossing. On which side of the body is the loss?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. The prior differs: the event was more probable before in one situation than in the other.
+2. Transmitter. The channels it opens decide: by the lesson's simple rule, it excites if their reversal potential is above the threshold.
+3. On the opposite side.
+:::
+
+## Why this matters {#why-this-matters}
+
+**The hole you do not see.** Cover your left eye and look at the cross with the right one. Keep looking at it, and move slowly closer or farther.
+
+![A cross and, to its right, a black dot.](assets/l05_blind.svg){#fig-blind width="100%" fig-alt="On a white ground, a small black cross at the left and a black dot at the right, with nothing between them."}
+
+At some distance the dot is gone, and no hole appears. In an episode of the television series *Perception*, a lecture says why: the brain guesses what should be there [fictional]{.evidence key="c31"} ([transcript of the episode Blindness](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e03)).
+
+**Where to look.** The place where the dot vanishes is the *blind spot*. It lies about 15.5 degrees to the outer side of where the eye points, and it is about 5 degrees wide [established]{.evidence key="c05"} ([measured in this study](https://doi.org/10.7554/eLife.21761)). So the distance at which the dot vanishes is about 3.6 times the gap between cross and dot, whatever the screen. If the gap measures 10 cm on yours, that is about 36 cm. If you do not find the place, it says nothing about your eyes. The blind spot is normal, and this is no test of sight.
+
+**What most people report:** the dot vanishes, and the white background seems to go on through its place. With both eyes open, each eye covers the other's hole: it sees the place where the other has its blind spot.
+
+Why does nothing look missing? Is it right to say that we "see" what is not there? Make a guess now; section 4 returns to it. For the moment, one thing is clear: what you see is not a list of what your eyes receive.
+
+## 1. What the eye sends
+
+### Light turns a cell down {#c1-light}
+
+You might expect light to excite the cells that detect it. A **photoreceptor**, the cell at the back of the eye that detects light, does the reverse: it is busiest in the dark.
+
+In the dark, a steady current through open channels keeps the cell's voltage high (*depolarized*), and it releases transmitter all the time. Light closes those channels, the voltage falls, and less transmitter is released [established]{.evidence key="c02"} ([chapter on photoreceptors](https://www.webvision.pitt.edu/book/part-v-phototransduction-in-rods-and-cones/phototransduction-in-rods-and-cones/)).
+
+```{mermaid}
+%%| label: fig-light
+%%| fig-cap: "Light is reported by a decrease."
+%%| fig-alt: "Five boxes from left to right, joined by arrows: light; channels close; voltage falls; less transmitter; the next cells."
+%%{init: {"flowchart": {"nodeSpacing": 20, "rankSpacing": 30, "padding": 10}}}%%
+flowchart LR
+  A["light"] --> B["channels<br>close"]
+  B --> C["voltage<br>falls"]
+  C --> D["less<br>transmitter"]
+  D --> E["the next<br>cells"]
+```
+
+How far does the voltage fall? Lesson 2 has the formula. A membrane heads for the average of the equilibrium potentials, each weighted by its conductance:
+
+$$V_{\text{target}} = \frac{g_K E_K + g_{Na} E_{Na}}{g_K + g_{Na}}$$
+
+Take an invented photoreceptor with round numbers: $E_K = -90$ mV for potassium and $E_{Na} = 60$ mV for sodium. In the dark its conductances, potassium to sodium, are 2 to 1:
+
+$$
+\begin{aligned}
+V &= \frac{2(-90) + 1(60)}{2 + 1} \\[6pt]
+&= \frac{-120}{3} \\[6pt]
+&= -40 \text{ mV}
+\end{aligned}
+$$
+
+Now light closes half of the sodium channels, so their conductance falls from 1 to 0.5:
+
+$$
+\begin{aligned}
+V &= \frac{2(-90) + 0.5(60)}{2 + 0.5} \\[6pt]
+&= \frac{-150}{2.5} \\[6pt]
+&= -60 \text{ mV}
+\end{aligned}
+$$
+
+If light closes all of them, only potassium is left, and the cell heads for $E_K$, which is $-90$ mV. The more sodium channels the light closes, the lower this cell's voltage, and the less transmitter it releases. This is a toy, since real cells have other channels too. Notice also what is absent: there is no spike here. The voltage moves by degrees, and so does the release: the higher the voltage, the more calcium channels of the terminal are open, and calcium makes the vesicles release, as in Lesson 2.
+
+Is a decrease a poor way to report light? No, because the next cells can read it either way. Some of them are excited by the transmitter and some are inhibited by it [established]{.evidence key="c01"} ([chapter on the retina](https://nba.uth.tmc.edu/neuroscience/m/s2/chapter14.html)). So some answer to dark, and others to light.
+
+Photoreceptors lie in the *retina*, the layer at the back of the eye. Where on it the light falls matters too. Sight is sharpest at the *fovea*, the place of the retina that you point at what you look at. Where the optic nerve leaves the eye there are no photoreceptors, and that is the **blind spot** of the cross and the dot [established]{.evidence key="c04"} ([textbook section on the senses](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception)).
+
+### Compared with its neighbors {#c1-compare}
+
+The cells after the photoreceptors ask "more than around?", not "how much?".
+
+Each of these cells has a **receptive field**: the part of the scene whose light changes its answer. In many of them the field has two parts, a center and a surround. Light on the surround works against light on the center [established]{.evidence key="c03"} ([same chapter on the retina](https://nba.uth.tmc.edu/neuroscience/m/s2/chapter14.html)). Such a cell is called **center-surround**.
+
+Here is an invented toy cell that does only this. Its answer is the light at its point minus the mean of its two neighbors. Give it a row of light with one step, in arbitrary units:
+
+$$20,\quad 20,\quad 20,\quad 60,\quad 60,\quad 60$$
+
+One cell looks at each point, except at the two ends, where a neighbor is missing. At the third point the neighbors are 20 and 60, and at the fourth too:
+
+$$20 - \frac{20 + 60}{2} = -20$$
+
+$$60 - \frac{20 + 60}{2} = 20$$
+
+At the second point and at the fifth, light and neighbors are equal, so the answer is 0. The four answers are $0, -20, 20, 0$. The cells are silent in both even parts and speak at the edge, although one part has three times the light of the other.
+
+So what do these answers miss? The amount. Watch it with a gray patch of light 40, put on a dark ground and on a bright one:
+
+| Ground | Row of light | Answers |
+|---|---|---|
+| dark | $20, 20, 40, 40, 40, 20, 20$ | $-10, 10, 0, 10, -10$ |
+| bright | $60, 60, 40, 40, 40, 60, 60$ | $10, -10, 0, -10, 10$ |
+
+![The same gray on two grounds, and the toy cells' answers.](assets/l05_compare.svg){#fig-compare width="100%" fig-alt="Two panels. Above, a gray patch on a dark ground at the left, and the same gray patch on a bright ground at the right. Below each, bars with the answers at points 2 to 6: minus 10, 10, 0, 10, minus 10 on the dark ground, and 10, minus 10, 0, minus 10, 10 on the bright one."}
+
+It is the same gray, with opposite answers at its edges and 0 in its middle in both rows. Look at the two patches. Most people see the one on the dark ground as lighter, although both have the same light [supported]{.evidence key="c23"} ([study of lightness contrast](https://doi.org/10.1007/s00221-021-06197-3)). The toy's answers at the edges point the right way. They are not the whole story, as the part on illusions shows. And a real cell, unlike the toy, gives some answer to even light.
+
+Run [Step 1 of the lab](l05_lab_visual_pathways_perception.md#step-1-more-than-around) now; predict its (a) first. Later, [Step 2 of the lab](l05_lab_visual_pathways_perception.md#step-2-a-photograph-compared) does the same to a photograph.
+
+## 2. From the eyes to the cortex
+
+### Half a field to each side {#c2-path}
+
+Does the left eye report only to the right half of the brain? It is easy to think so. The brain sorts by side of the field, not by eye.
+
+Your **visual field** is what you see without moving your eyes, always described as you see it: its left half is to your left. Each eye has its own. The *outer half* is the left half for the left eye, and the right half for the right eye. The other half is the *inner* one.
+
+The signals pass these places in order:
+
+1. the **optic nerve**, one from each eye;
+2. the **optic chiasm**, where the signals of the outer half of each eye's field cross to the other side, and those of the inner half do not [established]{.evidence key="c06"} ([chapter on the cortical pathways](https://nba.uth.tmc.edu/neuroscience/m/s2/chapter15.html));
+3. the **optic tract**;
+4. the **geniculate**, a nucleus of the thalamus (short for lateral geniculate nucleus);
+5. the **optic radiation**;
+6. the primary visual cortex, **V1**, in the occipital lobe.
+
+The chiasm is a decussation, in Lesson 1's word, but of only part of the fibers. Trace the two signals of the left half of the field:
+
+- **Left eye, left half** (its outer half): left optic nerve, chiasm crossing, right optic tract, right geniculate, right optic radiation, right V1.
+- **Right eye, left half** (its inner half): right optic nerve, no crossing, right optic tract, right geniculate, right optic radiation, right V1.
+
+They start in different eyes and meet on the right. From the tract on, each side carries the opposite half of the field, from both eyes [established]{.evidence key="c07"} ([the same chapter](https://nba.uth.tmc.edu/neuroscience/m/s2/chapter15.html)).
+
+```{mermaid}
+%%| label: fig-path
+%%| fig-cap: "Four signals, from the two eyes to V1."
+%%| fig-alt: "A diagram from top to bottom. Four signals start it. Left eye, left half, and left eye, right half, go through the left optic nerve. Right eye, left half, and right eye, right half, go through the right optic nerve. At the chiasm the left half of the left eye crosses to the right and its right half stays on the left; the right half of the right eye crosses to the left and its left half stays on the right. The two right halves go on through the left tract and geniculate and the left optic radiation to the left V1. The two left halves go on through the right tract and geniculate and the right optic radiation to the right V1."
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 10}}}%%
+flowchart TB
+  LL["left eye,<br>left half"] --> LN["left optic nerve"]
+  LR["left eye,<br>right half"] --> LN
+  RL["right eye,<br>left half"] --> RN["right optic nerve"]
+  RR["right eye,<br>right half"] --> RN
+  LN --> S1["right half:<br>does not cross"]
+  LN --> X1["left half:<br>crosses"]
+  RN --> X2["right half:<br>crosses"]
+  RN --> S2["left half:<br>does not cross"]
+  S1 --> LT["left optic tract,<br>left geniculate"]
+  X2 --> LT
+  X1 --> RT["right optic tract,<br>right geniculate"]
+  S2 --> RT
+  LT --> LO["left optic radiation"]
+  RT --> RO["right optic radiation"]
+  LO --> LV["left V1:<br>right half of the field"]
+  RO --> RV["right V1:<br>left half of the field"]
+```
+
+The two arrows that change sides are the outer halves. Below them, no box belongs to one eye.
+
+::: {#brain-l05-path .brain-explorer regions="ot DLG or occipital-lobe" view=left others=10 zoom=1.3}
+![The visual pathway from the optic tract to the occipital lobe, seen from the left.](figures/l05_path.png)
+
+The person's left side, front at the left of the picture, with the rest of the brain faint. From front to back: the optic tract, the lateral geniculate nucleus, the optic radiation, and the occipital lobe, which holds V1. The model's label for the nucleus adds *dorsal*, which is part of its name: it does not mean the dorsal stream, which comes later in this section. The colors only tell the regions apart. The model has no eye, no optic nerve, no chiasm and no separate V1, and its right half is the left one mirrored.
+:::
+
+### Read the loss {#c2-cuts}
+
+Suppose someone cannot see part of the field. Where is the damage? With the wiring in hand, the shape of the loss answers a good part of the question.
+
+First go forward, from the cut to the loss. A cut stops every signal that passes the place:
+
+| Cut | The left eye loses | The right eye loses |
+|---|---|---|
+| left optic nerve | everything | nothing |
+| chiasm crossing | its left half | its right half |
+| left optic tract | its right half | its right half |
+| left temporal radiation | the upper right quarter | the upper right quarter |
+
+![What each cut costs: the field of each eye, with the lost quarters dark.](assets/l05_fields.svg){#fig-fields width="80%" fig-alt="Four rows of two circles, the field of the left eye and that of the right eye, each cut in four quarters. Left optic nerve: the left circle is all dark, the right one all white. Chiasm crossing: the left half of the left circle and the right half of the right circle are dark. Left optic tract: the right half of both circles is dark. Left temporal radiation: the upper right quarter of both circles is dark."}
+
+Read down the figure and three patterns appear. **Before the chiasm,** one eye loses sight. **At the crossing,** both eyes lose their outer half. **After it,** both eyes lose the same part, opposite the lesion. Such a loss is called **homonymous**.
+
+The last row needs one more fact, because the optic radiation splits. The upper field's signals loop through the temporal lobe to the lower bank of V1; the lower field's pass through the parietal lobe to its upper bank [established]{.evidence key="c08"} ([on the optic radiation](https://nba.uth.tmc.edu/neuroscience/m/s2/chapter15.html)). So we count two parts on each side, a *temporal radiation* and a *parietal radiation*. Upper field, lower path; lower field, upper path.
+
+In a medical report these losses have longer names. A lost half is a *hemianopia*: *homonymous hemianopia* for the same half in both eyes, *bitemporal hemianopia* for the two outer halves. Reports call the outer half of an eye's field *temporal* and the inner half *nasal*; this "temporal" does not mean the temporal lobe. A lost quarter is a *quadrantanopia*. The crossing has a well-known neighbor, the pituitary gland, which lies under the chiasm. A tumor that grows there can press on the crossing fibers and cost both outer halves [established]{.evidence key="c09"} ([on damage to the chiasm](https://nba.uth.tmc.edu/neuroscience/m/s2/chapter15.html)).
+
+Now go backward, as in Lesson 1. A person has lost the right half of the field in both eyes. For each place, ask: does its cut give this loss?
+
+- **One of the optic nerves?** No: the other eye would see everything.
+- **Chiasm crossing?** No: the left eye would lose its left half.
+- **Left optic tract?** Yes.
+- **Left geniculate?** Yes, the same signals pass it.
+- **Left temporal radiation, or the lower bank of the left V1?** No: each would cost only the upper right quarter.
+- **Left parietal radiation, or the upper bank of the left V1?** No: each would cost only the lower right quarter.
+- **Any place on the right, after the chiasm?** No: it would cost signals of the left half, and none of the right.
+
+Two places fit alike. Two places damaged together would give the same loss too: both parts of the left radiation, or both banks of the left V1. So the cortex is not excluded. The field narrows the search, and other findings must decide. This is a simplified model, too: a real lesion is seldom one whole place and nothing else.
+
+Run [Step 3 of the lab](l05_lab_visual_pathways_perception.md#step-3-cut-the-wiring) now; predict its (a) first.
+
+### A cell for a line {#c2-lines}
+
+What does a cell in V1 ask of its small part of the field? Many of them answer best to a line or an edge of one **orientation** at one spot. In monkeys, most cells of V1 prefer bars of some orientations over others [established]{.evidence key="c10"} ([chapter on V1](https://www.webvision.pitt.edu/book/part-ix-brain-visual-areas/the-primary-visual-cortex/)).
+
+A **line cell** can be built as an artificial unit, as in Lesson 4, without its curve. This invented one looks at a patch of 3 by 3 points. It multiplies the light at each point by a weight and adds the products, or answers 0 if the sum is negative. In each of the three rows the weights are $-1, 2, -1$. Count one row, then take it three times:
+
+| Patch | Light in the rows | Sum | Answer |
+|---|---|---|---|
+| upright line of light 1 | $0, 1, 0$ in each | ${3 \times 2}$ | $6$ |
+| level line of light 1 | $1, 1, 1$ in the middle one only | ${-1 + 2 - 1}$ | $0$ |
+| even light 1 | $1, 1, 1$ in each | ${3 \times 0}$ | $0$ |
+| upright edge | $0, 1, 1$ in each | ${3 \times (2 - 1)}$ | $3$ |
+| upright line of light 1/2 | $0, 1/2, 0$ in each | ${3 \times 1}$ | $3$ |
+
+It answers to an upright line and not to a level one. But compare the last two rows. An edge and a dim line give the same 3: one answer, two causes. From this cell alone nobody can tell which of them is there.
+
+One cell's answer is a clue, not a picture. To tell the edge from the line takes more cells, or a guess, which is the matter of section 3. Later, [Step 4 of the lab](l05_lab_visual_pathways_perception.md#step-4-a-cell-for-a-line) turns this cell to other orientations.
+
+### To know it, to grasp it {#c2-streams}
+
+You see a cup, you know that it is a cup, and your hand opens to its width. Is that one skill or two?
+
+In 1992 two researchers proposed two streams beyond V1. A **ventral stream**, to the temporal lobe, plays the major role in identifying objects; a **dorsal stream**, to the parietal lobe, in guiding actions toward them [supported]{.evidence key="c11"} ([the proposal](https://doi.org/10.1016/0166-2236(92)90344-8)).
+
+::: {#brain-l05-streams .brain-explorer regions="occipital-lobe ITG fusiform SPL" view=left others=20}
+![Places that stand for the two streams, seen from the left.](figures/l05_streams.png)
+
+The person's left side, front at the left of the picture. Two ways lead from the occipital lobe, at the back. One goes down and forward to the temporal lobe, where the inferior temporal and fusiform gyri stand for the ventral stream. The other goes up and forward to the parietal lobe, whose superior lobule stands for the dorsal one. The colors only tell the regions apart, and other places take part in both.
+:::
+
+What could speak for two streams? People who lost one skill and kept the other. *Optic ataxia*, in the second row, is a difficulty in reaching under the guidance of sight.
+
+| Who | Perceiving | Moving the hand |
+|---|---|---|
+| one person [supported]{.evidence key="c12"} ([1991 study](https://doi.org/10.1038/349154a0)) | a profound disorder: an object's shape, tilt and size | to the same objects: strikingly accurate |
+| ten people with optic ataxia, after damage to one parietal lobe [contested]{.evidence key="c13"} ([1988 study](https://doi.org/10.1093/brain/111.3.643)) | tested in only half of them; the authors concluded that a wrong perception of space is not the cause | reach and the hand's tilt affected |
+
+Read the table with [Lesson 3's rules](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people). The first row is a single dissociation, in one person. One shared resource of which perceiving needs more is not excluded.
+
+The second row was read as the opposite pattern, and the two rows together as a double dissociation. A later review calls that no longer tenable: optic ataxia, it argues, does not support a split between perception and action [contested]{.evidence key="c40"} ([2017 review](https://doi.org/10.1016/j.rehab.2017.02.002)). So the pair is disputed, not established.
+
+Suppose that a clear pair were found. It would show that the two skills depend on needs that are at least partly separate, and no more. Two skills that come apart need not be two separate systems. For the streams themselves, another review finds that their specializations are relative, not absolute, and that they are not independent [contested]{.evidence key="c14"} ([review of the evidence](https://doi.org/10.1080/17588920903388950)).
+
+## 3. The best guess
+
+### Split the difference, but fairly {#c3-guess}
+
+One cell's answer fits several causes, and light, fog and distance blur the rest. Yet you see one scene. A useful way to model this is as a guess from two sources: the **measurement**, which is what the signals say now, and what is **usual**. How should the two be mixed? Trust each source by how little it scatters.
+
+An invented scene: something moves to the right, and the eyes measure 10 degrees a second. Usual speeds lie around 0, with an SD of 6 (a negative speed is to the left). The measurement scatters too, by an SD of 3 in clear air, 6 in haze and 12 in thick fog.
+
+The **reliability** of a source is $\frac{1}{\text{SD}^2}$. Why the square? The mean of four independent measurements has half the SD of one, so half the SD is worth four measurements. In clear air the reliability is $1/9$ for the measurement and $1/36$ for what is usual, which is four to one. So the measurement gets four fifths of the weight, and the estimate follows:
+
+$$
+\begin{aligned}
+w &= \frac{1/9}{1/9 + 1/36} \\[6pt]
+&= \frac{4}{4 + 1} \\[6pt]
+&= 0.8
+\end{aligned}
+$$
+
+$$0.8(10) + 0.2(0) = 8$$
+
+In haze the two are equally reliable, one to one, so the estimate falls halfway, at 5. In thick fog the reliabilities are $1/144$ and $1/36$, one to four, so $w = 0.2$ and the estimate is 2. Same measurement, three **estimates**.
+
+![The same measurement in clear air, in haze and in thick fog.](assets/l05_guess.svg){#fig-guess width="100%" fig-alt="Three panels, one under the other, with speed from minus 20 to 30. In each, a gray curve for the usual speeds around 0, a blue curve for the measurement around 10 and an orange curve for the estimate, with a dashed line at its center. In clear air the blue curve is narrow and the line is at 8. In haze the blue curve is as wide as the gray one and the line is at 5. In thick fog the blue curve is wide and low and the line is at 2."}
+
+From top to bottom the blue curve spreads out, and the estimate slides from the measurement toward what is usual. In each panel the orange curve is narrower than the other two, because two sources together leave less doubt than either alone; its middle is the estimate.
+
+In general, for a measurement $m$ with spread $\text{SD}_m$ and a usual value $u$ with spread $\text{SD}_u$:
+
+$$\text{estimate} = w\,m + (1 - w)\,u, \qquad w = \frac{1/\text{SD}_m^2}{1/\text{SD}_m^2 + 1/\text{SD}_u^2}$$
+
+This is Bayes' rule of Lesson 4 when both spreads are bell-shaped (normal): what is usual is the prior, and the measurement is the evidence.
+
+The estimate belongs to the model. What a person sees is the **percept**. Do the two match? A model that expects slow motion accounts for a wide variety of illusions of motion [supported]{.evidence key="c15"} ([the model](https://doi.org/10.1038/nn0602-858)). It fits that slow patterns look slower at low contrast. But faster ones can look faster than they are, which other researchers explain without any prior [contested]{.evidence key="c16"} ([their study](https://doi.org/10.1016/j.visres.2005.08.005)). And it is an open question whether brains compute by Bayes' rule at all [contested]{.evidence key="c25"} ([the critique](https://doi.org/10.1037/a0026450)).
+
+Later, [Step 5 of the lab](l05_lab_visual_pathways_perception.md#step-5-when-does-the-best-guess-win) asks when this guess beats the plain measurement, and when it does not.
+
+### One image, two scenes {#c3-two}
+
+Sometimes better measurement would not help, because the image itself fits two or more scenes: it is an **ambiguous image**. Look first, then read on.
+
+![Six shaded discs, and a cube drawn in lines.](assets/l05_two.svg){#fig-two width="100%" fig-alt="At the left, six shaded discs on a gray ground, in two rows of three. Five are bright at the top and dark at the bottom; the middle one of the lower row is bright at the bottom and dark at the top. At the right, a cube drawn only with its twelve edges, all of them visible."}
+
+Most people see five bumps and one dent, and a cube that jumps from one position to another.
+
+Why a bump? Shading alone does not say so. A disc that is brighter at the top can be a bump lit from above or a dent lit from below, and the image fits these two whole scenes equally well. What can differ is how usual each scene is. Count 100 invented scenes, 50 bumps and 50 dents, in which the light comes from above in 80% of the scenes of each kind:
+
+| Scene | Bright at the top | Bright at the bottom |
+|---|---|---|
+| 50 bumps | $40$ | $10$ |
+| 50 dents | $10$ | $40$ |
+
+Bright at the top are 40 of 50 bumps and 10 of 50 dents. So of the 50 discs that are bright at the top, 40 are bumps, a probability of 0.80. The two whole scenes, a bump lit from above and a dent lit from below, are 40 and 10 of the 100. So the odds of 4 to 1 come from what is usual about the light, 80 to 20, not from a better fit of the image. Bright at the bottom, it is a dent with probability 0.80: turn the page upside down, and bumps become dents.
+
+Change what is usual and the answer changes, with the same image. In a place where the light comes from above in only 10% of the scenes of each kind, 5 of 50 bumps and 45 of 50 dents are bright at the top, so bright at the top is a bump with probability 0.10.
+
+People do use an assumption that light comes from above to read shape from shading, and practice can change it [supported]{.evidence key="c18"} ([the experiment](https://doi.org/10.1038/nn1312)).
+
+And the cube? Its lines fit two boxes equally well, one seen from above and one from below. This is Lesson 4's rule:
+
+$$\text{odds after} = \text{likelihood ratio} \times \text{odds before}$$
+
+The ratio is 1, so the odds do not move. If neither box was favored before, the odds were 1 and they stay 1: a probability of 0.50. When the image does not decide, only what is usual can, and here nothing does. The image stays the same while the percept jumps from one box to the other. Why it jumps is debated [contested]{.evidence key="c19"} ([a review with one proposal](https://doi.org/10.1016/S1364-6613(99)01332-7)).
+
+### A face in the noise {#c3-faces}
+
+Seeing a face in a cloud is a common experience [supported]{.evidence key="c20"} ([a study that opens with it](https://doi.org/10.1111/1467-9280.03452)). Is it an error of a bad detector, or the price of a good one?
+
+Here are 100 invented looks, 20 with a face and 80 without. In each, some number of four face-like features (two eyes, nose, mouth) seems to be there:
+
+| Features | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| with a face | 0 | 1 | 3 | 7 | 9 |
+| without | 40 | 20 | 12 | 6 | 2 |
+
+![The hundred looks, by the number of features each seems to have.](assets/l05_looks.svg){#fig-looks width="100%" fig-alt="Pairs of bars for 0 to 4 features. Looks with a face: 0, 1, 3, 7 and 9. Looks without: 40, 20, 12, 6 and 2. Two dashed lines mark where the criteria from 2 up and from 3 up begin."}
+
+The two kinds overlap, so no line between them separates all the faces from all the rest. A detector must still choose its **criterion**: how many features are enough to say "face". A face it reports is a **hit**, a face it does not report is a miss, and a "face" where there is none is a **false alarm**.
+
+- **From 3 up:** $7 + 9$ hits and $6 + 2$ false alarms, that is, 16 of 20 and 8 of 80. Of its 24 "faces", 16 are real, a share of 0.67.
+- **From 2 up:** $3 + 7 + 9$ hits and $12 + 6 + 2$ false alarms, that is, 19 of 20 and 20 of 80. Of its 39 "faces", 19 are real, a share of 0.49.
+
+A lower criterion keeps every "face" of the higher one and can only add more, so it never gives fewer hits or fewer false alarms. Which is better? It depends on what each error costs.
+
+| Cost of a miss, of a false alarm | From 3 up: 4 misses, 8 false alarms | From 2 up: 1 miss, 20 false alarms |
+|---|---|---|
+| 5 and 1 | ${4(5) + 8(1) = 28}$ | ${1(5) + 20(1) = 25}$ |
+| 1 and 1 | ${4(1) + 8(1) = 12}$ | ${1(1) + 20(1) = 21}$ |
+
+If a miss costs five times as much, the detector with the lower criterion is the better one in these looks, although over half of its "faces" are not there. If both errors cost the same, it is the other way round. When the evidence is poor, false alarms are the price of missing little.
+
+**Pareidolia** is seeing a face or another pattern where there is none. It can be understood as a false alarm of this kind, and two findings fit the idea. People were shown pure noise and told that half of the images held faces. They reported a face in 34% of them, and an image computed from their answers (a *classification image*) resembled a face [supported]{.evidence key="c21"} ([the experiment with noise](https://doi.org/10.1016/j.cortex.2014.01.013)). In the brain, illusory faces in objects start out more like real faces than ordinary objects do, and within about 250 ms they are treated like ordinary objects, as if a first detector preferred to miss little [supported]{.evidence key="c22"} ([recordings from the brain](https://doi.org/10.1038/s41467-020-18325-8)).
+
+Healthy people see faces in clouds. It is no diagnosis.
+
+### What an illusion can show {#c3-illusions}
+
+*Read later.* An **illusion** is a percept that differs from what an instrument measures. For the two gray patches of section 1, a light meter gives the same number. The difference comes from how seeing works, so illusions are good tests of explanations. But a test is not a name: that an illusion exists does not say which explanation is right.
+
+This course judges a claim with three verdicts. It *fits the evidence* if it claims no more than the evidence shows. It is *too strong* if a weaker version of the same claim fits it. It is *not supported* if the evidence goes against it, or is no evidence for it, and no such version is left.
+
+Try one explanation, "the cells compare neighbors", on three figures.
+
+![White's illusion and Hermann's grid.](assets/l05_illusions.svg){#fig-illusions width="100%" fig-alt="At the left, level stripes, black and white by turns, with six gray bars of one gray: three replace part of black stripes and three replace part of white stripes. At the right, a grid of black squares separated by white lanes that cross."}
+
+1. **The gray patches.** The toy's answers at the edges point the right way: the patch on the dark ground looks lighter.
+2. **White's illusion**, at the left. All six bars are the same gray. Most people see those set in the black stripes, with white along their long sides, as lighter than those set in the white stripes, with black along theirs. Contrast with the neighbors predicts the opposite [supported]{.evidence key="c24"} ([a study of the illusion](https://doi.org/10.3758/bf03212120)). So "more than around?" is not enough.
+3. **Hermann's grid**, at the right. Most people see gray smudges at the crossings of the white lanes, and there are none. The usual account, by the cells of the retina, was called untenable: some changes of the grid take away the smudges, although they hardly change what those cells should answer [supported]{.evidence key="c26"} ([the grid revisited](https://doi.org/10.1068/p5447)).
+
+Now judge a claim: "Illusions of brightness come from the cells of the retina." It is **too strong**. Rewritten, it fits: "Comparing neighbors can give some of them."
+
+## 4. Judge what the screen says
+
+### A lecture on the screen {#c4-screen}
+
+*Read later.* You do not need the episode to follow this part. A true core can carry a sentence that is too strong, and three sentences of its lectures show how to tell. The verdicts are those of the part on illusions.
+
+**"The human mind has evolved to perceive pattern and meaning in almost everything"** [fictional]{.evidence key="c30"} ([transcript, on pareidolia](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e03)). *Too strong.* The true core is pareidolia: people often report a face or a letter in noise. That is not "almost everything", and nothing on this page tests why it evolved. Rewritten: "People often see a face where there is none."
+
+**You never notice the blind spot because the brain fills in what should be there.** Back to the first question: why does nothing look missing? With one eye covered, as in the experiment, the sentence *fits the evidence*: what lies around the blind spot is continued through it [supported]{.evidence key="c27"} ([study of filling-in](https://doi.org/10.7554/eLife.21761)). With both eyes open there is another reason, which the sentence leaves out: the other eye sees that place.
+
+**So "some of the world we see is really just an illusion"** [fictional]{.evidence key="c32"} ([transcript, end of the same lecture](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e03)). It *fits the evidence*, if "some" is the filled-in part: a ruler finds the dot that you do not see. People even tended to prefer a partly filled-in pattern to an equal one that they really saw [supported]{.evidence key="c28"} ([the same study of filling-in](https://doi.org/10.7554/eLife.21761)).
+
+What if someone goes one step further, to "Everything we see is an illusion"? That would be *too strong*. In the model of section 3, when the measurement agrees with what is usual, the estimate and the measurement are equal, so there is no difference to call an illusion. A best guess can be right.
+
+## To read later {#to-read-later}
+
+What do our toys leave out? Three things.
+
+1. **The wiring is not one road.** The optic tract also reaches other places, for example for the reflex that narrows the pupil in bright light.
+2. **Signals do not only go up.** A drawing of two streams hides the links between them, and the signals that come back from later places to earlier ones.
+3. **The best guess says what is estimated, not which cells do it or how.** With enough freedom in choosing priors, say the critics cited in section 3, such a model can fit almost any result. A better test measures the prior apart from the percept. When they are unsure, people judge tilts as nearer to level or upright than they are, and the prior that explains it matches the tilts measured in photographs [supported]{.evidence key="c29"} ([study of orientation](https://doi.org/10.1038/nn.2831)).
+
+## Common errors {#common-errors}
+
+- **"Light excites the photoreceptor."** It closes channels. Our toy cell heads for $-40$ mV in the dark and for $-60$ mV when light closes half of its sodium channels, so it releases less transmitter in light.
+- **"The left eye goes to the right half of the brain."** The left half of the field does, from both eyes. Each eye reports to both sides.
+- **"I miss things on the left, so it is my left eye."** Not necessarily: after the chiasm, damage on the right can cost the left half in both eyes. Covering one eye at a time tells the two cases apart.
+- **Weights by SD instead of $\frac{1}{\text{SD}^2}$.** In clear air the SDs are 3 and 6, so $\frac{1}{\text{SD}}$ gives 2 to 1 and an estimate of 6.7. The reliabilities are 4 to 1, and the estimate is 8.
+- **"A good detector gives no false alarms."** In our looks, with a miss that costs 5, the detector with 20 false alarms costs 25, and the one with 8 costs 28.
+
+## A frequent question {#a-frequent-question}
+
+**"I know that the two grays are the same. Why do they still look different?"** Because knowing is not seeing. The toy cell of section 1 gives its answer whatever you know. And in the model of section 3, the prior is what is usual over many scenes, not what you were just told. Practice can move a prior, as it did with the light from above.
+
+## Exercises
+
+- **Follow light to a signal:** [Exercise 1 on the exercise page](l05_exercises_visual_pathways_perception.qmd#exercise-1-basic), a photoreceptor in two lights; [Exercise 2 on the exercise page](l05_exercises_visual_pathways_perception.qmd#exercise-2-intermediate), two rows of light; and [Exercise 3 on the exercise page](l05_exercises_visual_pathways_perception.qmd#exercise-3-basic), a line, an edge, and one cell.
+- **Analyze a loss of sight:** [Exercise 4 on the exercise page](l05_exercises_visual_pathways_perception.qmd#exercise-4-basic), from the damage to the field; and [Exercise 5 on the exercise page](l05_exercises_visual_pathways_perception.qmd#exercise-5-intermediate), from the field to the damage.
+- **Analyze the two streams:** [Exercise 6 on the exercise page](l05_exercises_visual_pathways_perception.qmd#exercise-6-intermediate), a slot and a card.
+- **Compute a percept as a best guess:** [Exercise 7 on the exercise page](l05_exercises_visual_pathways_perception.qmd#exercise-7-basic), how long a pole is; and [Exercise 8 on the exercise page](l05_exercises_visual_pathways_perception.qmd#exercise-8-intermediate), a mask from behind.
+- **Analyze a detector's errors:** [Exercise 9 on the exercise page](l05_exercises_visual_pathways_perception.qmd#exercise-9-advanced), deer at dusk; and [Exercise 1 of the lab](l05_lab_visual_pathways_perception.md#exercise-1-faces-in-pure-noise), faces in pure noise.
+- **Evaluate a claim about what we see:** [Exercise 10 on the exercise page](l05_exercises_visual_pathways_perception.qmd#exercise-10-advanced), a case file, which asks you to find the place too; [Exercise 11 on the exercise page](l05_exercises_visual_pathways_perception.qmd#exercise-11-advanced), fog on the road; and [Exercise 2 of the lab](l05_lab_visual_pathways_perception.md#exercise-2-is-it-any-image), whether any image would do.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|---|
+| **Photoreceptor, blind spot** | to follow light to a voltage | light closes channels, the voltage falls and less transmitter is released: $V_{\text{target}}=\frac{g_K E_K+g_{Na}E_{Na}}{g_K+g_{Na}}$; no photoreceptors where the optic nerve leaves the eye |
+| **Receptive field, center-surround** | to say what a cell reports | the part of the scene whose light changes the answer; the toy's answer: light at the point minus the mean of its neighbors |
+| **Visual field, chiasm, V1** | to trace a signal | optic nerve, chiasm, optic tract, geniculate, optic radiation, V1; the outer halves cross, so each hemisphere gets the opposite half, from both eyes |
+| **Field defect, homonymous, quadrantanopia** | to go from a loss to a place | before the chiasm, one eye; at the crossing, both outer halves; after it, the same part in both eyes, opposite the lesion; upper field by the temporal lobe, lower field by the parietal lobe |
+| **Orientation, line cell** | to read one cell of V1 | the sum of weight times light, or 0 if negative; different patterns can give the same answer |
+| **Ventral stream, dorsal stream** | to judge a dissociation in sight | to the temporal lobe, recognizing things; to the parietal lobe, guiding movements to them; how independent they are is contested |
+| **Percept, estimate, reliability** | to mix a measurement with what is usual | $\text{estimate}=w\,m+(1-w)\,u$; each source is weighted by $\frac{1}{\text{SD}^2}$ |
+| **Ambiguous image, illusion** | when an image fits two scenes, or a percept and an instrument differ | odds after: likelihood ratio times odds before; with a ratio of 1 only the prior can favor one scene |
+| **Criterion, hit, false alarm, pareidolia** | to judge a detector | say "there" from the criterion up; a lower criterion never gives fewer hits or fewer false alarms; cost: misses and false alarms, each times its cost |
+
+## Key points
+
+- Light makes a photoreceptor release less transmitter, and the cells after it compare neighbors: what leaves the eye tells mostly about differences in light, not amounts.
+- Each hemisphere gets the opposite half of the visual field from both eyes, so whether a loss is in one eye, in both outer halves, or in the same part of both eyes tells where the damage can be.
+- When each of two people lost what the other kept, the two skills depend on needs that are at least partly separate, which does not show independent systems; whether real people give such a pair for seeing and grasping is disputed.
+- A percept can be modeled as an average of the measurement and what is usual, weighted by reliability: the poorer the measurement, the more what is usual counts.
+- When an image fits two scenes equally well, only what was more probable before can favor one of them.
+- When the evidence is poor, a detector that must miss little will report some things that are not there; seeing a face in a cloud can be such a false alarm, and is no sign of illness by itself.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page.
+
+- **The retina, cell by cell:** [Visual Processing: Eye and Retina](https://nba.uth.tmc.edu/neuroscience/m/s2/chapter14.html), a chapter of an open textbook, with the cells that compare.
+- **From the chiasm to the cortex:** [Visual Processing: Cortical Pathways](https://nba.uth.tmc.edu/neuroscience/m/s2/chapter15.html), its next chapter, with the losses that each cut costs.
+- **Fog and speed:** [Foggy perception slows us down](https://doi.org/10.7554/eLife.00031), an experiment with drivers. Read it after Exercise 11 on the exercise page, which uses it.
+- **Illusory faces:** [Rapid and dynamic processing of face pareidolia in the human brain](https://doi.org/10.1038/s41467-020-18325-8), the study behind the 250 ms of section 3.
