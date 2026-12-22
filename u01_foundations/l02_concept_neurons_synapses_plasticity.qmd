@@ -1,0 +1,565 @@
+---
+title: "Neurons, Synapses, and Plasticity: What Makes a Neuron Fire"
+unit: "I"
+lesson: 2
+type: concept
+tags: [neuron, membrane potential, equilibrium potential, action potential, integrate-and-fire model, synapse, summation, neuromuscular junction, synaptic plasticity]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Compute**, from an ion's concentrations and the channels that are open, (a) the ion's equilibrium potential and the way its channels push the membrane; (b) the voltage the membrane heads for, and use it to explain the rise and the fall of an action potential. *(Apply)*
+- **Use** the leaky integrate-and-fire model: (a) trace its voltage by hand, step by step; (b) predict from current, resistance and threshold whether it fires, and at what rate. *(Apply)*
+- **Analyze** a synapse: (a) tell whether it excites or inhibits, and whether a series of inputs reaches threshold; (b) from a person's findings, tell a fault along the axon, in the release of transmitter and in the receptors apart. *(Analyze)*
+- **Apply** a timing rule of plasticity to a synapse, and predict what the change does to the neuron's firing. *(Apply)*
+- **Judge** a sentence against its evidence, and rewrite it when it claims too much: (a) about what a model neuron explains of a recorded one; (b) about what a stronger synapse shows of learning. *(Evaluate)*
+
+> **Where this sits:** Lesson 1 followed signals along six wires through the whole brain. This lesson goes inside one cell and asks when it sends a signal at all. It uses averages, natural logarithms and NumPy.
+
+> **Practice:** [Lab — Neurons, Synapses, and Plasticity](l02_lab_neurons_synapses_plasticity.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u01_foundations/l02_lab_neurons_synapses_plasticity.ipynb) ·
+> [Exercises with solutions](l02_exercises_neurons_synapses_plasticity.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with Steps 1 to 4 of the lab where the page
+> calls for them. **Excitation against inhibition** (in section 3), **To read later**, the common errors, the frequent question, Step 5, the lab's two exercises and the exercise page are for studying
+> on your own. This page works everything by hand, so you can follow it without the lab.
+
+## Before you start {#before-you-start}
+
+Three ideas of Lesson 1 come back here. Answer before you open the box.
+
+1. In the six-wire model, one lesion costs movement on the left side of the body and the right eye's nerve. Which place is damaged?
+2. "A small vessel bled." Is that a symptom, a syndrome, an etiology or a mechanism?
+3. After damage at A, a person can no longer read. What does that show?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. The right midbrain. The eye's nerve leaves the midbrain for its own side, and the movement tract is still above its crossing there, so it serves the left side of the body.
+2. An etiology: it is the cause of the damage.
+3. That reading depended on something at A, a group of cells or a tract passing through. It does not show that reading lives there.
+:::
+
+Lesson 1's model was a whole brain of wires. Today's model is a single cell.
+
+## Why this matters {#why-this-matters}
+
+**Fine in the morning.** Here is an invented person. Every morning both of her eyelids open fully. By evening they droop (a drooping eyelid is called *ptosis*), and long talks end in slurred speech. After a night's rest, all is well again.
+
+In Lesson 1 a cut wire stayed cut. A part that works at first and fails with use is not a cut wire. What can fail only after use, and recover with rest? Write down a guess now. Section 3 answers it, once we know how one cell passes a signal to the next.
+
+This course diagnoses nobody. The person is a puzzle about cells, not a guide to anyone's health.
+
+## 1. The cell and its voltage
+
+### A cell that listens and speaks {#c1-cell}
+
+A **neuron** is a cell that receives signals and sends its own. Signals run one way through it:
+
+1. The **dendrites**, its branches, and the **cell body** receive signals from other cells.
+2. The **axon**, one long fiber, carries the neuron's own signal away. That signal is a brief swing of voltage, called an **action potential** or a **spike**: two names for the same thing. It starts where the axon begins.
+3. At the axon's end, its terminals make **synapses**, the contacts through which it signals to other cells.
+
+The key claims on this page carry the labels of Lesson 1 (*established*, *supported*, *contested*), defined in [section 4 of Lesson 1's concept page](l01_concept_functional_neuroanatomy.qmd#c4-center). The first one is for the route you just read [established]{.evidence key="c01"} ([OpenStax 12.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue)).
+
+```{mermaid}
+%%| label: fig-route
+%%| fig-cap: "The route of a signal through one neuron, from the cell before it to the cell after it."
+%%| fig-alt: "Seven boxes from left to right, joined by arrows: axon of another neuron; dendrites; cell body; start of the axon, spikes begin here; axon, wrapped in myelin; terminal; next cell. The arrow into dendrites and the arrow into next cell are labeled synapse."
+%%{init: {"flowchart": {"nodeSpacing": 20, "rankSpacing": 25, "padding": 8}}}%%
+flowchart LR
+  P["axon of<br>another<br>neuron"] -- "synapse" --> D["dendrites"]
+  D --> B["cell<br>body"]
+  B --> S["start of<br>the axon:<br>spikes<br>begin here"]
+  S --> A["axon,<br>wrapped in<br>myelin"]
+  A --> T["terminal"]
+  T -- "synapse" --> N["next<br>cell"]
+```
+
+In @fig-route the two arrows labeled *synapse* are the places where a signal passes from one cell to another. The tracts and nerves of Lesson 1 are bundles of these axons.
+
+Neurons do not work alone. **Glial cells** keep them working:
+
+| Glial cell | What it does | Label and source |
+|---|---|---|
+| **Astrocyte** | keeps the fluid around neurons in order and clears leftover signaling molecules | [established]{.evidence key="c03"} [OpenStax 12.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue) |
+| **Oligodendrocyte** (central nervous system), **Schwann cell** (peripheral) | wraps axons in **myelin**, an insulating layer | [established]{.evidence key="c02"} [OpenStax 12.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue) |
+| **Microglia** | ingest and digest diseased or damaged cells and pathogens in the central nervous system | [established]{.evidence key="c04"} [OpenStax 12.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue) |
+
+The myelin has gaps along the axon. The spike jumps from gap to gap, which is faster than traveling along a bare axon [established]{.evidence key="c11"} ([OpenStax 12.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential)).
+
+### Two pushes on an ion {#c1-nernst}
+
+A spike is a swing of voltage, so we need to know what sets the voltage. The **membrane potential** is the voltage inside a cell, measured from outside. From here on we call it *the voltage*. In a neuron at rest it varies from cell to cell, and the value most used is about $-70$ mV [established]{.evidence key="c06"} ([OpenStax 12.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential)): the inside is negative.
+
+The voltage changes when ions, which carry charge, cross the membrane through **channels**. Sodium is concentrated outside the cell and potassium inside, and a pump in the membrane keeps it so [established]{.evidence key="c05"} ([OpenStax 12.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential)).
+
+Take potassium, and open its channels. Two pushes act on it:
+
+- **Concentration** pushes it out, from where there is much of it to where there is little.
+- **Voltage** pushes it in, because a potassium ion is positive and the inside is negative.
+
+As potassium leaves, the inside becomes more negative, so the second push grows. At one voltage the two cancel. That voltage is the ion's **equilibrium potential**, $E$. In words: take the concentration outside over the concentration inside, take the natural logarithm, and multiply by 26.7 over the ion's charge. In symbols, in millivolts and at body temperature:
+
+$$E = \frac{26.7}{z}\ln\frac{c_{\text{out}}}{c_{\text{in}}}$$
+
+Here $z$ is the ion's charge, $+1$ for both potassium and sodium. With round concentrations in millimoles per liter (mM), potassium has 4 outside and 140 inside:
+
+$$
+\begin{aligned}
+E_{\text{K}} &= 26.7\,\ln\frac{4}{140} \\[6pt]
+&\approx 26.7\,(-3.5553) \\
+&\approx -94.9 \text{ mV}
+\end{aligned}
+$$
+
+Sodium has 140 outside and 15 inside:
+
+$$
+\begin{aligned}
+E_{\text{Na}} &= 26.7\,\ln\frac{140}{15} \\[6pt]
+&\approx 26.7\,(2.2336) \\
+&\approx 59.6 \text{ mV}
+\end{aligned}
+$$
+
+The order of the ratio gives the sign. For a positive ion, less outside than inside gives the logarithm of a number under 1, which is negative; more outside than inside gives a positive one.
+
+**Opening an ion's channels pushes the voltage toward that ion's $E$.** At rest, at $-70$ mV, opening potassium channels lowers the voltage, toward $-94.9$. Opening sodium channels raises it, toward $59.6$.
+
+### Where the voltage is heading {#c1-target}
+
+A real membrane has channels of both kinds open at once, each pulling toward its own $E$. The result is a compromise, and the ion that passes more easily has more say.
+
+How easily an ion passes through its open channels is its **conductance**, $g$. The voltage heads for the average of the equilibrium potentials, each weighted by its conductance. We call it the **target voltage**:
+
+$$V_{\text{target}} = \frac{\sum g_i E_i}{\sum g_i}$$
+
+Only the ratio of the conductances matters, so we write "5 to 1", always potassium to sodium. The ratios below are round numbers, and we keep two decimals of each $E$ until the end ($-94.93$ and $59.64$).
+
+**At rest, 5 to 1:**
+
+$$
+\begin{aligned}
+V_{\text{target}} &= \frac{5\,(-94.93) + 1\,(59.64)}{5 + 1} \\[6pt]
+&= \frac{-415.01}{6} \\[6pt]
+&\approx -69.2 \text{ mV}
+\end{aligned}
+$$
+
+That is about the resting voltage. Now let the mix of open channels change.
+
+**Many sodium channels open, 1 to 5:**
+
+$$
+\begin{aligned}
+V_{\text{target}} &= \frac{1\,(-94.93) + 5\,(59.64)}{1 + 5} \\[6pt]
+&= \frac{203.27}{6} \\[6pt]
+&\approx 33.9 \text{ mV}
+\end{aligned}
+$$
+
+**Sodium channels closed again, many potassium channels open, 20 to 1:**
+
+$$
+\begin{aligned}
+V_{\text{target}} &= \frac{20\,(-94.93) + 1\,(59.64)}{20 + 1} \\[6pt]
+&= \frac{-1838.96}{21} \\[6pt]
+&\approx -87.6 \text{ mV}
+\end{aligned}
+$$
+
+This last target is under the resting voltage. The concentrations did not change in any of the three: only the weights did, and channels can open or close in a moment.
+
+A weighted average lies between the lowest and the highest $E$ of the open channels, never outside. With these two ions, no mix can put the target under $-94.9$ or over $59.6$ mV.
+
+> **In the lab.** Run [Step 1 of the lab](l02_lab_neurons_synapses_plasticity.md#step-1-where-the-voltage-is-heading) now; predict its (a) first.
+
+## 2. The spike and a model of it
+
+### The spike {#c2-spike}
+
+The three mixes you just worked out, told in time, are a spike.
+
+1. **The threshold.** Something pushes the voltage up from rest. At about $-55$ mV, the **threshold**, sodium channels that respond to voltage open. The target jumps to $33.9$ mV in our numbers, and the voltage runs up to about $+30$ mV [established]{.evidence key="c07"} ([OpenStax 12.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential)).
+2. **The fall.** The sodium channels close and potassium channels open. Potassium leaves, and the voltage falls, for a short while under its resting value [established]{.evidence key="c08"} ([OpenStax 12.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential)). In our numbers, the target is now $-87.6$ mV.
+3. **Back to rest.** The mix of open channels returns to the one of rest, and the voltage follows.
+
+![A spike, drawn schematically: sodium comes in, then potassium goes out.](assets/l02_spike.svg){#fig-spike width="85%" fig-alt="A curve of voltage in millivolts against time from 0 to 5 milliseconds. It starts at rest, minus 70, rises to a dashed line, the threshold at minus 55, at 1 millisecond, shoots up to a peak of plus 30 at 1.5, falls to its lowest point, minus 80, at 2.3, and is back at rest at 3. The rise is labeled sodium in, the fall potassium out. A double arrow from 1 to 3 milliseconds says about 2 ms."}
+
+@fig-spike is a schematic drawing, not a recording. Compare it with the targets: the peak is a little under $33.9$ mV and the lowest point is a little above $-87.6$ mV. A target is where the voltage heads, and here the channels change again before it arrives.
+
+What if the push is stronger? Past the threshold, the same channels open and the same swing follows. A stronger push does not make a bigger spike. It makes the spikes follow one another more closely [established]{.evidence key="c09"} ([OpenStax 12.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential)).
+
+There is a limit to how closely. A spike takes about 2 ms from the threshold back to rest, and while it lasts another one cannot start: the **refractory period** [established]{.evidence key="c10"} ([OpenStax 12.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential)).
+
+### A neuron in one line {#c2-lif}
+
+If every spike has the same shape, perhaps we can forget the shape and keep only *when* each one happens. That is the idea of the **leaky integrate-and-fire (LIF) model**. It keeps one number, the voltage, and three things happen to it:
+
+- **Leak** pulls it back to rest, harder the farther away it is.
+- **Current** pushes it away from rest.
+- **The threshold** ends the race: the model notes a spike, goes back to rest and waits out the refractory period.
+
+In symbols, the first two are
+
+$$\tau\,\frac{dV}{dt} = (V_{\text{rest}} - V) + RI$$
+
+$\frac{dV}{dt}$ is how fast the voltage changes, in mV per ms. $I$ is the current, in picoamperes (pA), and $R$ is the membrane's resistance, in gigaohms, so $RI$ is in millivolts. The **time constant** $\tau$, in milliseconds, says how slowly the voltage moves. The conductances that drive a real spike are not part of the model [established]{.evidence key="c12"} ([a review of the model](https://doi.org/10.1007/s00422-006-0068-6)). Louis Lapicque's paper of 1907 on the excitability of nerves is often cited beside it [supported]{.evidence key="c13"} ([an article on that paper](https://doi.org/10.1007/s00422-007-0190-0)).
+
+Our **model neuron** has these values for the rest of the lesson:
+
+| Rest $V_{\text{rest}}$ | Threshold $V_{\text{th}}$ | Resistance $R$ | Time constant $\tau$ | Refractory period $t_{\text{ref}}$ |
+|---|---|---|---|---|
+| $-70$ mV | $-55$ mV, 15 mV above rest | 0.1 gigaohm | 20 ms | 2 ms |
+
+It fires when its voltage is at or above the threshold, and then starts again from rest.
+
+**By hand, with $I = 240$ pA.** First find where the voltage is heading. The current lifts it by $RI = 0.1 \cdot 240 = 24$ mV, so it heads for $-70 + 24 = -46$ mV. That is over the threshold.
+
+Then take steps of 5 ms. The right side of the equation is also $(V_{\text{rest}} + RI) - V$: where the voltage is heading minus where it is now, the distance it has left. Divided by $\tau$, that is the change in each ms. So in a step of 5 ms the voltage covers $5/20 = 1/4$ of the distance left:
+
+| Time (ms) | Distance left (mV) | A quarter of it (mV) | New voltage (mV) |
+|---|---|---|---|
+| 5 | 24 | 6 | $-64$ |
+| 10 | 18 | 4.5 | $-59.5$ |
+| 15 | 13.5 | 3.4 | $-56.1$ |
+| 20 | 10.1 | 2.5 | $-53.6$ |
+
+The steps shrink, because the distance left shrinks. The fourth value is over $-55$ mV: a spike, and back to $-70$.
+
+A step of 5 ms is coarse, since the push is held still for the whole step while the real one fades. The equation solved exactly crosses the threshold at 19.6 ms.
+
+![The model neuron under two steady currents. The short vertical ticks above the threshold mark the times of the spikes; they are not part of the voltage.](assets/l02_lif.svg){#fig-lif width="90%" fig-alt="Voltage from minus 72 to minus 50 millivolts against time from 0 to 100 milliseconds, with a dashed line at the threshold, minus 55, and a dotted one at rest, minus 70. With 240 picoamperes a dark blue curve climbs from rest to the threshold, drops to rest, waits a moment and climbs again: four times, each marked by a short tick above the threshold. With 140 picoamperes a light blue curve climbs more slowly and levels off at about minus 56, just under the threshold."}
+
+In @fig-lif the 240 pA curve climbs, fires and starts over, four times in 100 ms. With 140 pA the voltage heads for $-70 + 14 = -56$ mV. It levels off there, 1 mV under the threshold, and never fires.
+
+> **In the lab.** Run [Step 2 of the lab](l02_lab_neurons_synapses_plasticity.md#step-2-one-voltage-step-by-step) now; predict its (a) first.
+
+### Enough current, and more than enough {#c2-rate}
+
+So there is a current below which the model stays silent. Which one?
+
+The current has to lift the voltage by *more* than the distance from rest to threshold, 15 mV. Since the lift is $RI$, the model fires only above
+
+$$\frac{V_{\text{th}} - V_{\text{rest}}}{R} = \frac{15}{0.1} = 150 \text{ pA}$$
+
+At exactly 150 pA it heads for $-55$ mV itself. The voltage comes closer and closer and never arrives, so there is no spike.
+
+Above 150 pA the neuron fires, and we can say how often. The time from rest to threshold is
+
+$$T = \tau\ln\frac{RI}{RI - (V_{\text{th}} - V_{\text{rest}})}$$
+
+Read the fraction as two distances to the target: the one at the start over the one left when the threshold is reached. The logarithm comes from how that distance shrinks: solved exactly, the equation leaves $e^{-t/\tau}$ of it after a time $t$. At the threshold the part left is the second distance over the first, and the logarithm finds the time $T$ at which $e^{-T/\tau}$ equals that. At 240 pA:
+
+$$
+\begin{aligned}
+T &= 20\,\ln\frac{24}{24 - 15} \\[6pt]
+&= 20\,\ln\frac{24}{9} \\[6pt]
+&\approx 19.6 \text{ ms}
+\end{aligned}
+$$
+
+From one spike to the next, the neuron waits out the refractory period and then climbs again. So the **interval** is $t_{\text{ref}} + T$, here $2 + 19.6 = 21.6$ ms. A second has 1000 ms, so the **rate** is
+
+$$\frac{1000}{t_{\text{ref}} + T} = \frac{1000}{21.6} \approx 46 \text{ spikes per second}$$
+
+A larger current makes $T$ shorter and the rate higher. Up to 150 pA nothing, above it a rate that climbs: that is the whole behavior of the model under a steady current.
+
+::: {.callout-tip title="When to use this model"}
+Use it when the times of the spikes are what matters. Do not use it when the question is about the spike's shape or about the channels: it has neither.
+:::
+
+> **In the lab.** Run [Step 3 of the lab](l02_lab_neurons_synapses_plasticity.md#step-3-from-current-to-rate) now; predict its (a) first.
+
+### The model meets a human neuron {#c2-real}
+
+How good is the model? Try it on a real cell. **Neuron A** is a recorded neuron of the human neocortex, from the Allen Institute for Brain Science ([data set, CC BY 4.0](https://doi.org/10.48324/dandi.000023/0.210914.1900)). It was given steady currents through an electrode, one second each.
+
+First we set the model to this neuron. From the steps at which it stayed quiet come $R = 0.16$ gigaohm, $\tau = 25$ ms and a rest of $-74.3$ mV. The threshold, $-55$ mV, comes from where firing began: the neuron gave no spike at 90 pA and one at 130 pA. **So the start of firing is something we set, not something the model found.** Nor is $-55$ mV this neuron's own spike threshold: its recorded spikes take off at a higher voltage, and the model's threshold stands for "enough current". What follows is the test:
+
+| Current (pA) | Spikes recorded | Spikes of the model |
+|---|---|---|
+| 130 | 1 | 14 |
+| 190 | 8 | 36 |
+| 270 | 14 | 59 |
+
+The model fails it: it gives far too many spikes. The intervals say where it goes wrong.
+
+![The intervals between spikes at 270 pA: the recorded neuron slows down and the model does not.](assets/l02_intervals.svg){#fig-intervals width="85%" fig-alt="Interval in milliseconds, 0 to 90, against interval number, 1 to 13, at 270 picoamperes. The recorded neuron, in black, starts at about 21, jumps to about 50 and 66, and then stays between about 65 and 82, ending at about 79. The model's first 13 intervals, in orange, form a flat line at about 17."}
+
+After each spike, the model starts again from the same state. Nothing in it remembers the spikes before, so its intervals are all equal: 16.8 ms at 270 pA. The recorded ones grow quickly from 21.2 ms and then level off; the last is 78.7 ms. The neuron slows down while the current stays the same. This is called **adaptation**, and it is known in many neurons of the cortex [supported]{.evidence key="c14"} ([a study of adaptation in networks](https://doi.org/10.7554/elife.65459)).
+
+Now judge a sentence. Lesson 1 had three verdicts: a sentence **fits the evidence** if it claims no more than the evidence shows; it is **too strong** if a weaker version of the same claim fits; it is **not supported** if the evidence goes against it and no such version is left.
+
+> "The LIF model explains how this neuron fires."
+
+Too strong. The model did start firing where the neuron did, but only because we set it so. Rewritten: "The LIF model can be set to start firing where this neuron did; it then gives too many spikes, at equal intervals." That is the model with the measured $\tau$; [Step 5 of the lab](l02_lab_neurons_synapses_plasticity.md#step-5-the-model-against-a-human-neuron) asks whether another $\tau$ would repair it.
+
+## 3. From one cell to the next
+
+### Across the gap {#c3-synapse}
+
+The model neuron got its current from an electrode. A neuron in the brain gets its pushes at synapses. In a **chemical synapse** there is a narrow gap between the two cells, and a chemical, the **transmitter**, crosses it.
+
+```{mermaid}
+%%| label: fig-synapse
+%%| fig-cap: "The direct case: receptors that are channels."
+%%| fig-alt: "Five boxes from top to bottom, joined by arrows: a spike reaches the terminal; calcium enters the terminal; vesicles release transmitter into the gap; the receptors of the next cell open; the voltage moves toward their reversal potential."
+%%{init: {"flowchart": {"nodeSpacing": 20, "rankSpacing": 25, "padding": 8}}}%%
+flowchart TB
+  A["a spike reaches the terminal"] --> B["calcium enters the terminal"]
+  B --> C["vesicles release transmitter into the gap"]
+  C --> D["the receptors of the next cell open"]
+  D --> E["the voltage moves toward their reversal potential"]
+```
+
+Follow @fig-synapse from the top. The spike opens calcium channels in the terminal. The calcium that enters makes **vesicles**, small packets of transmitter, release what they hold into the gap [established]{.evidence key="c15"} ([OpenStax 12.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons)). The transmitter then binds to **receptors** on the next cell. Some receptors are themselves channels, as in the figure. Others act through other molecules in the cell, which often open or close channels [established]{.evidence key="c47"} ([OpenStax 12.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons)).
+
+The voltage that a channel pushes toward is its **reversal potential**. For a channel that passes one kind of ion, it is that ion's $E$.
+
+::: {.callout-important title="The lesson's simple rule"}
+A synapse is **excitatory** if the channels it opens reverse *above the threshold*, and **inhibitory** if they reverse *below* it.
+:::
+
+Three cases, for our neuron with rest at $-70$ and threshold at $-55$ mV:
+
+- **Channels that reverse at 0 mV.** They push the voltage toward a value over the threshold: they excite.
+- **Potassium channels, at $-94.9$ mV.** They push it down, away from the threshold: they inhibit.
+- **Channels that reverse at $-65$ mV.** From rest they raise the voltage a little. By the rule they still inhibit, since they hold it near $-65$, under the threshold.
+
+The rule is simple on purpose. Real cases that reverse between rest and threshold can go either way. A review of such synapses finds that it depends on where and when the other inputs come [supported]{.evidence key="c43"} ([a review of GABA's effects](https://doi.org/10.3389/fnmol.2021.747835)).
+
+So where the channels push decides, not the transmitter's name. In general, what a transmitter does depends on its receptors:
+
+| Transmitter | Its receptors | Effect | Label and source |
+|---|---|---|---|
+| **Glutamate** | its own, the AMPA and NMDA types among them ([a review](https://doi.org/10.1101/cshperspect.a005710)) | excitatory in the adult | [established]{.evidence key="c17"} [OpenStax 12.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons), for this row and the next two |
+| **GABA** | its own | inhibitory, in the adult (for young neurons, see [a review](https://doi.org/10.1177/1073858412438697)) | as above |
+| **Glycine** | its own | inhibitory | as above |
+| **Acetylcholine** | nicotinic, muscarinic | depends on the receptor: the first excites, the second may do either | [established]{.evidence key="c16"} [OpenStax 12.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons) |
+| **Dopamine** | D1, D2 types | depends on the receptor: D1 excites, D2 inhibits | [established]{.evidence key="c18"} [OpenStax 12.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons) |
+
+### Adding before it leaks {#c3-sum}
+
+One small input does not fire our model neuron. Several can do it, if they come close enough together to add up. This adding is called **summation**.
+
+Treat an input as a sudden jump of the voltage. We give its **size** in mV, and we measure the **height** of the voltage over rest. The quiet model neuron needs a height of 15 mV. Between inputs the height leaks away: after a time $t$, the part left is $e^{-t/\tau}$.
+
+- After 5 ms, $e^{-5/20} \approx 0.78$: 78% is left.
+- After 20 ms, $e^{-20/20} \approx 0.368$: 36.8% is left.
+
+(The step rule of section 2 would say 75% after 5 ms. This is the exact value.) What is left of one input when the next one comes is what counts.
+
+**Three inputs of 8 mV, 5 ms apart.** Keep 78% of the height, then add 8 (the second line starts from 14.23, before rounding):
+
+$$
+\begin{aligned}
+8 \cdot 0.7788 + 8 &\approx 14.2 \\
+14.23 \cdot 0.7788 + 8 &\approx 19.1
+\end{aligned}
+$$
+
+The heights are 8, 14.2 and 19.1 mV. The third is over 15: it fires the neuron.
+
+**The same three inputs, 20 ms apart:**
+
+$$
+\begin{aligned}
+8 \cdot 0.3679 + 8 &\approx 10.9 \\
+10.94 \cdot 0.3679 + 8 &\approx 12.0
+\end{aligned}
+$$
+
+The heights are 8.0, 10.9 and 12.0 mV: no spike. Would a fourth or a tenth input help? No. The height just after an input stops growing when what leaks away between two inputs equals the 8 mV that each one adds. That happens at $\frac{8}{1 - 0.3679} \approx 12.7$ mV, and however many inputs come, the height stays under that value.
+
+**5 ms apart, with an inhibitory input of $-6$ mV at the second:**
+
+$$
+\begin{aligned}
+8 \cdot 0.7788 + 8 - 6 &\approx 8.2 \\
+8.23 \cdot 0.7788 + 8 &\approx 14.4
+\end{aligned}
+$$
+
+The heights are 8, 8.2 and 14.4 mV: no spike. One inhibitory input at the right moment canceled the effect of an excitatory one.
+
+> **In the lab.** Run [Step 4 of the lab](l02_lab_neurons_synapses_plasticity.md#step-4-inputs-that-add-a-synapse-that-changes) now, its (a) and (b); predict (a) first.
+
+### Excitation against inhibition {#c3-balance}
+
+*For reading later.* The brain needs both kinds of input, regulated and balanced [established]{.evidence key="c19"} ([a review of glutamate and GABA](https://doi.org/10.1177/1535370221989263)). What does balance do to one neuron?
+
+Suppose that many small inputs of 1 mV arrive at random times. In a neuron that never fires, the mean height over rest is $\tau$ times the difference between the excitatory and the inhibitory inputs per millisecond. The reason: at a height $h$ the leak takes away $h/\tau$ mV per ms, and the mean settles where that equals what the inputs bring per ms. Work it out for three neurons, as if they never fired:
+
+| | Excitatory per ms | Inhibitory per ms | Mean height (mV) |
+|---|---|---|---|
+| **First** | 1.2 | 0 | ${20 \cdot 1.2 = 24}$ |
+| **Second** | 5 | 4.4 | ${20 \cdot 0.6 = 12}$ |
+| **Third** | 5 | 3.3 | ${20 \cdot 1.7 = 34}$ |
+
+- **The first** has a mean over 15 mV. It fires, and evenly: the mean alone carries it to the threshold.
+- **The second** has a mean under 15 mV. Only a chance run of excitatory inputs takes it over, so it fires at uneven times. Near balance, chance decides when the neuron fires.
+- **The third** is the second with a quarter less inhibition. Its mean is far over 15 mV, so the mean makes it fire. Yet it fires less evenly than the first: it gets 8.3 random inputs per ms in all, against 1.2, and more random inputs make more jitter.
+
+Recorded neurons can fire unevenly too. In awake monkeys, nearly all the cells evaluated in two visual areas (bursting ones left out) fired almost as irregularly as a random process. A LIF neuron driven that fast by many small excitatory inputs alone was predicted to fire far more evenly [supported]{.evidence key="c20"} ([the 1993 study](https://doi.org/10.1523/jneurosci.13-01-00334.1993)). One theory of why is that excitation and inhibition nearly balance in those neurons [supported]{.evidence key="c21"} ([a model of balanced networks](https://doi.org/10.1126/science.274.5293.1724)).
+
+The balance can also be lost. A seizure is described as the outcome of a temporary imbalance between excitatory and inhibitory drive [supported]{.evidence key="c22"} ([a review of seizures](https://doi.org/10.3389/fneur.2026.1793970)). Lesson 21 comes back to it. [Exercise 2 of the lab](l02_lab_neurons_synapses_plasticity.md#exercise-2-excitation-against-inhibition) runs the three pairs of this table.
+
+### Three places to fail {#c3-fault}
+
+Now we can return to the person whose eyelids droop by evening. Muscles are moved through a synapse too. The **neuromuscular junction** is the synapse from a motor neuron to a muscle fiber: the axon releases acetylcholine onto nicotinic receptors of the fiber [established]{.evidence key="c23"} ([OpenStax 12.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons)). From here on we call it *the junction*.
+
+A healthy junction gives more than the fiber needs. That surplus is its **safety factor** [established]{.evidence key="c24"} ([a review of the safety factor](https://doi.org/10.1016/s0301-0082(00)00055-1)). What does the surplus do? Release falls when a nerve is used again and again: at three impulses a second, fewer packets come out over the first four or five impulses, and the terminal's stores take time to be restored [established]{.evidence key="c44"} ([a review of junction tests](https://doi.org/10.3390/ijms19020624)). The numbers below show what the surplus does then. A *packet* is what one vesicle holds.
+
+Here is the junction in round numbers of our own. Four impulses in a row release 60, 48, 38 and 30 packets, and the fiber needs a push of 15 mV to respond.
+
+| Junction | mV per packet | Push at each of the four impulses (mV) | What the fiber does |
+|---|---|---|---|
+| **Healthy** | 1 | 60, 48, 38, 30 | responds to all four |
+| **Weak receptors** | 0.35 | 21, 16.8, 13.3, 10.5 | responds to two, then fails |
+| **Little release** (12, 10, 8, 6 packets) | 1 | 12, 10, 8, 6 | fails at all four |
+
+**Healthy.** The push falls by half and is still twice what the fiber needs. The fall is there, but the safety factor hides it.
+
+**Weak receptors.** Each packet does less, so the surplus is almost gone. The same fall in release now matters: the first two impulses work and the third fails. With rest the stores refill, and the first impulse works again.
+
+**That answers the question of the invented person.** What can fail only after use, and recover with rest, is a junction with little surplus. In *myasthenia gravis*, with fewer working receptors, the fall in release during repeated use can leave the push under what the fiber needs [established]{.evidence key="c45"} ([a review of myasthenia gravis](https://doi.org/10.1590/0004-282x-anp-2022-s105)). Her pattern fits a fault at the receptors; a pattern alone is not a diagnosis.
+
+**Little release.** Here even the first impulse fails. But a short, strong effort can raise the release, because sustained stimulation can keep the terminal's calcium channels open longer and more calcium enters [supported]{.evidence key="c46"} ([a review of two junction disorders](https://doi.org/10.2147/ndt.s296714)). If it raises the release to 27 packets, the push is 27 mV, and the fiber responds.
+
+So find what use does to the response, then ask where the fault is:
+
+| Place | What a person has | What tells it |
+|---|---|---|
+| **Along the axon** | lost myelin, for example in Guillain-Barré syndrome | signals travel more slowly and arrive late [established]{.evidence key="c34"} ([OpenStax 12.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue)) |
+| **In the release** | Lambert-Eaton myasthenic syndrome: fewer vesicles released [established]{.evidence key="c27"} ([a review](https://doi.org/10.1016/bs.irn.2025.04.027)) | the response is small at rest and grows after a brief strong effort [established]{.evidence key="c28"} ([a review](https://doi.org/10.2147/ndt.s296714)) |
+| **At the receptors** | myasthenia gravis: antibodies lower the number of working receptors [established]{.evidence key="c25"} ([the same review](https://doi.org/10.2147/ndt.s296714)) | weakness that gets worse with use and better with rest [supported]{.evidence key="c26"} ([a case report](https://doi.org/10.7759/cureus.118690)) |
+
+Open the sources linked in this table after you finish the [exercise page](l02_exercises_neurons_synapses_plasticity.qmd).
+
+One finding is not enough. During *slow* repetition, the response falls in Lambert-Eaton too, so that fall alone does not tell release from receptors. A fall of 10% or more points to the junction, though some diseases of the nerves and motor neurons can show one as well [established]{.evidence key="c29"} ([the same review](https://doi.org/10.2147/ndt.s296714)). A brief strong effort helps more: a response that grows after it points to the release.
+
+## 4. Synapses that change
+
+### A rule about order {#c4-rule}
+
+So far a synapse had a fixed size. But activity can change it. A lasting change in a synapse's strength that activity causes is **synaptic plasticity**: **long-term potentiation (LTP)** if the strength grows, **long-term depression (LTD)** if it shrinks.
+
+A *timing rule* says which of the two happens. The idea is about order: **an input that comes shortly before the neuron's spike gets stronger; one that comes shortly after gets weaker.** The first may have helped to cause the spike. The second came too late to help.
+
+To apply it, take the **gap**: the spike's time minus the input's. In round numbers of our own:
+
+| Gap (spike minus input) | The input came | Its size changes by |
+|---|---|---|
+| from 0 to 20 ms | before the spike, or with it | $+1$ mV |
+| from $-20$ to just under 0 ms | after the spike | $-1$ mV |
+| any other | too early or too late | 0 |
+
+The size always stays between 0 and 12 mV.
+
+**What it does to firing.** Take an input of 8 mV that comes twice, 5 ms apart. You know its height from section 3: 14.2 mV, no spike.
+
+*One round in the good order.* The input comes 10 ms before a spike that another input causes. The gap is $+10$ ms, so its size becomes 9 mV. The same pair now reaches
+
+$$9 \cdot 0.7788 + 9 \approx 16.0 \text{ mV}$$
+
+That is over 15: a spike.
+
+*One round in the other order.* The input comes 10 ms after the spike. The gap is $-10$ ms, so its size becomes 7 mV, and the pair reaches
+
+$$7 \cdot 0.7788 + 7 \approx 12.5 \text{ mV}$$
+
+No spike, and now it is farther from one. The inputs came at the same times in all three cases. The synapse's history made the difference.
+
+The rule idealizes a finding. In cultured rat neurons, repeated spiking within 20 ms after an input strengthened the synapse for a long time, and repeated spiking within 20 ms before it weakened the synapse [supported]{.evidence key="c37"} ([the 1998 study](https://doi.org/10.1523/jneurosci.18-24-10464.1998)). It took many pairings, not one. LTP and LTD can be elicited by activating NMDA receptors, one of glutamate's types, typically when both neurons are active at the same time [established]{.evidence key="c40"} ([a review of LTP and LTD](https://doi.org/10.1101/cshperspect.a005710)).
+
+> **In the lab.** Now (c) of [Step 4 of the lab](l02_lab_neurons_synapses_plasticity.md#step-4-inputs-that-add-a-synapse-that-changes).
+
+### A stronger synapse is not yet a memory {#c4-ltp}
+
+It is tempting to go on: synapses change with activity, so a memory *is* a stronger synapse. That step needs its own evidence.
+
+Start with a famous study. In 1973 Tim Bliss and Terje Lomo reported what happened when they stimulated a pathway into the hippocampus of anesthetized rabbits. After short trains of stimulation, the response to a single volley stayed larger in most of them, for 30 minutes to 10 hours [supported]{.evidence key="c38"} ([their paper](https://doi.org/10.1113/jphysiol.1973.sp010273)). Judge this sentence with that evidence:
+
+> "This study shows that memory is a stronger synapse."
+
+Too strong. The abstract tells of no learning: the rabbits were anesthetized, and what was measured was the response of a pathway. Rewritten: "In most of these rabbits, short trains were followed by a larger response of a pathway for half an hour or more."
+
+A nearer test came in 2014. Animals learned to fear the stimulation of certain inputs to the amygdala, which had been paired with a shock. A treatment that weakens synapses (LTD), given to those same inputs, inactivated the learned fear. A treatment that strengthens them (LTP) brought it back [supported]{.evidence key="c42"} ([the 2014 study](https://doi.org/10.1038/nature13294)). Here there *is* learning, and the learned fear went and came back with the treatments of the synapses.
+
+So such changes may be part of how the brain learns and remembers [supported]{.evidence key="c41"} ([the same review of LTP and LTD](https://doi.org/10.1101/cshperspect.a005710)). That they are all of it is not shown.
+
+Where are these places?
+
+::: {#brain-l02-memory .brain-explorer regions="hippocampus:network amygdala:network" view=left others=10 zoom=1.6}
+![The hippocampus and the amygdala, seen from the left.](figures/l02_memory.png)
+
+The person's left side, front at the left of the picture, with the rest of the brain faint. The two colored structures are the places whose inputs these studies stimulated: the hippocampus in 1973 and the amygdala in 2014. The amygdala is anterior to the hippocampus, so it is at the left of the two. Both are marked *part of the network*, not "the center of memory". The studies were done in animals, and the model is a human brain, whose right half is the left one mirrored.
+:::
+
+## To read later {#to-read-later}
+
+One voltage and four impulses leave a good deal out.
+
+**What the LIF neuron does not have.** It has no shape: real inputs arrive along the dendrites, and ours all land on one point. It has no adaptation; [Exercise 1 of the lab](l02_lab_neurons_synapses_plasticity.md#exercise-1-give-the-model-a-brake) adds it. And it has no channels, so it says nothing about drugs that act on them.
+
+**What the junction of section 3 assumes.** Its packets fall by numbers that we chose, and what the fiber needs is a single number.
+
+**Whose neurons?** This page uses one recorded neuron, and [Exercise 4 on the exercise page](l02_exercises_neurons_synapses_plasticity.qmd#exercise-4-advanced) uses another. Two neurons are two neurons, recorded in tissue kept alive outside the body. They do not speak for all the others.
+
+## Common errors {#common-errors}
+
+1. **Putting inside over outside in the logarithm.** The sign turns round: potassium would get $+94.9$ mV. It is outside over inside.
+2. **Taking the plain average of the two $E$.** The weights are the point. With $-94.9$ and $59.6$, a plain average is right only when the two conductances are equal.
+3. **"A stronger stimulus gives a bigger spike."** It gives spikes that are closer together.
+4. **Dividing the threshold by $R$.** The current above which the model fires comes from the *distance* from rest to threshold, $15$ divided by $R$, not from $55$ divided by $R$.
+5. **"It raises the voltage, so it excites."** By the lesson's rule, channels that reverse between rest and threshold raise the voltage from rest and still inhibit.
+6. **Taking the gap as the input's time minus the spike's.** The sign flips, and the rule then strengthens what it should weaken. It is the spike's time minus the input's.
+
+## A frequent question {#a-frequent-question}
+
+**"Why study a model that we know is wrong?"** Because its failure names what is missing. On its own, a list of recorded intervals that grow is just a list. Next to the model's equal intervals, the growth is something to explain: the neuron must keep some trace of its earlier spikes, and the model keeps none. A simple model is kept for what it makes visible.
+
+## Exercises
+
+- **Compute the voltage of a membrane:** [Exercise 1 on the exercise page](l02_exercises_neurons_synapses_plasticity.qmd#exercise-1-basic), three ions of another cell, and [Exercise 2 on the exercise page](l02_exercises_neurons_synapses_plasticity.qmd#exercise-2-intermediate), a rest that moves.
+- **Use the model neuron:** [Exercise 3 on the exercise page](l02_exercises_neurons_synapses_plasticity.qmd#exercise-3-basic), the model by hand.
+- **Analyze a synapse:** [Exercise 5 on the exercise page](l02_exercises_neurons_synapses_plasticity.qmd#exercise-5-intermediate), three synapses and a train; [Exercise 6 on the exercise page](l02_exercises_neurons_synapses_plasticity.qmd#exercise-6-advanced), one transmitter in three cells; [Exercise 7 on the exercise page](l02_exercises_neurons_synapses_plasticity.qmd#exercise-7-advanced), a case file; and [Exercise 2 of the lab](l02_lab_neurons_synapses_plasticity.md#exercise-2-excitation-against-inhibition), excitation against inhibition.
+- **Apply the timing rule:** [Exercise 8 on the exercise page](l02_exercises_neurons_synapses_plasticity.qmd#exercise-8-intermediate), who gains and who loses.
+- **Judge a sentence against its evidence:** [Exercise 4 on the exercise page](l02_exercises_neurons_synapses_plasticity.qmd#exercise-4-advanced), five sentences about another neuron; [Exercise 9 on the exercise page](l02_exercises_neurons_synapses_plasticity.qmd#exercise-9-advanced), five sentences about a stronger synapse; and [Exercise 1 of the lab](l02_lab_neurons_synapses_plasticity.md#exercise-1-give-the-model-a-brake), which gives the model a brake and compares it with neuron A again.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|---|
+| **Neuron, axon, synapse, glia** | to follow a signal through a cell | dendrites and cell body, then one axon, then synapses; glial cells keep the neuron working, and some wrap axons in myelin, which makes the signal faster |
+| **Equilibrium potential** | to know which way an ion's channels push | $E=\frac{26.7}{z}\ln\frac{c_{\text{out}}}{c_{\text{in}}}$ mV; opening the channels pushes the voltage toward $E$ |
+| **Conductance, target voltage** | to know where the voltage heads with several channels open | $V_{\text{target}}=\frac{\sum g_iE_i}{\sum g_i}$, an average weighted by conductance |
+| **Spike, threshold, refractory period** | to explain a swing of the voltage | sodium channels open and the target jumps up; they close, potassium channels open and it falls below rest; for about 2 ms no other spike can start |
+| **LIF model** | when the times of the spikes are what matters | $\tau\frac{dV}{dt}=(V_{\text{rest}}-V)+RI$; it fires only if $RI>V_{\text{th}}-V_{\text{rest}}$ |
+| **Rate of the LIF model** | to predict how often it fires | $\frac{1000}{t_{\text{ref}}+T}$ per second, with $T=\tau\ln\frac{RI}{RI-(V_{\text{th}}-V_{\text{rest}})}$ |
+| **Excitation, inhibition** | to say what a synapse does, by the simple rule | reversal potential above the threshold: it excites; below: it inhibits |
+| **Summation, balance** | to know whether several inputs reach threshold | after a time $t$, $e^{-t/\tau}$ of an input is left; the next one adds to that; near balance, chance decides when the neuron fires |
+| **Junction, safety factor** | to find where a signal from nerve to muscle fails | along the axon, in the release, or at the receptors; ask what use does to the response |
+| **Plasticity, LTP, LTD** | to predict how a synapse changes | input shortly before the spike, stronger; shortly after, weaker |
+
+## Key points
+
+- Open channels pull the voltage toward an average of their ions' equilibrium potentials, weighted by conductance; a spike is that target swinging toward sodium's, then toward potassium's.
+- A steady current makes the model neuron fire only if resistance times current is more than the distance from rest to threshold; more current gives closer spikes, not bigger ones.
+- By the lesson's simple rule, a synapse excites if the channels it opens push toward a voltage above threshold and inhibits if they push toward one below; neither the transmitter's name nor a small rise of the voltage decides it.
+- A signal from nerve to muscle can fail along the axon, in the release or at the receptors; what repeated use does to the response helps to say which.
+- In the timing rule, an input shortly before the neuron's spike gains strength, up to a limit, and one shortly after loses it; that can decide whether the same inputs fire the neuron next time.
+- What a model was set to match is no test of it; the features it was not set on are.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page.
+
+- **The spike, channel by channel:** OpenStax, *Anatomy and Physiology 2e*, [12.4 The Action Potential](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential).
+- **Synapses and transmitters:** OpenStax, *Anatomy and Physiology 2e*, [12.5 Communication Between Neurons](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons).
+- **A synapse study, first hand:** [the abstract of Bliss and Lomo's 1973 paper](https://doi.org/10.1113/jphysiol.1973.sp010273), short, and worth reading for what it does not claim.

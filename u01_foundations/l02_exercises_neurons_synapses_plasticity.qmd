@@ -1,0 +1,716 @@
+---
+title: "Neurons, Synapses, and Plasticity: exercises"
+unit: "I"
+lesson: 2
+type: exercises
+tags: [membrane potential, action potential, integrate-and-fire, synapse, neuromuscular junction, plasticity, evidence]
+difficulty: introductory
+---
+
+# Neurons, Synapses, and Plasticity: exercises
+
+> **Concept page:** [Neurons, Synapses, and Plasticity: What Makes a Neuron Fire](l02_concept_neurons_synapses_plasticity.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. They use these formulas, with voltages in
+mV and times in ms.
+
+**The membrane** ([section 1 of the concept page](l02_concept_neurons_synapses_plasticity.qmd#c1-nernst)). An ion with charge $z$ has the equilibrium
+potential $E$, at body temperature. A membrane heads for the average of the equilibrium potentials of its open channels, each
+weighted by its conductance $g$:
+
+$$
+E = \frac{26.7}{z}\ln\frac{c_{\text{out}}}{c_{\text{in}}}
+\qquad\qquad
+V_{\text{target}} = \frac{\sum g_i E_i}{\sum g_i}
+$$
+
+**The model neuron** ([section 2 of the concept page](l02_concept_neurons_synapses_plasticity.qmd#c2-lif)). The time $T$ from rest to the threshold, when $RI$ is
+more than $V_{\text{th}} - V_{\text{rest}}$, and the rate in spikes per second:
+
+$$
+T = \tau\ln\frac{RI}{RI - (V_{\text{th}} - V_{\text{rest}})}
+\qquad\qquad
+\text{rate} = \frac{1000}{t_{\text{ref}} + T}
+$$
+
+- **Its values,** unless an exercise says otherwise: $V_{\text{rest}} = -70$ mV, $V_{\text{th}} = -55$ mV (15 mV above rest), $R = 0.1$ gigaohm,
+  $\tau = 20$ ms, $t_{\text{ref}} = 2$ ms. With $R$ in gigaohms and $I$ in pA, $RI$ is in mV.
+- **When it fires:** when the voltage is at or above the threshold. Then it starts again from rest.
+- **The step rule:** in 5 ms the voltage covers $5/20 = 1/4$ of the distance left to where it heads.
+
+Some exercises ask you to judge a sentence, with the three verdicts of Lesson 1:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, and no such weaker version is left.
+
+A label such as *established* or *supported* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of L01](l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## The membrane
+
+#### Exercise 1 (Basic)
+
+**Three ions of another cell.** Round concentrations, in millimoles per liter (mM):
+
+| Ion | Charge $z$ | Outside | Inside |
+|---|---|---|---|
+| potassium | $+1$ | 5 | 150 |
+| sodium | $+1$ | 145 | 12 |
+| calcium | $+2$ | 1.5 | 0.0001 |
+
+**(a)** Compute the equilibrium potential of each ion.
+
+**(b)** The cell is at $-70$ mV. Which way does opening each ion's channels push the voltage?
+
+**(c)** At what voltage would open potassium channels push it nowhere?
+
+::: {.solucion}
+**Answer:** (a) Potassium $-90.8$ mV, sodium $66.5$ mV, calcium $128.4$ mV. (b) Potassium down, sodium and calcium up. (c) At $-90.8$ mV,
+potassium's own equilibrium potential.
+
+**(a)** The concentration outside goes on top, and 26.7 is divided by the charge.
+
+$$
+\begin{aligned}
+E_{\text{K}} &= \frac{26.7}{1}\ln\frac{5}{150} \\[6pt]
+&\approx -90.8
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+E_{\text{Na}} &= \frac{26.7}{1}\ln\frac{145}{12} \\[6pt]
+&\approx 66.5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+E_{\text{Ca}} &= \frac{26.7}{2}\ln\frac{1.5}{0.0001} \\[6pt]
+&\approx 128.4
+\end{aligned}
+$$
+
+If you got twice as much for calcium, you left out its charge of $+2$.
+
+**(b)** Open channels push the voltage toward their ion's $E$. Compare each $E$ with $-70$ mV:
+
+| Ion | $E$ in mV | Where it is from $-70$ mV | Push |
+|---|---|---|---|
+| potassium | $-90.8$ | below | down |
+| sodium | $66.5$ | above | up |
+| calcium | $128.4$ | above | up |
+
+**(c)** At $E_{\text{K}}$ the push of the concentration difference and the electrical push cancel. With the voltage already there,
+open potassium channels do not move it.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**A rest that moves.** Use the concentrations of the concept page, in mM: potassium 4 outside and 140 inside, sodium 140 outside and 15 inside. At
+rest, the conductances of potassium and sodium are as 5 to 1.
+
+**(a)** The potassium outside rises from 4 to 6 mM. Find the new $E_{\text{K}}$ and the new target voltage at rest. How far is the target
+from the threshold of $-55$ mV, before and after?
+
+**(b)** With the usual concentrations, what ratio of potassium to sodium conductance puts the target voltage exactly at the threshold?
+
+**(c)** A made-up toxin keeps the voltage-gated sodium channels shut. Which phase of the spike is lost, and why, in terms of the target
+voltage?
+
+::: {.solucion}
+**Answer:** (a) $E_{\text{K}}$ is now $-84.1$ mV and the target $-60.1$ mV. The distance to the threshold was 14.2 mV and is now 5.1 mV: closer to
+firing. (b) 2.87 to 1. (c) The rise: the target stays near rest.
+
+**(a)** The steps keep two decimals, and the answers are rounded to one. First the equilibrium potentials: potassium before, potassium after, sodium.
+
+$$
+\begin{aligned}
+26.7\ln\frac{4}{140} &\approx -94.93 \\[6pt]
+26.7\ln\frac{6}{140} &\approx -84.10 \\[6pt]
+26.7\ln\frac{140}{15} &\approx 59.64
+\end{aligned}
+$$
+
+Then the target voltage, before and after, with weights 5 and 1:
+
+$$
+\begin{aligned}
+\frac{5(-94.93) + 1(59.64)}{5 + 1} &\approx -69.17 \\[6pt]
+\frac{5(-84.10) + 1(59.64)}{5 + 1} &\approx -60.14
+\end{aligned}
+$$
+
+And the distance to the threshold, before and after:
+
+$$
+\begin{aligned}
+-55 - (-69.17) &\approx 14.2 \\
+-55 - (-60.14) &\approx 5.1
+\end{aligned}
+$$
+
+More potassium outside does not lower the voltage. It makes the concentration difference smaller, so $E_{\text{K}}$ is
+less negative, and the target rises with it.
+
+**(b)** Let $r$ be the conductance of potassium for each 1 of sodium. The target has to be $-55$:
+
+$$
+\begin{aligned}
+\frac{-94.93r + 59.64}{r + 1} &= -55 \\[6pt]
+-94.93r + 59.64 &= -55r - 55 \\
+114.64 &= 39.93r \\
+r &\approx 2.87
+\end{aligned}
+$$
+
+The ratio is potassium to sodium, 2.87 to 1. Upside down it would favor sodium, and the target would be far above the threshold.
+
+**(c)** In the rise, the voltage-gated sodium channels open, the weights turn toward sodium, and the target jumps up. With those
+channels shut the weights never turn toward sodium, so the target stays near rest and the voltage has nothing to rise toward
+([section 2 of the concept page](l02_concept_neurons_synapses_plasticity.qmd#c2-spike)).
+:::
+
+## The model neuron
+
+#### Exercise 3 (Basic)
+
+**The model by hand.** Use the model neuron of the top of the page, starting at rest.
+
+**(a)** The current is 300 pA. Trace the voltage in steps of 5 ms until it fires.
+
+**(b)** For the same current, find the exact time to threshold, the interval from spike to spike, and the rate.
+
+**(c)** The current is 130 pA. What voltage does it head for, and does it fire?
+
+**(d)** The threshold rises to $-50$ mV. Above which current does the neuron fire, and what is its rate at 300 pA?
+
+::: {.solucion}
+**Answer:** (a) $-62.5$, $-56.9$ and $-52.7$ mV: a spike at the third step, 15 ms. (b) 13.9 ms, 15.9 ms and 63 spikes per second. (c) It
+heads for $-57$ mV and does not fire. (d) Above 200 pA; 42 spikes per second at 300 pA.
+
+**(a)** The push is $RI = 0.1 \cdot 300 = 30$ mV, so the voltage heads for $-70 + 30 = -40$ mV. Each step covers a quarter of the distance that is left:
+
+$$
+\begin{aligned}
+-70 + \frac{1}{4}(-40 - (-70)) &= -62.5 && \text{at 5 ms} \\[6pt]
+-62.5 + \frac{1}{4}(-40 - (-62.5)) &\approx -56.9 && \text{at 10 ms} \\[6pt]
+-56.9 + \frac{1}{4}(-40 - (-56.9)) &\approx -52.7 && \text{at 15 ms}
+\end{aligned}
+$$
+
+The steps shrink, because less distance is left each time. At 15 ms the voltage is above $-55$ mV: a spike.
+
+**(b)** The threshold is 15 mV above rest.
+
+$$
+\begin{aligned}
+T &= 20\ln\frac{30}{30 - 15} \\[6pt]
+&\approx 13.9
+\end{aligned}
+$$
+
+The interval adds the 2 ms in which no other spike can start, and the rate counts intervals in 1000 ms:
+
+$$
+\begin{aligned}
+2 + 13.9 &= 15.9 \\[6pt]
+\frac{1000}{15.9} &\approx 63
+\end{aligned}
+$$
+
+Without those 2 ms the rate would come out too high. The exact time is before the 15 ms of part (a), which looks at the voltage only every
+5 ms.
+
+**(c)** The push is $0.1 \cdot 130 = 13$ mV, so the voltage heads for $-70 + 13 = -57$ mV. That is under $-55$ mV, so it does not fire, however long the
+current lasts.
+
+**(d)** The threshold is now $-50 - (-70) = 20$ mV above rest. The neuron fires only if $RI$ is more than 20 mV. The limit, in pA:
+
+$$
+\begin{aligned}
+I &= \frac{20}{0.1} \\[6pt]
+&= 200
+\end{aligned}
+$$
+
+At 300 pA, first the time to threshold and then the rate:
+
+$$
+\begin{aligned}
+T &= 20\ln\frac{30}{30 - 20} \\[6pt]
+&\approx 21.97
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{1000}{2 + 21.97} &\approx 42
+\end{aligned}
+$$
+
+[Step 2 of the lab](l02_lab_neurons_synapses_plasticity.md#step-2-one-voltage-step-by-step) traces the model with code.
+:::
+
+#### Exercise 4 (Advanced)
+
+**Another neuron, five sentences.** The evidence comes from two recorded neurons of the human neocortex (Allen Institute for Brain
+Science, CC BY 4.0). Each was given steps of current that lasted one second.
+
+**Neuron B** is a cortical interneuron (here, a neuron that releases GABA), from
+[Human interneuron patch-seq electrophysiology](https://doi.org/10.48324/dandi.000636/0.241120.0510), session 717044861. At 80 pA it fired
+50 spikes. Its intervals, in ms:
+
+| Which intervals | Neuron B at 80 pA |
+|---|---|
+| the first six | 13.9, 18.8, 21.3, 21.7, 21.5, 20.8 |
+| the last five | 19.2, 19.2, 18.8, 18.1, 18.9 |
+| the shortest and the longest, from the second on | 18.1 and 21.8 |
+
+**Neuron A** is the neuron of the concept page, from
+[Patch-seq recordings from human cortex (June 2020)](https://doi.org/10.48324/dandi.000023/0.210914.1900), session 642864546.
+
+- At 270 pA, its first five intervals have a mean of 54.2 ms, and its last five a mean of 78.2 ms.
+- A LIF neuron was given a resistance and a rest set on neuron A's steps from $-30$ to 50 pA. At 90 pA that model heads for $-59.9$ mV.
+  Neuron A, silent at 90 pA, held $-58.9$ mV.
+
+**(a)** For each neuron, divide the mean of the last five intervals by the mean of the first five.
+
+**(b)** Judge each sentence with one of the three verdicts, and rewrite the ones that are too strong.
+
+1. "After its first interval, neuron B fires at this current almost as evenly as a LIF neuron."
+2. "Neuron B is a LIF neuron."
+3. "The LIF neuron set on neuron A misses, by more than 5 mV, the voltage that A held at 90 pA."
+4. "Interneurons of the human cortex do not adapt."
+5. "No LIF neuron under a steady current gives neuron A's intervals."
+
+::: {.solucion}
+**Answer:** (a) 1.44 for neuron A and 0.97 for neuron B. (b) Sentences 1 and 5 fit the evidence, 2 and 4 are too strong, and 3 is not supported.
+
+**(a)** For neuron A the two means are given:
+
+$$
+\begin{aligned}
+\frac{78.2}{54.2} &\approx 1.44
+\end{aligned}
+$$
+
+For neuron B, take the first five of the six printed intervals:
+
+$$
+\begin{aligned}
+\frac{13.9 + 18.8 + 21.3 + 21.7 + 21.5}{5} &= 19.44 \\[6pt]
+\frac{19.2 + 19.2 + 18.8 + 18.1 + 18.9}{5} &= 18.84 \\[6pt]
+\frac{18.84}{19.44} &\approx 0.97
+\end{aligned}
+$$
+
+Neuron A slows down during the step: it adapts. Neuron B ends at about the pace it started with.
+
+**(b)**
+
+| Sentence | Verdict | What decides it, and the rewrite |
+|-------|----------|---------------------------------|
+| 1 | **fits the evidence** | from the second interval on, all are between 18.1 and 21.8 ms |
+| 2 | **too strong** | the first interval, 13.9 ms, is shorter than all the others, and one current is not the whole neuron. "At 80 pA a LIF neuron can give nearly the intervals of neuron B after the first." |
+| 3 | **not supported** | $-59.9$ against $-58.9$ mV: the model came within about 1 mV |
+| 4 | **too strong** | the evidence is one neuron at one current. "After its first interval, this interneuron hardly adapted at 80 pA." |
+| 5 | **fits the evidence** | under a steady current the intervals of a LIF neuron are equal, whatever its numbers, and neuron A's grow |
+
+- **Sentence 2 does not follow from sentence 1.** A model that gives some of a neuron's intervals is not the neuron.
+- **Sentence 3 is a real test,** because the model was not set on the 90 pA step. The current at which neuron A starts to fire would be no such
+  test: the model is set to match it.
+- **Sentence 4 reads a whole class of cells from one of them.**
+
+The model meets neuron A in [section 2 of the concept page](l02_concept_neurons_synapses_plasticity.qmd#c2-real) and in
+[Step 5 of the lab](l02_lab_neurons_synapses_plasticity.md#step-5-the-model-against-a-human-neuron).
+:::
+
+## The synapse
+
+#### Exercise 5 (Intermediate)
+
+**Three synapses and a train.** Use the model neuron, at rest and with no current.
+
+**(a)** Three synapses open channels that reverse at $+5$, $-90$ and $-62$ mV. For each one, does the voltage rise or fall from rest? By
+the lesson's rule, does the synapse excite or inhibit?
+
+**(b)** Inputs of 7 mV keep coming, 5 ms apart. After 5 ms, 78% of a height is left. Find the height over rest after each input. Which input fires
+the neuron?
+
+**(c)** The same train, with an inhibitory input of $-5$ mV that arrives together with the second one. Which input of 7 mV fires the neuron
+now?
+
+::: {.solucion}
+**Answer:** (a) $+5$: rises, excites. $-90$: falls, inhibits. $-62$: rises, inhibits. (b) 7, 12.5 and 16.7 mV: the third. (c) 7, 7.5, 12.8 and 17 mV: the
+fourth.
+
+**(a)** Two comparisons, and they are different. The reversal potential against rest ($-70$ mV) says which way the voltage moves. Against the
+threshold ($-55$ mV) it says whether the synapse excites or inhibits.
+
+| Reversal potential | Against $-70$ mV | Against $-55$ mV | The synapse |
+|---|---|---|---|
+| $+5$ mV | above: rises | above | excites |
+| $-90$ mV | below: falls | below | inhibits |
+| $-62$ mV | above: rises | below | inhibits |
+
+The third synapse pushes the voltage toward $-62$ mV, which is under the threshold.
+
+**(b)** The threshold is 15 mV above rest. When a new input arrives, 78% of the last height is left. The steps keep two decimals, and the answers
+are rounded to one; if you rounded on the way, your last decimal can differ by one.
+
+$$
+\begin{aligned}
+7 \cdot 0.78 + 7 &= 12.46 \\
+12.46 \cdot 0.78 + 7 &\approx 16.72
+\end{aligned}
+$$
+
+The third height is over 15 mV. With no leak the heights would be 7, 14 and 21 mV: too high from the second on.
+
+**(c)** At the second input, the two arrivals add up to $7 - 5 = 2$ mV:
+
+$$
+\begin{aligned}
+7 \cdot 0.78 + 2 &= 7.46 \\
+7.46 \cdot 0.78 + 7 &\approx 12.82 \\
+12.82 \cdot 0.78 + 7 &\approx 17.00
+\end{aligned}
+$$
+
+The fourth input is the first to pass 15 mV: the inhibitory input delays the spike by one input.
+:::
+
+#### Exercise 6 (Advanced)
+
+**One transmitter, three cells.** A GABA(A) receptor is a channel that lets mostly chloride through, an ion with charge $-1$
+[established]{.evidence key="c48"}
+([When Are Depolarizing GABAergic Responses Excitatory?](https://doi.org/10.3389/fnmol.2021.747835)).
+Three made-up cells are at rest at $-70$ mV, with the threshold at $-55$ mV. All have 110 mM of chloride outside. Inside, the first has 5 mM, the second
+13 and the third 20.
+
+**(a)** Compute $E_{\text{Cl}}$ in each cell.
+
+**(b)** In each cell, does GABA raise or lower the voltage? By the lesson's rule, does it excite or inhibit?
+
+**(c)** In a study of newborn mice under anesthesia, GABA raised the voltage of most of the immature neurons tested in the occipital
+cortex, and did not make them fire. With its receptors blocked, the network's activity increased
+[supported]{.evidence key="c35"}
+([GABA depolarizes immature neurons and inhibits network activity in the neonatal neocortex in vivo](https://doi.org/10.1038/ncomms8750)). Which
+of the three cells behaves like those neurons?
+
+**(d)** Judge this sentence by that study, and rewrite it if it is too strong: "GABA raises the voltage of young neurons, so it excites the young brain."
+
+::: {.solucion}
+**Answer:** (a) $-82.5$, $-57$ and $-45.5$ mV. (b) First: lowers, inhibits. Second: raises, inhibits. Third: raises, can excite. (c) The
+second. (d) Too strong.
+
+**(a)** The charge is $-1$, so the factor in front is negative:
+
+$$
+\begin{aligned}
+\frac{26.7}{-1}\ln\frac{110}{5} &\approx -82.5 \\[6pt]
+\frac{26.7}{-1}\ln\frac{110}{13} &\approx -57.0 \\[6pt]
+\frac{26.7}{-1}\ln\frac{110}{20} &\approx -45.5
+\end{aligned}
+$$
+
+Without the sign of the charge, all three would come out positive.
+
+**(b)** Compare each value with rest, and then with the threshold:
+
+| Cell | $E_{\text{Cl}}$ in mV | Against $-70$ mV | Against $-55$ mV | GABA |
+|---|---|---|---|---|
+| first | $-82.5$ | below: lowers | below | inhibits |
+| second | $-57$ | above: raises | below | inhibits |
+| third | $-45.5$ | above: raises | above | can excite |
+
+**(c)** In the second cell GABA raises the voltage, but toward a value under the threshold, so on its own it does not make the cell fire. That
+is this lesson's reading of the study: its abstract gives no reversal potential and no cause.
+
+**(d)** **Too strong.** The first half fits most of the neurons tested. "So it excites" does not follow from it, and blocking GABA's receptors
+made the network more active, not less. A version that fits: "In these newborn mice GABA raised the voltage of most immature neurons, and still held the
+network's activity down."
+
+Elsewhere the question is debated [contested]{.evidence key="c36"}. One review says that GABA often excites young neurons
+([The GABA excitatory/inhibitory shift](https://doi.org/10.1177/1073858412438697)). A later one says that raising the voltage does not
+necessarily excite ([When Are Depolarizing GABAergic Responses Excitatory?](https://doi.org/10.3389/fnmol.2021.747835)).
+:::
+
+## Case file
+
+#### Exercise 7 (Advanced)
+
+**Case file: a woman of 50.** This is a published case [supported]{.evidence key="c30"}
+([the published report](https://doi.org/10.7759/cureus.118690); its title gives the answer away, so open it last).
+A woman of 50 tells her doctors about her symptoms:
+
+- for several weeks her right eyelid has drooped, and it is getting worse;
+- she sees double, and it comes and goes;
+- she has a fatigue that grows through the day;
+- she has trouble walking in the evening;
+- her speech is slurred, more noticeably in long conversations.
+
+She has not lost any sensation.
+
+**(1)** In the model of L01, the nerve of the right eye leaves at the right midbrain. Name two things in her story that one cut there does
+not explain. Then write down where you think the signal fails: along the **axon**, in the **release** of transmitter, or at the **receptors**. Write also how
+sure you are.
+
+Then open the three results one at a time. After each one, decide whether it changes your answer, and only then open the reply to it.
+
+::: {.solucion title="Result 1: the examination"}
+Her pupils are equal and react to light. Looking up for 60 seconds makes the misalignment of her eyes worse. After two minutes of an ice pack,
+the right lid stands higher: 4 mm above the light's reflection in the pupil, instead of 1 mm [supported]{.evidence key="c31"} (the same report).
+
+**Does it change your answer?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+Use makes it worse, so a junction fits better than a cut nerve. This lesson does not explain why cold lifts the lid.
+:::
+
+::: {.solucion title="Result 2: repeated stimulation"}
+Her right facial nerve is stimulated three times a second. The response of a muscle of the nose falls by 17%
+[supported]{.evidence key="c32"} (the same report).
+
+**Does it change your answer?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It makes the junction more likely. A fall of 10% or more points to a fault there, though motor neuron disease and some neuropathies can show a
+fall too [established]{.evidence key="c29"}
+([a review of the tests](https://doi.org/10.2147/ndt.s296714); open it after Result 3).
+
+It does not yet say which side of the junction. The response can also fall when the fault is in the release, so the 17% does not
+prove a fault in the receptors.
+:::
+
+::: {.solucion title="Result 3: the blood, the scan, and the diagnosis in the report"}
+Her blood has antibodies that bind the acetylcholine receptor: 8.6 nmol/L, where the reference is under 0.5. The scan shows no tumor of the
+thymus. The report reads the whole as generalized myasthenia gravis [supported]{.evidence key="c33"} (the same report).
+
+**Does it change your answer?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It points to one side of the junction: the receptors, on the muscle fiber.
+:::
+
+**(2)** Fill a table of four rows for her: symptoms and signs, syndrome, etiology, mechanism.
+
+**(3)** If the fault were in the release, what would a short strong effort do to the muscle's response? And if the axon had lost its
+myelin, what would you expect of the signal?
+
+::: {.solucion}
+**Answer:** (1) The change through the day and the slurred speech; at that point all three places are still open. (2) The table below. (3) With the
+fault in the release, the response would grow. Without myelin, the signal would arrive late.
+
+**(1)** One cut at the right midbrain does not explain:
+
+- **the change through the day.** A tract for movement runs there too, but a cut would not wait for the evening;
+- **the slurred speech.** No wire of the model that a cut there can cost carries it.
+
+A reasonable first answer: axon, release and receptors are all still open. What gets worse with use leans toward the junction, and you cannot be sure.
+Her story resembles that of the invented person of the concept page, whose pattern fits a fault at the receptors. But a pattern alone does not exclude the
+release, and nothing has been tested yet.
+
+**(2)**
+
+| Question | Her answer |
+|-------|---------------------|
+| **Symptoms and signs** | drooping right eyelid, double vision, fatigue, trouble walking in the evening, slurred speech; eyes more misaligned after looking up, and a muscle response that falls with repetition |
+| **Syndrome** | generalized myasthenia gravis, the name of the set |
+| **Etiology** | an autoimmune reaction: antibodies against the acetylcholine receptor. The report does not give the cause of that reaction |
+| **Mechanism** | fewer working receptors, so each impulse gives the fiber less push, and repetition takes it under what the fiber needs |
+
+The antibodies are the etiology, not the mechanism. The mechanism says how the signal fails.
+
+Two parts of the mechanism come from reviews, and the report did not measure them in her:
+
+- In myasthenia gravis, antibodies against the receptor lower the number of working receptors [established]{.evidence key="c25"}
+  ([Myasthenia Gravis and Lambert-Eaton Myasthenic Syndrome](https://doi.org/10.2147/ndt.s296714)).
+- With fewer of them, the fall in release during repeated use can leave the push under what a fiber needs
+  [established]{.evidence key="c45"}
+  ([Myasthenia gravis in clinical practice](https://doi.org/10.1590/0004-282x-anp-2022-s105)). The reasoning, with numbers, is in
+  [section 3 of the concept page](l02_concept_neurons_synapses_plasticity.qmd#c3-fault).
+
+**(3)** The response would grow. In Lambert-Eaton syndrome, where the fault is in the release, ten seconds of effort more than double it in over 90% of
+people [established]{.evidence key="c28"}
+([the first of the two reviews](https://doi.org/10.2147/ndt.s296714)).
+
+An axon that has lost its myelin carries the signal more slowly [established]{.evidence key="c34"}
+([OpenStax 12.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue)), so it would arrive late.
+:::
+
+## Synapses that change
+
+#### Exercise 8 (Intermediate)
+
+**Who gains, who loses.** The timing rule of [section 4 of the concept page](l02_concept_neurons_synapses_plasticity.qmd#c4-rule) uses the gap, which is the
+time of the neuron's spike minus the time of the input:
+
+| Gap | Change in the synapse's size |
+|---|---|
+| from 0 to 20 ms | $+1$ mV |
+| from $-20$ ms to just under 0 | $-1$ mV |
+| any other | 0 |
+
+A size always stays between 0 and 12 mV.
+
+Three synapses meet the same neuron, in rounds that are far apart. In each round the neuron spikes once, at 30 ms.
+
+| Synapse | Its input comes at | Size at the start |
+|---|---|---|
+| P | 12 ms | 7 mV |
+| Q | 40 ms | 9 mV |
+| R | 62 ms | 8 mV |
+
+**(a)** What is each size after three rounds?
+
+**(b)** A test: the same synapse gives two inputs, 5 ms apart, to the quiet model neuron (after 5 ms, 78% is left). Which synapses fire it before the three rounds,
+and which after?
+
+**(c)** P goes on for ten rounds in all. What is its size?
+
+::: {.solucion}
+**Answer:** (a) P 10, Q 6 and R 8 mV. (b) Before, only Q; after, only P. (c) 12 mV.
+
+**(a)** The gap decides the change in each round:
+
+| Synapse | Gap in ms | Each round | After three rounds |
+|---|---|---|---|
+| P | ${30-12=18}$ | $+1$ mV | ${7+3=10}$ mV |
+| Q | ${30-40=-10}$ | $-1$ mV | ${9-3=6}$ mV |
+| R | ${30-62=-32}$ | 0 | 8 mV |
+
+R comes after the spike, as Q does, but 32 ms late, which is outside the rule's 20 ms. It does not change.
+
+**(b)** Of the first input, 78% is left when the second one arrives, so the peak is the size times 1.78. The neuron fires if the peak is
+15 mV or more:
+
+| Synapse | Peak before, in mV | Fires? | Peak after, in mV | Fires? |
+|---|---|---|---|---|
+| P | 12.5 | no | 17.8 | yes |
+| Q | 16 | yes | 10.7 | no |
+| R | 14.2 | no | 14.2 | no |
+
+**(c)** Ten rounds of $+1$ would take P from 7 to 17 mV, but the rule stops at 12 mV. P gets there in five rounds, and the other five change
+nothing.
+:::
+
+#### Exercise 9 (Advanced)
+
+**Five sentences about a stronger synapse.** The evidence comes from two studies.
+
+**Bliss and Lomo, 1973**
+([Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit](https://doi.org/10.1113/jphysiol.1973.sp010273)):
+
+- In 15 of 18 anesthetized rabbits, short trains of stimulation made the response to a single volley larger for 30 minutes to 10 hours
+  [supported]{.evidence key="c38"}.
+- The synaptic potential itself grew in 43% of all the experiments. The authors proposed two mechanisms: stronger synapses, and cells that fire more easily
+  [supported]{.evidence key="c39"}.
+
+**Nabavi and others, 2014** ([Engineering a memory with LTD and LTP](https://doi.org/10.1038/nature13294)):
+
+- An animal learned to fear the stimulation of inputs to its amygdala. An LTD treatment of those inputs inactivated that memory, and an LTP treatment
+  brought it back [supported]{.evidence key="c42"}.
+
+**(a)** In what percentage of the rabbits was the response larger for that long?
+
+**(b)** Judge each sentence with one of the three verdicts, and rewrite the ones that are too strong.
+
+1. "The larger response need not come only from stronger synapses: the synaptic potential itself grew in fewer than half of all the experiments."
+2. "In every experiment of 1973 the synapses became stronger."
+3. "LTP lasts for life."
+4. "Treatments that weaken or strengthen synapses have no effect on a learned fear."
+5. "The 2014 study shows that all memories are stored as LTP."
+
+::: {.solucion}
+**Answer:** (a) 83%. (b) Sentence 1 fits the evidence, 2, 3 and 5 are too strong, and 4 is not supported.
+
+**(a)** The count is 15 of 18 rabbits:
+
+$$
+\begin{aligned}
+100 \cdot \frac{15}{18} &\approx 83
+\end{aligned}
+$$
+
+The 83% is a share of the rabbits. The 43% is a share of the experiments, not of the rabbits.
+
+**(b)**
+
+| Sentence | Verdict | What decides it, and the rewrite |
+|-------|----------|---------------------------------|
+| 1 | **fits the evidence** | 43% is fewer than half, and the authors proposed a second mechanism, cells that fire more easily |
+| 2 | **too strong** | the synaptic potential grew in 43% of the experiments. "In some of the experiments of 1973 synapses may have become stronger." |
+| 3 | **too strong** | the longest time in the evidence is 10 hours. "In 15 of these rabbits it lasted from 30 minutes to 10 hours." |
+| 4 | **not supported** | in 2014 such treatments inactivated a learned fear and brought it back |
+| 5 | **too strong** | the study is about one learned fear. "One learned fear could be inactivated and brought back by LTD and LTP treatments of the inputs that carried its signal." |
+
+That sentence 5 claims too much does not make sentence 4 true: the treatments did have an effect. What a stronger synapse shows of learning is in
+[section 4 of the concept page](l02_concept_neurons_synapses_plasticity.qmd#c4-ltp).
+:::
+
+## Special cases and common errors
+
+::: {.error-comun title="Common error: inside over outside"}
+In [Exercise 1](#exercise-1-basic), for potassium:
+
+$$
+\begin{aligned}
+E_{\text{K}} &= 26.7\ln\frac{150}{5} && \text{Incorrect: the concentration inside is on top}
+\end{aligned}
+$$
+
+That gives a positive voltage. Potassium is more concentrated inside, and its $E$ is negative.
+
+**Correct:** outside over inside.
+
+$$
+\begin{aligned}
+E_{\text{K}} &= 26.7\ln\frac{5}{150} \\[6pt]
+&\approx -90.8
+\end{aligned}
+$$
+:::
+
+::: {.error-comun title="Common error: the same step every time"}
+In [Exercise 3](#exercise-3-basic), part (a), a quarter of the whole push is $30/4 = 7.5$ mV.
+
+**Incorrect:** "The voltage rises 7.5 mV in every step: $-62.5$, then $-55$." The neuron would fire at the second step. That leaves out the leak.
+
+**Correct:** each step is a quarter of the distance that is **left**. The second step is smaller, the voltage reaches $-56.9$ mV, and the
+spike comes at the third.
+:::
+
+::: {.error-comun title="Common error: the threshold's value divided by R"}
+In [Exercise 3](#exercise-3-basic), part (d), the threshold is $-50$ mV.
+
+**Incorrect:** "The current has to be over $50/0.1 = 500$ pA." The push $RI$ is counted from rest, not from 0 mV.
+
+**Correct:** the threshold is 20 mV above rest, so the limit is $20/0.1 = 200$ pA.
+:::
+
+::: {.error-comun title="Common error: it rises, so it excites"}
+In [Exercise 5](#exercise-5-intermediate), part (a), the third synapse opens channels that reverse at $-62$ mV.
+
+**Incorrect:** "The voltage rises from $-70$ mV, so the synapse excites." Rising is not enough: the voltage is pushed toward $-62$ mV, under the
+threshold.
+
+**Correct:** compare the reversal potential with the threshold. $-62$ is below $-55$, so the synapse inhibits.
+:::
+
+::: {.error-comun title="Common error: the gap taken the other way round"}
+In [Exercise 8](#exercise-8-intermediate), the input of Q comes at 40 ms and the spike at 30 ms.
+
+**Incorrect:** "The gap is $40 - 30 = 10$ ms, so Q gains 1 mV in each round." The subtraction is turned round.
+
+**Correct:** the spike's time minus the input's, $30 - 40 = -10$ ms. The input came after the spike, so Q loses 1 mV in each round.
+:::
+
+**A special case: exactly 150 pA.** The push is $0.1 \cdot 150 = 15$ mV, so the voltage of the model neuron heads for $-55$ mV, exactly the threshold. The
+exact voltage gets as near to it as you like and never reaches it, so the neuron does not fire. The formula for $T$ says the same: its
+denominator is $15 - 15 = 0$, and there is no time to compute. The model needs **more** than 150 pA.
