@@ -1,0 +1,400 @@
+---
+title: "Functional Neuroanatomy: Where a Lesion Is, from What Was Lost"
+unit: "I"
+lesson: 1
+type: concept
+tags: [neuroanatomy, central nervous system, brain atlas, directional terms, pathways, decussation, localization, brainstem, evidence labels]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Describe** where a structure is: (a) name its division (central or peripheral; lobe, deep structure, brainstem, cerebellum, cord) and tell a nucleus, a ganglion, a tract and a nerve apart; (b) from two centers in millimeters, say where one structure is seen from the other in directional terms, and which plane shows both. *(Apply)*
+- **Trace** three long tracts and three cranial nerves through a six-wire model, and predict what a lesion at a given level and side can cost, and on which side of the body. *(Apply)*
+- **Analyze** a person's findings: (a) localize one lesion that explains them all, by the places they share, and say what the assumption of one lesion leaves out; (b) separate symptoms, syndrome, etiology and mechanism. *(Analyze)*
+- **Judge** a sentence that gives a function to a structure against the evidence for it, and rewrite it so that it claims no more than that evidence shows. *(Evaluate)*
+
+> **Where this sits:** This is the first lesson of the course. It needs Python with NumPy arrays, points in space and sets, and no biology. Lesson 2 goes
+> down to a single neuron and how it signals.
+
+> **Practice:** [Lab — Functional Neuroanatomy](l01_lab_functional_neuroanatomy.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u01_foundations/l01_lab_functional_neuroanatomy.ipynb) ·
+> [Exercises with solutions](l01_exercises_functional_neuroanatomy.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with Steps 1 to 4 of the lab where the page
+> calls for them. **To read later**, the common errors, the frequent question, Step 5, the lab's two exercises and the exercise page are for studying
+> on your own. This page traces everything by hand, so you can follow it without the lab.
+
+## Before you start {#before-you-start}
+
+This lesson uses three things you already have: coordinates, sets, and a chain that breaks. Answer these before you open the box.
+
+1. Two points, in millimeters: $(-3, 2, 1)$ and $(-8, 2, 1)$. Along which axis do they differ, and by how much?
+2. What do the sets $\{a, b, c, d\}$ and $\{c, d, e\}$ share?
+3. A signal goes from A to B to C to D. The link between B and C is cut. Who still gets the signal?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. Along $x$, by 5 mm. The other two coordinates are equal.
+2. $\{c, d\}$, their intersection.
+3. B does. C and D do not: D's own link is whole, but nothing reaches it.
+:::
+
+Later lessons open like this too, with questions from earlier ones.
+
+## Why this matters {#why-this-matters}
+
+**Two sides, one lesion.** Here is an invented patient. One morning a man cannot lift his right arm or his right leg, and the whole left half of his face does not
+move. The arm and leg are on one side, the face on the other. Suppose that a single *lesion*, one area of damaged tissue, explains it all. Where is it?
+
+Write down a guess before you go on, even a rough one: the left or the right half of the brain, high or low. Left and right, on this page, are always the person's own.
+
+The question can be answered because the nervous system is wired in a known order. If you know the route of a signal, what a person lost tells you where the damage can be.
+Section 3 builds that reasoning and answers the question. We read cases in this course to understand the brain; we diagnose nobody.
+
+## 1. The parts
+
+### Central, peripheral, and four names {#c1-parts}
+
+A label such as "established" after a claim says how firm the evidence for it is; [section 4](#c4-center) defines the four labels.
+
+The nervous system has two divisions. The **central nervous system** (CNS) is the brain and the spinal cord. The **peripheral nervous system** (PNS) is all the
+nervous tissue outside them [established]{.evidence key="c01"} ([OpenStax, *Anatomy and Physiology 2e*, 12.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system)).
+
+A neuron has a cell body and, in most cases, a fiber that carries its signal away, the *axon*. Cell bodies gather in clusters, and axons run together in bundles. The same
+thing has two names, by where it is:
+
+| | In the CNS | In the PNS | Label and source |
+|---|---|---|---|
+| **A cluster of cell bodies** | nucleus | ganglion | [established]{.evidence key="c02"} [OpenStax 12.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system) |
+| **A bundle of axons** | tract | nerve | [established]{.evidence key="c03"} [OpenStax 12.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system) |
+
+In a slice of brain you can see the difference: *gray matter* is mostly cell bodies, and *white matter* is mostly axons.
+
+Two old names break the rule. The *basal ganglia* are nuclei, since they lie inside the brain. And the *optic nerve* is a bundle of the CNS [supported]{.evidence key="c35"}
+([a review of optic nerve injury](https://doi.org/10.4103/1673-5374.363825)), although the textbook linked in the table goes by the name and counts it in the PNS.
+
+### A map, with its evidence {#c1-map}
+
+Each half of the cerebrum has a folded outer layer, the **cortex**, divided into four lobes: frontal, parietal, temporal and occipital. (The atlas of this course counts two more pieces of
+cortex apart, the insula and the cingulate gyrus.) Under the cortex, or folded in with it, are the **deep structures**: the basal ganglia, the thalamus, the hypothalamus, the hippocampus and
+the amygdala. The **brainstem** joins the cerebrum to the spinal cord; from top to bottom, it is the midbrain, the pons and the medulla. The **cerebellum** sits behind it.
+
+::: {#brain-l01-lobes .brain-explorer regions="frontal-lobe parietal-lobe temporal-lobe occipital-lobe cerebellum" view=left}
+![The four lobes and the cerebellum, each in its own color.](figures/l01_lobes.png)
+
+The brain seen from the person's left, with the front at the left of the picture. The frontal lobe is at the front and the parietal lobe behind it. The temporal lobe is below them both, the occipital
+lobe is at the back, and the cerebellum is tucked under the back of the cerebrum. The colors only tell the regions apart.
+:::
+
+This is the course's *brain explorer*: open the model, turn it, and hide what is in the way. It has two limits. The right half is the left one mirrored, so it cannot show a difference between the halves. And its
+boundaries are those of one atlas.
+
+With the cortex out of the way, the same view shows what is deep:
+
+::: {#brain-l01-deep .brain-explorer regions="thalamus hypothalamus hippocampus amygdala caudate putamen globus-pallidus midbrain pons medulla" view=left others=0 zoom=1.9}
+![Deep structures and the brainstem.](figures/l01_deep.png)
+
+The person's left side again, front at the left, with the rest of the brain hidden. The putamen is the large shape in front. The caudate nucleus arches over it and curves down toward the back, and the thalamus shows between the two. Below the putamen are a small part of the
+hypothalamus and, just behind and below that, the amygdala. The hippocampus runs from the amygdala backward and up. Only small parts of the midbrain show, below the thalamus and around the hippocampus; the pons and then the medulla continue downward.
+
+One region of the list is out of sight, the globus pallidus: the putamen covers it, since it lies on the putamen's inner side, nearer the midline. Open the model and press "putamen" in the list to hide it, and the globus pallidus appears. The caudate nucleus, the putamen and the globus pallidus are the
+basal ganglia of our map.
+:::
+
+Now the functions. Each structure takes part in several, and a row names one or two of them, not all:
+
+| Structure | Where it is | Takes part in | Label and source |
+|---|---|---|---|
+| **Frontal lobe** | anterior to (in front of) the parietal lobe | planning and commanding movement; its precentral gyrus, the fold at its back edge, starts the movement tract of section 3 | [established]{.evidence key="c04"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+| | | short-term memory (its front part) | [established]{.evidence key="c36"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+| **Parietal lobe** | above the temporal lobe | touch, body position | [established]{.evidence key="c05"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+| **Temporal lobe** | below the frontal and parietal lobes | hearing | [established]{.evidence key="c06"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+| | | long-term memory | [established]{.evidence key="c37"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+| **Occipital lobe** | behind the parietal and temporal lobes | vision | [established]{.evidence key="c07"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+| **Thalamus** | above the midbrain | passing on and processing information on its way to the cortex | [established]{.evidence key="c08"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+| **Hypothalamus** | in front of the midbrain | keeping the body's internal state | [established]{.evidence key="c09"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+| **Basal ganglia** (caudate, putamen, globus pallidus) | deep, above the amygdala | how likely a movement is to start | [established]{.evidence key="c10"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+| **Hippocampus and amygdala** | medial to (nearer the midline than) the temporal lobe's outer cortex | long-term memory, emotional responses | [established]{.evidence key="c11"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+| **Brainstem** | in front of the cerebellum | breathing, circulation (pons and medulla) | [established]{.evidence key="c12"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+| **Cerebellum** | behind the pons and medulla | comparing the command for a movement with the movement itself, as the senses report it | [established]{.evidence key="c13"} [OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system) |
+
+Look down the third column. Memory appears in three rows and movement in three. So the map says "takes part in", never "is the center of"; section 4 says why the difference matters.
+
+## 2. Directions and planes
+
+### Directions are comparisons {#c2-directions}
+
+"The hippocampus is posterior" is not yet a statement. Posterior to what? A direction compares two structures, so it needs both names.
+
+To compare them we give each structure a position, its center, as three numbers in millimeters. In the coordinates we use, called *MNI coordinates*, $x$ grows toward the person's right, $y$ toward the front and
+$z$ upward. The midline is at $x = 0$, so $x$ is negative on the left. Six terms name the comparisons:
+
+| Term | Meaning | In coordinates |
+|---|---|---|
+| **anterior** | farther to the front | larger $y$ |
+| **posterior** | farther to the back | smaller $y$ |
+| **superior** | higher | larger $z$ |
+| **inferior** | lower | smaller $z$ |
+| **lateral** | farther from the midline | $x$ farther from 0 |
+| **medial** | nearer to the midline | $x$ nearer to 0 |
+
+Take two structures of the left half. The amygdala's center is $(-23.7, -4.5, -19.4)$ and the hippocampus's is $(-23.7, -23.1, -13.8)$. Where is the hippocampus, seen from the amygdala? Subtract the amygdala, the structure we look from:
+
+$$
+\begin{aligned}
+-23.7 - (-23.7) &= 0 \\
+-23.1 - (-4.5) &= -18.6 \\
+-13.8 - (-19.4) &= 5.6
+\end{aligned}
+$$
+
+The difference is $(0, -18.6, 5.6)$. In this course we say a term only when the difference is 5 mm or more. Along $x$ there is none, so no term. Along $y$ the hippocampus is 18.6 mm farther back: posterior. Along $z$ it is 5.6 mm higher: superior.
+**Seen from the amygdala, the hippocampus is posterior, superior.** Seen from the hippocampus, the amygdala is anterior, inferior: change the reference and both terms turn around.
+
+::: {.callout-warning title="On the left, lateral is not the larger x"}
+On the left, $x$ is negative. There $-12.1$ is a smaller number than $-4.8$, but it is farther from 0, so it is the more lateral. Compare the distances from the midline, 12.1 and 4.8, never the signed numbers.
+:::
+
+**The axis that bends.** Two more pairs of terms, *ventral* and *dorsal*, *rostral* and *caudal*, follow the nervous system's own axis instead of the room. In a dog that axis runs from nose to tail. In people it bends between
+the brainstem and the forebrain (the cerebrum with its deep structures) [established]{.evidence key="c14"} ([OpenStax 13.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-1-the-embryologic-perspective)). So the same word points in two directions:
+
+| Term | In the brainstem and cord | In the forebrain |
+|---|---|---|
+| **ventral** | front | down |
+| **dorsal** | back | up |
+| **rostral** | up | front |
+| **caudal** | down | back |
+
+The atlas agrees. In the midbrain, the cerebral peduncle is a ventral structure and the superior colliculus a dorsal one. On the left, their centers are $(-12.1, -17.5, -15.7)$ and $(-4.8, -31.7, -4.9)$. The peduncle is $12.1 - 4.8 = 7.3$ mm farther from the midline,
+$-17.5 - (-31.7) = 14.2$ mm farther to the front, and, since $-15.7 - (-4.9) = -10.8$, 10.8 mm lower. Seen from the colliculus it is lateral, anterior, inferior. *Anterior* is what the table promised: in the brainstem, ventral is the front.
+
+**Run [Step 1 of the lab](l01_lab_functional_neuroanatomy.md#step-1-where-is-it-seen-from-there) now; predict its (a) first.**
+
+### Three ways to slice {#c2-planes}
+
+An image of a brain is often a slice: every point of it has the same value of one coordinate. The plane's name says which coordinate that is.
+
+| Plane | Fixes | What it looks like |
+|---|---|---|
+| **sagittal** | $x$ | the brain from the side |
+| **coronal** | $y$ | the brain from the front |
+| **axial** | $z$ | the brain from above or below |
+
+A slice shows two centers together when they share the coordinate that it fixes, or nearly. The amygdala and the hippocampus above both have $x = -23.7$, so the sagittal slice at $x = -23.7$ passes through both centers. A coronal slice through
+the center of one misses the center of the other by 18.6 mm.
+
+**Run [Step 2 of the lab](l01_lab_functional_neuroanatomy.md#step-2-three-slices) now; predict its (a) first.**
+
+## 3. Six wires
+
+### Six wires and three crossings {#c3-wires}
+
+A **pathway** is an ordered chain of places that a signal passes. Cut the chain, and what lies beyond the cut gets nothing, as in the third question at the start. What makes the nervous system a puzzle is that some chains change sides on the way.
+The point where a tract crosses the midline is its *decussation*.
+
+Our model has six levels, from top to bottom: **cortex**, **deep hemisphere** (the white matter and thalamus between the cortex and the midbrain), **midbrain**, **pons**, **medulla** and **cord**. Each has a left and a right half, which makes 12 places. Through them run six wires,
+three long tracts and three cranial nerves (nerves that join the brain directly):
+
+| Wire | Carries | Crosses or leaves | Label and source |
+|---|---|---|---|
+| **movement** (corticospinal tract) | voluntary movement of the arm and leg, from the cortex down | most of its fibers, not all, cross at the bottom of the medulla | [established]{.evidence key="c15"} [review of the spinal tracts](https://doi.org/10.13004/kjnt.2023.19.e43) |
+| **touch** | fine touch, vibration and position, from the body up to the cortex | crosses at the bottom of the medulla | [established]{.evidence key="c16"} [review of the spinal tracts](https://doi.org/10.13004/kjnt.2023.19.e43) |
+| **pain** | pain and temperature, from the body up to the cortex | crosses in the cord, at about the level where it enters | [established]{.evidence key="c17"} [OpenStax 14.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing) |
+| **eye** (oculomotor nerve) | lifts the eyelid, moves the eye | leaves the midbrain, for its own side | [established]{.evidence key="c30"} [OpenStax 13.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system) |
+| **face** (facial nerve) | moves the whole half of the face | leaves the pons, for its own side | [established]{.evidence key="c38"} [case report with the anatomy](https://doi.org/10.7759/cureus.34869) |
+| **tongue** (hypoglossal nerve) | moves half of the tongue | leaves the medulla, for its own side | [established]{.evidence key="c22"} [review of brainstem strokes](https://doi.org/10.3390/jcm11237205) |
+
+The model simplifies: in it, each tract crosses whole, at one point. Its "medulla" stands above both of the crossings at the bottom of the medulla, and its "cord" is the neck, above the nerves of the arms. Pain from the arm or the leg has therefore
+crossed already when it reaches the model's cord.
+
+Walk down the movement tract. A command for the right arm and leg starts in the *left* cortex. It goes down through the left deep hemisphere, the left midbrain (in the cerebral peduncle [established]{.evidence key="c33"}, [OpenStax 14.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses)),
+the left pons and the left medulla. There it crosses, and it goes on through the *right* cord to the right arm and leg.
+
+Now walk up the pain tract. A burn on the right hand sends its signal into the cord, where it crosses almost at once. It then climbs through the *left* cord, medulla, pons, midbrain and deep hemisphere to the left cortex.
+
+```{mermaid}
+%%| label: fig-two-chains
+%%| fig-cap: "Two of the six wires, each in the order of its signal. Movement crosses below the medulla; pain crosses as it enters the cord."
+%%| fig-alt: "Two chains of boxes, side by side, each read from top to bottom. Movement: left cortex, left deep hemisphere, left midbrain, left pons, left medulla, then an arrow labeled crosses, right cord, right arm and leg. Pain: right arm and leg, then an arrow labeled enters and crosses, left cord, left medulla, left pons, left midbrain, left deep hemisphere, left cortex."
+%%{init: {"flowchart": {"nodeSpacing": 30, "rankSpacing": 28, "padding": 8}}}%%
+flowchart LR
+  subgraph MOVE["Movement"]
+    direction TB
+    M1["left cortex"] --> M2["left deep hemisphere"]
+    M2 --> M3["left midbrain"]
+    M3 --> M4["left pons"]
+    M4 --> M5["left medulla"]
+    M5 -- "crosses" --> M6["right cord"]
+    M6 --> M7["right arm and leg"]
+  end
+  subgraph PAIN["Pain"]
+    direction TB
+    P1["right arm and leg"] -- "enters and crosses" --> P2["left cord"]
+    P2 --> P3["left medulla"]
+    P3 --> P4["left pons"]
+    P4 --> P5["left midbrain"]
+    P5 --> P6["left deep hemisphere"]
+    P6 --> P7["left cortex"]
+  end
+  MOVE ~~~ PAIN
+```
+
+Each chain is drawn in the order of its signal, so movement starts at the cortex and pain at the body. Both serve the right arm and leg, and in the brain both run in the left half. They part at the cord: movement for the right side is in the right cord,
+and pain from the right side is in the left cord.
+
+### From the lesion to the side {#c3-side}
+
+What can a lesion cost? In the model, a lesion damages one half of one level, whole or in part. So the model gives what it *can* cost, not what it must. The side follows from one question: where is the lesion, compared with the crossing?
+
+- Between the cortex and the crossing, a damaged tract can cost the opposite side of the body: the loss is **contralateral**.
+- Between the crossing and the body, it can cost the same side: the loss is **ipsilateral**.
+- Where one of these three nerves leaves the brainstem, the loss is on the nerve's own side.
+
+Damage the *left* half at three levels:
+
+| Left half of | Can cost | Why |
+|---|---|---|
+| **cortex** | movement right, touch right, pain right | all three tracts are between the cortex and their crossings |
+| **medulla** | movement right, touch right, pain right, tongue left | the tracts are still above their crossings; the tongue's nerve leaves here, for its own side |
+| **cord** | movement left, touch left, pain right | movement and touch are between their crossing and the body; pain has already crossed |
+
+Read the last row again. The cord is the model's one level where a lesion of one half can cost movement and pain on *different* sides, because there the two tracts for one side of the body run in different halves.
+
+**Run [Step 3 of the lab](l01_lab_functional_neuroanatomy.md#step-3-damage-one-half-of-one-level) now; predict its (a) first.** It has the other three levels.
+
+### From the findings back to the place {#c3-locate}
+
+Now turn the reasoning around. We have the findings and want the place. Each finding allows a list of places, those where damage can cause it. One lesion must be on all the lists.
+
+Go back to the man of the opening. His first finding is **movement right**. Walk the tract and write down every place it passes: left cortex, left deep, left midbrain, left pons, left medulla and, after the crossing, right cord. That is 6 of the 12 places, so the arm and leg alone leave
+half of the model open.
+
+His second finding is **face left**. The facial nerve leaves the pons for its own side, so the list has one place: left pons.
+
+Which places do both lists share? One: **the left pons**. The intersection answers the opening question, and it explains the two sides. In the left pons, the movement tract has not crossed yet, so its loss shows on the right. The facial nerve leaves there for the left half of the face.
+Compare that with your guess.
+
+::: {#brain-l01-pons .brain-explorer regions="corticospinal:network pons:damaged" side=left view=front}
+![The corticospinal tract and a damaged left pons.](figures/l01_pons.png)
+
+The left half of the brain, seen from the front: the person's left is at the right of the picture. The corticospinal tract, the tube labeled *network*, comes down from the cortex. It goes into the left pons, marked *damaged*, from above and comes out below it; the pons hides the part inside. At the bottom
+it goes past the midline to the other side. The pathway is schematic, drawn by hand. The atlas has no cranial nerves,
+so the facial nerve is not in the picture. The whole left pons is colored, but a lesion may damage only part of it.
+:::
+
+A cranial nerve lost on one side with a tract lost on the other is called **crossed findings**. With one of our three nerves, crossed findings point to the brainstem [established]{.evidence key="c18"} ([review of brainstem strokes](https://doi.org/10.3390/jcm11237205)). The reason is the one you just used: the nerve is lost where it leaves, on its own side,
+and the tract is lost above its crossing, on the opposite side.
+
+What did we assume? One lesion, and a model of six wires. If no place were on all the lists, no single place of the model would explain the findings, and at least one of the two assumptions would have to go.
+
+::: {.callout-important title="An absent finding excludes little"}
+The left pons can also cost touch and pain on the right, and nobody reported that this man lost them. That does not rule out the left pons. A lesion may damage part of a level and spare the rest.
+:::
+
+**Run [Step 4 of the lab](l01_lab_functional_neuroanatomy.md#step-4-read-it-backward) now; predict its (a) first: "touch left" allows one place on the left half. Which?**
+
+## 4. What the finding means
+
+### Four questions about one patient {#c4-words}
+
+We know where the invented patient's lesion can be. Do we know what he has? That is several questions, and four words keep them apart. A **symptom** is what the person notices, and a **sign** is what an examiner finds; our tables put both in one row. A **syndrome** is a named set of them that occur together. An **etiology** is the cause of
+the damage. A **mechanism** is how that damage produces the symptoms.
+
+| | The question | This patient |
+|---|---|---|
+| **Symptoms and signs** | What is noticed or found? | He cannot lift the right arm or the right leg, and the left half of the face does not move. |
+| **Syndrome** | What is the set called? | Millard-Gubler syndrome. Often the eye cannot turn outward either; this patient does not have that. |
+| **Etiology** | What caused the damage? | Not known from the findings. A mass, bleeding or an infarct (tissue dead because its blood supply was cut off) can cause this syndrome. Bleeding and infarcts are more common in older patients, tumors and infections in younger ones [established]{.evidence key="c19"} ([case report with the syndrome's causes](https://doi.org/10.7759/cureus.34869)). |
+| **Mechanism** | How does the damage produce the findings? | It stops the movement tract above its crossing, and the facial nerve where it leaves the pons. |
+
+The syndrome's name adds no cause: the same set can come from a tumor or from an infarct. The findings gave us the place. The cause needs other evidence.
+
+### A place is not a center {#c4-center}
+
+Movement on the right can be lost at 6 places of the model. Is the left pons "the center of the right hand"? Is the right cord? None of the six is. The movement depends on all of them, because the tract passes through them all.
+
+That is the general lesson of a lesion. A function lost because of damage depended on something there, a group of cells or a tract passing through. It does not follow that the function lives there. A function depends on several places joined in a **network**, and a structure takes part in several functions.
+
+A famous case shows how easily that step is taken. In 1861 Paul Broca described two patients who had lost the ability to speak, and who had damage at the surface of the left frontal lobe, low and toward its back, in the area now called *Broca's area*. Both brains were preserved, and in 2007 they were scanned: both lesions also reached well into medial regions, away from the surface
+[supported]{.evidence key="c25"} ([the scans of Broca's two cases](https://doi.org/10.1093/brain/awm042)). So those two brains cannot show that the area at the surface alone mattered.
+
+Now judge a sentence with that evidence: "Broca's two patients show that speech lives at the surface of the left frontal lobe." It is too strong, since both lesions reached deeper. Rewritten, so that it claims only what was seen: "In two patients, a loss of speech went with lesions that included the surface of the
+left frontal lobe."
+
+Which damaged area is most likely to cause *Broca's aphasia*, the language disorder named after him, is still debated
+[contested]{.evidence key="c27"} ([a study of brain operations](https://doi.org/10.3171/2022.6.jns2297)).
+
+One structure in several functions has its own example. The map in section 1 gave the cerebellum a part in movement. Lesions of its posterior lobe can also affect executive function (steering one's own thinking and action), language and emotion [supported]{.evidence key="c28"} ([a review of the cerebellum and cognition](https://doi.org/10.1016/j.neulet.2018.07.005)).
+
+So a sentence about a function should be no stronger than its evidence. The four labels say how firm that evidence is:
+
+- **established**: textbooks and reviews agree.
+- **supported**: studies point to it, but they are few or the matter is not yet settled.
+- **contested**: researchers disagree.
+- **fictional**: it comes from the television series. We keep this one for the lessons with an episode.
+
+## To read later {#to-read-later}
+
+The model and the map both leave things out. Here are three of them.
+
+**Size is not number.** The cerebellum has about a tenth of the brain's mass. A widely used 2009 estimate, from four adult male brains, gives it about 69 of the brain's 86 billion neurons [contested]{.evidence key="c29"} ([the 2009 estimate](https://doi.org/10.3389/neuro.09.031.2009); [a 2025 article](https://doi.org/10.1093/brain/awae390) argues that the total is uncertain).
+So the size of a region on the map does not tell you how many neurons it holds.
+
+**What six wires leave out.** Some fibers of the movement tract do not cross. There are other cranial nerves. The motor cortex also sends commands to the nuclei of the cranial nerves in the brainstem [established]{.evidence key="c34"} ([OpenStax 14.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses)), so the face and the tongue have a route above the brainstem that our model does not draw. The model does not
+say how much of a function a partial lesion costs, nor how the loss changes with time.
+
+**Whose atlas?** The boundaries of a region are drawn by people, and other atlases draw them elsewhere. Our file has 141 structures of the left half, from one atlas, and mirrors them to make the right half. A center or a border read from it is an answer within that atlas.
+
+## Common errors {#common-errors}
+
+1. **Taking left and right as the viewer's.** They are the person's own. In a view from the front, the person's left is at your right.
+2. **Reading "ventral" as "down" in the brainstem.** There, and in the cord, ventral is the front. It is down in the forebrain.
+3. **Applying "the brain controls the opposite side" everywhere.** The three nerves of the model serve their own side. And a lesion of one half of the cord can cost movement and touch on the same side, and only pain on the opposite one.
+4. **Using an absent finding to exclude a place.** A lesion may damage part of a level, so the place can still be right.
+5. **Giving the syndrome's name as the cause.** "He cannot move his face because he has Millard-Gubler syndrome" only names the set. The cause is the etiology: a mass, bleeding, an infarct.
+6. **"Damage at A stops B, so B lives in A."** B depended on something at A, perhaps only on a tract passing through.
+
+## A frequent question {#a-frequent-question}
+
+**"If scans show the lesion, why reason from the findings?"** Because a scan can show an old lesion, or one that has nothing to do with the problem. The scan says where tissue is damaged. To know whether that damage explains what the person lost, you have to compare its place with the places that the findings allow. The findings also say where to look.
+
+## Exercises
+
+- **Describe where a structure is:** [Exercise 1 on the exercise page](l01_exercises_functional_neuroanatomy.qmd#exercise-1-basic), divisions and names, and [Exercise 2 on the exercise page](l01_exercises_functional_neuroanatomy.qmd#exercise-2-intermediate), from coordinates to words.
+- **Trace the wires and predict the loss:** [Exercise 3 on the exercise page](l01_exercises_functional_neuroanatomy.qmd#exercise-3-basic), from the lesion to what is lost, and [Exercise 1 of the lab](l01_lab_functional_neuroanatomy.md#exercise-1-a-seventh-wire-three-patients), which adds a seventh wire and three patients.
+- **Analyze a person's findings:** [Exercise 4 on the exercise page](l01_exercises_functional_neuroanatomy.qmd#exercise-4-intermediate), from what is lost to the lesion; [Exercise 5 on the exercise page](l01_exercises_functional_neuroanatomy.qmd#exercise-5-advanced), a case file whose results come one at a time; [Exercise 6 on the exercise page](l01_exercises_functional_neuroanatomy.qmd#exercise-6-intermediate), the four words in one
+  paragraph; and [Exercise 2 of the lab](l01_lab_functional_neuroanatomy.md#exercise-2-break-the-model-two-lesions), where two lesions break the model.
+- **Judge a sentence about function:** [Exercise 7 on the exercise page](l01_exercises_functional_neuroanatomy.qmd#exercise-7-advanced), five sentences to weigh and rewrite.
+
+## Summary
+
+| Concept | When | Rule |
+|---|---|---|
+| **Central and peripheral nervous system** | to name a cluster of cell bodies or a bundle of axons | CNS: nucleus, tract; PNS: ganglion, nerve. Two old names break it: basal ganglia, optic nerve |
+| **Lobes, deep structures, brainstem, cerebellum** | to say which part of the brain a structure belongs to | four lobes; deep structures under the cortex or folded in with it; midbrain, pons, medulla from top to bottom; the cerebellum behind |
+| **Directions and planes** | to say where one structure is, seen from another | $x$ to the right, $y$ to the front, $z$ up; sagittal fixes $x$, coronal $y$, axial $z$; ventral is the front in the brainstem and cord, down in the forebrain |
+| **Pathway, decussation** | to follow a signal place by place | movement and touch cross at the bottom of the medulla; pain crosses in the cord, about where it enters |
+| **Side of the loss** | to go from a lesion to the side of the body | between cortex and crossing, the opposite side (contralateral); between crossing and body, the same side (ipsilateral); at one of the three nerves, its own side |
+| **Localization, crossed findings** | to go from the findings to one lesion | keep the places that all the lists share; one of the three nerves on one side and a tract on the other point to the brainstem |
+| **Symptom, syndrome, etiology, mechanism** | to say what is known about a patient, and what is not | noticed or found; the set's name; the cause; how the damage produces it |
+| **Localization of function, network, evidence label** | to judge a sentence that gives a function to a place | the function depended on something there; say no more than the evidence shows |
+
+## Key points
+
+- Where a structure is, is a comparison: name the other structure and the direction, and remember that ventral is the front in the brainstem and down in the forebrain.
+- A long tract damaged between the cortex and its crossing can cost the opposite side of the body; damaged between its crossing and the body, the same side.
+- To localize one lesion, keep the places that every finding allows; one of the model's three nerves lost on one side with a tract lost on the other points to the brainstem.
+- Symptoms, syndrome, etiology and mechanism answer four questions: what is noticed or found, what the set is called, what caused the damage, and how the damage produces it.
+- A function lost because of damage depended on something there; that does not make the place its center.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page.
+
+- **The brain's regions, with pictures:** OpenStax, *Anatomy and Physiology 2e*, [13.2 The Central Nervous System](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system).
+- **The routes of touch and pain, step by step:** OpenStax, *Anatomy and Physiology 2e*, [14.2 Central Processing](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing).
+- **More tracts than our three:** [a review of the spinal tracts](https://doi.org/10.13004/kjnt.2023.19.e43), for readers who want the detail.

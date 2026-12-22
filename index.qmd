@@ -1,0 +1,79 @@
+---
+title: "NEUR 4001 — Neuroscience through Perception"
+subtitle: "Cognitive and computational neuroscience through clinical case studies"
+toc: false
+---
+
+How does a brain recognize a face, keep a memory, or decide what is real? This course starts each
+answer with the healthy brain, then looks at people in whom something changed: a face that is seen
+but not recognized, a past that stays while no new memory forms, a voice that nobody else hears.
+From those cases it asks what the evidence shows, and what it does not. The television series
+*Perception* (TNT, 2012-2015) lends some of its questions. It is never the evidence, and you do not
+need to watch it.
+
+The course is written for people who know some programming, statistics and linear algebra, and no
+medicine. You will build small models of neurons, perception and memory, damage them, and compare
+what happens with what is known about real brains.
+
+::: {.callout-important}
+## Independent study, not medical advice
+
+This is a self-directed course, not an approved course of any institution. It teaches how to read
+the science. It does not prepare anyone to diagnose or treat, and nothing here should guide a
+decision about your health or another person's.
+:::
+
+## How the course works
+
+- **Concept pages** explain the normal mechanism first, then the conditions that alter it.
+- **Labs** are notebooks that you open in Google Colab and run yourself. Each one is paired with
+  its concept page.
+- **Exercise pages** give you a case to reason through and a few more problems, with the solutions
+  one click away.
+
+## Course coverage
+
+| Unit | Lessons | What you will do |
+|-----------|---|--------------------|
+| 1. Foundations and Methods of Neuroscience | L01-L04 | Find your way around the brain, simulate a neuron that fires, and compare what lesions, EEG and fMRI can show |
+| 2. Perception, Attention, and Sensory Integration | L05-L08 | Follow a signal from the eye to a recognized face, and model an observer who combines noisy evidence with what they expect |
+| 3. Memory, Language, and Neurodevelopment | L09-L12 | Separate the memory systems with clinical cases, store patterns in a small network, and tell acquired from developmental differences |
+| 4. Emotion, Behavior, and Neuropsychiatry | L14-L19 | Model learning from reward, and tell symptoms, diagnoses and ordinary behavior apart |
+| 5. Neurological Diseases and Disorders | L21-L24 | Read an EEG, and compare disorders by their cause, the systems they affect and their effects on thinking |
+| 6. Sleep, Consciousness, and Intervention | L25-L28 | Compare theories of consciousness by what each one predicts, and judge the evidence for a treatment |
+
+The missing numbers are assessments and the final presentation.
+
+## Running the labs
+
+Labs are Jupyter notebooks designed for **Google Colab**: free, in the browser, with nothing to
+install on your computer. Every lab page has an *Open in Colab* button at the top; click it and the
+notebook opens ready to run.
+
+- **Run the setup cells first.** Colab resets between sessions, so run them every time you open a
+  lab.
+- **Save your own copy.** The button opens the course's notebook as a read-only view. Use *File ·
+  Save a copy in Drive* before you start, or you will lose your changes when you close the tab.
+- **The lab pages on this site are read-only.** They show the code with the output it produced;
+  you learn by running it.
+
+## What you will be able to do
+
+By the end of the course you should be able to:
+
+1. explain the neural mechanisms behind perception, memory, language, emotion and action, from the
+   cell to the network;
+2. analyze how a neurological or psychiatric condition changes them, from evidence and not from
+   fiction;
+3. use small mathematical and computational models to study a mechanism, and say what they leave
+   out;
+4. judge a research claim, state how uncertain it is, and turn it into a question that can be
+   investigated.
+
+## How you are assessed
+
+| | |
+|---|------------|
+| **Three assessments** | 20% each: after Unit 3, after Unit 4, and at the end, the last one cumulative. |
+| **Research dossiers and computational exercises** | 20%, along the course. |
+| **Capstone project** | 20%. You take one phenomenon and one focused question, and defend your report in a presentation. |

@@ -1,0 +1,498 @@
+---
+title: "Functional Neuroanatomy: exercises"
+unit: "I"
+lesson: 1
+type: exercises
+tags: [neuroanatomy, anatomical directions, pathways, lesion localization, syndrome, evidence]
+difficulty: introductory
+---
+
+# Functional Neuroanatomy: exercises
+
+> **Concept page:** [Functional Neuroanatomy: Where a Lesion Is, from What Was Lost](l01_concept_functional_neuroanatomy.qmd). Read it first.
+
+Do the exercises by hand, and try each one before you open its solution. On this page, left and right are the person's own.
+
+A label such as *established* or *supported* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page](l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Where things are
+
+#### Exercise 1 (Basic)
+
+**Which division, which name.**
+
+**(a)** Say whether each structure belongs to the central nervous system (CNS) or the peripheral nervous system (PNS). If it
+is in the CNS, name its division: which lobe, or a deep structure, the brainstem, the cerebellum or the cord.
+
+1. the precentral gyrus
+2. the thalamus
+3. the pons
+4. the sciatic nerve in the thigh
+5. the putamen
+6. the cerebellar vermis
+7. the facial nerve in the cheek
+
+**(b)** Nucleus, ganglion, tract or nerve?
+
+1. a cluster of cell bodies just outside the spinal cord
+2. a bundle of axons from the cortex to the cord
+3. a cluster of cell bodies inside the thalamus
+4. a bundle of axons in the forearm
+
+::: {.solucion}
+**Answer:** **(a)** CNS, frontal lobe; CNS, deep; CNS, brainstem; PNS; CNS, deep (basal ganglia); CNS, cerebellum; PNS.
+**(b)** Ganglion; tract; nucleus; nerve.
+
+**(a)** Ask first whether the structure is part of the brain or the spinal cord. If it is, it belongs to the CNS, and the
+second question is which part.
+
+| Structure | CNS or PNS | Division |
+|---|---|---|
+| precentral gyrus | CNS | frontal lobe |
+| thalamus | CNS | deep structure |
+| pons | CNS | brainstem |
+| sciatic nerve in the thigh | PNS | |
+| putamen | CNS | deep structure (basal ganglia) |
+| cerebellar vermis | CNS | cerebellum |
+| facial nerve in the cheek | PNS | |
+
+Two traps:
+
+- The cerebellum sits behind the brainstem and is a division of its own. The brainstem is the midbrain, the pons and the medulla.
+- The putamen is one of the basal ganglia, and that old name breaks the rule: the basal ganglia are nuclei inside the brain,
+  so the putamen is in the CNS.
+
+**(b)** Two questions decide each name: cell bodies or axons, and inside or outside the CNS.
+
+| | In the CNS | In the PNS |
+|---|---|---|
+| **Cluster of cell bodies** | nucleus (3) | ganglion (1) |
+| **Bundle of axons** | tract (2) | nerve (4) |
+
+The names are in [section 1 of the concept page](l01_concept_functional_neuroanatomy.qmd#c1-parts).
+:::
+
+#### Exercise 2 (Intermediate)
+
+**From coordinates to words.** These are the centers of six structures on the left side, in millimeters: $x$ grows to the
+person's right, $y$ to the front, $z$ upward.
+
+| Structure | Center $(x, y, z)$ |
+|---|---|
+| putamen | $(-26.1, -0.1, -0.1)$ |
+| cerebellum | $(-23.0, -62.4, -35.9)$ |
+| thalamus | $(-11.5, -19.1, 5.7)$ |
+| occipital lobe | $(-22.5, -80.4, 6.7)$ |
+| caudate nucleus | $(-14.7, 6.2, 8.7)$ |
+| insula | $(-35.9, 2.9, 0.4)$ |
+
+The rule of 5 mm: say a directional term when the difference on its axis is 5 mm or more.
+
+**(a)** Where is the cerebellum, seen from the occipital lobe? Where is the insula, seen from the caudate nucleus?
+
+**(b)** A slice can pass near both centers of a pair when they differ by less than 5 mm in the coordinate that the slice fixes.
+Which plane does it for each pair: insula and caudate nucleus; thalamus and occipital lobe; putamen and cerebellum?
+
+**(c)** In a rat on four legs the nervous system is almost straight. Which way does the dorsal side of the midbrain face in
+the rat, and in a standing person?
+
+::: {.solucion}
+**Answer:** **(a)** Seen from the occipital lobe, the cerebellum is anterior, inferior; seen from the caudate nucleus, the insula is
+lateral, inferior. **(b)** The pairs share y, z, x, in that order: a coronal, an axial and a sagittal slice. **(c)** Up in the rat; to the back in a person.
+
+**(a)** Subtract the center you look from. The cerebellum minus the occipital lobe:
+
+$$
+\begin{aligned}
+(-23.0, -62.4, -35.9) - (-22.5, -80.4, 6.7) &= (-0.5, 18.0, -42.6)
+\end{aligned}
+$$
+
+- $x$ differs by less than 5 mm: no term.
+- $y$ is 18.0 mm larger, toward the front: anterior.
+- $z$ is 42.6 mm smaller, downward: inferior.
+
+The insula minus the caudate nucleus:
+
+$$
+\begin{aligned}
+(-35.9, 2.9, 0.4) - (-14.7, 6.2, 8.7) &= (-21.2, -3.3, -8.3)
+\end{aligned}
+$$
+
+- $x$ goes from $-14.7$ to $-35.9$, farther from the midline at $x = 0$: lateral.
+- $y$ differs by less than 5 mm: no term.
+- $z$ is 8.3 mm smaller: inferior.
+
+**(b)** Look for the coordinate in which the two centers differ by less than 5 mm.
+
+| Pair | Coordinate | Difference (mm) | Plane that fixes it |
+|---|---|---|---|
+| insula, caudate nucleus | $y$ | 3.3 | coronal |
+| thalamus, occipital lobe | $z$ | 1.0 | axial |
+| putamen, cerebellum | $x$ | 3.1 | sagittal |
+
+**(c)** Dorsal and ventral follow the nervous system's own axis. In a four-legged animal that axis runs from nose to tail,
+and in people it bends between the brainstem and the forebrain [established]{.evidence key="c14"}
+([Anatomy and Physiology 2e, 13.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-1-the-embryologic-perspective)).
+In the rat the dorsal side of the midbrain faces up. A standing person's brainstem is upright, so its dorsal side faces the
+back. Reading "dorsal" as "up" there is the usual mistake.
+:::
+
+## From lesion to findings, and back
+
+This section uses the six-wire model of [section 3 of the concept page](l01_concept_functional_neuroanatomy.qmd#c3-wires).
+
+| Wire | Carries | Crosses or leaves | Evidence |
+|---|---|---|---|
+| **movement** (corticospinal tract) | voluntary movement of the arm and leg, from the cortex down to the cord | crosses between medulla and cord | [established]{.evidence key="c15"} [review of the spinal tracts](https://doi.org/10.13004/kjnt.2023.19.e43) |
+| **touch** | fine touch, vibration and position, from the body up to the cortex | crosses between cord and medulla | [established]{.evidence key="c16"} [the same review](https://doi.org/10.13004/kjnt.2023.19.e43) |
+| **pain** | pain and temperature, from the body up to the cortex | crosses in the cord, at about the level where it enters | [established]{.evidence key="c17"} [Anatomy and Physiology 2e, 14.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing) |
+| **eye** (oculomotor nerve) | lifts the eyelid, moves the eye | leaves the midbrain, on its own side | [established]{.evidence key="c30"} [Anatomy and Physiology 2e, 13.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system) |
+| **face** (facial nerve) | moves the whole half of the face | leaves the pons, on its own side | [established]{.evidence key="c38"} [a case report on the pons](https://doi.org/10.7759/cureus.34869) |
+| **tongue** (hypoglossal nerve) | moves its half of the tongue | leaves the medulla, on its own side | [established]{.evidence key="c22"} [review of brainstem strokes](https://doi.org/10.3390/jcm11237205) |
+
+The model has six levels, from top to bottom: cortex, deep hemisphere, midbrain, pons, medulla, cord. The level "medulla" is above
+the crossings of movement and touch. The level "cord" is the neck, above the nerves of the arms, and pain from the arms and legs has
+already crossed when it gets there. A **place** is a side and a level, such as "left pons". A lesion damages one half of one level,
+whole or in part, so the model gives what it *can* cost.
+
+#### Exercise 3 (Basic)
+
+**From the lesion to what is lost.** By hand, write what each lesion can cost, wire and side.
+
+**(a)** The right half of the midbrain.
+
+**(b)** The right half of the cord, at the neck.
+
+**(c)** The right cortex.
+
+**(d)** In the model, no lesion of the cortex costs the face. Is that true of people?
+
+::: {.solucion}
+**Answer:** **(a)** movement left, touch left, pain left, eye right. **(b)** movement right, touch right, pain left.
+**(c)** movement left, touch left, pain left. **(d)** No.
+
+For each tract, ask whether the damage is between the cortex and the crossing (the opposite side is lost) or between the
+crossing and the body (the same side). Then ask whether a nerve leaves at that level: it serves its own side.
+
+**(a)** The midbrain is above the three crossings, so each tract costs the opposite side: movement left, touch left, pain left. The
+oculomotor nerve leaves the midbrain and serves its own side: eye right. Putting the eye on the left with the rest is the usual mistake.
+
+**(b)** Take the wires one at a time.
+
+| Wire | Where the right cord is | Side lost |
+|---|---|---|
+| movement | below its crossing | right |
+| touch | below its crossing | right |
+| pain | above its crossing | left |
+
+The model has no nerve at the cord, so the list ends there.
+
+**(c)** The cortex is above the three crossings: movement left, touch left, pain left. In the model no nerve leaves from the cortex.
+
+**(d)** The motor cortex also sends commands to the nuclei of the cranial nerves in the brainstem
+[established]{.evidence key="c34"}
+([Anatomy and Physiology 2e, 14.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses)). Those wires are not
+among the model's six, so the model says nothing about what their damage costs. A model's silence is not evidence that
+nothing happens.
+:::
+
+#### Exercise 4 (Intermediate)
+
+**From what is lost to the lesion.** Three invented patients, by hand.
+
+**(a)** Movement right and tongue left. Which place explains both?
+
+**(b)** Pain left; then also touch left; then also face right. How many places are left after each finding, and which place
+does touch rule out?
+
+**(c)** Movement right and eye right. What does the model say? Give two ways it could happen in a person.
+
+::: {.solucion}
+**Answer:** **(a)** The left medulla. **(b)** 6, 5, 1; touch rules out the right cord, and the last place is the right pons.
+**(c)** No single place, 0 of them; in a person, two lesions, or one cause that acts at two places at once.
+
+**(a)** List the places for each finding, and keep the ones both lists share.
+
+- Movement right: left cortex, left deep hemisphere, left midbrain, left pons, left medulla, right cord.
+- Tongue left: left medulla.
+
+Both lists share the left medulla.
+
+**(b)**
+
+| Findings so far | Places left | How many |
+|---|---|---|
+| pain left | right cortex, right deep hemisphere, right midbrain, right pons, right medulla, right cord | 6 |
+| and touch left | right cortex, right deep hemisphere, right midbrain, right pons, right medulla | 5 |
+| and face right | right pons | 1 |
+
+Touch rules out the right cord: there, touch has not crossed yet, and the damage costs touch on the right.
+
+**(c)** Movement right has the six places of part (a), and eye right has one, the right midbrain. The lists share 0 places.
+Two ways it could happen in a person:
+
+- two lesions, one for each finding;
+- one cause that acts at two places at once.
+
+The model holds neither, because it assumes one lesion in one place. An empty list is a result: it says that this assumption fails.
+Dropping one of the findings to get a place would hide it.
+:::
+
+## Case file
+
+#### Exercise 5 (Advanced)
+
+**Case file: a woman of 35.** This is a published case [supported]{.evidence key="c21"}
+([the published report](https://doi.org/10.7759/cureus.51624); its title gives the answer away, so open it last).
+A woman of 35 comes to the emergency department. Her symptoms:
+
+- her right arm and leg are weak;
+- she sees double, her left eyelid droops, and her left eye is turned outward;
+- she has trouble thinking clearly.
+
+**(1)** Before you open anything, write down the wires and their sides, the place, and how sure you are. Then open the three results
+one at a time. After each one, decide whether it changes your answer, and only then open the reply to it.
+
+::: {.solucion title="Result 1: the examination"}
+Both pupils are equal and react to light. The oculomotor nerve also narrows the pupil [established]{.evidence key="c30"}
+([Anatomy and Physiology 2e, 13.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system)).
+She is slightly disoriented.
+
+**Does it change your answer?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It does not move the place. The pupil can be spared when the oculomotor nerve is only partly damaged
+[supported]{.evidence key="c31"}
+([a case report on the same nerve](https://doi.org/10.1016/j.amsu.2022.103674); open it after Result 3). The eyelid and the
+turned eye still point to that nerve.
+:::
+
+::: {.solucion title="Result 2: the MRI"}
+There is a lesion in the left midbrain, near the midline, and no bleeding.
+
+**Does it change your answer?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It confirms the place that the findings gave: the left midbrain. If you had written another place, find the step where
+your list went a different way.
+:::
+
+::: {.solucion title="Result 3: the arteries, and the diagnosis in the report"}
+The images of the arteries are normal. The doctors read the lesion as an acute ischemic stroke (the blood supply of a piece of tissue
+was cut off). The report calls the set of signs Weber syndrome. She was treated, and she recovered in a few days.
+
+**Does it change your answer?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It does not move the place. It adds the etiology, an ischemic stroke, and the syndrome's name.
+:::
+
+**(2)** Fill a table of four rows for her: symptoms and signs, syndrome, etiology, mechanism.
+
+**(3)** Which symptom does the model not explain?
+
+::: {.solucion}
+**Answer:** (1) Movement right and eye left: the left midbrain. (2) The table below. (3) The trouble thinking clearly.
+
+**(1)** The weak right arm and leg are movement right. The drooping eyelid, the eye turned outward and the double vision are eye left.
+
+| Findings so far | Places left | How many |
+|---|---|---|
+| movement right | left cortex, left deep hemisphere, left midbrain, left pons, left medulla, right cord | 6 |
+| and eye left | left midbrain | 1 |
+
+The nerve is lost on one side and the tract on the other: crossed findings, which point to the brainstem. Choosing the
+right midbrain, from the side of the limbs, is the usual mistake: the right midbrain can cost movement left and eye right.
+
+How sure could you be? One place of the model explains both findings, if there is one lesion. That condition is worth writing down.
+
+**(2)**
+
+| Question | Her answer |
+|---|---|
+| **Symptoms and signs** | weak right arm and leg; double vision, drooping left eyelid, left eye turned outward; trouble thinking clearly, slight disorientation; pupils spared |
+| **Syndrome** | Weber syndrome: an oculomotor nerve palsy on one side with weakness of the opposite arm and leg [established]{.evidence key="c20"} ([Superior alternating hemiplegia (Weber's syndrome)](https://doi.org/10.1016/j.amsu.2022.103674)) |
+| **Etiology** | ischemic stroke |
+| **Mechanism** | the movement tract stopped above its crossing, so the opposite limbs are weak; the oculomotor nerve damaged at its origin, so the eye on the same side is affected |
+
+"Weber syndrome" names the set of signs. It is not their cause: the cause here is the stroke. The report of
+her case is [Clinico-Radiological Correlation of Weber's Syndrome](https://doi.org/10.7759/cureus.51624).
+
+**(3)** None of the six wires carries thinking, so the model does not explain that symptom. The findings it does explain are enough to
+give the place, and the symptom stays in the table as something still to explain.
+
+::: {#brain-l01-midbrain .brain-explorer regions="corticospinal:network midbrain:damaged" side=left view=front}
+![The corticospinal tract and a damaged left midbrain.](figures/l01_midbrain.png)
+
+The left half of the brain, seen from the front. The midline is the left edge of the half that is drawn. The midbrain is marked
+*damaged*: it is small, deep and close to the midline. The corticospinal tract is the tube labeled *network*. It starts at the cortex, runs
+down and inward through the midbrain, and crosses the midline at the bottom, below the damage. Its path is drawn by hand and
+schematic. The model marks the whole left half of the midbrain; her lesion was a part of it, near the midline.
+:::
+
+In this 3D model the right half is the left one mirrored, and the boundaries are those of one atlas; other atlases draw them elsewhere.
+:::
+
+## What the finding means
+
+#### Exercise 6 (Intermediate)
+
+**Four words, one paragraph.** This is a published case [supported]{.evidence key="c24"}
+([Acute Brown-Sequard syndrome from an intradural C5-C6 disc herniation](https://doi.org/10.1016/j.ijscr.2025.111905)).
+
+> A man of 45 is suddenly weak in the right arm and leg. Pain and temperature are reduced on the left. Position and vibration are kept.
+> A disc of the neck is pressing on the right half of the cord. The report calls it an incomplete Brown-Séquard syndrome.
+
+**(a)** Fill the table of four rows: symptoms and signs, syndrome, etiology, mechanism.
+
+**(b)** Is the place the one that the model gives?
+
+**(c)** Another person had the syndrome after bleeding in the spinal canal [supported]{.evidence key="c32"}
+([Spontaneous hemorrhage in the spinal canal leading to Brown-Séquard syndrome](https://doi.org/10.1186/s13256-026-06014-x)).
+Which row is sure to change?
+
+::: {.solucion}
+**Answer:** (a) The table below. (b) Yes, the right cord. (c) The etiology.
+
+**(a)**
+
+| Question | His answer |
+|---|---|
+| **Symptoms and signs** | weakness of the right arm and leg; pain and temperature reduced on the left, below the level of the damage |
+| **Syndrome** | Brown-Séquard syndrome, incomplete |
+| **Etiology** | the disc that presses on the cord |
+| **Mechanism** | the movement tract is damaged past its crossing, so the same side is weak; the pain tract has already crossed, so pain and temperature are reduced on the opposite side [established]{.evidence key="c23"} ([review of the spinal tracts](https://doi.org/10.13004/kjnt.2023.19.e43)) |
+
+The disc is the etiology: it says what caused the damage. The mechanism says how that damage produces these findings on these sides.
+
+**(b)** Movement right and pain left share one place, the right cord. Position and vibration travel in the touch wire, and they are kept. That
+does not exclude the right cord: a lesion may damage a part of that half and spare the touch tract. That is what "incomplete" says here.
+
+**(c)** The cause is now the bleeding, so the etiology changes. The part of the mechanism that the wires give is of the same kind: one half of the
+cord is damaged, with movement past its crossing and pain already crossed.
+:::
+
+#### Exercise 7 (Advanced)
+
+**Five sentences about function.** The evidence comes from a study of brain operations, mostly for tumors
+[supported]{.evidence key="c26"}
+([Dissociation of Broca's area from Broca's aphasia in patients undergoing neurosurgical resections](https://doi.org/10.3171/2022.6.jns2297)).
+In Broca's aphasia, speech is no longer fluent, while comprehension is largely kept.
+
+- 75 operations removed tissue in Broca's area. At the early evaluation after surgery, 6 of those people had Broca's aphasia.
+- 19 people had Broca's aphasia at that evaluation. For 13 of them, the operation had removed nothing in Broca's area.
+- Most people operated on in Broca's area had some detectable language difficulty.
+- In 92% of the operations, the surgeons mapped speech while the patient was awake.
+
+**(a)** What percentage of the 75 operations in Broca's area was followed by Broca's aphasia? What percentage of the 19 people with
+Broca's aphasia had no removal there?
+
+**(b)** Judge each sentence with one of three verdicts, and rewrite the ones that are too strong.
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim ("takes part in", "in some people") fits the evidence.
+- **Not supported:** the evidence goes against it, and no such weaker version is left.
+
+1. "Broca's area is responsible for the production of language", from
+   [a textbook](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system).
+2. "Broca's area has no role in language."
+3. "Removing Broca's area is enough to cause Broca's aphasia."
+4. "Tissue outside Broca's area matters for fluent speech."
+5. "The study shows what any lesion there would do."
+
+::: {.solucion}
+**Answer:** (a) 8% and 68%. (b) 1, too strong; 2, not supported; 3, too strong; 4, fits the evidence; 5, too strong.
+
+**(a)**
+
+$$
+\begin{aligned}
+\frac{6}{75} \cdot 100 &= 8
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{13}{19} \cdot 100 &\approx 68
+\end{aligned}
+$$
+
+The two percentages have different wholes. The 8% is a part of the 75 operations in Broca's area; the 68% is a part of the 19 people
+with Broca's aphasia. Reading the 68% as a share of the 75 is a mistake.
+
+**(b)**
+
+1. **Too strong.** 13 of the 19 people with Broca's aphasia had no removal in Broca's area, so the production of language depends on other
+   places too. Rewritten: "Broca's area takes part in language."
+2. **Not supported.** Most people had some language difficulty after a removal there, and "no role" has no weaker version to keep. The
+   fall of sentence 1 does not make sentence 2 true. A person with no detectable difficulty after a removal would not show it either:
+   that the function survived there does not say that the area had no part in it before.
+3. **Too strong.** After 69 of the 75 operations there was no Broca's aphasia at the early evaluation. And these
+   operations removed tissue in the area, not necessarily all of it, so they do not show what removing all of it would do. Rewritten:
+   "Removing tissue there was followed by Broca's aphasia in a few people."
+4. **Fits the evidence.** 13 of the 19 people with Broca's aphasia had no removal in Broca's area.
+5. **Too strong.** Rewritten: "The study shows what careful removals there were followed by in these patients, early after
+   surgery." Other lesions may differ, for two reasons that are our inference and not a result of the study: a slow tumor may let
+   functions shift to other tissue before the operation, and mapping lets surgeons spare what matters.
+
+The idea behind the verdicts is in [section 4 of the concept page](l01_concept_functional_neuroanatomy.qmd#c4-center).
+:::
+
+## Special cases and common errors
+
+::: {.error-comun title="Common error: the larger x taken as lateral on the left"}
+In [Exercise 2](#exercise-2-intermediate), the caudate nucleus has $x = -14.7$ and the insula $x = -35.9$.
+
+**Incorrect:** "$-14.7$ is larger than $-35.9$, so the caudate nucleus is lateral to the insula." Lateral means farther from the midline,
+not a larger $x$.
+
+**Correct:** compare the distances to $x = 0$, which are 14.7 mm and 35.9 mm. The insula is the lateral one.
+:::
+
+::: {.error-comun title="Common error: everything on the opposite side, at the cord too"}
+In [Exercise 3](#exercise-3-basic), part (b), the lesion is in the right half of the cord.
+
+**Incorrect:** "movement left, touch left, pain left." The rule of the opposite side holds between the cortex and a tract's crossing, and
+movement and touch cross above the cord.
+
+**Correct:** movement right, touch right, pain left. Of the three tracts, only pain is damaged between its crossing and the
+cortex, so only pain is lost on the opposite side.
+:::
+
+::: {.error-comun title="Common error: the lists joined instead of intersected"}
+In [Exercise 4](#exercise-4-intermediate), part (b), pain left allows six places and face right allows the right pons.
+
+**Incorrect:** "six places are possible, since each of them explains one of the findings." One lesion has to explain all the findings, not
+one of them.
+
+**Correct:** keep the places that all the lists share: the right pons.
+:::
+
+::: {.error-comun title="Common error: the touch wire is spared, so it is not the cord"}
+In [Exercise 6](#exercise-6-intermediate), position and vibration, which the touch wire carries, are kept.
+
+**Incorrect:** "a lesion of the right cord costs the touch wire on the right, and that wire is spared, so the lesion is not in the cord." The model says what a
+lesion *can* cost, and a lesion may damage a part of the level.
+
+**Correct:** a finding that is absent excludes little. Movement right and pain left still give the right cord.
+:::
+
+::: {.error-comun title="Common error: the syndrome's name given as the cause"}
+In [Exercise 5](#exercise-5-advanced), the report says "Weber syndrome".
+
+**Incorrect:** "she is weak because she has Weber syndrome." The name stands for the set of signs, the weakness included, so it
+does not explain them.
+
+**Correct:** the etiology is an ischemic stroke, and the mechanism is the damage to the movement tract and the oculomotor nerve in the left midbrain.
+:::
+
+**A special case: the same wire lost on both sides.** Suppose a person has lost movement on the right and on the left. In the model
+each place costs a tract on one side of the body, so no single place explains both findings. The model's list is empty, and the
+assumption of one lesion in one half is what fails. [Exercise 2 of the lab](l01_lab_functional_neuroanatomy.md#exercise-2-break-the-model-two-lesions)
+starts from there.
