@@ -1,0 +1,822 @@
+---
+title: "Neural Coding, Inference, and Evidence: exercises"
+unit: "I"
+lesson: 4
+type: exercises
+tags: [neural coding, Bayes' rule, artificial unit, reverse inference, confounding, statistical power, evidence, research ethics]
+difficulty: introductory
+---
+
+# Neural Coding, Inference, and Evidence: exercises
+
+> **Concept page:** [Neural Coding, Inference, and Evidence: How Much a Signal or a Study Shows](l04_concept_neural_coding_evidence.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The neurons, groups, companies and sets of studies of
+Exercises 1 to 6 and 8 are invented, except the project of Exercise 6 (d). The case of Exercise 7 and the studies of Exercise 9 are real.
+
+**Bayes' rule in odds** ([section 1 of the concept page](l04_concept_neural_coding_evidence.qmd#c1-bayes)). For an event $E$ and a response $r$:
+
+$$
+\text{odds after} = \frac{P(r \mid E)}{P(r \mid \text{not } E)} \times \text{odds before},
+\qquad \text{odds} = \frac{P}{1 - P}
+$$
+
+The fraction in the middle is the **likelihood ratio**, or "the ratio" for short. Odds are written as one number, 4 for "4 to 1". Odds of $o$ are a
+probability of $\frac{o}{1 + o}$.
+
+**The artificial unit** ([section 2 of the concept page](l04_concept_neural_coding_evidence.qmd#c2-unit)) adds its weighted inputs and a bias, and turns the
+sum into a number between 0 and 1:
+
+$$
+s = w_1x_1 + w_2x_2 + b, \qquad y = \frac{1}{1 + e^{-s}}
+$$
+
+It learns from its error, the target minus its answer. Each weight changes by the step times the error times its own input:
+
+$$
+w_i \leftarrow w_i + \text{step} \times (\text{target} - y) \times x_i
+$$
+
+The bias $b$ changes in the same way, with an input of 1.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, or is no evidence for it, and no such weaker version is left.
+
+A label such as *supported* or *contested* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of L01](l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Reading a neuron
+
+#### Exercise 1 (Basic)
+
+**Two more neurons.** Two invented neurons respond to a touch on the left or on the right. These are the times of their spikes, in ms from the start
+of the touch. The window is 100 ms.
+
+| Neuron | Left touch | Right touch |
+|---|-----|-----|
+| **A** | 10, 35, 60, 85 | 30, 80 |
+| **B** | 40, 90 | 15, 65 |
+
+**(a)** Compute the rate of each neuron after each touch, in spikes a second.
+
+**(b)** For each neuron, does the rate tell the two sides apart? Does the time of the first spike?
+
+**(c)** After a left touch all the spikes come 25 ms late, and the reader does not know it. What would neuron B's first spike say alone? What does the
+order of the two first spikes say?
+
+::: {.solucion}
+**Answer:** (a) Neuron A: 40 after a left touch and 20 after a right one. Neuron B: 20 and 20. (b) A: both do. B: only the first spike does. (c) B's
+first spike still says left, and so does the order.
+
+**(a)** The window is 100 ms, which is 0.1 s. Divide each count by it.
+
+$$
+\begin{aligned}
+\text{A, left:} \quad \frac{4}{0.1} &= 40 \\[6pt]
+\text{A, right:} \quad \frac{2}{0.1} &= 20 \\[6pt]
+\text{B, left:} \quad \frac{2}{0.1} &= 20 \\[6pt]
+\text{B, right:} \quad \frac{2}{0.1} &= 20
+\end{aligned}
+$$
+
+**(b)**
+
+- **Neuron A.** Its rate is 40 after a left touch and 20 after a right one, so the rate tells them apart. Its first spike comes at 10 ms or at 30 ms, so
+  that reading tells them apart too.
+- **Neuron B.** Its rate is 20 on both sides and tells nothing. Its first spike comes at 40 ms after a left touch and at 15 ms after a right one. The
+  same rate does not make the neuron useless: its timing still carries the side.
+
+**(c)** Add the delay to each first spike of a left touch:
+
+$$
+\begin{aligned}
+\text{A:} \quad 10 + 25 &= 35 \\
+\text{B:} \quad 40 + 25 &= 65
+\end{aligned}
+$$
+
+- **B alone.** 65 ms is much later than the 15 ms of a right touch, so it still says left.
+- **A alone.** 35 ms is near the 30 ms of a right touch. Here A is the one that is misread.
+- **The order.** A comes before B, at 35 and 65 ms, as in a left touch without the delay. After a right touch B comes first, at 15 ms against 30 ms. The
+  order says left, and it does not need to know when the touch began: a delay shared by both neurons leaves it as it was.
+
+[Step 1 of the lab](l04_lab_neural_coding_evidence.md#step-1-two-readings-of-the-same-spikes) computes both readings with code.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**Rare touches, and a copy.** Two other invented neurons answer each touch with "many" or "few" spikes. For a given side, their responses are independent
+of each other. This is how often each one gives "many":
+
+| Neuron | After a left touch | After a right touch |
+|---|-----|-----|
+| **1** | 80% | 40% |
+| **2** | 90% | 30% |
+
+One touch in four is on the left.
+
+**(a)** Compute the likelihood ratio of "many" and of "few" for each neuron, left over right.
+
+**(b)** Compute the probability that the touch was on the left after each pair of responses: both "many"; neuron 1 "many" and neuron 2 "few"; neuron 1
+"few" and neuron 2 "many".
+
+**(c)** A third neuron always repeats neuron 2, and all three say "many". What is the probability of left? What would multiplying three ratios give?
+
+::: {.solucion}
+**Answer:** (a) Neuron 1: 2 for "many" and $\frac{1}{3}$ for "few". Neuron 2: 3 and $\frac{1}{7}$. (b) 0.67, 0.09 and 0.25. (c) 0.67, as with two neurons.
+Multiplying three ratios would give 0.86, which is too sure.
+
+**(a)** "Few" is what is left when the response is not "many": 20% and 60% for neuron 1, 10% and 70% for neuron 2.
+
+$$
+\begin{aligned}
+\text{neuron 1, many:} \quad \frac{0.80}{0.40} &= 2 \\[6pt]
+\text{neuron 1, few:} \quad \frac{0.20}{0.60} &= \frac{1}{3} \\[6pt]
+\text{neuron 2, many:} \quad \frac{0.90}{0.30} &= 3 \\[6pt]
+\text{neuron 2, few:} \quad \frac{0.10}{0.70} &= \frac{1}{7}
+\end{aligned}
+$$
+
+**(b)** One touch in four is on the left, so the odds before are
+
+$$
+\begin{aligned}
+\frac{0.25}{0.75} &= \frac{1}{3}
+\end{aligned}
+$$
+
+The two responses are independent for a given side, so their ratios can be multiplied. First the odds after, then the probability.
+
+Both "many":
+
+$$
+\begin{aligned}
+2 \times 3 \times \frac{1}{3} &= 2 && \text{odds after} \\[6pt]
+\frac{2}{1 + 2} &\approx 0.67 && \text{probability of left}
+\end{aligned}
+$$
+
+Neuron 1 "many", neuron 2 "few":
+
+$$
+\begin{aligned}
+2 \times \frac{1}{7} \times \frac{1}{3} &= \frac{2}{21} && \text{odds after} \\[6pt]
+\frac{2/21}{1 + 2/21} &\approx 0.09 && \text{probability of left}
+\end{aligned}
+$$
+
+Neuron 1 "few", neuron 2 "many":
+
+$$
+\begin{aligned}
+\frac{1}{3} \times 3 \times \frac{1}{3} &= \frac{1}{3} && \text{odds after} \\[6pt]
+\frac{1/3}{1 + 1/3} &= 0.25 && \text{probability of left}
+\end{aligned}
+$$
+
+"Few" is evidence too. In the second pair, the "few" of neuron 2 outweighs the "many" of neuron 1. In the third, the two ratios cancel, and the
+probability is the 0.25 it was before.
+
+**(c)** Neuron 3 always repeats neuron 2. Once neuron 2 has said "many", neuron 3 says it too, whichever side was touched. Its ratio is then 1, and the
+probability stays at 0.67. Counting the copy as a new witness would give
+
+$$
+\begin{aligned}
+2 \times 3 \times 3 \times \frac{1}{3} &= 6 && \text{odds, with the copy counted} \\[6pt]
+\frac{6}{1 + 6} &\approx 0.86 && \text{too sure}
+\end{aligned}
+$$
+
+[Step 2 of the lab](l04_lab_neural_coding_evidence.md#step-2-from-spikes-to-a-probability) goes from spikes to a probability with code.
+:::
+
+## An artificial unit
+
+#### Exercise 3 (Intermediate)
+
+**A unit, a step, and a claim.** Two more invented neurons answer a touch with "many" or "few", independently of each other for a given side. The likelihood
+ratios of "many", left over right, are 9 and 1.5, for neuron 1 and neuron 2. For each neuron, the ratio of "few" is the inverse of the ratio of "many". An
+artificial unit reads them: its input is 1 for "many" and $-1$ for "few".
+
+**(a)** Before the touch, left has a probability of $\frac{1}{2}$. Find the two weights and the bias that make $y$ the probability of left.
+
+**(b)** Compute $y$ when neuron 1 says "many" and neuron 2 "few", and when neuron 1 says "few" and neuron 2 "many". What would two equal weights answer?
+
+**(c)** What changes if one touch in four is on the left? Give $b$, and the first $y$ of (b) again.
+
+**(d)** Another unit starts with both weights and the bias at zero and takes one step of learning. The inputs are 1 and $-1$, the touch was on the right
+(target 0), and the step is 1. Give the new weights, the new bias, and the new $y$ for the same inputs.
+
+**(e)** Judge: "This network names as many pictures right as people do, so it sees as people do."
+
+::: {.solucion}
+**Answer:** (a) The weights are 2.20 and 0.41, and the bias is 0. (b) 0.86 and 0.14; two equal weights would answer $\frac{1}{2}$ both times. (c) Only the
+bias: $b \approx -1.10$, and $y \approx 0.67$. (d) The weights are $-0.5$ and $0.5$, the bias is $-0.5$, and $y \approx 0.18$. (e) Too strong.
+
+**(a)** The unit's formula says that the odds of its answer, $\frac{y}{1 - y}$, are $e^{s}$. So $s$ must be the natural logarithm of the odds after. Ratios
+multiply, and their logarithms add, which is what the unit does with its inputs. Each weight is then the logarithm of the ratio of "many":
+
+$$
+\begin{aligned}
+w_1 &= \ln 9 \\
+&\approx 2.20
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+w_2 &= \ln 1.5 \\
+&\approx 0.41
+\end{aligned}
+$$
+
+An input of $-1$ changes the sign, and minus the logarithm of a ratio is the logarithm of its inverse, the ratio of "few". The bias is the logarithm of the
+odds before. They are 1 here, so $b = \ln 1 = 0$.
+
+**(b)** "Many", "few":
+
+$$
+\begin{aligned}
+2.20 - 0.41 + 0 &= 1.79 && \text{the sum } s \\[6pt]
+\frac{1}{1 + e^{-1.79}} &\approx 0.86 && \text{the answer } y
+\end{aligned}
+$$
+
+"Few", "many":
+
+$$
+\begin{aligned}
+-2.20 + 0.41 + 0 &= -1.79 && \text{the sum } s \\[6pt]
+\frac{1}{1 + e^{1.79}} &\approx 0.14 && \text{the answer } y
+\end{aligned}
+$$
+
+With two equal weights and a bias of 0, the two inputs cancel: $s = 0$ and $y = \frac{1}{2}$ in both cases, as if both neurons told as much.
+
+**(c)** The ratios of the neurons are the same, so the weights are too. Only the odds before change, from 1 to $\frac{1}{3}$, and with them the bias:
+
+$$
+\begin{aligned}
+b &= \ln \frac{1}{3} \\[6pt]
+&\approx -1.10
+\end{aligned}
+$$
+
+For "many", "few":
+
+$$
+\begin{aligned}
+2.20 - 0.41 - 1.10 &= 0.69 && \text{the sum } s \\[6pt]
+\frac{1}{1 + e^{-0.69}} &\approx 0.67 && \text{the answer } y
+\end{aligned}
+$$
+
+**(d)** With zero weights and bias, $s = 0$ and $y = 0.5$. The error is the target minus the answer, in that order:
+
+$$
+\begin{aligned}
+0 - 0.5 &= -0.5 && \text{the error} \\
+0 + 1 \times (-0.5) \times 1 &= -0.5 && \text{the new } w_1 \\
+0 + 1 \times (-0.5) \times (-1) &= 0.5 && \text{the new } w_2 \\
+0 + 1 \times (-0.5) \times 1 &= -0.5 && \text{the new bias}
+\end{aligned}
+$$
+
+For the same inputs, 1 and $-1$:
+
+$$
+\begin{aligned}
+(-0.5) \times 1 + 0.5 \times (-1) - 0.5 &= -1.5 && \text{the sum } s \\[6pt]
+\frac{1}{1 + e^{1.5}} &\approx 0.18 && \text{the answer } y
+\end{aligned}
+$$
+
+The answer went from 0.5 to 0.18, nearer to the target 0. Taking the error as $y$ minus the target would move it the other way, away from 0.
+
+**(e) Too strong.** Rewritten: "This network names as many of these pictures right as people do." The same score can be reached in another way. Critics say
+something similar of the match between such networks and the brain: the predictions may come from networks that share little with biological vision
+[contested]{.evidence key="c05"} ([the critics' article](https://doi.org/10.1017/S0140525X22002813)).
+
+In [Step 3 of the lab](l04_lab_neural_coding_evidence.md#step-3-a-unit-learns-to-weigh), a unit learns its weights.
+:::
+
+## From a place to a mind
+
+#### Exercise 4 (Intermediate)
+
+**Was it memory?** In 200 invented studies, 40 are of memory and 160 of other things. The table counts the studies in which each of two places was active.
+
+| Place | Active in memory studies (of 40) | Active in other studies (of 160) |
+|---|-----|-----|
+| **P** | 30 | 60 |
+| **Q** | 12 | 5 |
+
+**(a)** For each place, compute two proportions: active, given memory; and memory, given active.
+
+**(b)** For each place, compute the likelihood ratio of its activity, memory over other things.
+
+**(c)** One person has a new scan, in a situation where memory is at work 1 time in 10. Compute the probability of memory after activity in P, and after
+activity in Q.
+
+**(d)** Judge: "P was active, so she was remembering", and "Q is active in under a third of the memory studies, so its activity says nothing about memory."
+
+::: {.solucion}
+**Answer:** (a) P: 0.75 and 0.33. Q: 0.30 and 0.71. (b) 2.0 for P and 9.6 for Q. (c) 0.18 after activity in P, and 0.52 after activity in Q. (d) The first is
+too strong; the second is not supported.
+
+**(a)** The first proportion divides by all the memory studies. The second divides by all the studies in which the place was active: $30 + 60 = 90$ for P, and
+$12 + 5 = 17$ for Q.
+
+$$
+\begin{aligned}
+\text{P, active given memory:} \quad \frac{30}{40} &= 0.75 \\[6pt]
+\text{P, memory given active:} \quad \frac{30}{90} &\approx 0.33 \\[6pt]
+\text{Q, active given memory:} \quad \frac{12}{40} &= 0.30 \\[6pt]
+\text{Q, memory given active:} \quad \frac{12}{17} &\approx 0.71
+\end{aligned}
+$$
+
+The two directions are different questions, and here they even order the two places in opposite ways.
+
+**(b)** Divide how often the place is active in memory studies by how often it is active in the others.
+
+$$
+\begin{aligned}
+\text{P:} && \frac{30/40}{60/160} &= 2.0 \\[6pt]
+\text{Q:} && \frac{12/40}{5/160} &= 9.6
+\end{aligned}
+$$
+
+**(c)** In the table memory is 1 study in 5, but in this situation it is at work 1 time in 10. The odds before come from the situation:
+$\frac{0.1}{0.9} = \frac{1}{9}$.
+
+After activity in P:
+
+$$
+\begin{aligned}
+2.0 \times \frac{1}{9} &\approx 0.222 && \text{odds after} \\[6pt]
+\frac{0.222}{1 + 0.222} &\approx 0.18 && \text{probability of memory}
+\end{aligned}
+$$
+
+After activity in Q:
+
+$$
+\begin{aligned}
+9.6 \times \frac{1}{9} &\approx 1.067 && \text{odds after} \\[6pt]
+\frac{1.067}{1 + 1.067} &\approx 0.52 && \text{probability of memory}
+\end{aligned}
+$$
+
+**(d)**
+
+- **"P was active, so she was remembering": too strong.** Rewritten: "P's activity makes memory somewhat more probable." It went from 0.10 to 0.18.
+- **"Q is active in under a third of the memory studies, so its activity says nothing about memory": not supported.** Q's activity says more than P's, with a
+  ratio of 9.6 against 2.0, because Q is rarely active in the other studies. It is Q's silence that says little: Q is silent in most studies of both kinds.
+
+[Section 3 of the concept page](l04_concept_neural_coding_evidence.qmd#c3-reverse) explains this kind of inference.
+:::
+
+## From a result to a claim
+
+#### Exercise 5 (Intermediate)
+
+**Music lessons and reading.** A survey of 80 invented children asks whether they take music lessons, and how much is read at home. Each cell gives the number
+of children and their mean reading score.
+
+| Home | With lessons | Without lessons |
+|---|-----|-----|
+| **Much is read** | 30 children, mean 82 | 10 children, mean 80 |
+| **Little is read** | 10 children, mean 62 | 30 children, mean 60 |
+
+**(a)** Compute the mean score of all the children with lessons, the mean of all those without, and the difference.
+
+**(b)** Compute the difference in each kind of home. What is the third cause, and how does it move both the lessons and the score?
+
+**(c)** Does the difference that is left show that lessons help? Name a rival explanation.
+
+**(d)** Name one rival explanation that each of these designs leaves open: a mother tells how her son improved; one survey like this one; a draw decides
+which of 80 children get lessons this year.
+
+::: {.solucion}
+**Answer:** (a) 77 with lessons and 65 without: a difference of 12. (b) 2 in both kinds of home; the third cause is how much is read at home. (c) No. (d) For
+example: he would have improved anyway, being older; a third cause; chance.
+
+**(a)** Each mean counts every child, so each cell weighs as many times as it has children.
+
+$$
+\begin{aligned}
+\text{with lessons:} && \frac{30 \times 82 + 10 \times 62}{40} &= 77 \\[6pt]
+\text{without:} && \frac{10 \times 80 + 30 \times 60}{40} &= 65 \\[6pt]
+\text{difference:} && 77 - 65 &= 12
+\end{aligned}
+$$
+
+**(b)** Compare children from the same kind of home:
+
+$$
+\begin{aligned}
+\text{much is read:} \quad 82 - 80 &= 2 \\
+\text{little is read:} \quad 62 - 60 &= 2
+\end{aligned}
+$$
+
+The third cause is how much is read at home. It moves both. Where much is read, more children have lessons, 30 of 40 against 10 of 40. They also read better
+there, with or without lessons: 82 and 80 against 62 and 60. Most of the 12 points came from comparing different homes.
+
+**(c)** No. Holding one cause equal leaves the others free. The 2 points could come from
+
+- a cause that was not measured, such as the time a parent has;
+- the other direction: children who read well may be the ones who are given lessons;
+- chance.
+
+**(d)**
+
+| Design | A rival that it leaves |
+|-----|-------|
+| **A mother tells how her son improved** | He would have improved anyway, being older. |
+| **One survey like this one** | A third cause. |
+| **A draw decides who gets lessons** | Chance, or children who stop going. |
+
+The home does not decide who wins a draw, so a third cause that is there before it can differ between the groups only by chance.
+[Step 4 of the lab](l04_lab_neural_coding_evidence.md#step-4-hold-age-equal-or-toss-a-coin) compares holding a cause equal with a draw.
+:::
+
+#### Exercise 6 (Advanced)
+
+**How many findings are true?** Of 1000 invented ideas, 200 are true. Each one is tested in a study with a power of 50%: half of the true ideas come out
+significant. Of the false ones, 5% come out significant.
+
+**(a)** How many results are significant, and what share of them is true? What would the share be if 500 of the 1000 ideas were true, and all else stayed as it is?
+
+**(b)** From here on, 200 ideas are true again. All the significant ones are tested again, with new people and the same power. How many are significant again, and what share of those is true?
+
+**(c)** What share of the first significant results is significant again?
+
+**(d)** A real project repeated 100 studies published in three psychology journals, with high-powered designs. Of the original studies, 97% had significant
+results; of the repeats, 36% [supported]{.evidence key="c19"} ([the project's report](https://doi.org/10.1126/science.aac4716)). Judge: "So most of those first
+results were false."
+
+::: {.solucion}
+**Answer:** (a) 140, of which a share of 0.71 is true; it would be 0.91 with 500 true ideas. (b) 52, of which 0.96 is true. (c) 0.37. (d) Too strong.
+
+**(a)** There are 800 false ideas, and the 5% is taken of them, not of all 1000.
+
+$$
+\begin{aligned}
+0.50 \times 200 &= 100 && \text{true and significant} \\
+0.05 \times 800 &= 40 && \text{false and significant} \\
+100 + 40 &= 140 && \text{significant} \\[6pt]
+\frac{100}{140} &\approx 0.71 && \text{share true}
+\end{aligned}
+$$
+
+With 500 true ideas, 500 are false:
+
+$$
+\begin{aligned}
+0.50 \times 500 &= 250 && \text{true and significant} \\
+0.05 \times 500 &= 25 && \text{false and significant} \\
+250 + 25 &= 275 && \text{significant} \\[6pt]
+\frac{250}{275} &\approx 0.91 && \text{share true}
+\end{aligned}
+$$
+
+The power and the 5% are the same. Only the prior changed, from 0.20 to 0.50, and the share that is true went up from 0.71 to 0.91.
+
+**(b)** With 200 true ideas, the second round starts from 100 true ideas and 40 false ones.
+
+$$
+\begin{aligned}
+0.50 \times 100 &= 50 && \text{true and significant again} \\
+0.05 \times 40 &= 2 && \text{false and significant again} \\
+50 + 2 &= 52 && \text{significant again} \\[6pt]
+\frac{50}{52} &\approx 0.96 && \text{share true}
+\end{aligned}
+$$
+
+**(c)**
+
+$$
+\begin{aligned}
+\frac{52}{140} &\approx 0.37
+\end{aligned}
+$$
+
+"Not significant again" is not the same as "false": of the 88 that did not come back, 50 are true. It is still some evidence against an idea, because a false
+idea fails to come back more often than a true one.
+
+**(d) Too strong.** Rewritten: "Many of those first results did not come back; some were probably false, and how many depends on the power of the repeats."
+
+In (c), few came back and yet most of the first results were true, because the power was only 50%. Now let the repeats have a power of 90%, and let $p$ be the
+true share of the first results. If 36% come back,
+
+$$
+\begin{aligned}
+0.36 &= 0.90p + 0.05(1 - p) \\
+0.36 &= 0.05 + 0.85p \\
+0.31 &= 0.85p \\
+p &\approx 0.36
+\end{aligned}
+$$
+
+and then most of the first results would be false. The same return of about a third fits both stories. The project's repeats had high-powered designs, so (c)
+alone does not explain its 36%, and this calculation is no model of the project.
+
+Do high-powered designs settle it, then, for "false"? Not by themselves. A power is planned for an expected effect. If the first studies made the effect look too large, as small
+ones can ([Exercise 1 of the lab](l04_lab_neural_coding_evidence.md#exercise-1-small-studies-large-effects) simulates it), the real power is lower than planned. This is a possibility, not a
+finding about this project.
+:::
+
+## Case file
+
+#### Exercise 7 (Advanced)
+
+**Case file: a man of 46.** This is a published case
+([the published report](https://doi.org/10.3389/fneur.2020.593680); its title gives the answer away, so open it last). For four months a man of 46 has had
+worsening memory, slowed responses and trouble finding words. In the last month came trouble with calculation and trembling muscles, then heavy legs and double
+vision. On admission his doctors find
+
+- slurred speech;
+- brief jerks of the arms;
+- 14 of 30 points on the MMSE, a short test of cognition [supported]{.evidence key="c25"} (the same report).
+
+At first they suspected sporadic Creutzfeldt-Jakob disease (CJD), a terminal disease of the brain [supported]{.evidence key="c29"} (the same report). The report
+does not say when, among the results below, they suspected it.
+
+**(1)** Write your hypothesis, a rival that could be treated, and a number: the probability you give to CJD.
+
+Then open the four results one at a time. After each one, decide whether it changes your number, and only then open the reply to it.
+
+::: {.solucion title="Result 1: blood, scan, EEG and fluid"}
+Routine blood tests are normal. A diffusion-weighted MRI shows no specific abnormality. The EEG shows a mild slowing, without periodic sharp waves. In the
+cerebrospinal fluid, the fluid around the brain, the protein and the cells are raised. Tests for infection are negative [supported]{.evidence key="c26"} (the
+same report).
+
+**Does it change your number?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+Nothing here settles it. If you moved your number a little, write down which finding moved it, and whether you think that finding is rarer with CJD or without it.
+:::
+
+::: {.solucion title="Result 2: a protein in the fluid"}
+The 14-3-3 protein in his cerebrospinal fluid is strongly positive [supported]{.evidence key="c27"} (the same report).
+
+How much is that worth? A guideline of 2012 studied this test in people with suspected sporadic CJD. It found
+
+- a **sensitivity** of 92%: the share of the people with CJD whose test is positive;
+- a **specificity** of 80%: the share of the people without CJD whose test is negative;
+- a likelihood ratio of 4.7 for a positive test [supported]{.evidence key="c24"} ([the guideline](https://doi.org/10.1212/WNL.0b013e31826d5fc3)).
+
+The guideline has since been retired, in 2024 [supported]{.evidence key="c35"}
+([its page at the American Academy of Neurology](https://www.aan.com/Guidelines/home/GuidelineDetail/565)).
+
+**Does it change your number?** Use the published ratio. Compute the probability of CJD after this test from 20%, from 50% and from 90%, and then from your own
+number, before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It should: 20% becomes 0.54, 50% becomes 0.82, and 90% becomes 0.98. One test, three answers.
+
+The two percentages give nearly the published ratio:
+
+$$
+\begin{aligned}
+\frac{0.92}{1 - 0.80} &= 4.6
+\end{aligned}
+$$
+
+With the published 4.7, from 20%, where the odds before are $\frac{0.20}{0.80} = 0.25$:
+
+$$
+\begin{aligned}
+4.7 \times 0.25 &= 1.175 && \text{odds after} \\[6pt]
+\frac{1.175}{1 + 1.175} &\approx 0.54 && \text{probability of CJD}
+\end{aligned}
+$$
+
+From 50%, where the odds before are 1:
+
+$$
+\begin{aligned}
+4.7 \times 1 &= 4.7 && \text{odds after} \\[6pt]
+\frac{4.7}{1 + 4.7} &\approx 0.82 && \text{probability of CJD}
+\end{aligned}
+$$
+
+From 90%, where the odds before are $\frac{0.90}{0.10} = 9$:
+
+$$
+\begin{aligned}
+4.7 \times 9 &= 42.3 && \text{odds after} \\[6pt]
+\frac{42.3}{1 + 42.3} &\approx 0.98 && \text{probability of CJD}
+\end{aligned}
+$$
+:::
+
+::: {.solucion title="Result 3: antibodies in the fluid"}
+Antibodies to the NMDA receptor, one of the receptors for glutamate, are found in his cerebrospinal fluid [supported]{.evidence key="c27"} (the same report).
+
+**Does it change your number?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+Yes: a rival that can be treated, an inflammation of the brain with these antibodies, is now much more probable. It is not proof. Low levels of these antibodies
+were found in a few people with CJD, but the report's authors call this man's level, 1 to 100, high [supported]{.evidence key="c29"} (the same report).
+:::
+
+::: {.solucion title="Result 4: the months that followed"}
+He was given immunoglobulin, a treatment of the immune system. After five days his MMSE rose from 14 to 19 of 30. His family refused further treatment. Eighteen
+months after the first examination it was 24 of 30, he could help with his work again, and he remained in remission without further treatment
+[supported]{.evidence key="c28"} (the same report).
+
+**Does it change your number?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 4"}
+Yes: a lasting remission speaks strongly against a terminal disease. Compare the number you wrote in (1) with the one you would write now.
+:::
+
+**(2)** Judge: "The test finds 92% of the people with CJD, so after a positive test the probability is 92%."
+
+**(3)** Fill a table of four rows for him: symptoms and signs, syndrome, etiology, mechanism. Where the report does not settle a row, say so.
+
+::: {.solucion}
+**Answer:** (1) CJD is a reasonable first thought, and an inflammation of the brain is a rival that could be treated. (2) Too strong. (3) The table below.
+
+**(1)** His doctors suspected CJD at first too. That is no mistake. The mistake would be to keep the first hypothesis to the end, against results 3 and 4.
+
+**(2) Too strong.** Rewritten: "A positive test makes CJD more probable; how much depends on the number before." The 92% answers another question: how often the
+test is positive, given CJD. The probability of CJD, given a positive test, can be under it or over it: 0.54 from 20%, and 0.98 from 90%.
+
+**(3)**
+
+| Question | His answer |
+|-------|---------------------|
+| **Symptoms and signs** | Symptoms, told as the history of the months before: worsening memory, slowed responses, trouble finding words and calculating, trembling muscles, heavy legs, double vision. Signs, found by the examiners on admission: slurred speech, brief jerks of the arms, 14 of 30 on the MMSE |
+| **Syndrome** | an encephalitis, an inflammation of the brain |
+| **Etiology** | an immune reaction, with antibodies to the NMDA receptor. What started it is not told |
+| **Mechanism** | in cultured neurons, such antibodies reduce the number of NMDA receptors at the surface of the cell [supported]{.evidence key="c30"} ([the study of the antibodies](https://doi.org/10.1016/S1474-4422(08)70224-2)) |
+
+A symptom is what the person notices, and a sign is what an examiner finds. We are not told here who noticed the slowed responses; our tables put both kinds in one row.
+
+The mechanism was seen in cultured neurons, not measured in this man. What a receptor does at a synapse is in
+[section 3 of the concept page of L02](l02_concept_neurons_synapses_plasticity.qmd#c3-synapse).
+:::
+
+## Judge a plan, judge a claim
+
+#### Exercise 8 (Intermediate)
+
+**An attention game for schools.** An invented company sells a game for children. In its study, 12 children played the game for a month. Of 20 measures taken
+before and after, one improved significantly: attention. This is its next plan:
+
+1. Schools start the game, and parents are told at the end of the year.
+2. Children who take a medicine for attention stop it for the month, "to see the game's own effect".
+3. The test is run in a poor district, and the game will be sold at a price that district cannot pay.
+
+**(a)** Give three rivals of "the game improves attention".
+
+**(b)** If the game does nothing, each measure has a 5% chance of coming out significant. If the 20 measures are independent, what is the chance that at least
+one does?
+
+**(c)** Which of the three principles of [section 5 of the concept page](l04_concept_neural_coding_evidence.qmd#c5-judge) does each step of the plan break?
+Repair each step.
+
+**(d)** Judge: "With so weak a study, the game does nothing."
+
+::: {.solucion}
+**Answer:** (a) Chance among 20 measures; practice with the test, or a month's growth; another event of that month. (b) 0.64. (c) Step 1 breaks respect for
+persons, step 2 beneficence, and step 3 justice. (d) Not supported.
+
+**(a)**
+
+- **Chance.** With 20 measures, one can come out significant with no effect at all, as (b) shows.
+- **Practice or growth.** The children took the same measures twice, and they were a month older the second time.
+- **Another event of that month,** at school or at home.
+
+Nobody was compared: no group of children went without the game, so the study cannot tell these rivals from an effect of the game.
+
+**(b)** At least one is the opposite of none, and none means that all 20 stay not significant:
+
+$$
+\begin{aligned}
+1 - 0.95^{20} &\approx 0.64
+\end{aligned}
+$$
+
+**(c)**
+
+| Step | Principle that it breaks | Repair |
+|-----|-----|---------|
+| **1** | respect for persons | Ask the parents before the game starts, free to refuse, and ask the children too. The school's consent alone is not enough. |
+| **2** | beneficence | Nobody stops a treatment for the study. |
+| **3** | justice | Those who bear the test share the gain: the game is free for that district. |
+
+**(d) Not supported.** The study is poor evidence for an effect, and that is not evidence that there is none. "Not shown" is not "shown to be nothing".
+:::
+
+#### Exercise 9 (Advanced)
+
+**Hormones and dementia.** Three real studies asked whether hormone therapy changes the risk of dementia.
+
+- **2001, a meta-analysis of observational studies.** A meta-analysis pools the results of several studies. Hormone replacement therapy went with a lower risk of dementia: an odds ratio of 0.66 (95% interval 0.53 to
+  0.82). It found no randomized trial on this risk [supported]{.evidence key="c16"} ([the 2001 meta-analysis](https://doi.org/10.1001/jama.285.11.1489)). This
+  odds ratio is the odds of dementia in users over those in the others; it is not a likelihood ratio. The 95% interval holds the values of the ratio that fit the
+  data well, and a ratio of 1 means no difference.
+- **2003, a randomized, double-blind trial.** Double-blind: neither the women nor those who judged the results knew who took what. Women of 65 or more took estrogen plus progestin, or a placebo, for about four years. Probable dementia was diagnosed
+  in 40 of 2229 with the hormones and in 21 of 2303 with the placebo: a hazard ratio, how many times the risk, of 2.05 (95% interval 1.21 to 3.48)
+  [supported]{.evidence key="c17"} ([the 2003 trial](https://doi.org/10.1001/jama.289.20.2651)).
+- **2012, an observational study.** Women who had used hormones within five years of menopause had less Alzheimer disease; those who began later did not
+  [contested]{.evidence key="c18"} ([the 2012 study](https://doi.org/10.1212/WNL.0b013e318271f823)).
+
+**(a)** Here are two rival explanations of why 2001 and 2003 disagree: the users in the observational studies were healthier already; or the age at the start
+matters. What does each one say of the lower risk of 2001?
+
+**(b)** What study could tell the two apart, and what does each explanation predict for it?
+
+**(c)** Judge each sentence, and rewrite the ones that are too strong:
+
+1. "In the studies gathered in 2001, hormone use went with less dementia."
+2. "Being a meta-analysis, the 2001 study outranks the trial."
+3. "In these women of 65 or more, this combination raised the risk of probable dementia."
+4. "The trial shows that hormones raise the risk at any age."
+5. "The 2012 study proves that hormones protect if started early."
+
+::: {.solucion}
+**Answer:** (a) By the first, the lower risk was no effect of the hormones; by the second it could be one, in women who began early. (b) A randomized trial that
+begins near menopause and lasts until dementia can appear: healthier users alone predict no protection, and timing predicts some. (c) 1 and 3 fit the evidence; 2 is
+not supported; 4 and 5 are too strong.
+
+**(a)**
+
+- **Healthier users.** People who use preventive medicines, hormone therapy among them, can be healthier than those who do not for reasons other than the medicine
+  [supported]{.evidence key="c15"} ([a study of healthy user bias](https://doi.org/10.1136/openhrt-2016-000417)). By this explanation, the lower risk of 2001 was no
+  effect of the hormones.
+- **The age at the start.** By this explanation, the lower risk of 2001 could be an effect of the hormones, in women who began early. The women of the trial were
+  65 or more.
+
+**(b)** A randomized trial that begins near menopause and lasts until dementia can appear. A draw decides who gets the hormones, so healthier women do not choose
+them more often.
+
+| If the only reason is | The trial would find |
+|-----|-----|
+| **healthier users** | no protection |
+| **the age at the start** | some protection |
+
+**(c)**
+
+1. **Fits the evidence.** It says what went together in those studies, and gives no cause.
+2. **Not supported.** Gathering studies reduces chance, but keeps a bias that they share, as healthier users would be. Its authors themselves warned of possible
+   biases and confounders. The evidence pyramid orders designs by the rivals they usually leave; it is not a ranking of papers.
+3. **Fits the evidence.** There was a random draw, a placebo, and an interval that lies wholly above 1.
+4. **Too strong.** The trial had no woman under 65. What it shows is sentence 3: "In these women of 65 or more, this combination raised the risk of probable
+   dementia."
+5. **Too strong.** The study was observational, so healthier users are possible here too. Rewritten: "Early users had less Alzheimer disease; the timing may
+   matter."
+
+**Since then.** A systematic review of 2025 found no evidence that the therapy raises or lowers the risk of dementia, and no significant effect by timing. The
+certainty of its evidence went from moderate to very low [supported]{.evidence key="c34"} ([the 2025 review](https://doi.org/10.1016/j.lanhl.2025.100803)). Being the
+newest does not make a study the verdict: ask of it, too, which rivals it leaves.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**A count taken for a rate** (Exercise 1). "After a left touch, neuron A's rate is 4."
+
+Incorrect: 4 is the number of spikes. It was not divided by the window, a tenth of a second.
+
+Right: $\frac{4}{0.1} = 40$ spikes a second.
+:::
+
+::: {.error-comun}
+**The prior left out** (Exercise 2). "Both neurons say many, so the odds of left are $2 \times 3 = 6$."
+
+Incorrect: 6 is the ratio of the two responses together. The odds before are missing, and one touch in four is on the left.
+
+Right: $2 \times 3 \times \frac{1}{3} = 2$, a probability of 0.67.
+:::
+
+::: {.error-comun}
+**A ratio used as a weight** (Exercise 3). "The ratios are 9 and 1.5, so the weights are 9 and 1.5."
+
+Incorrect: the unit adds, and ratios are to be multiplied. With these weights, $y$ is not the probability of left.
+
+Right: the weights are the logarithms of the ratios, $\ln 9 \approx 2.20$ and $\ln 1.5 \approx 0.41$.
+:::
+
+::: {.error-comun}
+**Two means averaged as if the groups were equal** (Exercise 5). "With lessons the means are 82 and 62, so together the mean is 72."
+
+Incorrect: 30 children have the mean of 82, and 10 have the mean of 62.
+
+Right: $\frac{30 \times 82 + 10 \times 62}{40} = 77$.
+:::
+
+**A special case: a ratio of 1.** A response that is as frequent with the event as without it has a likelihood ratio of 1. The odds after are then the odds before:
+a ratio of 1 leaves every prior where it was. That is why the copy of Exercise 2 (c) added nothing.

@@ -4,7 +4,7 @@ website:
     contents:
     - text: Home
       href: index.qmd
-    - section: Unit I — Foundations and Methods of Neuroscience (L01–L03)
+    - section: Unit I — Foundations and Methods of Neuroscience (L01–L04)
       contents:
       - text: L01 · Functional neuroanatomy
         href: u01_foundations/l01_concept_functional_neuroanatomy.qmd
@@ -24,3 +24,9 @@ website:
         href: u01_foundations/l03_exercises_brain_networks_methods.qmd
       - text: <span class="nav-lnum">L03 · </span>Lab
         href: u01_foundations/l03_lab_brain_networks_methods.md
+      - text: L04 · Neural coding and evidence
+        href: u01_foundations/l04_concept_neural_coding_evidence.qmd
+      - text: <span class="nav-lnum">L04 · </span>Exercises
+        href: u01_foundations/l04_exercises_neural_coding_evidence.qmd
+      - text: <span class="nav-lnum">L04 · </span>Lab
+        href: u01_foundations/l04_lab_neural_coding_evidence.md

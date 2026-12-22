@@ -1,0 +1,463 @@
+---
+title: "Neural Coding, Inference, and Evidence: How Much a Signal or a Study Shows"
+unit: "I"
+lesson: 4
+type: concept
+tags: [neural code, Bayes' rule, artificial unit, reverse inference, confounder, statistical power, research ethics]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Read** a neuron's spikes: (a) compute its rate and the time of its first spike, and tell which of them separates two events; (b) compute the probability of an event from responses and a prior, counting copied evidence once. *(Apply)*
+- **Compare** an artificial unit with a neuron: (a) compute the unit's answer and one step of its learning; (b) tell what a match between a network and a brain shows, and what it leaves open. *(Analyze)*
+- **Analyze** a reverse inference: from a table of studies, compute how far a place's activity supports a mental process, and tell what makes the support strong or weak. *(Analyze)*
+- **Analyze** a causal claim: (a) compare two groups with and without holding a third cause equal; (b) name the rival explanations that a study's design leaves open. *(Analyze)*
+- **Compute** what share of significant results is true, and use it to say what power, prior and a second study change. *(Apply)*
+- **Evaluate** research: (a) judge a claim against its evidence, and rewrite it when it claims too much; (b) judge a plan by three ethical principles, and repair it. *(Evaluate)*
+
+> **Where this sits:** Lesson 3 asked what each method can show about a whole brain. This lesson asks how much one result shows, whether it is a neuron's response, a scan or a study. It uses probabilities, averages and natural logarithms.
+
+> **Practice:** [Lab — Neural Coding, Inference, and Evidence](l04_lab_neural_coding_evidence.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u01_foundations/l04_lab_neural_coding_evidence.ipynb) ·
+> [Exercises with solutions](l04_exercises_neural_coding_evidence.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 5, except the part marked "read later", with Steps 1, 2 and 4 of the lab where the page
+> calls for them. The part marked "read later", the closing sections from **To read later** on, Steps 3 and 5, the lab's two exercises and the exercise page are for studying
+> on your own. This page works every small example by hand, so you can follow it without the lab.
+
+## Before you start {#before-you-start}
+
+Three ideas of Lessons 1 to 3 come back here. Answer before you open the box.
+
+1. From Lesson 3: a person has lost test B and kept test A. What single explanation could give this, and what would speak against it?
+2. From Lesson 2: the model neuron gets a stronger steady current. What changes, the size of each spike or their number in a second?
+3. From Lesson 1: one claim is labeled *supported* and another *contested*. What is the difference?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. One shared resource of which test B needs more. Another person with the opposite pattern would speak against it, if the scores are reliable.
+2. Their number in a second. Each spike is the same fixed swing of the voltage.
+3. Studies point to the first, but they are few or the matter is not yet settled. On the second, researchers disagree.
+:::
+
+## Why this matters {#why-this-matters}
+
+**What can a bright spot say?** The key claims on this page carry the labels of Lesson 1 (*established*, *supported*, *contested*, *fictional*), defined in [section 4 of Lesson 1's concept page](l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+In 2007 an opinion piece in a newspaper told of voters who had looked at photos of a candidate. Activity was seen in the amygdala, "a brain area linked to anxiety", and it was read as a feeling about the candidate. A later piece in the same newspaper used unpublished fMRI data to infer that people are "in love" with their phones [supported]{.evidence key="c12"} ([a review that quotes both](https://doi.org/10.1016/j.neuron.2011.11.001)).
+
+Lesson 3 said what a scan shows: a place was active. So each piece makes two different claims, "this place was active" and "this person felt that". How far can one go back, from the place to the feeling?
+
+::: {#brain-l04-amygdala .brain-explorer regions="amygdala" view=left others=10 zoom=1.6}
+![The amygdala, seen from the left.](figures/l04_amygdala.png)
+
+The person's left side, front at the left of the picture, with the rest of the brain faint. The amygdala is the small colored shape, taller than it is long, and behind it a part of its twin on the right side shows. It lies inside the front of the temporal lobe. The right half of the model is the left one mirrored, and the boundaries are those of one atlas.
+:::
+
+Make a guess now. Which would convince you more that a person felt fear: activity in a place that is active in almost every study of fear, or in one that is almost never active without fear? Section 3 answers.
+
+This course reads nobody's mind from a scan. It starts smaller, with one neuron and one touch.
+
+## 1. Reading a neuron
+
+### How many, or how soon? {#c1-codes}
+
+You feel a touch, on the left or on the right of a fingertip. All that the rest of the nervous system gets is spikes, and each spike of a neuron is the same swing. So the news must be in how many there are, or in when they come. Ask what differs in the spikes, then read that.
+
+A **neural code** is the way a neuron's spikes depend on an event. A *reading* is a way to use those spikes, and the *reader* is whoever uses them, another neuron or a scientist. Two simple readings are the **rate**, the spikes counted in a window divided by its length, and the **first-spike time**:
+
+$$\text{rate} = \frac{\text{spikes in the window}}{\text{length of the window}}$$
+
+Here are two invented neurons, each after one touch on the left and one on the right. The window is the first 200 ms, which is 0.2 s.
+
+![The spikes of two invented neurons after a touch on the left (blue) and on the right (orange).](assets/l04_spikes.svg){#fig-spikes width="100%" fig-alt="Two panels, one a neuron, with time from 0 to 200 milliseconds since the touch began. Each has two rows of ticks, left touch above right touch. Neuron 1: left at 20, 60, 100, 140 and 180; right at 90 and 170. Neuron 2: left at 45, 110 and 170; right at 70, 120 and 160."}
+
+In @fig-spikes, neuron 1 fires 5 times after the left touch and 2 times after the right one. Its rates are $5/0.2 = 25$ and $2/0.2 = 10$ spikes a second. Neuron 2 fires 3 times after each, so its rate is $3/0.2 = 15$ both times.
+
+| | Spikes, left (ms) | Spikes, right (ms) | Rate, left and right | First spike, left and right |
+|---|---|---|---|---|
+| **Neuron 1** | 20, 60, 100, 140, 180 | 90, 170 | 25 and 10 a second | 20 and 90 ms |
+| **Neuron 2** | 45, 110, 170 | 70, 120, 160 | 15 and 15 a second | 45 and 70 ms |
+
+For neuron 1 both readings tell the two sides apart. For neuron 2 only the first spike does: a reader who counts its spikes learns nothing about the side.
+
+The first spike has a price. Its 45 ms are counted from the start of the touch, so the reader must know when the touch began. Two neurons together need no such clock. After the left touch neuron 1 fires first, at 20 ms against 45; after the right one neuron 2 does, at 70 ms against 90. The order is enough.
+
+Real fingertips offer something similar. In nerve fibers from human fingertips, the relative timing of the first spikes tells the direction of a force, faster than the fastest possible rate code [supported]{.evidence key="c01"} ([the study](https://doi.org/10.1038/nn1177)).
+
+Many neurons together can also say what one says poorly. In the arm area of a primate's motor cortex, each neuron was only broadly tuned to a direction of movement, but a weighted sum over a population of them pointed in the direction of the movement [supported]{.evidence key="c02"} ([the study](https://doi.org/10.1126/science.3749885)). Keep that weighted sum in mind for section 2.
+
+Run [Step 1 of the lab](l04_lab_neural_coding_evidence.md#step-1-two-readings-of-the-same-spikes) now; predict its (a) first.
+
+### How sure can the reader be? {#c1-bayes}
+
+One touch gave one list of spikes. Another left touch would give another list, and sometimes a misleading one. So let the same two neurons meet many touches, and let each say only "many" or "few" spikes. Neuron 1 says "many" after 80% of the left touches and after 20% of the right ones.
+
+Neuron 1 says "many". Was the touch on the left? Count 100 touches, half on each side. "Many" comes after 40 of the 50 left touches and after 10 of the 50 right ones, so
+
+$$\frac{40}{40 + 10} = 0.80$$
+
+Now suppose that left touches are rare, 20 of the 100. "Many" comes after 16 of the 20 left touches, and after 16 of the 80 right ones:
+
+$$\frac{16}{16 + 16} = 0.50$$
+
+The neuron did not change. What changed is how probable a left touch was before the response, the **prior**. The probability after the response is called the *posterior*. The same response means more or less, depending on what was likely before.
+
+That count, written for any event $E$ and any response $r$, is **Bayes' rule**. On top are the cases with the event and the response; below, all the cases with the response:
+
+$$P(E \mid r) = \frac{P(r \mid E)\,P(E)}{P(r \mid E)\,P(E) + P(r \mid \text{not } E)\,P(\text{not } E)}$$
+
+A second form is easier to use twice. It needs **odds**: how many times more probable an event is than its absence, $\text{odds} = \frac{P}{1 - P}$. A probability of 0.80 is odds of 4, "4 to 1", and odds of $o$ are a probability of $\frac{o}{1 + o}$. In odds, the rule is one product:
+
+$$\text{odds after} = \frac{P(r \mid E)}{P(r \mid \text{not } E)} \times \text{odds before}$$
+
+The fraction is the **likelihood ratio**: how many times more often the response comes with the event than without it. From here on, the *ratio*. For neuron 1, "many" has a ratio of $0.80/0.20 = 4$, and "few" one of $0.20/0.80 = 1/4$. A ratio over 1 raises the odds, one under 1 lowers them, and a ratio of 1 leaves them where they were.
+
+Take the rare left touches again. A prior of 0.20 is odds of $0.20/0.80 = 1/4$. After "many",
+
+$$\text{odds after} = 4 \times \frac{1}{4} = 1$$
+
+which is a probability of 0.50, as counted.
+
+Neuron 2 says "many" after 75% of the left touches and 25% of the right ones, so its ratios are 3 for "many" and 1/3 for "few". The two neurons are independent for a given side: once the side is fixed, what one says tells nothing about the other. Then their ratios may be multiplied. Stay with the rare left touches. Neuron 1's "many" took the odds from 1/4 to 1. If neuron 2 also says "many", they go to $3 \times 1 = 3$, a probability of $3/(1 + 3) = 0.75$.
+
+If they disagree, both still count. Now let half the touches be on the left again, so the odds before are 1. Neuron 1 says "many" and neuron 2 "few":
+
+$$\text{odds after} = 4 \times \frac{1}{3} \times 1 = \frac{4}{3}$$
+
+This is a probability of $\frac{4}{3} \big/ \frac{7}{3} = \frac{4}{7} \approx 0.57$, a little toward the side of the better neuron.
+
+### The same witness twice {#c1-copies}
+
+Before you multiply, ask whether the second piece of evidence is new.
+
+Give the reader a neuron 3 that always repeats neuron 1, and take 100 touches, half on each side. How often do both say "many"? After 40 left touches and 10 right ones, exactly the counts of neuron 1 alone. So the probability is still 0.80.
+
+A reader who does not know about the copy multiplies: $4 \times 4 = 16$, a probability of $16/17 \approx 0.94$. That reader is too sure. For a neuron 3 as good as neuron 1 and independent of it, 0.94 would be right. The rule did not fail; its condition did.
+
+::: {.callout-important title="When ratios multiply"}
+The ratios of two responses can be multiplied if the responses are independent, both when the event happens and when it does not. A response that only copies another adds nothing.
+:::
+
+Real neurons lie in between. In pairs of neurons recorded at the same time, the spike counts varied together only weakly; by a theoretical analysis, even this can limit substantially what a pool of neurons can signal [supported]{.evidence key="c03"} ([the study](https://doi.org/10.1038/370140a0)).
+
+The same holds for studies. Two reports on the same people are one piece of evidence, not two.
+
+Run [Step 2 of the lab](l04_lab_neural_coding_evidence.md#step-2-from-spikes-to-a-probability) now; predict its (a) first.
+
+## 2. A unit that reads
+
+### A sum that weighs evidence {#c2-unit}
+
+Who does the multiplying? It can be done by something that only adds, because multiplying ratios is adding their logarithms. Adding is what an **artificial unit** does.
+
+The unit multiplies each input by a **weight**, adds the products and one more number, the **bias**, and turns the sum into a number between 0 and 1:
+
+$$s = w_1x_1 + w_2x_2 + b, \qquad y = \frac{1}{1 + e^{-s}}$$
+
+```{mermaid}
+%%| label: fig-unit
+%%| fig-cap: "An artificial unit with two inputs."
+%%| fig-alt: "Boxes joined by arrows, from left to right. Input x1, input x2 and a box with the number 1 each have an arrow to the box sum s. The arrows are labeled w1, w2 and b. The sum has an arrow to the answer y, between 0 and 1."
+%%{init: {"flowchart": {"nodeSpacing": 30, "rankSpacing": 90, "padding": 10}}}%%
+flowchart LR
+  A["input x<sub>1</sub>"] -- "w<sub>1</sub>" --> S["sum s"]
+  B["input x<sub>2</sub>"] -- "w<sub>2</sub>" --> S
+  C["1"] -- "b" --> S
+  S --> Y["answer y,<br>between 0 and 1"]
+```
+
+In @fig-unit, $b$ is the bias. It enters like a weight whose input is always 1.
+
+Let us build one that reads our two neurons. The input is $1$ for "many" and $-1$ for "few". In both neurons "few" has the inverse ratio of "many", so one weight serves for both answers: $\ln 4$ for "many" from neuron 1, and $-\ln 4 = \ln\frac{1}{4}$ for its "few". With left touches in 1 of 5, the bias is the logarithm of the odds before:
+
+$$w_1 = \ln 4 \approx 1.39, \qquad w_2 = \ln 3 \approx 1.10, \qquad b = \ln\frac{1}{4} \approx -1.39$$
+
+Then $s$ is the logarithm of the odds after, and $y$ is the probability: if $o = e^{s}$ are the odds, $\frac{o}{1 + o} = \frac{1}{1 + e^{-s}}$.
+
+- **Both say "many":** $s = 1.39 + 1.10 - 1.39 = 1.10$ and $y = 0.75$, the answer that Bayes' rule gave in section 1.
+- **Neuron 1 says "many", neuron 2 "few":** $s = 1.39 - 1.10 - 1.39 = -1.10$ and $y = 0.25$.
+
+We chose those weights because we knew the ratios. A unit can also **learn from its errors**. The error is the target, the right answer, minus $y$. Each weight moves by a step times the error times its own input:
+
+$$w_i \leftarrow w_i + \text{step} \times (\text{target} - y) \times x_i$$
+
+The bias moves in the same way, with input 1. An error above 0 calls for a larger sum, so a weight goes up if its input is $1$ and down if it is $-1$.
+
+Do one step by hand. The weights and the bias start at 0, so $s = 0$ and $y = 1/2$: the unit has no opinion. The touch was on the left, so the target is 1. Neuron 1 said "many" and neuron 2 "few", so the inputs are $1$ and $-1$. With a step of $1/2$, the error is $1 - 1/2 = 1/2$, and
+
+$$w_1 = \frac{1}{2} \times \frac{1}{2} \times 1 = 0.25, \qquad w_2 = \frac{1}{2} \times \frac{1}{2} \times (-1) = -0.25, \qquad b = \frac{1}{2} \times \frac{1}{2} \times 1 = 0.25$$
+
+Show it the same inputs again:
+
+$$s = 0.25 \times 1 + (-0.25) \times (-1) + 0.25 = 0.75, \qquad y = \frac{1}{1 + e^{-0.75}} \approx 0.68$$
+
+That is nearer the target than $1/2$. Notice $w_2$: it is now negative, although a good weight for neuron 2 is 1.10. Neuron 2 misled the unit on this touch, and one touch is little to learn from. [Step 3 of the lab](l04_lab_neural_coding_evidence.md#step-3-a-unit-learns-to-weigh), for later, repeats this step many times.
+
+### Is the unit a neuron? {#c2-brain}
+
+A good prediction is not yet a mechanism. The unit was drawn with a neuron in mind, so put them side by side.
+
+| | Artificial unit | Neuron ([Lesson 2](l02_concept_neurons_synapses_plasticity.qmd#c2-lif)) |
+|---|---|---|
+| **Signals** | numbers in, one number out | spikes in time, and a voltage that leaks |
+| **Connections** | weights of either sign, which learning can turn | synapses that excite or inhibit by the channels they open |
+| **Learning** | from its error | in Lesson 2's timing rule, from the times of two spikes |
+
+An artificial **network** joins many units in layers, and the answers of one layer are the inputs of the next. Two things warn against taking a unit for a neuron, a result and an open question:
+
+- To reproduce a realistic model of one neuron of the cortex, an artificial network needed five to eight layers [supported]{.evidence key="c07"} ([the study](https://doi.org/10.1016/j.neuron.2021.07.002)).
+- Whether the cortex learns with anything like the error signals of deep networks, those with many layers, is contested [contested]{.evidence key="c06"} ([a review](https://doi.org/10.1038/s41583-020-0277-3)).
+
+There is a likeness too. A network trained to recognize objects, and not fitted to neurons, was highly predictive of the responses of neurons in the highest area of the ventral visual cortex [supported]{.evidence key="c04"} ([the study](https://doi.org/10.1073/pnas.1403112111)). Whether such networks are good models of human vision is contested: critics argue, among other things, that the good predictions may come from networks that share little with biological vision [contested]{.evidence key="c05"} ([the critique](https://doi.org/10.1017/S0140525X22002813)).
+
+As in Lesson 3, a claim gets one of three verdicts. It **fits the evidence** if it claims no more than the evidence shows. It is **too strong** if a weaker version of the same claim fits. It is **not supported** if the evidence goes against it, or is no evidence for it, and no such version is left.
+
+Judge this one: "This network predicts these neurons, so the visual cortex works like it." It is too strong. The match shows that the prediction can be made, not that the brain makes it in the same way. Rewritten: "This network predicts much of what these neurons do; other models might predict it too."
+
+### Reading a real recording {#c2-recording}
+
+*Read later.* In Lesson 3's [recording of person 1](l03_concept_brain_networks_methods.qmd#c3-rhythm), the rhythm from 8 to 12 cycles a second at the back of the head grew when the eyes closed. Could a unit read the eyes from it? The data are two real minutes, one with open eyes and one with closed eyes, from the [EEG Motor Movement/Imagery Dataset](https://doi.org/10.13026/C28G6P) (Schalk, 2009).
+
+This unit has one input, the strength of that rhythm in a piece of 2 seconds. It is trained on the first half of each minute, and then it is tried on the second half, which it never saw. That order matters: try a reader on data it has not seen.
+
+- With open eyes, it reads 15 of 15 new pieces as open.
+- With closed eyes, it reads 14 of 15 new pieces as closed.
+
+This is an inference from a signal back to a state, with its errors counted. It covers two states and one person.
+
+Two questions stay open. Each state was one recording, so did the unit read the eyes, or only which of two recordings this was? [Step 5 of the lab](l04_lab_neural_coding_evidence.md#step-5-read-the-eyes-from-the-rhythm) goes into it. And would it read another person, whose rhythm may be weaker, or drift within the minute? That is [Exercise 2 of the lab](l04_lab_neural_coding_evidence.md#exercise-2-another-persons-eyes).
+
+## 3. From a place to a mind
+
+### From the place back to the feeling {#c3-reverse}
+
+Back to the amygdala and the voters. A **reverse inference** goes from the activity of a place to a mental process. It has the form of section 1: the activity is the response, and the process is the event. So the question is not "is it active in fear?", but "how much more often is it active in fear than without it?"
+
+Take two invented places, X and Y, in 200 studies, 50 of fear and 150 of other things. X was active in 40 of the fear studies and in 45 of the others; Y in 20 and in 5.
+
+![The studies in which each invented place was active, cut in fear (blue) and other things (gray).](assets/l04_places.svg){#fig-places width="90%" fig-alt="Two horizontal bars on an axis from 0 to 100 studies in which the place was active. Place X: 40 studies of fear and 45 of other things, 85 in all. Place Y: 20 studies of fear and 5 of other things, 25 in all."}
+
+Each bar of @fig-places holds the studies in which a place was active, and the blue share of the bar is what a reverse inference asks for. X is active in most fear studies, $40/50 = 0.80$, and Y only in $20/50 = 0.40$. Read backward, the order turns around:
+
+$$P(\text{fear} \mid \text{X active}) = \frac{40}{85} \approx 0.47, \qquad P(\text{fear} \mid \text{Y active}) = \frac{20}{25} = 0.80$$
+
+X says less because it is active in many of the other studies too. The ratios say it in one number each:
+
+$$\text{X: } \frac{40/50}{45/150} \approx 2.7, \qquad \text{Y: } \frac{20/50}{5/150} = 12.0$$
+
+So the answer to the guess is the second place, the one that is almost never active without fear. A place like that is called **selective**. A place that is active in many tasks says little about any one of them.
+
+Reverse inference is not valid as a deduction, but it can give some information, and how much is limited by how selective the place is [established]{.evidence key="c08"} ([a review](https://doi.org/10.1016/j.tics.2005.12.004)). Here are real numbers, from analyses of published imaging studies:
+
+- **Broca's area, for language:** a ratio of 2.3, which is weak evidence [supported]{.evidence key="c09"} ([the review](https://doi.org/10.1016/j.neuron.2011.11.001)). It takes a prior of $1/2$ to about 0.7, and a prior of $1/10$ only to 0.20.
+- **The ventral striatum, for reward:** a ratio of 9, considered moderately strong [supported]{.evidence key="c10"} ([the same review](https://doi.org/10.1016/j.neuron.2011.11.001)). It takes a prior of $1/10$, odds of $1/9$, to odds of 1, a probability of 0.50.
+- **The anterior insula**, folded cortex hidden by the lobes around it: it is among the places most often active in thousands of studies, so its activity supports only weak reverse inferences [supported]{.evidence key="c11"} ([the same review](https://doi.org/10.1016/j.neuron.2011.11.001)). It is a real X.
+
+And the amygdala? Fear consistently activates it, but other states, emotional and not, have been reported to activate it too [supported]{.evidence key="c13"} ([the study](https://doi.org/10.1038/nmeth.1635)). Now judge the two newspaper pieces:
+
+- "The amygdala was active" fits the evidence.
+- "They were anxious" is too strong without a ratio and a prior.
+- "In love" comes to us with no place, since the review names none. So nobody can even look for its ratio.
+
+The prior needs care as well. In our 200 studies, 1 in 4 is about fear. That is how often researchers in this invented database studied fear, not how often people feel it.
+
+## 4. From a result to a claim
+
+### Puzzles and memory {#c4-cause}
+
+People who do puzzles remember better, says a headline. Before you buy a book of puzzles, ask: who was compared with whom?
+
+Here are 100 invented people, 50 who do puzzles and 50 who do not, with the mean of a memory score in each group:
+
+| | With puzzles | Without puzzles |
+|---|---|---|
+| **Young** | 40 people, mean 30 | 10 people, mean 30 |
+| **Old** | 10 people, mean 20 | 40 people, mean 20 |
+
+All together, the two means are
+
+$$\text{with: } \frac{40 \times 30 + 10 \times 20}{50} = 28, \qquad \text{without: } \frac{10 \times 30 + 40 \times 20}{50} = 22$$
+
+a difference of 6 in favor of puzzles. Now hold age equal, and compare within a row. Among the young the difference is 0, and among the old it is 0. The whole difference came from age: here the young do more puzzles and also score higher.
+
+```{mermaid}
+%%| label: fig-cause
+%%| fig-cap: "A third cause: age moves both. The dashed arrow is the claim in question."
+%%| fig-alt: "Three boxes: age, puzzles and memory score. Solid arrows go from age to puzzles and from age to memory score. A dashed arrow with a question mark goes from puzzles to memory score."
+%%{init: {"flowchart": {"nodeSpacing": 60, "rankSpacing": 70, "padding": 10}}}%%
+flowchart LR
+  A["age"] --> P["puzzles"]
+  A --> M["memory score"]
+  P -. "?" .-> M
+```
+
+In @fig-cause, age is a **third cause**, also called a *confounder*: it moves both things, so they go together even if the dashed arrow does not exist. There are four common ways for two things to go together:
+
+1. The first causes the second: puzzles help memory.
+2. The second causes the first: a good memory leads to puzzles.
+3. A third cause moves both: age, here.
+4. Chance.
+
+Holding age equal worked because someone thought of age and measured it. What about the causes that nobody thought of? Let a coin decide who does puzzles. Then the two groups are alike on average in age, and in every other cause that was there before the coin. This is **randomization**. The rival that is left is chance, and it is smaller in larger groups.
+
+Run [Step 4 of the lab](l04_lab_neural_coding_evidence.md#step-4-hold-age-equal-or-toss-a-coin) now; predict its (a) first.
+
+### What each design leaves open {#c4-designs}
+
+The rivals that a study leaves depend on how it was built, its design. The **evidence hierarchy** puts designs in order by the rivals they usually leave, from many to few:
+
+| Design | What it compares | Main rival left |
+|---|---|---|
+| **A story or a single case** | nobody, or the person before | it would have happened anyway |
+| **An observational study** | groups as they come | a third cause, or the other direction |
+| **A randomized trial** | groups drawn at random | chance, if it is small; people who drop out |
+| **A systematic review** | many studies, gathered by a rule | any bias that its studies share; chance is smaller |
+
+The order is a guide, not a verdict. The usual picture is a pyramid with systematic reviews at the top, but the design alone does not fix how certain the evidence is [supported]{.evidence key="c14"} ([an article on the pyramid](https://doi.org/10.1136/ebmed-2016-110401)). A study can be better or worse than its design.
+
+The first row of the table has its uses too. One case can show that something can happen, as each person of [Lesson 3's pair](l03_concept_brain_networks_methods.qmd#why-this-matters) did. And some questions have no trial: nobody draws at random who gets a stroke.
+
+### A thousand ideas {#c4-repeat}
+
+Chance is a rival too, and studies have a rule for it. A result is called **significant** if it would be rare were there no effect. Here "rare" means 5% of the time. The **power** of a study is the chance that it finds an effect that is there.
+
+A result is significant. How probable is it that the idea is true? Not 95%. Count, as with the touches. Take 1000 invented ideas, of which 100 are true, and test them all with a power of 80%:
+
+```{mermaid}
+%%| label: fig-ideas
+%%| fig-cap: "A thousand invented ideas, tested with a power of 80%. The significant results have a thick border."
+%%| fig-alt: "A tree from top to bottom. 1000 ideas split into 100 true and 900 false. The 100 true split into 80 significant and 20 not. The 900 false split into 45 significant and 855 not. The boxes with 80 and 45 have a thick border."
+%%{init: {"flowchart": {"nodeSpacing": 30, "rankSpacing": 40, "padding": 10}}}%%
+flowchart TB
+  I["1000 ideas"] --> T["100 true"]
+  I --> F["900 false"]
+  T --> TS["80 significant"]
+  T --> TN["20 not"]
+  F --> FS["45 significant"]
+  F --> FN["855 not"]
+  style TS stroke-width:4px
+  style FS stroke-width:4px
+```
+
+Follow the thick borders in @fig-ideas. On average, 80 true ideas are found, and 5% of the 900 false ones, 45, come out significant too. Of these 125 results, the share that is true is
+
+$$\frac{80}{80 + 45} = 0.64$$
+
+With a power of 20%, only 20 of the true ideas are found, and the 45 false ones are still there:
+
+$$\frac{20}{20 + 45} \approx 0.31$$
+
+Now go back to a power of 80%, and let only 20 of the 1000 ideas be true. Then 16 true ideas are found, and 5% of the 980 false ones, 49, come out significant:
+
+$$\frac{16}{16 + 49} \approx 0.25$$
+
+With 100 true ideas it was 0.64. Only the prior changed.
+
+So, after a significant result, ask how probable the idea was before. The share that is true depends on that prior, on the power, and on the 5% [established]{.evidence key="c22"} ([an essay on false findings](https://doi.org/10.1371/journal.pmed.0020124)). It is Bayes' rule again. "Significant" is the response, and its ratio is the power over 5%: $0.80/0.05 = 16$ with a power of 80%, and $0.20/0.05 = 4$ with one of 20%.
+
+What helps is to look again. Take the 125 significant ideas of the first count, in @fig-ideas, and test them all once more, with new people and a power of 80%. Of the 80 true ones, 64 are found again. Of the 45 false ones, 5% come back, 2.25 on average. The share that is true among those significant twice is
+
+$$\frac{64}{64 + 2.25} \approx 0.97$$
+
+These are toy numbers. How is the real thing?
+
+- **Power:** the average power of neuroscience studies is very low, which also makes the effects that are found look too large [supported]{.evidence key="c20"} ([an analysis](https://doi.org/10.1038/nrn3475)).
+- **Repeating:** a project repeated 100 studies published in psychology journals. Of the originals, 97% had significant results; of the repetitions, 36% [supported]{.evidence key="c19"} ([the project](https://doi.org/10.1126/science.aac4716)).
+- **The analysis:** 70 teams tested the same nine hypotheses on the same fMRI data. No two teams had identical workflows, and the results varied sizeably [supported]{.evidence key="c21"} ([the study](https://doi.org/10.1038/s41586-020-2314-9)).
+
+So share the data and the code, and repeat. On this page, to *reproduce* a result is to get the same result from the same data, and to *replicate* it is to find it again in new data. The second study of our 125 ideas was a **replication**.
+
+## 5. Judge a claim, judge a plan
+
+### A cure on the screen {#c5-judge}
+
+This example comes from *Neuropositive*, an episode of the series *Perception* (season 2, episode 7). Everything you need of it is here.
+
+A man was told that he had a brain tumor, and a coach convinced him to stop chemotherapy. Now the coach calls the man's cure proof that his mental exercises work [fictional]{.evidence key="c31"} ([transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e07)). The man's doctor suggests another cause: the chemotherapy may have acted late. Later the doctor admits that the first scan, the one with the tumor, was another patient's [fictional]{.evidence key="c32"} ([the same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e07)).
+
+First ask whether the thing to be explained happened. Then ask four more questions:
+
+| Question | Here |
+|---|---|
+| **Is the fact itself right?** | No. The scan with the tumor was not his, so there is no cure to explain. |
+| **Compared with whom?** | Nobody. |
+| **Which rivals are left?** | The other treatment, and a mistake. The mistake was the answer. |
+| **How probable was it before?** | The story offers no evidence that such exercises cure a tumor. |
+| **Has anyone found it again?** | Nobody that the story names. |
+
+"His cure proves that the exercises work" is not supported. Without a cure there is no weaker version to keep.
+
+A plan needs another kind of judgment: not only whether it could show something, but whether it treats people well. The Belmont Report of 1979 set three principles for research with people [established]{.evidence key="c23"} ([a history of the report](https://doi.org/10.1007/s40592-022-00165-5)). Each one is a question for any plan:
+
+- **Respect for persons:** do people decide, informed and free, and are the vulnerable protected? An invented plan scans people without telling them that it is research. Repair: tell them first, and accept a no.
+- **Beneficence:** is the harm as small as it can be, and worth the benefit?
+- **Justice:** who bears the burden, and who gains? Another invented plan tries a drug only on prisoners, and the drug is then sold to others. Repair: choose people who could gain from it.
+
+And beneficence? The coach had a man stop a treatment for an idea for which he offers no study. That goes against beneficence: a large possible harm, and no known benefit. This is a judgment of a story, and not advice about anyone's treatment.
+
+## To read later {#to-read-later}
+
+What do our toys leave out? Three things.
+
+1. **A count carries more than a word.** Our neurons say "many" or "few". A reader who has the count itself can tell 5 spikes from 3, and give each count its own ratio.
+2. **Does the brain use Bayes' rule?** In section 2 a sum could do it. That something can be done with sums does not show that the brain does it, and whether brains compute by this rule is contested: critics answer that there is little or no evidence for it [contested]{.evidence key="c33"} ([the critique](https://doi.org/10.1037/a0026450)).
+3. **Selection is a fifth way for two things to go together.** Holding a third thing equal can also mislead, when it is an *effect* of both. Take two unrelated illnesses, either of which can bring a person into a hospital. Among the people admitted, the two can seem related: whoever does not have the first is there for some other reason, and often that is the second. Comparing only admitted people held equal the wrong thing.
+
+## Common errors {#common-errors}
+
+- **"Neuron 1 says 'many' after 80% of left touches, so after 'many' the touch was on the left with 80%."** With half the touches on the left, yes. With 20 in 100 it is 0.50. The two probabilities answer different questions.
+- **"Two neurons say 'many', so I multiply twice."** Not if one copies the other. The copy adds nothing, and the reader ends up too sure.
+- **"X is active in most fear studies, so activity in X means fear."** Fear given activity in X is only 0.47, because X is active in many other studies too.
+- **"They go together, so puzzles help memory."** In our 100 people, age moved both, and with age held equal nothing was left.
+- **"It is significant at 5%, so it is 95% sure to be true."** In our thousand ideas, with 100 of them true, the share is 0.64 with a power of 80%, and 0.31 with a power of 20%. With only 20 true, it is 0.25 even with a power of 80%.
+- **"The network predicts the neurons, so it is how they work."** It shows that the prediction can be made. Another model might predict as well.
+
+## A frequent question {#a-frequent-question}
+
+**"If reverse inference is so weak, are scans useless?"** No. Weak evidence is still evidence. A ratio of 2 or 3 moves a belief a little, and several independent ones move it far: three independent ratios of 3 multiply to 27. What fails is one weak ratio taken for proof, or a prior forgotten.
+
+## Exercises
+
+- **Read a neuron's spikes:** [Exercise 1 on the exercise page](l04_exercises_neural_coding_evidence.qmd#exercise-1-basic), two more neurons; and [Exercise 2 on the exercise page](l04_exercises_neural_coding_evidence.qmd#exercise-2-intermediate), rare touches and a copy.
+- **Compare a unit with a neuron:** [Exercise 3 on the exercise page](l04_exercises_neural_coding_evidence.qmd#exercise-3-intermediate), a unit, a step and a claim.
+- **Analyze a reverse inference:** [Exercise 4 on the exercise page](l04_exercises_neural_coding_evidence.qmd#exercise-4-intermediate), whether it was memory.
+- **Analyze a causal claim:** [Exercise 5 on the exercise page](l04_exercises_neural_coding_evidence.qmd#exercise-5-intermediate), music lessons and reading; and [Exercise 9 on the exercise page](l04_exercises_neural_coding_evidence.qmd#exercise-9-advanced), hormones and dementia, which asks you to judge claims too.
+- **Compute what share of results is true:** [Exercise 6 on the exercise page](l04_exercises_neural_coding_evidence.qmd#exercise-6-advanced), how many findings are true; and [Exercise 1 of the lab](l04_lab_neural_coding_evidence.md#exercise-1-small-studies-large-effects), small studies and large effects.
+- **Evaluate research:** [Exercise 7 on the exercise page](l04_exercises_neural_coding_evidence.qmd#exercise-7-advanced), a case file, which uses Bayes' rule too; [Exercise 8 on the exercise page](l04_exercises_neural_coding_evidence.qmd#exercise-8-intermediate), an attention game for schools; and [Exercise 2 of the lab](l04_lab_neural_coding_evidence.md#exercise-2-another-persons-eyes), another person's eyes.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|---|
+| **Neural code, rate, first-spike time** | to tell two events apart from spikes | rate: spikes in a window divided by its length; a reading works only if it differs between the events |
+| **Prior, likelihood ratio, Bayes' rule** | to say how probable an event is after a response | odds after: the ratio times the odds before; ratio: $\frac{P(r \mid E)}{P(r \mid \text{not } E)}$; odds: $\frac{P}{1-P}$ |
+| **Independent evidence** | before multiplying two ratios | multiply if the responses are independent, with the event and without it; a copy adds nothing |
+| **Artificial unit** | to weigh several inputs | $s=w_1x_1+w_2x_2+b$ and $y=\frac{1}{1+e^{-s}}$; learning: each weight moves by step times error times input |
+| **Match and mechanism** | when a network predicts neurons | the prediction can be made; the brain need not work like the network |
+| **Reverse inference, selective** | to go from an active place to a mental process | the ratio: how much more often the place is active with the process than without it; then the prior |
+| **Third cause, randomization** | when two things go together | four common ways: one causes the other, in either direction, a third cause, chance; hold a measured cause equal, or draw the groups at random |
+| **Evidence hierarchy** | to see what a design leaves open | single case, observational study, randomized trial, systematic review: a guide, not a verdict |
+| **Significant, power, replication** | to say how probable a finding is | ratio of a significant result: power over 5%; a second, independent finding raises the share that is true |
+| **Respect for persons, beneficence, justice** | to judge a plan with people | they decide, informed and free; much benefit and little harm; burdens and benefits shared fairly |
+
+## Key points
+
+- A neuron can tell two events apart by its rate, by the time of its first spike, or by both; a reading works only if it differs between the events.
+- A response moves a prior by its likelihood ratio; responses that are independent, for a given event and without it, multiply their ratios, and a copy of a response adds nothing.
+- An artificial unit adds weighted inputs and learns from its error; a network that predicts neurons shows that the prediction can be made, not that the brain works like it.
+- From an active place to a mental process, what counts is how much more often the place is active with the process than without it, and how probable the process was before.
+- Two things can go together because of a third cause; comparing like with like removes a third cause that was measured, and a random draw balances the others on average.
+- One significant result can be false, more often when power is low or the idea was improbable; a second, independent study that finds it again makes it firmer.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page.
+
+- **From a scan back to a mental state:** [Inferring Mental States from Neuroimaging Data](https://doi.org/10.1016/j.neuron.2011.11.001), a review of reverse inference, with the two newspaper pieces of this lesson.
+- **How designs are ranked, and why the order is only a guide:** [New Evidence Pyramid](https://doi.org/10.1136/ebmed-2016-110401), a short article.
+- **How many findings are false:** [Why Most Published Research Findings Are False](https://doi.org/10.1371/journal.pmed.0020124), the essay behind the count of section 4.
