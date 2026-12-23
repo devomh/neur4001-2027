@@ -1,0 +1,511 @@
+---
+title: "Memory Systems and Implicit Learning: What Is Remembered Without Recollecting It"
+unit: "III"
+lesson: 9
+type: concept
+tags: [working memory, episodic memory, semantic memory, implicit memory, priming, dissociation, consolidation, Hopfield network, implicit bias]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** which memory a task needs: (a) from a description, tell working, episodic and semantic memory, skill or habit, priming and conditioning apart; (b) from the scores of people or groups, say what a dissociation shows and which simpler explanation is left. *(Analyze)*
+- **Measure** memory that is not reported: (a) compute a priming score against words that were not read; (b) from response times, separate the learning of a repeated order from general practice. *(Apply)*
+- **Use** a Hopfield network: (a) compute its weights and recall a memory from a wrong or incomplete cue; (b) predict and measure what wrong cues, too many memories and cut links do, and say what the network leaves out. *(Apply)*
+- **Analyze** how a memory outlasts its first store: (a) in a model of two stores, tell when it survives the loss of the fast one; (b) tell which findings separate two accounts of consolidation, and which fit both. *(Analyze)*
+- **Evaluate** a claim about memory or implicit bias: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 8 kept apart what is detected, what is felt and what is reported. This lesson does the same with the past: what someone has learned can show in what they do, and be missing from what they can tell.
+
+> **Practice:** [Lab — Memory Systems and Implicit Learning](l09_lab_memory_systems_implicit_learning.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u03_memory_language/l09_lab_memory_systems_implicit_learning.ipynb) ·
+> [Exercises with solutions](l09_exercises_memory_systems_implicit_learning.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with Step 2 of the lab where the page calls for it, and closes with the
+> **Key points**. The two parts marked *Read later*, section 5, the closing sections from **To read later** on, Steps 1 and 3 to 5, the lab's two exercises and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+What a person reports and what a person does can come apart. Lessons 8, 6 and 3 each met a case. Answer before you open the box.
+
+1. From Lesson 8: a person tells sharp from blunt, and leaves the hand under the pin without any reaction. Was the harm not detected?
+2. From Lesson 6: a person says that a face is unknown, and the skin's response is larger for it than for strangers. What is this called?
+3. From Lesson 3: one test is lost and another preserved in one person. Which simpler explanation is left?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. It was detected. The usual reaction is missing.
+2. Hidden recognition.
+3. One shared resource, of which the lost test needs more.
+:::
+
+## Why this matters {#why-this-matters}
+
+A man learns to trace a star that he sees only in a mirror. Over three days he keeps the skill, and at the end he has no recollection of having done it before [established]{.evidence key="c09"} ([The legacy of patient H.M.](https://doi.org/10.1016/j.neuron.2008.12.023)).
+
+Answer before you read on: what did he keep, and what did he lose?
+
+He is known in the literature by his initials, H.M., and Lesson 10 returns to him. A memory can show in what someone does and be missing from what they can tell. Section 1 gives names to the two halves of your answer.
+
+Now read these six words once, aloud. There is no need to learn them.
+
+> garden, stamp, planet, candle, forest, spoon
+
+This page gives no medical advice, and nothing here measures your memory: one reader's count shows nothing.
+
+## 1. More than one memory
+
+### Six things called memory {#c1-kinds}
+
+"I remember" can mean many things. There are different kinds of memory, supported by different brain systems [established]{.evidence key="c01"} ([review of memory systems](https://doi.org/10.1101/cshperspect.a021667)). Here is one invented evening of one person, with six of them:
+
+| Kind | What it keeps | That evening | Label and source |
+|---|---|---|---|
+| **Working memory** | a little, now, to use it | she repeats a door code until she has typed it | [established]{.evidence key="c04"} [same review](https://doi.org/10.1101/cshperspect.a021667) |
+| **Episodic memory** | an event of one time and place | she tells of last Saturday's concert, and with whom she went | [established]{.evidence key="c02"} [same review](https://doi.org/10.1101/cshperspect.a021667) |
+| **Semantic memory** | a fact about the world | she says that Vienna is in Austria | established, as for episodic memory ([same review](https://doi.org/10.1101/cshperspect.a021667)) |
+| **Skill or habit** | a way of doing something | she plays a scale without thinking of her fingers | [established]{.evidence key="c03"} [same review](https://doi.org/10.1101/cshperspect.a021667) |
+| **Priming** | a trace of a recent meeting with something | she reads a smudged word faster, having met it an hour ago | [established]{.evidence key="c05"} [same review](https://doi.org/10.1101/cshperspect.a021667) |
+| **Conditioning** | that one signal announces another | she blinks at a tone that has come before puffs of air | established, as for skill or habit ([same review](https://doi.org/10.1101/cshperspect.a021667)) |
+
+Working memory is [Lesson 7's](../u02_perception/l07_concept_attention_bottlenecks.qmd#c3-held): it holds a little for a short time. The other five can last longer, and they fall into two groups.
+
+- **Declarative memory** can be *recollected*, that is, brought to mind as an event or a fact. It is episodic or semantic.
+- **Nondeclarative memory**, also called **implicit memory**, shows in performance. It includes skills and habits (also called *procedural memory*), priming and simple conditioning.
+
+To name the memory that a task needs, ask in this order.
+
+1. Is it only held now? Then it is working memory.
+2. If it lasts, can it be recollected? An event relived is episodic; a fact is semantic.
+3. If it shows only in performance, what made it? Practice makes a skill or habit; one recent meeting, priming; one signal that announces another, conditioning.
+
+```{mermaid}
+%%| label: fig-kinds
+%%| fig-cap: "Six kinds of memory, by the questions that tell them apart."
+%%| fig-alt: "A tree from left to right. Memory divides into held only now, which is working memory, and lasting. Lasting divides into can be recollected, called declarative, and shows only in performance, called implicit. Declarative divides into an event relived, episodic, and a fact, semantic. Implicit divides into practice, a skill or habit; one recent meeting, priming; and one signal announces another, conditioning."
+%%{init: {"flowchart": {"nodeSpacing": 22, "rankSpacing": 40, "padding": 10}}}%%
+flowchart LR
+  M["memory"] ---> W["held only now:<br>working"]
+  M --> L["lasting"]
+  L --> D["can be recollected:<br>declarative"]
+  L --> I["shows only in<br>performance: implicit"]
+  D --> E["an event relived:<br>episodic"]
+  D --> S["a fact:<br>semantic"]
+  I --> K["practice:<br>skill or habit"]
+  I --> P["one recent meeting:<br>priming"]
+  I --> C["one signal announces<br>another: conditioning"]
+```
+
+Read @fig-kinds from the left: first, whether the memory lasts; then, whether it can be recollected; last, what is brought to mind, or what made it.
+
+Now the star. The man kept a skill. What he lost was the event: having practiced.
+
+### How the kinds are told apart {#c1-dissociate}
+
+Names are easy to give. What shows that two of them are more than names?
+
+Take two tests: a story to recall, and the star to trace. Rosa and Tomas are invented, and so are their $z$ scores. Lesson 3's [rule for scores](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms) holds here: a higher $z$ is better, a score is lost at $z \le -2$, preserved at $z \ge -1$, and undecided between them.
+
+| | Story recalled | Star traced |
+|---|---|---|
+| **Rosa** | $-3.1$, lost | $-0.2$, preserved |
+| **Tomas** | $-0.4$, preserved | $-2.6$, lost |
+
+**Rosa alone.** One test is lost and the other preserved: a *dissociation*. It is tempting to say "two memories". But suppose that there is only one store, of 10 units, and that the story needs 8 of them and the star 4. Rosa has 6 left. That is too little for the story and enough for the star. [One shared resource](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-resource) explains her.
+
+**Now Tomas.** His pattern is the opposite. Whoever has the 8 units that the story needs also has the 4 that the star needs. So no loss from this one store can take the star and leave the story.
+
+One dissociation raises the question; two opposite ones answer part of it. They point to needs that are at least partly separate. They do not show, by themselves, two separate places in the brain.
+
+People have been compared in this way for several pairs of memories:
+
+| Compared | One pattern | The opposite |
+|---|---|---|
+| **Held now, or kept** | H.M. could repeat back six or seven digits; when his attention was diverted, he forgot the whole event [established]{.evidence key="c10"} ([The legacy of patient H.M.](https://doi.org/10.1016/j.neuron.2008.12.023)) | One person had an impaired span for words that are heard, and short-term and long-term memory for them were dissociated [supported]{.evidence key="c11"} ([case study](https://doi.org/10.1016/0028-3932(82)90101-4)) |
+| **Events, or facts** | Three people, with the hippocampus damaged early in life, had a pronounced amnesia for everyday episodes, and factual knowledge in the low average to average range [supported]{.evidence key="c12"} ([three cases](https://doi.org/10.1126/science.277.5324.376)) | Five people, with a loss of tissue in the temporal lobe, had a radically impoverished knowledge of living and man-made things, while their memory for the events of their life and of the day was relatively retained [supported]{.evidence key="c13"} ([five cases](https://doi.org/10.1093/brain/115.6.1783)) |
+| **The training, or the habit it leaves** | People with amnesia, a severe loss of memory for events and facts, learned a task little by little and normally, and had a severely impaired memory of the training [supported]{.evidence key="c14"} ([study of both groups](https://doi.org/10.1126/science.273.5280.1399)) | In the same study, people with Parkinson's disease did not learn the task, and remembered the training |
+
+Read the first row with care. Its second pattern comes from one person, and for heard words only.
+
+**A rival with one signal.** Is recognition (saying whether something was met before) separate from priming? That is contested. A model in which one memory signal drives both predicted many results in advance, and fitted the data better than the models with several signals [contested]{.evidence key="c15"} ([study of the models](https://doi.org/10.1037/a0025464)). Its critics answer that accounts with a single system have difficulty explaining double dissociations, and people at chance on tests of declarative memory whose priming is intact [contested]{.evidence key="c16"} ([review of memory systems](https://doi.org/10.1101/cshperspect.a021667)). One such person had profound amnesia: recognition was at chance, and priming fully intact [supported]{.evidence key="c19"} ([case study](https://doi.org/10.1037//0735-7044.111.4.850)). [Exercise 2 of the lab](l09_lab_memory_systems_implicit_learning.md#exercise-2-could-it-be-one-store) builds the rival.
+
+### Where, in a network {#c1-map}
+
+Different kinds of memory depend on different structures:
+
+| Memory | Depends on | Label and source |
+|---|---|---|
+| **Declarative** | the hippocampus and the cortex next to it, which makes up much of the parahippocampal gyrus | [established]{.evidence key="c06"} [review of memory systems](https://doi.org/10.1101/cshperspect.a021667) |
+| **Habits** | the striatum | [established]{.evidence key="c07"} [same review](https://doi.org/10.1101/cshperspect.a021667) |
+| **A conditioned blink; learned fear** | for the blink, the cerebellum and circuits of the brainstem, as shown largely in rabbits; for the fear, the amygdala | [established]{.evidence key="c08"} [same review](https://doi.org/10.1101/cshperspect.a021667) |
+
+:::: {#brain-l09-memory .brain-explorer regions="hippocampus parahippocampal striatum cerebellum amygdala" view=left others=15 zoom=1}
+![Five structures that take part in different kinds of memory, seen from the left.](figures/l09_memory.png)
+
+The brain from the left, with the front at the left of the picture. The hippocampus lies deep in the temporal lobe, with the parahippocampal gyrus under it and the amygdala in front of it. The striatum is higher, and nearer the middle of the brain. The cerebellum is behind and below. The colors only tell the structures apart. Other places take part too.
+::::
+
+No structure here is "the memory center". [Lesson 1's rule](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center) holds: what is lost after damage depended on something there. It does not follow that the memory lived there. Each structure is part of a network.
+
+## 2. Memory without recollection
+
+### The first word that comes to mind {#c2-priming}
+
+Complete each beginning with the first word that comes to mind. Write the twelve words down, quickly.
+
+> `MAR___`, `GAR___`, `STA___`, `BRI___`, `PLA___`, `WIN___`, `COT___`, `CAN___`, `SHE___`, `FOR___`, `PEN___`, `SPO___`
+
+Six of these beginnings belong to the words that you read aloud in [Why this matters](#why-this-matters). The other six belong to a second list, which you had not read. Now count: how many words of the first list did you write, and how many of the second?
+
+::: {.callout-note collapse="true" title="The second list"}
+
+market, bridge, window, cotton, shelf, pencil
+:::
+
+The first count minus the second is the idea of a priming score. Yours is no score, for two reasons. You knew that a list had come before. And one list may simply be easier to complete than the other; a study swaps the two lists between two groups.
+
+**Priming** is a better or faster answer to something because of a recent meeting with it. Its score is a difference: the share completed of the words that were read, minus the share completed of matched words that were not read. In points of percentage,
+
+$$
+\text{priming} = 100\left(\frac{\text{completed, read}}{\text{words read}} - \frac{\text{completed, not read}}{\text{words not read}}\right).
+$$
+
+An invented group completes 11 of 20 words read, and 3 of 20 words not read:
+
+$$
+100\left(\frac{11}{20} - \frac{3}{20}\right) = 55 - 15 = 40 \text{ points}.
+$$
+
+Why subtract? The 3 words were completed by people who had not read them. Without the second count, such guesses would count as memory.
+
+Does this memory need recollection? One study gave the same first letters with two instructions. Asked for the first word that came to mind, people with amnesia were normal. Asked to use the letters as a cue to recall the words, they were impaired [supported]{.evidence key="c17"} ([study of word completion](https://doi.org/10.1037//0278-7393.10.1.164)). So a normal priming score can come with a recollection that is lost. The effect did not stay: it faded at a normal rate, and reached chance after about 120 minutes [supported]{.evidence key="c18"} ([same study](https://doi.org/10.1037//0278-7393.10.1.164)).
+
+### Faster, but at what? {#c2-sequence}
+
+One of four places lights up, and you press its key. Then another lights up, and another. With practice, people get faster. But have they learned the order of the places, or only the task?
+
+Change the order, and see what the time does. Here are invented mean times for seven blocks. Blocks 2 to 5 and block 7 repeat one order of places. Blocks 1 and 6 do not.
+
+| Block | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|
+| **Order** | another | repeated | repeated | repeated | repeated | another | repeated |
+| **Mean time (ms)** | 530 | 512 | 494 | 482 | 470 | 508 | 466 |
+
+From block 1 to block 7 the time falls by $530 - 466 = 64$ ms. That fall mixes two things.
+
+- **The learned order.** In block 6 the repeated order is gone, and the answers get slower. Compare block 6 with the mean of the blocks around it:
+
+$$
+\begin{aligned}
+\frac{470 + 466}{2} &= 468 \\[6pt]
+508 - 468 &= 40 \text{ ms}
+\end{aligned}
+$$
+
+- **General practice.** Blocks 1 and 6 both lack the repeated order. Between them the time still falls, by $530 - 508 = 22$ ms.
+
+![Mean time in each of the seven blocks.](assets/l09_blocks.svg){#fig-blocks width="100%" fig-alt="Mean time in ms against block, 1 to 7. Filled circles, the repeated order: 512, 494, 482 and 470 in blocks 2 to 5, and 466 in block 7, joined by a dotted line. Empty circles, another order: 530 in block 1 and 508 in block 6. An arrow in block 6 goes up from the dotted line, at 468, to the empty circle, and is labelled learned order, 40 ms."}
+
+In @fig-blocks the dotted line passes under block 6 at 468 ms, the mean of its two neighbors. The arrow, from there up to the empty circle, is the learned order.
+
+A rise in block 6 counts as learning of the order if it is clear, and larger than in people for whom no order repeats. Without that comparison, anything else that slows people down in block 6 would count too.
+
+People with amnesia learned a repeated order in such a task, and were not aware that it repeated [supported]{.evidence key="c20"} ([study of the task](https://doi.org/10.1037//0278-7393.15.6.1047)). Is this learning fully normal in amnesia? That is contested: in a later study, people with amnesia looked normal on average, and did not learn the more complex regularities of the order as well as others do [contested]{.evidence key="c21"} ([later study](https://doi.org/10.1162/jocn.1997.9.4.522)).
+
+Later, [Step 1 of the lab](l09_lab_memory_systems_implicit_learning.md#step-1-two-scores-for-a-memory-that-nobody-reports) computes both scores.
+
+### Familiar, so it seems true {#c2-familiar}
+
+*Read later.* An effect of the past can feel like a property of the thing. Repeating a statement raises how true people judge it to be [established]{.evidence key="c22"} ([review of 51 studies](https://doi.org/10.1177/1088868309352251)). It happens also with people who know better. A proposed reason is that a repeated statement is easier to process [supported]{.evidence key="c23"} ([study of illusory truth](https://doi.org/10.1037/xge0000098)). On that account the ease comes from the repetition, and is taken for truth.
+
+A fear can also part from the memory of the event that caused it. The authors of the review of memory systems give this example: a child is knocked down by a large dog. That one event could leave a fear of large dogs, whether or not the event is remembered [supported]{.evidence key="c25"} ([review of memory systems](https://doi.org/10.1101/cshperspect.a021667)).
+
+Do not stretch this to every claim about hidden influences. That a hint changes what people go on to *do* is a separate claim. In one published result of this kind, people led to think of a professor then did better on questions of general knowledge than people led to think of a soccer hooligan. It did not come back in 23 direct replications [supported]{.evidence key="c24"} ([replication report](https://doi.org/10.1177/1745691618755704)).
+
+## 3. From a new memory to an old one
+
+### Two stores, one fast and one slow {#c3-consolidate}
+
+Early studies of memory loss found something odd: damage to the hippocampus impaired memories of the recent past, and typically spared those of the more remote past [contested]{.evidence key="c26"} ([review of consolidation](https://doi.org/10.1101/cshperspect.a021766)). The finding was disputed later, as [the next part](#c3-accounts) tells. How could an *older* memory be the safer one?
+
+Here is a model that can do it, with invented numbers. A new memory enters a **fast store** at full strength, 80, and fades there: at each step the fast store keeps half. Meanwhile it is copied into a **slow store**, which starts at 0 and gains, at each step, a quarter of what the fast store held. The slow store does not fade. The memory is recalled if the sum of the two is at least 25.
+
+With $F$ for the fast store, $S$ for the slow one, $f$ for the share that is kept and $g$ for the share that is gained,
+
+$$
+\begin{aligned}
+S_{\text{next}} &= S + gF \\
+F_{\text{next}} &= fF
+\end{aligned}
+$$
+
+Here $f = \frac{1}{2}$ and $g = \frac{1}{4}$. The first two steps of the slow store, by hand:
+
+$$
+\begin{aligned}
+0 + \tfrac{1}{4} \cdot 80 &= 20 \\
+20 + \tfrac{1}{4} \cdot 40 &= 30
+\end{aligned}
+$$
+
+| Step | Fast | Slow | Sum |
+|---|---|---|---|
+| 0 | 80 | 0 | 80 |
+| 1 | 40 | 20 | 60 |
+| 2 | 20 | 30 | 50 |
+| 3 | 10 | 35 | 45 |
+| 4 | 5 | 37.5 | 42.5 |
+
+![Strength of one memory in the two stores.](assets/l09_stores.svg){#fig-stores width="100%" fig-alt="Strength against step, 0 to 6. The fast store starts at 80 and halves at each step. The slow store starts at 0 and rises, quickly and then slowly, toward 40. The sum falls from 80 to about 40. A dashed line marks the limit for recall, 25: the sum stays above it, the fast store is under it from step 2 on, and the slow store is above it from step 2 on."}
+
+In @fig-stores the slow store crosses the dashed line between steps 1 and 2. From step 2 on, the memory can do without the fast store.
+
+**Lose the fast store.** Nothing more is copied, and only the slow store is left.
+
+- Lost at step 1: 20 is left, under 25. The memory is lost.
+- Lost at step 2: 30 is left. The memory is recalled.
+- A memory formed after the loss never enters: it has 0.
+
+So the loss costs the newest memories and spares older ones, as in the early finding.
+
+**Is it age, then?** Let another memory be copied more slowly, so that the slow store gains only a tenth. Its sums at steps 0 to 3 are 80, 48, 32 and 24. It is recalled only while the fast store helps, at steps 0 to 2, and it is forgotten by step 3 with no damage at all. Now lose the fast store at step 2. The first memory has 30 left; this one has 12. Same age, other fate.
+
+::: {.callout-important}
+In the model, what counts is how much was copied, not the date.
+:::
+
+Why have two stores? One proposal: a fast store can take in a new item without disturbing what is known, and a slow one, changed a little at a time, can find what many experiences have in common [supported]{.evidence key="c30"} ([paper on complementary learning systems](https://doi.org/10.1037/0033-295x.102.3.419)).
+
+The model's step has no length in days. It says what could happen, not how long it takes in a person. Later, [Step 5 of the lab](l09_lab_memory_systems_implicit_learning.md#step-5-two-stores) runs it.
+
+### Two accounts of old memories {#c3-accounts}
+
+Does a memory of an event ever become free of the hippocampus? Two accounts disagree.
+
+- **The standard account**, called *systems consolidation*: the hippocampus guides a reorganization of what is stored in the neocortex, until the memory becomes independent of the hippocampus [contested]{.evidence key="c27"} ([review of consolidation](https://doi.org/10.1101/cshperspect.a021766)). The model of two stores is a sketch of it.
+- **The rival**, the *multiple trace theory*: detailed memories of events need the hippocampus however old they are; the gist of events, and facts, would survive its damage [contested]{.evidence key="c28"} ([review of the rival account](https://doi.org/10.1146/annurev-psych-113011-143733)).
+
+To choose between them, look for something that they expect differently. Suppose that damage takes the whole hippocampus on both sides, and nothing else:
+
+| What is found afterwards | Standard account | Multiple trace theory | Does it tell them apart? |
+|---|---|---|---|
+| Recent events are lost | expected | expected | no |
+| Old facts are kept | expected | expected | no |
+| An old event is told with its details | expected | not expected | yes |
+
+A finding that both accounts expect separates nothing, however striking it is.
+
+Could a scan settle it? In scans, detailed memories of one's life engage the hippocampus however old they are. But [active is not the same as needed](../u01_foundations/l03_concept_brain_networks_methods.qmd#c1-network), and the two sides read the scans differently. Defenders of the standard account answer that the activity stores the act of recalling anew, and is not the old memory [contested]{.evidence key="c31"} ([review of the rival account](https://doi.org/10.1146/annurev-psych-113011-143733)).
+
+## 4. A network that recalls
+
+### Six units, two evenings {#c4-store}
+
+A song comes on in a café, and a whole evening is back. How could a part bring back the whole?
+
+A **Hopfield network** is a small model that can do it. It has **units**, each $+1$ or $-1$. Here there are six, and each says whether something was present ($+1$) or absent ($-1$). A **memory** is a pattern of all six. These two evenings are invented:
+
+| | friend | music | coffee | sea | dog | rain |
+|---|---|---|---|---|---|---|
+| **Café** | $+1$ | $+1$ | $+1$ | $-1$ | $-1$ | $-1$ |
+| **Beach** | $+1$ | $+1$ | $-1$ | $+1$ | $+1$ | $-1$ |
+
+**Store.** Every two units are joined by a link, and the link has a **weight**. In each memory, two units that are alike (both present, or both absent) add 1 to their link, and two that differ subtract 1. Take the friend's five links:
+
+| Friend's link to | music | coffee | sea | dog | rain |
+|---|---|---|---|---|---|
+| from the café | $1$ | $1$ | $-1$ | $-1$ | $-1$ |
+| from the beach | $1$ | $-1$ | $1$ | $1$ | $-1$ |
+| **Weight** | $2$ | $0$ | $0$ | $0$ | $-2$ |
+
+Each link stores a little of every memory. Where the two evenings disagree, they cancel.
+
+```{mermaid}
+%%| label: fig-friend
+%%| fig-cap: "The friend's two links whose weight is not 0."
+%%| fig-alt: "Three boxes in a row. Friend, in the middle, is joined to music by a link of weight plus 2 and to rain by a link of weight minus 2."
+%%{init: {"flowchart": {"nodeSpacing": 35, "rankSpacing": 110, "padding": 10}}}%%
+flowchart LR
+  M["music"] -- "weight +2" --- F["friend"]
+  F -- "weight #8722;2" --- R["rain"]
+```
+
+In both evenings the friend and the music are there, and the rain is not. The two links of @fig-friend keep just that.
+
+**Recall.** Give the network a **cue**: the café without the friend, $(-1, 1, 1, -1, -1, -1)$. The friend's unit is wrong. It now listens to the others: each one's state is multiplied by the weight of its link, and the products are added. The sum is the unit's **support**. Three of the friend's weights are 0, so music and rain decide:
+
+$$
+2 \cdot 1 + (-2) \cdot (-1) = 4
+$$
+
+The support is positive, so friend turns to $+1$. Next comes music: its support from friend and rain is $2 \cdot 1 + (-2) \cdot (-1) = 4$, and music is already $+1$. In the same way, each of the other four has a support of the sign that it already has. Nothing more changes. The network has **settled**, on the café.
+
+A cue can also be incomplete, with 0 for a unit that is unknown. With the friend unknown, and not wrong, the support is the same, 4, since a unit's own state is not in it. So friend turns to $+1$ again, and the café is back.
+
+**In formulas.** Write $p^m_i$ for the value of unit $i$ in memory $m$, and $s_i$ for its state now. The weight between units $i$ and $j$ is the sum, over the memories, of the product of their values. No unit is linked to itself:
+
+$$
+w_{ij} = \sum_m p^m_i p^m_j, \qquad w_{ii} = 0
+$$
+
+The support of unit $i$ is
+
+$$
+\sum_j w_{ij} s_j
+$$
+
+The units are visited in order. Each takes the sign of its support, or stays as it is if the support is 0. When a whole round changes nothing, the network has settled.
+
+This is [Lesson 4's unit](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c2-unit), which multiplies by weights and adds, here with no bias and only the sign as its answer. A weight grows when its two units are alike. That is [Lesson 2's plasticity](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c4-rule) without its timing.
+
+In Hopfield's network of 1982, a large enough part of a memory yields the whole [supported]{.evidence key="c33"} ([Hopfield's paper](https://doi.org/10.1073/pnas.79.8.2554)). The cue with one wrong unit is this lesson's own example.
+
+Now run [Step 2 of the lab](l09_lab_memory_systems_implicit_learning.md#step-2-store-two-evenings-recall-one).
+
+### Break the network {#c4-damage}
+
+Which link holds the café? Cut some and see. Take the same cue, the café without the friend.
+
+- Cut the link from friend to music. The friend's support is now $(-2) \cdot (-1) = 2$. It is still positive, and the café is still recalled.
+- Cut the link from friend to rain too. The support is $0$, so friend stays as it is, and wrong.
+
+No link holds a memory; each holds a part of all. So the first cut weakened the support and did not undo the recall.
+
+**A bad enough cue misleads even a whole network.** Take the beach, with friend and rain both wrong: $(-1, 1, -1, 1, 1, 1)$. Friend's support is $2 \cdot 1 + (-2) \cdot 1 = 0$, so it stays at $-1$. Then music has the support $2 \cdot (-1) + (-2) \cdot 1 = -4$, and turns to $-1$. There the network settles, on
+
+$$
+(-1, -1, -1, 1, 1, 1)
+$$
+
+Nobody stored this pattern. It is neither evening.
+
+**More units, more memories.** Now a network of 100 units, with random memories. In the cue, each unit is wrong with a chance of 10%. A run counts as recalled if at least 95% of the units end up right. The table gives the share of runs recalled:
+
+| Memories stored | Whole network | 6 of 10 links cut |
+|---|---|---|
+| 5 | 100% | 99% |
+| 10 | 98% | 74% |
+
+![Share of runs recalled, by the number of memories.](assets/l09_load.svg){#fig-load width="100%" fig-alt="Share of runs recalled, from 0 to 1, against the number of memories stored, 1 to 25. The whole network stays near 1 up to about 10 memories, and then falls to 0.43 at 20 and 0.20 at 25. With 6 of 10 links cut, the share stays near 1 up to about 7 memories, is 0.74 at 10, and is near 0 from about 17 on."}
+
+Two things spoil recall in @fig-load. One is the number of memories: with 20, even the whole network succeeds in only 43% of the runs. Every memory adds its products to the same links, so with many memories the others' part in a unit's support can outweigh the part of the memory that is wanted. The second thing is damage, and its cost depends on the first. The same damage costs more with 10 memories than with 5. At 25 the whole network succeeds in only 20% of the runs, so little is left to lose.
+
+These memories are random. Memories that are alike can disturb each other sooner: [Exercise 1 of the lab](l09_lab_memory_systems_implicit_learning.md#exercise-1-real-pictures-as-memories) tries it with pieces of photographs.
+
+### Is this a memory? {#c4-compare}
+
+*Read later.* The network resembles one ability: completing a whole from a part. Put it beside what this page calls memory:
+
+| Of memory | In the network |
+|---|---|
+| A cue brings back a whole | alike |
+| When and where something happened, and the sense of having been there (episodic) | left out |
+| Facts against events | left out: every memory is the same kind of pattern |
+| Skills learned by practice | left out |
+| Holding something now (working) | left out |
+| Forgetting with time | left out: the weights do not fade |
+| A second store | left out: there is one set of weights |
+
+Two more results are about the network only. With few memories stored, some damage costs it little, and then recall fails quickly ([Step 4 of the lab](l09_lab_memory_systems_implicit_learning.md#step-4-cut-the-links)); and many memories disturb each other. Whether a person's memory does the same is not shown here.
+
+One theory proposes that a part of the hippocampus, called CA3, works as a network of this family, and completes a whole memory from a part of it [supported]{.evidence key="c34"} ([review of the theory](https://doi.org/10.3389/fnsys.2013.00074)). That our six units recall an evening does not show it: [a match does not prove the mechanism](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c2-brain).
+
+## 5. What a test, and a screen, can say
+
+*Read later.*
+
+### A test of implicit bias {#c5-test}
+
+The past can shape a judgment without being recollected. Can a test show it? An **implicit measure** is a score of a task, such as a difference in response times. It is not an answer to a question about one's opinion.
+
+The *Implicit Association Test* compares two ideas. In one part, the first idea shares a key with pleasant words, and the second with unpleasant ones; in another part, the two ideas change keys. The difference in time is taken as a measure of how much more strongly one idea than another is associated with an attribute, such as "pleasant" [supported]{.evidence key="c37"} ([the study that presented the test](https://doi.org/10.1037//0022-3514.74.6.1464)). **Implicit bias** is the name often given to what such a difference is taken to show. Hold on to what was measured: a difference in times, over many trials, of one task. A longer time does not say why it was longer. Going from the time back to an attitude is an inference, like going [from a place in the brain back to a feeling](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c3-reverse).
+
+**Does it predict what people do?** A *meta-analysis* puts the results of many studies together. Those on this test give no simple answer:
+
+- One found that it predicts racial and ethnic discrimination poorly, except for measures of brain activity [contested]{.evidence key="c39"} ([meta-analysis of 2013](https://doi.org/10.1037/a0032734)).
+- Another found that the relation varies greatly with how a study is done [contested]{.evidence key="c40"} ([meta-analysis of 2019](https://doi.org/10.1037/amp0000364)).
+
+**If the score changes, does behavior change?** Over 492 studies, procedures could change implicit measures, but the changes in the measures did not mediate changes in behavior: they were not the path to a change in what people did [supported]{.evidence key="c41"} ([meta-analysis of 492 studies](https://doi.org/10.1037/pspa0000160)).
+
+So the score is a result of a task. It predicts behavior weakly or variably, and it is not a verdict on a person.
+
+### One episode, three lines {#c5-screen}
+
+You do not need the episode to follow this part. In *Dirty*, an episode of the television series *Perception*, a lecturer speaks about implicit memory. The lecture is right that the past works unseen, and quick about how much. The verdicts are Lesson 3's:
+
+- **fits the evidence:** the sentence claims no more than the evidence shows;
+- **too strong:** a weaker version of the same claim fits it;
+- **not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+**A permanent imprint.** Every moment we experience is said to leave a permanent imprint on our brains, which shapes how we perceive things later, and this is called implicit memory [fictional]{.evidence key="c43"} ([transcript of Dirty](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e10)). *Too strong.* Neither "every" nor "permanent" is shown: in [the study of section 2](#c2-priming), a priming effect reached chance after about 120 minutes. Rewritten: "Past experience can shape what we do without being recollected."
+
+**A constant reminder.** Implicit memory is said to be constantly reminding us to be careful [fictional]{.evidence key="c44"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e10)). *Too strong.* It also holds skills and priming, as in [the table of section 1](#c1-kinds), and a skill is no warning. Rewritten, with [the example of the dog](#c2-familiar): "One bad event could leave a fear, whether or not it is remembered."
+
+**Things as they really are.** Our biases are said to be able to prevent us from seeing things as they really are [fictional]{.evidence key="c45"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e10)). *Fits the evidence*, for judgments of truth: [repeated statements](#c2-familiar) are judged more truthful than new ones, even by people who know better.
+
+## To read later {#to-read-later}
+
+**Recalling is also learning.** Students who took recall tests on a text remembered more of it after 2 days or 1 week than students who read it again the same number of times. After 5 minutes it was the other way round [supported]{.evidence key="c32"} ([study of test-enhanced learning](https://doi.org/10.1111/j.1467-9280.2006.01693.x)). That is why each lesson opens with questions.
+
+**Opposites.** A Hopfield network that stores a pattern stores its opposite too. Turn every $+1$ into $-1$ and every $-1$ into $+1$: the product of two units stays the same, and so do all the weights. The strange pattern of [section 4](#c4-damage) is the café, turned over.
+
+**Checkpoint for the dossier (week 5).** Choose the topic of your final project. Write one question, two explanations that could answer it, and one observation that would count against each.
+
+## Common errors {#common-errors}
+
+- **"She cannot tell it, so she has not learned it."** What she has learned can show in performance, as with the star.
+- **"Implicit means short."** The priming effect of section 2 was gone after about two hours, but a skill can last: the man of the star kept his over three days.
+- **"One test lost and one kept: two systems."** One store can do it, if the lost test needs more of it.
+- **"Old memories are safe because they are old."** In the model they are safe because enough was copied. A memory of the same age, copied more slowly, was lost.
+- **"Each link of the network holds one memory."** Each link holds a part of all of them.
+
+## A frequent question {#a-frequent-question}
+
+**"I took an online test of implicit bias and it says that I am biased. Am I?"** Nothing on this page can tell about one person, and a score is not a person. In two studies, the same people's scores on implicit measures agreed only partly from one time to the next [supported]{.evidence key="c42"} ([study of stability](https://doi.org/10.1177/0146167216684131)). The score can be a reason to look at what one does.
+
+## Exercises
+
+- **Analyze which memory a task needs:** [Exercise 1 on the exercise page](l09_exercises_memory_systems_implicit_learning.qmd#exercise-1-basic), which memory it is; [Exercise 2 on the exercise page](l09_exercises_memory_systems_implicit_learning.qmd#exercise-2-intermediate), five people and three tests; [Exercise 8 on the exercise page](l09_exercises_memory_systems_implicit_learning.qmd#exercise-8-advanced), a case file; and [Exercise 2 of the lab](l09_lab_memory_systems_implicit_learning.md#exercise-2-could-it-be-one-store), whether it could be one store.
+- **Measure memory that is not reported:** [Exercise 3 on the exercise page](l09_exercises_memory_systems_implicit_learning.qmd#exercise-3-basic), words and lights. [Step 1 of the lab](l09_lab_memory_systems_implicit_learning.md#step-1-two-scores-for-a-memory-that-nobody-reports) prepares it.
+- **Use a Hopfield network:** [Exercise 4 on the exercise page](l09_exercises_memory_systems_implicit_learning.qmd#exercise-4-basic), a network by hand; [Exercise 5 on the exercise page](l09_exercises_memory_systems_implicit_learning.qmd#exercise-5-intermediate), half of the links; and [Exercise 1 of the lab](l09_lab_memory_systems_implicit_learning.md#exercise-1-real-pictures-as-memories), real pictures as memories. [Step 3 of the lab](l09_lab_memory_systems_implicit_learning.md#step-3-wrong-cues-and-too-many-memories), on wrong cues and too many memories, and [Step 4 of the lab](l09_lab_memory_systems_implicit_learning.md#step-4-cut-the-links), on cut links, prepare them.
+- **Analyze how a memory outlasts its first store:** [Exercise 6 on the exercise page](l09_exercises_memory_systems_implicit_learning.qmd#exercise-6-intermediate), how long it must be copied; and [Exercise 7 on the exercise page](l09_exercises_memory_systems_implicit_learning.qmd#exercise-7-intermediate), which finding tells the two accounts apart. [Step 5 of the lab](l09_lab_memory_systems_implicit_learning.md#step-5-two-stores) prepares the first.
+- **Evaluate a claim about memory or implicit bias:** [Exercise 9 on the exercise page](l09_exercises_memory_systems_implicit_learning.qmd#exercise-9-advanced), from a correlation to a person; also Exercise 8 there, and the claims to judge in both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Working, episodic, semantic, procedural memory, priming, conditioning** | to name the memory that a task needs | only held now: working; recollected: episodic (an event) or semantic (a fact); shown in performance: skill or habit (procedural), priming, conditioning |
+| **Dissociation between memories** | one memory is lost and another preserved | one pattern can come from one shared store; two opposite patterns point to needs that are at least partly separate |
+| **Memory network** | to say where | declarative: hippocampus and the cortex next to it; habits: striatum; a conditioned blink: cerebellum; learned fear: amygdala; none is "the memory center" |
+| **Priming score** | a recent meeting may have changed an answer | share completed of the words read minus share completed of the words not read, in points |
+| **Learning of a repeated order** | people get faster with practice | the time of the block with another order minus the mean of the two blocks around it, in ms; clear, and larger than in people for whom no order repeats |
+| **Consolidation, fast store, slow store** | a memory outlasts its first store | $S_{\text{next}}=S+gF$ and $F_{\text{next}}=fF$; recalled if $F+S$ is at least a limit; the rival account: detailed memories of events always need the hippocampus |
+| **Hopfield network, cue, support** | a part should bring back a whole | weight: the products of the two units' values, added over the memories; support: weights times states, added; a unit takes its sign, or stays as it is at 0 |
+| **Load, damage spread over links** | many memories, or cut links | each memory is spread over all the links: cutting some costs little while few memories are stored; many different memories spoil recall, and sooner if they are alike |
+| **Implicit bias, implicit measure** | a score of a task is read as an attitude | say what was measured; it predicts behavior weakly or variably, and is no verdict on a person |
+
+## Key points {#key-points}
+
+- Memory is several abilities: working memory holds a little now, declarative memory brings back events and facts, and implicit memory shows in what a person does: skills, habits, priming, conditioning.
+- One kind of memory lost and another preserved can still come from one shared store; two opposite dissociations point to needs that are at least partly separate, and not, by themselves, to two separate places in the brain.
+- Memory without recollection is measured against a control: words that were not read, or another order; without the control, guessing counts as memory of the words, and general practice as learning of the order.
+- In the model of two stores a memory survives the loss of the fast store only if enough of it was already copied into the slow one; how long real memories of events need the hippocampus is contested.
+- In a Hopfield network a cue that is partly wrong can bring back a whole memory, because every memory is spread over all the links; many different memories spoil recall, and sooner if they are alike.
+- A score of an implicit measure is a result of a task: it predicts behavior weakly or variably over many people, and is no verdict on one person.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **The memory systems:** [Conscious and unconscious memory systems](https://doi.org/10.1101/cshperspect.a021667), the review behind section 1.
+- **H.M.:** [The legacy of patient H.M. for neuroscience](https://doi.org/10.1016/j.neuron.2008.12.023), on the man who traced the star.
+- **Consolidation:** [Memory consolidation](https://doi.org/10.1101/cshperspect.a021766), on the standard account.
+- **Its rival:** [Episodic Memory and Beyond: The Hippocampus and Neocortex in Transformation](https://doi.org/10.1146/annurev-psych-113011-143733), on the multiple trace theory.
+- **The network:** [Neural networks and physical systems with emergent collective computational abilities](https://doi.org/10.1073/pnas.79.8.2554), Hopfield's paper of 1982.

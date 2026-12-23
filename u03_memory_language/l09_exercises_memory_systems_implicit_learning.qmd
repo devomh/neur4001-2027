@@ -1,0 +1,630 @@
+---
+title: "Memory Systems and Implicit Learning: exercises"
+unit: "III"
+lesson: 9
+type: exercises
+tags: [memory systems, dissociation, priming, implicit learning, consolidation, Hopfield network, implicit bias, evidence]
+difficulty: introductory
+---
+
+# Memory Systems and Implicit Learning: exercises
+
+> **Concept page:** [Memory Systems and Implicit Learning: What Is Remembered Without Recollecting It](l09_concept_memory_systems_implicit_learning.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, scores, times and memories of Exercises 1 to 7 are invented, except where
+a study is linked. The case of Exercise 8 is a published one, and Exercise 9 uses real numbers.
+
+**Priming** ([section 2 of the concept page](l09_concept_memory_systems_implicit_learning.qmd#c2-priming)), in points. Take the share of the words read that were completed, take away the share of the words not read that were completed too, and multiply by 100:
+
+$$
+\text{priming} = 100\left(\frac{\text{completed, read}}{\text{words read}} - \frac{\text{completed, not read}}{\text{words not read}}\right)
+$$
+
+**Learned order** ([section 2 of the concept page](l09_concept_memory_systems_implicit_learning.qmd#c2-sequence)), in milliseconds (ms): the time of the block with another order, minus the mean of the two blocks around it.
+
+**Two stores** ([section 3 of the concept page](l09_concept_memory_systems_implicit_learning.qmd#c3-consolidate)). At each step the slow store $S$ gains a share $g$ of what the fast store $F$ holds, and the fast store keeps a share $f$ of it:
+
+$$
+S_{\text{next}} = S + gF, \qquad F_{\text{next}} = fF
+$$
+
+The memory is recalled if $F + S$ is at least a limit.
+
+**Hopfield network** ([section 4 of the concept page](l09_concept_memory_systems_implicit_learning.qmd#c4-store)). Each unit $s_i$ is $+1$ or $-1$ (0 in a cue means unknown). The weight between two units is the sum, over the memories, of the product of their values in each memory; a unit has no weight to itself. A unit's support is the sum of its weights, each multiplied by the state of the unit at the other end:
+
+$$
+w_{ij} = \sum_m p^m_i p^m_j, \qquad w_{ii} = 0, \qquad \text{support of unit } i = \sum_j w_{ij} s_j
+$$
+
+The units are visited in order. Each takes the sign of its support, or stays as it is if the support is 0. When a whole round changes nothing, the network has settled.
+
+**Scores,** as in [section 2 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms): a higher $z$ is better. An ability is *lost* if $z \le -2$ and *preserved* if $z \ge -1$; between the two it is *undecided*.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, or is no evidence for it, and no such weaker version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *contested* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Which memory?
+
+#### Exercise 1 (Basic)
+
+**Which memory is it?** Six invented situations:
+
+1. Ines tells what went wrong at her cousin's wedding.
+2. She rides a bicycle after ten years without one.
+3. She knows that whales are mammals, and not where she learned it.
+4. She keeps three prices in mind while she adds them.
+5. She names a blurred picture of a lamp sooner than her brother. She saw it this morning, and does not remember that.
+6. Her eyes close at a click that has often come before a flash of bright light.
+
+**(a)** Which kind of memory is each? Give the word that decides it.
+
+**(b)** Which of them can she recollect?
+
+**(c)** She repeats the next two steps to herself while she cooks, and tells how the sauce burned last Sunday. Which two kinds of memory are these?
+
+**(d)** Judge: "She cannot say how she keeps her balance, so she does not remember how to ride."
+
+::: {.solucion}
+**Answer:** (a) 1 episodic, 2 skill, 3 semantic, 4 working, 5 priming, 6 conditioning. (b) 1 and 3. (c) Working and episodic. (d) Not supported.
+
+**(a)** Ask what is kept, and how it shows ([section 1 of the concept page](l09_concept_memory_systems_implicit_learning.qmd#c1-kinds)):
+
+| Situation | Kind | What decides it |
+|---|---|---|
+| 1 | episodic | an *event*: that wedding |
+| 2 | skill | *practice*, shown in riding |
+| 3 | semantic | a *fact*, with no event attached |
+| 4 | working | held *now*, to use it |
+| 5 | priming | *one recent meeting* makes the answer faster |
+| 6 | conditioning | one signal *announces* another |
+
+In situation 5 an event did cause the faster answer. It is still not episodic memory: she does not bring the event to mind.
+
+**(b)** She can recollect 1, an event, and 3, a fact. The prices of 4 are held in mind at this moment. The other three show in performance.
+
+**(c)** The next two steps are held now, to use them: working memory. Last Sunday's sauce is an event: episodic memory.
+
+**(d)** Not supported. A skill shows in performance, and she rides. Not being able to put it into words is no evidence that it is gone.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**Five people, three tests.** The $z$ scores are invented. *Digits*: repeat a row of digits. *Story*: tell a story half an hour after hearing it. *Star*: trace a star seen in a mirror, after practice.
+
+| Person | Digits | Story | Star |
+|---|---|---|---|
+| A | $-0.3$ | $-3.2$ | $-0.5$ |
+| B | $-2.9$ | $-0.6$ | $-0.4$ |
+| C | $-0.2$ | $-0.7$ | $-2.7$ |
+| D | $-2.4$ | $-2.8$ | $-2.5$ |
+| E | $-0.4$ | $-1.5$ | $-2.2$ |
+
+**(a)** For each person and test: lost, preserved or undecided?
+
+**(b)** Which two people form a double dissociation of digits and story? Which two form one of story and star? Does E form one with A?
+
+**(c)** How could a single store explain the scores of A alone? Who removes that explanation for digits and story?
+
+**(d)** What does D tell about the kinds of memory?
+
+**(e)** Judge: "A and C show that stories and skills are kept in two separate places."
+
+::: {.solucion}
+**Answer:** (a) In the table. (b) A and B; A and C; no. (c) The story needs more of that store; B removes it. (d) Nothing about whether they are separate. (e) Too strong.
+
+**(a)** Compare each score with $-2$ and $-1$:
+
+| Person | Digits | Story | Star |
+|---|---|---|---|
+| A | preserved | **lost** | preserved |
+| B | **lost** | preserved | preserved |
+| C | preserved | preserved | **lost** |
+| D | **lost** | **lost** | **lost** |
+| E | preserved | undecided | **lost** |
+
+**(b)** A double dissociation needs two people with opposite patterns, each with one test lost and the other preserved.
+
+- Digits and story: A lost the story and kept the digits; B lost the digits and kept the story.
+- Story and star: A lost the story and kept the star; C lost the star and kept the story.
+- E does not form one with A. E's story is undecided, and undecided is not preserved.
+
+**(c)** Suppose that all the tests use one store, and that the story needs more of it. A small loss then costs the story first, and A's pattern appears. B has the opposite pattern, digits lost and story preserved, which that explanation cannot give.
+
+**(d)** Nothing about whether they are separate. One cause could lose all three, and so could several causes at once. For the same reason, D is not evidence for a single memory.
+
+**(e)** Too strong. "They show needs that are at least partly separate." The scores tell what each test needs, and not where anything is kept.
+:::
+
+## Memory without recollection
+
+#### Exercise 3 (Basic)
+
+**Words and lights.** All the numbers are invented. People read 24 words; another 24 words they do not read. Later they take two tests. Each one shows the first letters of words of both kinds:
+
+| Told to | Group | Completed, of the 24 read | Completed, of the 24 not read |
+|---|---|---|---|
+| say the first word that comes to mind | healthy people | 15 | 3 |
+| say the first word that comes to mind | people with amnesia | 14 | 3 |
+| use the letters as a cue to recall | healthy people | 20 | 1 |
+| use the letters as a cue to recall | people with amnesia | 8 | 2 |
+
+**(a)** Compute the four scores, in points.
+
+**(b)** Which difference between the groups is large? What changed between the two tests?
+
+**(c)** Another person presses a key for each light that turns on. The mean times of blocks 1 to 7, in ms, are
+
+$$
+610,\ 590,\ 565,\ 548,\ 540,\ 587,\ 536
+$$
+
+Blocks 1 and 6 have another order than the rest. In people for whom no order repeats, block 6 is 2 ms slower than the blocks around it. How large is the fall from block 1 to block 7? How large is the learned order? And general practice, from block 1 to block 6?
+
+**(d)** Judge: "The group with amnesia has a high priming score, so they recollect the words."
+
+::: {.solucion}
+**Answer:** (a) First word: 50 and 45.8 points; cue to recall: 79.2 and 25 points (healthy people, people with amnesia). (b) The one with the cue to recall; only the instruction changed. (c) 74 ms, 49 ms and 23 ms. (d) Not supported.
+
+**(a)** Each score is the share of the words read minus the share of the words not read. First word, healthy people and then people with amnesia:
+
+$$
+\begin{aligned}
+100\left(\frac{15}{24} - \frac{3}{24}\right) &= 50
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+100\left(\frac{14}{24} - \frac{3}{24}\right) &\approx 45.8
+\end{aligned}
+$$
+
+Cue to recall, in the same order:
+
+$$
+\begin{aligned}
+100\left(\frac{20}{24} - \frac{1}{24}\right) &\approx 79.2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+100\left(\frac{8}{24} - \frac{2}{24}\right) &= 25
+\end{aligned}
+$$
+
+**(b)** With the first word that comes to mind, the groups are about 4 points apart. With the cue to recall, they are about 54 points apart. Both tests show the first letters of words; what changed is the instruction.
+
+**(c)** The fall from the first block to the last:
+
+$$
+\begin{aligned}
+610 - 536 &= 74
+\end{aligned}
+$$
+
+The learned order compares block 6 with the mean of blocks 5 and 7:
+
+$$
+\begin{aligned}
+587 - \frac{540 + 536}{2} &= 587 - 538 \\
+&= 49
+\end{aligned}
+$$
+
+That is far more than the 2 ms of people for whom no order repeats, so this person learned the order. General practice compares blocks 1 and 6. Neither has the repeated order, so the learned order cannot explain the gain between them:
+
+$$
+\begin{aligned}
+610 - 587 &= 23
+\end{aligned}
+$$
+
+**(d)** Not supported. A priming score shows that the past changed the answer, not that it was recollected. When they are asked to recall, their score is low: 25 points against 79.2.
+:::
+
+## A network that recalls
+
+#### Exercise 4 (Basic)
+
+**A network by hand.** Five units keep two memories:
+
+$$
+P = (1, -1, 1, 1, -1), \qquad Q = (1, 1, 1, -1, -1)
+$$
+
+**(a)** Find the weights of unit 1 to units 2, 3, 4 and 5.
+
+**(b)** The cue is P with unit 1 wrong. What is unit 1's support, and its new state? After unit 1, visit units 2 to 5: does any of them change? Their weights to unit 1 are the ones you found in (a), and their weights to one another are these:
+
+| Unit | Weights to units 2, 3, 4 and 5 |
+|---|---|
+| 2 | $(0, 0, -2, 0)$ |
+| 3 | $(0, 0, 0, -2)$ |
+| 4 | $(-2, 0, 0, 0)$ |
+| 5 | $(0, -2, 0, 0)$ |
+
+**(c)** Now the cue is incomplete: P with unit 1 unknown, written 0. What is unit 1's support?
+
+**(d)** The cue is P with every sign changed. What does the network do?
+
+**(e)** Judge: "The network compares the cue with P and with Q, and picks the nearer one."
+
+::: {.solucion}
+**Answer:** (a) 0, 2, 0 and $-2$. (b) The support is $4$, so unit 1 takes +1; no other unit changes, and the network settles in P. (c) 4 again. (d) It stays as it is. (e) Not supported.
+
+**(a)** For each pair, multiply the two values in P, multiply the two values in Q, and add:
+
+$$
+\begin{aligned}
+w_{12} &= (1)(-1) + (1)(1) \\
+&= 0
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+w_{13} &= (1)(1) + (1)(1) \\
+&= 2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+w_{14} &= (1)(1) + (1)(-1) \\
+&= 0
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+w_{15} &= (1)(-1) + (1)(-1) \\
+&= -2
+\end{aligned}
+$$
+
+**(b)** The cue is $(-1, -1, 1, 1, -1)$. Unit 1 adds its weights to the others, each multiplied by the other unit's state:
+
+$$
+\begin{aligned}
+(0)(-1) + (2)(1) + (0)(1) + (-2)(-1) &= 4
+\end{aligned}
+$$
+
+The support is positive, so unit 1 changes from $-1$ to $+1$. The state is now P. Visit the other four. The first product is the one with unit 1, and the products left out have a weight of 0:
+
+| Unit | Support | State before | State after |
+|---|---|---|---|
+| 2 | ${(0)(1) + (-2)(1) = -2}$ | $-1$ | $-1$ |
+| 3 | ${(2)(1) + (-2)(-1) = 4}$ | $+1$ | $+1$ |
+| 4 | ${(0)(1) + (-2)(-1) = 2}$ | $+1$ | $+1$ |
+| 5 | ${(-2)(1) + (-2)(1) = -4}$ | $-1$ | $-1$ |
+
+Each unit already has the sign of its support, so none changes. In the next round unit 1 has a support of 4 again and keeps $+1$: the network has settled, in P.
+
+**(c)** The support is 4, as in (b). A unit's own state is not in its support, so it does not matter whether unit 1 is wrong or unknown. Unit 1 takes $+1$, and the memory is complete.
+
+If you gave unit 1 a weight to itself, $(1)(1) + (1)(1) = 2$, you would find a support of 2 in (b). The network has no such weight.
+
+**(d)** The cue is $(-1, 1, -1, -1, 1)$. Every state has changed its sign, so every support changes its sign too. Each unit agreed with its support in P, and it still agrees: nothing changes. The network stays in a state that is neither P nor Q.
+
+**(e)** Not supported. The network has no list of memories to compare with; each unit sees only its own support. And (d) goes against the sentence: the network ends in neither memory.
+:::
+
+#### Exercise 5 (Intermediate)
+
+**Half of the links.** The network of (a) is the one of Exercise 4; the network of (b) is simulated.
+
+**(a)** The cue is again P with unit 1 wrong. Cut the link between units 1 and 3. Then cut the link between units 1 and 5 too. What are unit 1's support and its state each time?
+
+**(b)** The simulated network has 60 units and random memories. Each unit of the cue is wrong with a chance of 10%, and a memory counts as recalled if at least 95% of the units end right. The table gives the share of 200 runs in which it was recalled:
+
+| Memories stored | Whole network | Half of the links cut |
+|---|---|---|
+| 3 | 1 | 1 |
+| 6 | 0.97 | 0.91 |
+| 9 | 0.89 | 0.47 |
+| 12 | 0.66 | 0.17 |
+
+Of these four numbers of memories, which is the largest that is recalled in at least 8 of 10 runs, in the whole network and in the cut one?
+
+**(c)** What does the same damage cost with 3 memories, and with 9?
+
+**(d)** Judge: "Half of the links went and three memories still came back, so a person who loses half of the hippocampus forgets nothing."
+
+::: {.solucion}
+**Answer:** (a) Support $2$, state +1; then support 0, and unit 1 stays wrong. (b) 9 and 6. (c) Nothing measurable; 42 points of percentage. (d) Not supported.
+
+**(a)** To cut a link is to make its weight 0. Without the link to unit 3, the one to unit 5 is enough:
+
+$$
+\begin{aligned}
+(0)(-1) + (0)(1) + (0)(1) + (-2)(-1) &= 2
+\end{aligned}
+$$
+
+Without the link to unit 5 too, all four weights of unit 1 are 0, and so is its support. At 0 a unit stays as it is, so unit 1 keeps its wrong $-1$.
+
+**(b)** Look for shares of at least 0.8. In the whole network the last one is 0.89, with 9 memories. In the cut one it is 0.91, with 6.
+
+**(c)** With 3 memories, the share is 1 before and after. With 9 it goes from 0.89 to 0.47:
+
+$$
+\begin{aligned}
+100(0.89 - 0.47) &= 42
+\end{aligned}
+$$
+
+So the damage does not take a fixed share of the memories. What it costs depends on how many the network keeps ([section 4 of the concept page](l09_concept_memory_systems_implicit_learning.qmd#c4-damage); you can measure it in [Step 4 of the lab](l09_lab_memory_systems_implicit_learning.md#step-4-cut-the-links)).
+
+**(d)** Not supported. The network keeps random patterns. It has no events, no time and no second store, and its units are not places of the brain. It says nothing about what a person would lose.
+:::
+
+## Two stores
+
+#### Exercise 6 (Intermediate)
+
+**How long must it be copied?** Take another invented memory. Its fast store starts at 128 and keeps three quarters at each step. Its slow store starts at 0 and gains, at each step, an eighth of what the fast one held. The memory is recalled if the sum is at least 30.
+
+**(a)** Find the fast store, the slow store and the sum at steps 0 to 4.
+
+**(b)** The fast store is lost at step 1, 2, 3 or 4. In which of these cases does the memory survive?
+
+**(c)** Suppose that the slow store gains only a sixteenth. Find its values at steps 1 to 4. Does the memory survive the loss of the fast store at step 4?
+
+**(d)** With the stores of (a), the slow store is lost at step 4 and the fast one still works. Is the memory recalled then? Which memories does this damage cost, recent ones or old ones?
+
+**(e)** Judge: "The memory survives because it is four steps old."
+
+::: {.solucion}
+**Answer:** (a) In the table. (b) At steps 3 and 4. (c) 8, 14, 18.5 and 21.88; no. (d) Yes, with 40.5 in the fast store; the old ones. (e) Too strong.
+
+**(a)** At each step, first give the slow store an eighth of what the fast one held, and then reduce the fast one. Step 1:
+
+$$
+\begin{aligned}
+0 + \frac{1}{8}(128) &= 16
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{3}{4}(128) &= 96
+\end{aligned}
+$$
+
+Step 2 starts from 96 and 16:
+
+$$
+\begin{aligned}
+16 + \frac{1}{8}(96) &= 28
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{3}{4}(96) &= 72
+\end{aligned}
+$$
+
+The rest follow in the same way:
+
+| Step | Fast store | Slow store | Sum |
+|---|---|---|---|
+| 0 | 128 | 0 | 128 |
+| 1 | 96 | 16 | 112 |
+| 2 | 72 | 28 | 100 |
+| 3 | 54 | 37 | 91 |
+| 4 | 40.5 | 43.75 | 84.25 |
+
+**(b)** Losing the fast store leaves what the slow one holds at that step: 16, 28, 37 or 43.75. Only 37 and 43.75 reach the limit of 30, so the memory survives a loss at step 3 or 4.
+
+**(c)** The fast store is the same as in (a), so the slow one gains a sixteenth of 128, 96, 72 and 54. Its values are 8, 14, 18.5 and 21.88. At step 4 it is below 30: the memory does not survive.
+
+**(d)** Yes. The fast store holds 40.5, which is at least 30. A recent memory is still in the fast store. An old one is not: its fast store has faded, and it was the slow store that kept it. So this damage costs the old memories, while the loss of the fast store costs the recent ones.
+
+**(e)** Too strong. "It survives because enough was copied in four steps." In (c) the memory is just as old, and it is lost.
+:::
+
+#### Exercise 7 (Intermediate)
+
+**Which finding tells them apart?** Two accounts of what happens to old memories ([section 3 of the concept page](l09_concept_memory_systems_implicit_learning.qmd#c3-accounts)):
+
+- **The standard account:** the hippocampus guides a reorganization of what is stored in the neocortex, until the memory becomes independent of the hippocampus [contested]{.evidence key="c27"} ([review of memory consolidation](https://doi.org/10.1101/cshperspect.a021766)).
+- **The multiple trace theory:** detailed memories of events need the hippocampus however old they are; the gist of events, and facts, would survive its damage [contested]{.evidence key="c28"} ([review of the hippocampus and neocortex](https://doi.org/10.1146/annurev-psych-113011-143733)).
+
+Five findings. The first four are invented: in them the damage takes the whole hippocampus on both sides, and nothing else, and the events are from before it.
+
+1. A person has lost the events of the last year, and names the capitals learned at school.
+2. In ten people, checked with witnesses, the details of last year's events are lost. The older the event, the more of its details they tell, and at thirty years they tell as many as healthy people.
+3. A person knows that an old journey took place, and tells no detail of it, nor of any other old event, although she told many before the damage.
+4. A person tells last year's events with their details, and has lost those of thirty years ago, which she used to tell.
+5. This one is real. In brain scans, the hippocampus is active when people recall detailed events of their life, however old they are [contested]{.evidence key="c31"} ([the same review as for the multiple trace theory](https://doi.org/10.1146/annurev-psych-113011-143733)).
+
+**(a)** For each finding: does it fit both accounts, only the first, only the second, neither, or both but one better?
+
+**(b)** Why does finding 5 not settle the question?
+
+**(c)** Judge: "Finding 1 proves the standard account."
+
+::: {.solucion}
+**Answer:** (a) 1 both; 2 only the standard account; 3 only the multiple trace theory; 4 neither; 5 both, and the second better. (b) Active is not the same as needed. (c) Too strong.
+
+**(a)** Ask of each account what it expects to be lost:
+
+| Finding | Fits | Why |
+|--|------|--------------|
+| 1 | both | both expect recent events to be lost, and facts learned long ago to be left |
+| 2 | only the standard account | the loss weakens with age, even for details; the rival expects details of any age to be lost |
+| 3 | only the multiple trace theory | the gist is left and old details are lost; in the standard account these no longer need the hippocampus |
+| 4 | neither | both expect last year's details to be lost |
+| 5 | both, the second better | the second expects this activity; the first has to explain it, as in (b) |
+
+**(b)** A place can be active in a task that does not need it ([section 1 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c1-network)). Defenders of the standard account say that this activity stores the act of recalling anew, and is not the old memory (the same review).
+
+**(c)** Too strong. "Finding 1 fits the standard account." It fits the rival as well, so it cannot choose between them. A finding that fits one account counts against the other only if the other expects something else.
+:::
+
+## Case file
+
+#### Exercise 8 (Advanced)
+
+**Case file: recognized, and not primed.** This is a published case ([the published report](https://doi.org/10.1093/brain/118.5.1129); open it last, it gives the results away). L.H. is a person with damage in both occipital lobes. In a test of visual priming, his gain for things seen before was impaired [supported]{.evidence key="c35"} (the same report).
+
+**(1)** Commit to a hypothesis in writing, and say which result would change it:
+
+- **(i)** a general loss of memory
+- **(ii)** he does not see things well enough
+- **(iii)** a loss of the priming that depends on visual form
+
+Then open the three results one at a time. After each one, decide what it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: visual recognition memory"}
+L.H.'s visual recognition memory was intact (the same report).
+
+**What does it speak for, and against?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks against (i): a general loss of memory would reach recognition too. It also speaks against (ii), since he recognized what he had seen.
+:::
+
+::: {.solucion title="Result 2: priming by meaning"}
+L.H.'s priming by meaning, for words that were seen, was intact [supported]{.evidence key="c36"} (the same report).
+
+**What does it speak for, and against?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks against (i) and (ii) again: some of his priming is left, and he saw the words well enough to reach their meaning. It speaks for (iii): not all his priming is impaired.
+:::
+
+::: {.solucion title="Result 3: another person, the same two kinds of test"}
+H.M., a person with damage in both medial temporal lobes, showed the opposite: his visual recognition memory was impaired and his visual priming was intact (the same report).
+
+**What does it speak for, and against?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks for two needs that are at least partly separate, and against one store shared by both tests. It decides nothing among (i), (ii) and (iii), which are about L.H.
+:::
+
+When you have opened the three results:
+
+**(2)** Suppose that there is one store, and that recognition needs more of it than priming. Could that explain L.H.? Could it explain H.M.?
+
+**(3)** Judge: "Without visual priming one cannot recognize what one has seen."
+
+**(4)** Judge: "These two people prove that priming is stored in the occipital lobe and recognition in the temporal lobe."
+
+::: {.solucion}
+**Answer:** (1) Open: what counts is what you did with each result. (2) Not L.H.; H.M. alone, yes. (3) Not supported. (4) Too strong.
+
+**(1)** The replies above compare each result with the three hypotheses. Results 1 and 2 speak against (i) and (ii), and (iii) still fits.
+
+**(2)** With less of that store, recognition would go first. L.H. lost visual priming and kept recognition, so the store cannot explain him. H.M. lost recognition and kept visual priming, which is what the store predicts, so H.M. alone leaves this explanation open. Together they form a double dissociation. Priming is not a weak form of recognition.
+
+**(3)** Not supported: L.H. did. His visual priming was impaired and his visual recognition memory was intact.
+
+**(4)** Too strong. "Visual priming depended on something in L.H.'s damage, and recognition on something in H.M.'s." The authors suggest that a memory system in the occipital lobe is behind visual priming, independent of the one that supports conscious recognition [supported]{.evidence key="c46"} ([the published report](https://doi.org/10.1093/brain/118.5.1129)). That is a suggestion, not a proof. A loss shows what a task needed, not where something is stored ([section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center)).
+:::
+
+## Judge a result
+
+#### Exercise 9 (Advanced)
+
+**From a correlation to a person.** The numbers are real. [Section 5 of the concept page](l09_concept_memory_systems_implicit_learning.qmd#c5-test) explains the Implicit Association Test. A meta-analysis found a mean correlation of $r = 0.274$ between this test and measures of behavior, judgment and physiology [contested]{.evidence key="c38"} ([meta-analysis of 2009](https://doi.org/10.1037/a0015575)). A correlation $r$ runs from $-1$ to $1$; two scores with no relation have $r = 0$.
+
+You may use this rule. If two scores go together in the shape of a bell, the share of the people above the middle in the first who are also above it in the second is
+
+$$
+\frac{1}{2} + \frac{\arcsin r}{\pi} \qquad (\arcsin \text{ in radians})
+$$
+
+**(a)** What is that share for this correlation? And if the two scores had no relation?
+
+**(b)** When the same people were tested again, implicit measures had a mean correlation of $0.54$ with themselves [supported]{.evidence key="c42"} ([two studies of stability](https://doi.org/10.1177/0146167216684131)). Of 100 people above the middle the first time, about how many are above it the second time?
+
+**(c)** Another meta-analysis found that the test predicts racial and ethnic discrimination poorly, except for measures of brain activity [contested]{.evidence key="c39"} ([meta-analysis of 2013](https://doi.org/10.1037/a0032734)). A third found that the relation with behavior toward groups varies greatly with how the study is done [contested]{.evidence key="c40"} ([meta-analysis of 2019](https://doi.org/10.1037/amp0000364)). How can all three be careful work?
+
+**(d)** Judge each sentence:
+
+1. "His score is above the middle, so he treats people unfairly."
+2. "The test measures nothing."
+3. "After the training the scores fell, so people will now behave more fairly."
+
+::: {.solucion}
+**Answer:** (a) About 59%; 50% with no relation. (b) About 68. (c) They include different studies and measures, and a mean hides a relation that varies. (d) 1 too strong, 2 too strong, 3 not supported.
+
+**(a)** With $r = 0.274$:
+
+$$
+\begin{aligned}
+\frac{1}{2} + \frac{\arcsin(0.274)}{\pi} &\approx 0.588
+\end{aligned}
+$$
+
+That is about 59%. With no relation, $r = 0$, the arcsine is 0 and the share is one half: 50%. The correlation itself is not a share of right predictions: 0.274 does not mean 27%.
+
+**(b)** With $r = 0.54$:
+
+$$
+\begin{aligned}
+\frac{1}{2} + \frac{\arcsin(0.54)}{\pi} &\approx 0.682
+\end{aligned}
+$$
+
+About 68 of the 100 are above the middle again, and about 32 are not.
+
+**(c)** They include different studies and different measures. The first puts behavior, judgment and physiology together; the second looks at racial and ethnic discrimination; the third looks at how the relation changes with the way a study is done. A mean can hide a relation that is stronger in some studies and weaker in others.
+
+**(d)** The first two sentences claim too much, and each has a weaker version that fits. The third has none:
+
+1. Too strong. "Of many people above the middle in the test, somewhat more than half are also above the middle in what was measured." That number pools behavior, judgment and physiology, and it does not say which people they are.
+2. Too strong. "It says little about one person." Over many people, the first meta-analysis found a relation, and a weak relation is not the same as none.
+3. Not supported. Over 492 studies, the changes in the implicit measures did not mediate changes in behavior: a change in the score was not the way to a change in what people did [supported]{.evidence key="c41"} ([meta-analysis of procedures to change implicit measures](https://doi.org/10.1037/pspa0000160)).
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**The words not read, left out** (Exercise 3). "Healthy people completed 15 of the 24 words read, so their priming score is 62.5 points."
+
+Incorrect: they also completed 3 of the 24 words that they had not read. Those 12.5 points do not come from the reading.
+
+Right: $62.5 - 12.5 = 50$ points.
+:::
+
+::: {.error-comun}
+**The whole fall taken for the learned order** (Exercise 3). "The times fell from 610 to 536 ms, so the learned order is worth 74 ms."
+
+Incorrect: general practice is in that fall too.
+
+Right: compare block 6 with the mean of the blocks around it, $587 - 538 = 49$ ms.
+:::
+
+::: {.error-comun}
+**A memory left out of a weight** (Exercise 4). "In P, units 1 and 2 are $1$ and $-1$, so the weight between them is $-1$."
+
+Incorrect: that is only P's product. The network keeps Q in the same weights.
+
+Right: add the product of each memory, $-1 + 1 = 0$.
+:::
+
+::: {.error-comun}
+**A share of the new value** (Exercise 6). "At step 1 the fast store is 96, so the slow store gains an eighth of 96 and holds 12."
+
+Incorrect: the slow store gains a share of what the fast one *held*, before it faded.
+
+Right: an eighth of 128, which is 16.
+:::
+
+**A special case: a support of 0.** A support of 0 has no sign, so the unit keeps its state. It does not become $-1$. In Exercise 5, after the second cut, this leaves unit 1 wrong; a unit that was right would stay right in the same way.

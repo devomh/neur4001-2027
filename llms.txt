@@ -33,3 +33,9 @@
 - [L08 · Multisensory integration and pain](https://devomh.github.io/neur4001-2027/u02_perception/l08_concept_multisensory_integration_pain.md)
 - [L08 · Exercises](https://devomh.github.io/neur4001-2027/u02_perception/l08_exercises_multisensory_integration_pain.md)
 - [L08 · Lab](https://devomh.github.io/neur4001-2027/u02_perception/l08_lab_multisensory_integration_pain.md)
+
+## Unit III — Memory, Language, and Neurodevelopment (L09)
+
+- [L09 · Memory systems, implicit learning](https://devomh.github.io/neur4001-2027/u03_memory_language/l09_concept_memory_systems_implicit_learning.md)
+- [L09 · Exercises](https://devomh.github.io/neur4001-2027/u03_memory_language/l09_exercises_memory_systems_implicit_learning.md)
+- [L09 · Lab](https://devomh.github.io/neur4001-2027/u03_memory_language/l09_lab_memory_systems_implicit_learning.md)
