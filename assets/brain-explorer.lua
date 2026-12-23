@@ -53,7 +53,7 @@ local function Div(div)
   check(a.regions or "")
   if not VIEWS[a.view or "left"] then error("brain-explorer: unknown view '" .. a.view .. "'") end
   if not SIDES[a.side or "both"] then error("brain-explorer: unknown side '" .. a.side .. "'") end
-  if a.zoom and not (tonumber(a.zoom) and tonumber(a.zoom) >= 1) then error("brain-explorer: zoom= is a number from 1 up") end
+  if a.zoom and not (tonumber(a.zoom) and tonumber(a.zoom) >= 0.5) then error("brain-explorer: zoom= is a number from 0.5 up") end
   if #div.content < 2 then error("brain-explorer: give the still image and a description in words") end
   built = built + 1
   a.assets = (quarto.project.offset or ".") .. "/assets/brain/"

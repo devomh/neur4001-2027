@@ -1,0 +1,35 @@
+# NEUR 4001 — Neuroscience through Perception
+
+> The pages of this course as Markdown text, one file a page: the same content as the site's HTML pages, without the navigation.
+
+- [Home](https://devomh.github.io/neur4001-2027/index.md)
+
+## Unit I — Foundations and Methods of Neuroscience (L01–L04)
+
+- [L01 · Functional neuroanatomy](https://devomh.github.io/neur4001-2027/u01_foundations/l01_concept_functional_neuroanatomy.md)
+- [L01 · Exercises](https://devomh.github.io/neur4001-2027/u01_foundations/l01_exercises_functional_neuroanatomy.md)
+- [L01 · Lab](https://devomh.github.io/neur4001-2027/u01_foundations/l01_lab_functional_neuroanatomy.md)
+- [L02 · Neurons, synapses, plasticity](https://devomh.github.io/neur4001-2027/u01_foundations/l02_concept_neurons_synapses_plasticity.md)
+- [L02 · Exercises](https://devomh.github.io/neur4001-2027/u01_foundations/l02_exercises_neurons_synapses_plasticity.md)
+- [L02 · Lab](https://devomh.github.io/neur4001-2027/u01_foundations/l02_lab_neurons_synapses_plasticity.md)
+- [L03 · Brain networks and methods](https://devomh.github.io/neur4001-2027/u01_foundations/l03_concept_brain_networks_methods.md)
+- [L03 · Exercises](https://devomh.github.io/neur4001-2027/u01_foundations/l03_exercises_brain_networks_methods.md)
+- [L03 · Lab](https://devomh.github.io/neur4001-2027/u01_foundations/l03_lab_brain_networks_methods.md)
+- [L04 · Neural coding and evidence](https://devomh.github.io/neur4001-2027/u01_foundations/l04_concept_neural_coding_evidence.md)
+- [L04 · Exercises](https://devomh.github.io/neur4001-2027/u01_foundations/l04_exercises_neural_coding_evidence.md)
+- [L04 · Lab](https://devomh.github.io/neur4001-2027/u01_foundations/l04_lab_neural_coding_evidence.md)
+
+## Unit II — Perception, Attention, and Sensory Integration (L05–L08)
+
+- [L05 · Visual pathways and perception](https://devomh.github.io/neur4001-2027/u02_perception/l05_concept_visual_pathways_perception.md)
+- [L05 · Exercises](https://devomh.github.io/neur4001-2027/u02_perception/l05_exercises_visual_pathways_perception.md)
+- [L05 · Lab](https://devomh.github.io/neur4001-2027/u02_perception/l05_lab_visual_pathways_perception.md)
+- [L06 · Recognition and Capgras](https://devomh.github.io/neur4001-2027/u02_perception/l06_concept_recognition_prosopagnosia_capgras.md)
+- [L06 · Exercises](https://devomh.github.io/neur4001-2027/u02_perception/l06_exercises_recognition_prosopagnosia_capgras.md)
+- [L06 · Lab](https://devomh.github.io/neur4001-2027/u02_perception/l06_lab_recognition_prosopagnosia_capgras.md)
+- [L07 · Attention and Its Bottlenecks](https://devomh.github.io/neur4001-2027/u02_perception/l07_concept_attention_bottlenecks.md)
+- [L07 · Exercises](https://devomh.github.io/neur4001-2027/u02_perception/l07_exercises_attention_bottlenecks.md)
+- [L07 · Lab](https://devomh.github.io/neur4001-2027/u02_perception/l07_lab_attention_bottlenecks.md)
+- [L08 · Multisensory integration and pain](https://devomh.github.io/neur4001-2027/u02_perception/l08_concept_multisensory_integration_pain.md)
+- [L08 · Exercises](https://devomh.github.io/neur4001-2027/u02_perception/l08_exercises_multisensory_integration_pain.md)
+- [L08 · Lab](https://devomh.github.io/neur4001-2027/u02_perception/l08_lab_multisensory_integration_pain.md)
