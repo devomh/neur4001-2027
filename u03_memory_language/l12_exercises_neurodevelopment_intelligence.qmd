@@ -1,0 +1,694 @@
+---
+title: "Neurodevelopment and Intelligence: exercises"
+unit: "III"
+lesson: 12
+type: exercises
+tags: [neurodevelopment, intelligence, norms, reliability, profile, relative strength, autism, Williams syndrome, intellectual disability, heritability, twins]
+difficulty: introductory
+---
+
+# Neurodevelopment and Intelligence: exercises
+
+> **Concept page:** [Neurodevelopment and Intelligence: What One Number Hides](l12_concept_neurodevelopment_intelligence.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, tests and numbers are invented, except where a study is linked: Exercise 4 uses
+published scores, and the case of Exercise 9 is a published one.
+
+**Score** ([section 1 of the concept page](l12_concept_neurodevelopment_intelligence.qmd#c1-norms)). The *norms* of a test are the mean and the SD of the right answers of people of one age. A score is the $z$ of [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms), put on a scale of mean 100 and SD 15:
+
+$$
+\text{score} = 100 + 15 \cdot \frac{\text{right} - \text{mean}}{\text{SD}}
+$$
+
+A person's *test age* is the age whose mean is that person's number of right answers.
+
+**Range** ([section 1 of the concept page](l12_concept_neurodevelopment_intelligence.qmd#c1-error)). With $r$ the reliability of the test, the range goes from two standard errors under the score to two over it:
+
+$$
+\text{standard error} = 15\sqrt{1 - r}
+$$
+
+**Profile** ([section 2 of the concept page](l12_concept_neurodevelopment_intelligence.qmd#c2-total)): a person's scores in several abilities. In the invented tests of this page the *total* is the mean of these scores, and the *gap* is the best score minus the worst. A profile of four abilities has them in this order: words, puzzles, blocks (building patterns, a *visuospatial* ability) and digits. Exercise 10 has four tests of its own.
+
+**Heritability** ([section 4 of the concept page](l12_concept_neurodevelopment_intelligence.qmd#c4-share)), a share of the differences between people:
+
+$$
+h^2 = \frac{\text{variance from genes}}{\text{total variance}}
+$$
+
+From the correlations of identical and of fraternal twins, the three shares are:
+
+$$
+\begin{aligned}
+\text{heritability:} \quad & h^2 \approx 2(r_{\text{identical}} - r_{\text{fraternal}}) \\
+\text{shared environment:} \quad & r_{\text{identical}} - h^2 \\
+\text{own environment and error:} \quad & 1 - r_{\text{identical}}
+\end{aligned}
+$$
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, or is no evidence for it, and no such weaker version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *established* or *supported* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Scores
+
+#### Exercise 1 (Basic)
+
+**Three birthdays.** The table has the norms of an invented test at three ages, and the right answers of two children, Bea and Carl, at those ages.
+
+| | At 7 | At 9 | At 11 |
+|---|---|---|---|
+| **Mean of the age** | 15 | 23 | 30 |
+| **SD of the age** | 5 | 5 | 6 |
+| **Bea** | 20 | 26 | 30 |
+| **Carl** | 5 | 13 | 18 |
+
+**(a)** Compute the six scores.
+
+**(b)** Who gained more right answers from 7 to 11? Whose score changed, and why did the other's stay?
+
+**(c)** Dina is 7 and gets 30 right. What is her score, and what is her test age? Does she think like a child of that age?
+
+**(d)** Judge: "Bea is losing abilities." What would show a loss?
+
+::: {.solucion}
+**Answer:** (a) Bea has $115, 109, 100$, and Carl $70, 70, 70$. (b) Carl gained more, and Bea's score changed. (c) Her score is $145$ and her test age is 11 years. (d) Not supported.
+
+**(a)** Each number of right answers is compared with the mean and the SD of its own age. For Bea:
+
+$$
+\begin{aligned}
+100 + 15 \cdot \frac{20 - 15}{5} &= 115 && \text{at 7} \\[12pt]
+100 + 15 \cdot \frac{26 - 23}{5} &= 109 && \text{at 9} \\[12pt]
+100 + 15 \cdot \frac{30 - 30}{6} &= 100 && \text{at 11}
+\end{aligned}
+$$
+
+For Carl:
+
+$$
+\begin{aligned}
+100 + 15 \cdot \frac{5 - 15}{5} &= 70 && \text{at 7} \\[12pt]
+100 + 15 \cdot \frac{13 - 23}{5} &= 70 && \text{at 9} \\[12pt]
+100 + 15 \cdot \frac{18 - 30}{6} &= 70 && \text{at 11}
+\end{aligned}
+$$
+
+**(b)** Carl gained $18 - 5 = 13$ right answers, and Bea $30 - 20 = 10$. Bea's score changed: it went from 115 to 100. The mean gained 15, two more than Carl, but the SD grew from 5 to 6. He was 10 right answers under the mean at 7 and is 12 under it at 11, and both are two SDs. So his score stayed.
+
+**(c)** By the norms of her own age, 7:
+
+$$
+100 + 15 \cdot \frac{30 - 15}{5} = 145
+$$
+
+The mean at 11 years is 30, so her test age is 11 years. That says one thing: she gets as many right answers on this test as the mean child of 11. Nothing else about her was measured, so it does not say that she thinks like a child of 11.
+
+**(d) Not supported.** Bea answers more every time: 20, 26, 30. Her score falls because the others gained more: the mean rose by 15, and she rose by 10. Fewer right answers than before would show a loss.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**On which side of the line?** Elias, an invented boy of 14, scores 73 on a test of reliability $r = 0.91$. An office gives support to people who score under 70.
+
+**(a)** Compute the standard error and the range of his score.
+
+**(b)** On which side of 70 is he?
+
+**(c)** The norms of the test are 20 years old. Old norms give about 2.31 points too many for each decade, on average [supported]{.evidence key="c04"} ([a meta-analysis](https://doi.org/10.1037/a0037173)). How many points is that here, and what would the score be?
+
+**(d)** What else must be known before anyone speaks of intellectual disability?
+
+**(e)** Judge two sentences. The first is about intellectual disability: **(1)** "73 is over 70, so he has none." **(2)** "With such a range the test is useless."
+
+::: {.solucion}
+**Answer:** (a) The standard error is $4.5$ points, and the range is 64 to 82. (b) The test does not decide. (c) About $4.6$ points; the score would be about $68.4$. (d) His daily life, and since when. (e) (1) Not supported; (2) too strong.
+
+**(a)**
+
+$$
+\begin{aligned}
+15\sqrt{1 - 0.91} &= 4.5 && \text{standard error} \\
+73 - 2 \cdot 4.5 &= 64 && \text{low end} \\
+73 + 2 \cdot 4.5 &= 82 && \text{high end}
+\end{aligned}
+$$
+
+**(b)** The test does not decide: the range holds 70, so it has values on both sides of the line.
+
+**(c)** Twenty years are two decades:
+
+$$
+\begin{aligned}
+2 \cdot 2.31 &= 4.62 && \text{points too many} \\
+73 - 4.62 &= 68.38 && \text{score}
+\end{aligned}
+$$
+
+That is about 4.6 points, and a score of about 68.4. This is a mean correction, not his own: it tells what happens on average, and his own could be larger or smaller. It is enough to see that the date of the norms can move a score across a line.
+
+**(d)** His daily life. Intellectual disability has limits both in intellectual functioning and in *adaptive behavior*, the conceptual, social and practical skills of daily life; it begins during development, and the two are considered jointly [established]{.evidence key="c18"} ([an article on the diagnosis](https://doi.org/10.1352/1934-9556-54.6.381)). So one must know how he manages with concepts, with other people and with practical tasks, and since when.
+
+**(e)**
+
+- **(1) Not supported.** The range goes under 70, the norms are old, and nobody has asked about his daily life.
+- **(2) Too strong.** "The test does not decide at this line." It still says that he is well under 100: the whole range is.
+:::
+
+## Profiles
+
+#### Exercise 3 (Intermediate)
+
+**Vera and Ugo.** Two invented children, both 11 years old. Vera has Williams syndrome.
+
+| | Words | Puzzles | Blocks | Digits |
+|---|---|---|---|---|
+| **Vera** | 94 | 84 | 56 | 70 |
+| **Ugo** | 78 | 74 | 76 | 76 |
+
+**(a)** Compute both totals and both gaps.
+
+**(b)** Call `gaps(line=38)` in [Step 2 of the lab](l12_lab_neurodevelopment_intelligence.md#step-2-how-common-is-a-gap) and it prints this: 5% of the simulated healthy people have a gap of 38 points or more. Is Vera's gap common? Does it show, alone, that she has a syndrome?
+
+**(c)** Compare Vera's words and her blocks with the mean of her age, in SDs, and with her own total, in points. Which of the two is a relative strength?
+
+**(d)** A school has one plan for "children at 76". Write a sentence of advice for each child.
+
+**(e)** Judge: "Vera's language is spared."
+
+::: {.solucion}
+**Answer:** (a) Both totals are $76$; the gaps are 38 and 4. (b) Not common, and not enough to show a syndrome. (c) Words. (d) One possible answer is below. (e) Too strong.
+
+**(a)**
+
+$$
+\begin{aligned}
+\frac{94 + 84 + 56 + 70}{4} &= 76 && \text{Vera's total} \\[12pt]
+\frac{78 + 74 + 76 + 76}{4} &= 76 && \text{Ugo's total} \\[6pt]
+94 - 56 &= 38 && \text{Vera's gap} \\
+78 - 74 &= 4 && \text{Ugo's gap}
+\end{aligned}
+$$
+
+**(b)** It is not common: 5 in 100 healthy people have one like it. It is not rare enough to show a syndrome either, since those 5 have none. What shows Williams syndrome is the deletion, not the gap.
+
+**(c)** Against her age, in SDs:
+
+$$
+\begin{aligned}
+\frac{94 - 100}{15} &= -0.4 && \text{words} \\[12pt]
+\frac{56 - 100}{15} &\approx -2.9 && \text{blocks}
+\end{aligned}
+$$
+
+Against her own total, in points:
+
+$$
+\begin{aligned}
+94 - 76 &= 18 && \text{words} \\
+56 - 76 &= -20 && \text{blocks}
+\end{aligned}
+$$
+
+Words are the relative strength: they are clearly over the mean of her own scores.
+
+**(d)** For example:
+
+- **Vera:** explain to her in words what others learn from a diagram.
+- **Ugo:** give him more time in all four abilities.
+
+The same total hid two plans.
+
+**(e) Too strong.** "Words are her relative strength." They are still under the mean of her age, and language is more than words: this test measured nothing else of it.
+:::
+
+#### Exercise 4 (Intermediate)
+
+**One child, two tests.** These are five of the thirty children [at the start of the concept page](l12_concept_neurodevelopment_intelligence.qmd#why-this-matters), with the numbers that the study gives them. Within the year before, a school psychologist had given them another test, which needs no speech (the Leiter-R; it is not the standard test of the concept page). The study gave them the puzzle test with pieces [supported]{.evidence key="c41"} ([Courchesne and others, 2015, Table 2](https://doi.org/10.1186/s13229-015-0006-3)).
+
+The 63rd percentile is a score as high as or higher than those of about 63 in 100 people of the same age. The last row puts the percentiles on the scale of mean 100 and SD 15.
+
+| Child | 1 | 2 | 4 | 5 | 8 |
+|---|---|---|---|---|---|
+| **First test** | 79 | 93 | 61 | 84 | 56 |
+| **Puzzle test, percentile** | 63 | 83 | 19 | 90 | 7 |
+| **Puzzle test, score** | 105 | 114 | 87 | 119 | 78 |
+
+**(a)** Compute the five differences, puzzle test minus first test.
+
+**(b)** How many children are under 70 on each test?
+
+**(c)** Order the children on each test. Is the order alike?
+
+**(d)** Give two reasons why the level could differ. Can you choose between them here?
+
+**(e)** Two more children had 69 and 45 on the first test. On the puzzle test they were under the 5th percentile, that is, under about 75 [supported]{.evidence key="c47"} ([the same study](https://doi.org/10.1186/s13229-015-0006-3)). What do they add?
+
+::: {.solucion}
+**Answer:** (a) $26, 21, 26, 35, 22$. (b) Two, and none. (c) Nearly alike. (d) Several reasons fit, and the data do not choose. (e) The five were not typical of all.
+
+**(a)** For child 1, $105 - 79 = 26$. The others are found in the same way:
+
+| Child | 1 | 2 | 4 | 5 | 8 |
+|---|---|---|---|---|---|
+| **Difference** | 26 | 21 | 26 | 35 | 22 |
+
+**(b)** On the first test, two: child 4, with 61, and child 8, with 56. On the puzzle test, none: the lowest score is 78.
+
+**(c)** From the highest to the lowest:
+
+| | Order of the children |
+|---|---|
+| **First test** | 2, 5, 1, 4, 8 |
+| **Puzzle test** | 5, 2, 1, 4, 8 |
+
+Nearly: only children 2 and 5 change places. For these five, the two tests agree on who does better, and not on the level.
+
+**(d)** For example, any two of these: the tasks are different; the norms are other norms; months passed between the tests; the instructions of one are easier to understand. No, you cannot choose. Nothing was held fixed while one of these changed. The difference alone does not show that the first test was wrong.
+
+**(e)** A score under about 75 is 74 at most.
+
+$$
+\begin{aligned}
+74 - 69 &= 5 && \text{the largest difference for the child with 69} \\
+74 - 45 &= 29 && \text{the largest difference for the child with 45}
+\end{aligned}
+$$
+
+For the child with 69, the difference is about 5 points at most, far less than for each of the five. For the child with 45 we cannot tell: any difference up to about 29 is possible. So the five were not typical of all, and "autistic children score more than 20 points higher on the puzzle test" would be a rule taken from five chosen children.
+:::
+
+#### Exercise 5 (Intermediate)
+
+**From four to twelve.** An invented child with Williams syndrome takes the same two tests at 4, 8 and 12 years. The table has the test ages, in years.
+
+| | At 4 | At 8 | At 12 |
+|---|---|---|---|
+| **Words** | 2.5 | 4.5 | 6.5 |
+| **Blocks** | 2 | 3 | 4 |
+
+**(a)** Compute the gap between the two test ages at each age.
+
+**(b)** How much does each ability gain in a year? If the gains hold, what is the gap at 16?
+
+**(c)** From 4 to 12, does the score in blocks rise or fall, if the mean rises equally every year and the SD stays the same?
+
+**(d)** Use what [section 3 of the concept page](l12_concept_neurodevelopment_intelligence.qmd#c3-years) says about infants and adults with the syndrome to judge: "Adults with the syndrome have good language and weak numbers, so they were born with one part spared and the other broken."
+
+**(e)** Why test this child again?
+
+::: {.solucion}
+**Answer:** (a) $0.5, 1.5, 2.5$ years. (b) Words gain $0.5$ and blocks $0.25$ years of test age in a year; the gap at 16 would be $3.5$ years. (c) It falls. (d) Not supported. (e) One test is one point of two lines that move apart.
+
+**(a)**
+
+$$
+\begin{aligned}
+2.5 - 2 &= 0.5 && \text{at 4} \\
+4.5 - 3 &= 1.5 && \text{at 8} \\
+6.5 - 4 &= 2.5 && \text{at 12}
+\end{aligned}
+$$
+
+**(b)** From 4 to 12 there are 8 years:
+
+$$
+\begin{aligned}
+\frac{6.5 - 2.5}{8} &= 0.5 && \text{words} \\[12pt]
+\frac{4 - 2}{8} &= 0.25 && \text{blocks} \\[6pt]
+(6.5 + 4 \cdot 0.5) - (4 + 4 \cdot 0.25) &= 3.5 && \text{the gap at 16}
+\end{aligned}
+$$
+
+**(c)** It falls. The test age in blocks rises 2 years while the age rises 8. At 4 the child is 2 years behind the mean, and at 12, 8 years behind. With such norms each year behind costs the same number of points, so the score goes down. No ability was lost: at 12 the child does more with the blocks than at 4.
+
+**(d) Not supported.** Infants with the syndrome did well with small numbers of things and poorly in language; adults did poorly with numbers and well in language [supported]{.evidence key="c17"} ([a report of the studies](https://doi.org/10.1126/science.286.5448.2355)). The adult profile is where development arrived. It was not there from the start.
+
+**(e)** One test is one point of two lines that move apart. It does not show how fast each ability grows, and a plan made for the gap at 4 would not suit the gap at 12.
+:::
+
+## Three names
+
+#### Exercise 6 (Intermediate)
+
+**What makes the name?** Five invented people.
+
+- **(1)** **Tito,** 7. Since he was 2 he seldom joins in talk, needs each day to be the same and covers his ears at small noises. It makes school hard. His total is 118.
+- **(2)** **Lena,** 9. A test of genes shows the deletion of Williams syndrome. Her total is 91. She talks to everyone.
+- **(3)** **Omar,** 10. His total is 66. He dresses, shops and plays as others of his age do.
+- **(4)** **Pia,** 8. Her total is 62. Since her first years she needs help with speech, money and dressing. She tells a story with pictures, and dresses alone when her clothes lie in order. No cause was found.
+- **(5)** **Raul,** 45. His total is 68, and he has had trouble with daily life since an accident at 40.
+
+**(a)** For each one: autism, Williams syndrome, intellectual disability, or none of the three? What decided?
+
+**(b)** Fill the four levels (symptoms and signs, syndrome, etiology, mechanism) for Lena and for Pia. Write "open" where a level is open.
+
+**(c)** Judge: **(1)** "Tito is not autistic: his score is high." **(2)** "Williams syndrome is the opposite of autism."
+
+**(d)** Pia's tests were explained in words. Rewrite this sentence so that it says what was asked and what helps, and keep the need: "Pia: 62, cannot speak well or dress, low-functioning."
+
+::: {.solucion}
+**Answer:** (a) Tito fits autism; Lena has Williams syndrome; Omar, none; Pia fits intellectual disability; Raul, none. (b) In the table below. (c) Both are not supported. (d) One possible answer is below.
+
+**(a)**
+
+| | The name | What decided |
+|---|---|---|
+| **Tito** | fits autism | behavior and history |
+| **Lena** | Williams syndrome | the deletion, whatever her total |
+| **Omar** | none of the three | no difficulty in daily life |
+| **Pia** | fits intellectual disability | low scores, difficulty in daily life, and an early start |
+| **Raul** | none of the three | his difficulty was acquired, after development |
+
+Autism is a name for a combination of differences in social communication with repetitive behaviors, highly restricted interests or unusual sensory behaviors, which begins early in life [established]{.evidence key="c08"} ([a review](https://doi.org/10.1038/s41572-019-0138-4)). Tito's description fits it, and an assessment decides.
+
+**(b)**
+
+| Level | Lena | Pia |
+|---|---|---|
+| **Symptoms and signs** | very sociable | low scores, difficulty in daily life |
+| **Syndrome** | Williams syndrome | intellectual disability |
+| **Etiology** | the loss of one copy of neighboring genes on chromosome 7 | open |
+| **Mechanism** | open for the mind | open |
+
+In most people with Williams syndrome one copy of 25 to 27 genes is lost [established]{.evidence key="c11"} ([a review](https://doi.org/10.1038/s41572-021-00276-z)). For Pia no cause was found, and her scores do not tell one: the etiology stays open.
+
+**(c)**
+
+- **(1) Not supported.** A score is not in the definition of autism. Behavior and history are.
+- **(2) Not supported.** Each has its own definition, and neither is the lack of the other. The two even share difficulties with the social use of language, anxiety and attention [supported]{.evidence key="c32"} ([a review of children with Williams syndrome](https://doi.org/10.1002/ajmg.c.30263)).
+
+**(d)** For example: "In tests explained in words, Pia's total was 62 by the norms of her age. She tells a story with pictures, and dresses alone when her clothes lie in order. She needs help with speech and money."
+:::
+
+## Genes
+
+#### Exercise 7 (Basic)
+
+**Two kinds of twins.** The invented correlations of three traits, in twins raised together. Trait R is which language is spoken at home.
+
+| Trait | Identical pairs | Fraternal pairs |
+|---|---|---|
+| **P** | 0.82 | 0.46 |
+| **Q** | 0.75 | 0.70 |
+| **R** | 1 | 1 |
+
+**(a)** Estimate the heritability of each trait.
+
+**(b)** Compute the share of the shared environment of each one.
+
+**(c)** Which trait runs in families without being heritable?
+
+**(d)** Suppose that parents treat identical twins more alike than fraternal ones. In which direction would the estimate for P be wrong?
+
+**(e)** Judge: "Trait P is almost all in the genes of each person."
+
+::: {.solucion}
+**Answer:** (a) $0.72, 0.1, 0$ for P, Q and R. (b) $0.1, 0.65, 1$. (c) R, wholly; Q nearly so. (d) Too high. (e) Not supported.
+
+**(a)** Twice the difference between the two correlations:
+
+$$
+\begin{aligned}
+2(0.82 - 0.46) &= 0.72 && \text{P} \\
+2(0.75 - 0.70) &= 0.1 && \text{Q} \\
+2(1 - 1) &= 0 && \text{R}
+\end{aligned}
+$$
+
+**(b)** The correlation of the identical pairs, minus the heritability:
+
+$$
+\begin{aligned}
+0.82 - 0.72 &= 0.1 && \text{P} \\
+0.75 - 0.1 &= 0.65 && \text{Q} \\
+1 - 0 &= 1 && \text{R}
+\end{aligned}
+$$
+
+**(c)** R, wholly: the twins of a pair speak the same language at home, and its heritability is 0. Q is nearly so: its heritability is only 0.1, and the shared environment has 0.65.
+
+**(d)** Too high. Part of the likeness of identical twins would come from the treatment. It would raise their correlation, and the formula would count it as genes.
+
+**(e) Not supported.** The 0.72 is a share of the differences between these people, in these environments. It is not a share of anything inside one person.
+:::
+
+#### Exercise 8 (Intermediate)
+
+**Three questions about genes.**
+
+**(a)** In an invented trait the variance from genes is 90 and the variance from the environment is 60. What is the heritability? Then the environments become more alike, and their variance falls to 10. What is it now? What changed in the genes?
+
+**(b)** In each of two invented towns the heritability of a score is 0.6. The means of the towns are 100 and 90. Judge: "Six of the ten points of difference are genetic."
+
+**(c)** Answer three questions for each case: does a difference in the DNA contribute? Is it inherited? Can it, or its effects, be changed? The cases are a condition that comes from a deletion found in a child and in neither parent, the language spoken at home, and phenylketonuria in a child who has been on the diet since the first weeks.
+
+**(d)** Judge: **(1)** "Intelligence is heritable, so schooling cannot raise it." **(2)** "In poor families genes do not matter for intelligence."
+
+::: {.solucion}
+**Answer:** (a) 0.6 and 0.9; nothing changed in the genes. (b) Not supported. (c) In the table below. (d) (1) Not supported; (2) too strong.
+
+**(a)**
+
+$$
+\begin{aligned}
+\frac{90}{90 + 60} &= 0.6 && \text{before} \\[12pt]
+\frac{90}{90 + 10} &= 0.9 && \text{after}
+\end{aligned}
+$$
+
+Nothing changed in the genes: their variance is 90 both times. The share grew because the rest became smaller.
+
+**(b) Not supported.** The 0.6 is a share of the differences inside a town. It says nothing about the difference between the towns: all, some or none of the ten points could come from the environment ([section 4 of the concept page](l12_concept_neurodevelopment_intelligence.qmd#c4-not)).
+
+**(c)**
+
+| | A difference in the DNA? | Inherited? | Can it, or its effects, be changed? |
+|---|---|---|---|
+| **Condition from a deletion found in neither parent** | yes | no | in part: the deletion stays, and abilities can still grow |
+| **Language spoken at home** | no | no, though it runs in families | yes |
+| **Phenylketonuria, on the diet** | yes | yes | yes: the diet |
+
+The deletion is genetic and not inherited: it is new in the child. Phenylketonuria is inherited; untreated it leads to severe intellectual disability, and with treatment, mainly a diet, begun early and continued, intelligence is within normal limits with, on average, some slight weakness [established]{.evidence key="c27"} ([a review](https://doi.org/10.1038/s41572-021-00267-0)). "Genetic" does not mean "inherited", and it does not mean "fixed".
+
+**(d)**
+
+- **(1) Not supported.** An additional year of education raises scores by about 1 to 5 points [supported]{.evidence key="c07"} ([a meta-analysis](https://doi.org/10.1177/0956797618774253)). And heritability does not say how hard a trait is to change [established]{.evidence key="c22"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/understanding/inheritance/heritability/)).
+- **(2) Too strong.** "In studies in the United States genetic influences on intelligence were weaker in poorer families; in studies in Western Europe and Australia they were not" [supported]{.evidence key="c28"} ([a meta-analysis across countries](https://doi.org/10.1177/0956797615612727)).
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**Case file: a boy of 31 months with a heart condition.** This is a published case ([the published study](https://doi.org/10.1186/s12920-022-01227-7); open it last, it gives the results away). A boy of 31 months has a disease of the heart or its vessels, and the typical face of Williams syndrome. A test finds a deletion in the region of the syndrome, new in him [supported]{.evidence key="c33"} (the same study).
+
+**(1)** Commit to a hypothesis about his development in writing, and say which result would change it:
+
+- **(i)** delayed in all areas
+- **(ii)** as expected for his age
+- **(iii)** language ahead, the rest delayed
+
+Then open the three results one at a time. After each one, decide what it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: first steps and first sentences"}
+He walked alone at 12 months and spoke short sentences at 2 years (the same study).
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks for (ii) and against (i). In movement it also speaks against (iii), which expects a delay there.
+:::
+
+::: {.solucion title="Result 2: five developmental quotients"}
+In a developmental quotient, 100 is as expected for the age. In this scale *adaptive behavior* is about organizing objects and solving problems. The boy's five quotients [supported]{.evidence key="c34"} (the same study):
+
+| Large movements | Hands | Adaptive behavior | Language | Social behavior |
+|---|---|---|---|---|
+| 108 | 90 | 83 | 83 | 93 |
+
+The averages of all the other patients of the study were below 85.
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks for (ii), and against (i) and (iii). His quotients are not low in all areas, and language is not ahead: it is one of his two lowest.
+:::
+
+::: {.solucion title="Result 3: which genes"}
+His deletion takes one part of the region, with the elastin gene and the gene *GTF2I* in it, and leaves the genes at one end [supported]{.evidence key="c35"} (the same study).
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+By itself, for none of the three: a list of lost genes does not measure development. The unusual deletion may be why he differs from most people with the syndrome.
+:::
+
+After the three results, go back to your hypothesis: do you keep it or change it, and which result decided? Then answer:
+
+**(2)** Compute the mean of his five quotients and his gap. Which areas are under 85?
+
+**(3)** Another child of the study, of 32 months, lost the genes from that end to the elastin gene, this one too, and kept *GTF2I*. His quotients, in the same order, are 76, 58, 55, 57 and 67. A review holds that the loss of *GTF2I* contributes much to the intellectual disability of the syndrome, since people who keep it typically have none [contested]{.evidence key="c36"} ([the review](https://doi.org/10.1038/s41572-021-00276-z)). Do these two children fit that? What can two children show?
+
+**(4)** Fill the four levels (symptoms and signs, syndrome, etiology, mechanism) for the boy.
+
+**(5)** Judge: **(a)** "The test of genes shows how he will develop." **(b)** "*GTF2I* has nothing to do with intelligence."
+
+::: {.solucion}
+**Answer:** (1) Open: the replies are above. (2) The mean is about 91 and the gap is 25; adaptive behavior and language are under 85. (3) Neither child fits. (4) In the table below. (5) Both are too strong.
+
+**(2)**
+
+$$
+\begin{aligned}
+\frac{108 + 90 + 83 + 83 + 93}{5} &= 91.4 && \text{mean} \\[6pt]
+108 - 83 &= 25 && \text{gap}
+\end{aligned}
+$$
+
+The mean is about 91. Adaptive behavior and language, both 83, are just under 85. It is one test, at 31 months.
+
+**(3)** The mean of the other child:
+
+$$
+\frac{76 + 58 + 55 + 57 + 67}{5} = 62.6
+$$
+
+The two means are about 91 and 63, and neither child fits. The boy lost *GTF2I*, and his average is near the expected. The other child kept it and is delayed. So its loss is not always enough for a delay, and a delay does not need it. Two children can show that. They cannot show what the loss does on average.
+
+**(4)**
+
+| Level | The boy |
+|---|---|
+| **Symptoms and signs** | a disease of the heart or its vessels, a distinctive face |
+| **Syndrome** | Williams syndrome, with an unusual deletion |
+| **Etiology** | the loss of one copy of some genes, new in him |
+| **Mechanism** | for the vessels, the lost elastin gene; open for the rest |
+
+**(5)**
+
+- **(a) Too strong.** "It shows that a delay is likely, not whether this boy will have one." The averages of all the other patients of the study were below 85, and his was 91. The mean of a syndrome is not the future of one person.
+- **(b) Too strong.** "This boy lost it, and at 31 months his average, 91, is near what is expected for his age." One exception does not show that a gene has no role, and other people speak for one: those of the review in (3).
+:::
+
+## Judge a claim
+
+#### Exercise 10 (Advanced)
+
+**An IQ for a program?** An *IQ* is the total score of an intelligence test, on the scale of mean 100 and SD 15. An invented company gives its program 36 puzzles made for adults. By the norms of the test, adults get 26 right on average, with an SD of 4. The program gets 34 right.
+
+**(a)** Compute its score by the formula. What does it say, and of whom are the norms?
+
+**(b)** The program takes four tests, all with scores on the same scale:
+
+| Puzzles | Words | Reading a clock | Planning a trip |
+|---|---|---|---|
+| 130 | 140 | 55 | 75 |
+
+Compute the mean and the gap. Which percentage does `gaps(line=85)` print in [Step 2 of the lab](l12_lab_neurodevelopment_intelligence.md#step-2-how-common-is-a-gap)? Run it, or guess.
+
+**(c)** The puzzles are printed in a book that the program may have read. Of 36 new ones, as hard for adults as the first, it gets 22 right. Compute the score, by the same norms. What does this control show?
+
+**(d)** In people, one test tells something about the others. Why does this not carry over to the program?
+
+**(e)** Judge:
+
+- **(1)** "Our program has an IQ of 130."
+- **(2)** "Its mean is 100, so it is as intelligent as the average adult."
+- **(3)** "Tests made for people can say nothing about a program."
+
+::: {.solucion}
+**Answer:** (a) $130$, by the norms of people. (b) The mean is $100$ and the gap is $85$; it prints 0%. (c) $85$. (d) The correlations were found among people. (e) (1) Too strong; (2) not supported; (3) too strong.
+
+**(a)**
+
+$$
+100 + 15 \cdot \frac{34 - 26}{4} = 130
+$$
+
+It got more right answers than about 98 in 100 of the adults of the norms. The norms are of people, and the program is not one of them.
+
+**(b)**
+
+$$
+\begin{aligned}
+\frac{130 + 140 + 55 + 75}{4} &= 100 && \text{mean} \\[6pt]
+140 - 55 &= 85 && \text{gap}
+\end{aligned}
+$$
+
+The lab prints 0%, a rounded number: fewer than 1 in 200 of the simulated people have such a gap.
+
+**(c)**
+
+$$
+100 + 15 \cdot \frac{22 - 26}{4} = 85
+$$
+
+The new puzzles are as hard for adults as the first, so the same norms serve. What changed is that the program cannot have read them in the book, and the score falls from 130 to 85. So much of the first result may come from having seen the puzzles.
+
+**(d)** The correlations between tests were found among people. Nobody here has shown them among programs, so its score in puzzles does not tell what it can do with a clock.
+
+**(e)**
+
+- **(1) Too strong.** "It got as many puzzles right as people who score 130, on puzzles that it may have seen." One test is not a total, and the norms are not of programs.
+- **(2) Not supported.** The average adult has no such gap. The mean hides it: this program is far over 100 in two tests and far under it in the other two.
+- **(3) Too strong.** "They count what it gets right; what a score predicts was found in people."
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**Right answers taken as points of score** (Exercise 1). "Carl, at 9, has 10 right answers fewer than the mean, so his score is 90."
+
+$$
+\begin{aligned}
+100 + 15 \cdot \frac{13 - 23}{5} &= 100 + (13 - 23) && \text{Incorrect: 10 right answers are not 10 points} \\[6pt]
+&= 90
+\end{aligned}
+$$
+
+The difference must first be counted in SDs.
+
+Right: with an SD of 5 he is two SDs under the mean, and his score is 70:
+
+$$
+100 + 15 \cdot \frac{13 - 23}{5} = 70
+$$
+:::
+
+::: {.error-comun}
+**One standard error on each side** (Exercise 2). "The standard error is 4.5, so the range of 73 is 68.5 to 77.5."
+
+Incorrect: the range has two standard errors on each side. With one, it leaves out about one result in three.
+
+Right: $73 - 2 \cdot 4.5 = 64$ and $73 + 2 \cdot 4.5 = 82$, so the range is 64 to 82.
+:::
+
+::: {.error-comun}
+**A relative strength read as a high score** (Exercise 3). "Words are a relative strength of Vera, so they are high for her age."
+
+Incorrect: a relative strength is measured against her own scores, not against her age.
+
+Right: her words, 94, are 18 points over her own total and 0.4 SDs under the mean of her age.
+:::
+
+::: {.error-comun}
+**The difference between the twins, not doubled** (Exercise 7). "The heritability of P is $0.82 - 0.46 = 0.36$."
+
+Incorrect: fraternal twins share, on average, half of the genetic differences, so the difference between the two correlations is only half of the share of the genes.
+
+Right: $2(0.82 - 0.46) = 0.72$.
+:::
+
+**A special case: two gains and two falling scores.** Two abilities can both gain and both have falling scores. In [Exercise 5](#exercise-5-intermediate) the test ages in words and in blocks rise at every test, but each rises less than the age does. By norms whose mean rises equally every year, with the same SD, both scores fall, blocks more than words.

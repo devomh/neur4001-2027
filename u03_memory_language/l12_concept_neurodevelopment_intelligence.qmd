@@ -1,0 +1,504 @@
+---
+title: "Neurodevelopment and Intelligence: What One Number Hides"
+unit: "III"
+lesson: 12
+type: concept
+tags: [neurodevelopment, age norms, reliability, profile, autism, Williams syndrome, intellectual disability, heritability]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Compute** what a test score says: (a) turn a number of right answers into a score by the norms of an age, and say what a change of score means; (b) give the range that the error of measurement leaves, and use it beside a line. *(Apply)*
+- **Analyze** a profile of scores: (a) say what its total hides, and whether its gap is unusual; (b) compare an ability with the same age and with the person's own total; (c) compare the profile at different ages. *(Analyze)*
+- **Analyze** a claim about genes: (a) estimate a heritability from twins; (b) say what it leaves open: one person, a change, a difference between groups; (c) tell genetic, inherited and fixed apart. *(Analyze)*
+- **Distinguish** autism, Williams syndrome and intellectual disability: (a) by what defines each; (b) by the four levels, from symptoms to mechanism, saying which stay open. *(Analyze)*
+- **Evaluate** a claim about a score, a condition or a gene: judge it against its evidence, and rewrite it when it claims too much or tells only what is missing. *(Evaluate)*
+
+> **Where this sits:** Lesson 11 asked whether an ability was there and was lost, or was hard to learn. This lesson follows abilities while they grow, and asks what one number can say about the person who has them.
+
+> **Practice:** [Lab — Neurodevelopment and Intelligence](l12_lab_neurodevelopment_intelligence.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u03_memory_language/l12_lab_neurodevelopment_intelligence.ipynb) ·
+> [Exercises with solutions](l12_exercises_neurodevelopment_intelligence.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4 and the first part of section 5, with Step 1 of the lab where the page calls for it, and closes with the
+> **Key points**. The parts marked *Read later*, the closing sections from **To read later** on, Steps 2 and 3, the lab's two exercises and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: why a low score can rise with nothing done, what a task shows that words do not, and what a score is compared with. Answer before you open the box.
+
+1. From Lesson 11: children under a line in one test are tested again, with nothing done in between. What does their mean tend to do, and why?
+2. From Lesson 9: a person gets faster at an order and does not recollect practising it. Which kind of memory shows?
+3. From Lesson 3: healthy people have a mean of 50 in a test, with an SD of 5. What is the $z$ of a score of 40?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. It tends to rise. A low score is in part bad luck, and bad luck need not come twice.
+2. Nondeclarative memory, a skill. What a person cannot tell, a task can show.
+3. $z = \frac{40 - 50}{5} = -2$: two SDs under the mean.
+:::
+
+## Why this matters {#why-this-matters}
+
+Thirty autistic children of 6 to 12 years speak little or not at all. None of them can complete a standard intelligence test. Given a puzzle test with pieces to put in place, 26 complete it, and 17 of these score between the 5th and the 90th percentile [supported]{.evidence key="c01"} ([Autistic children at risk of being underestimated](https://doi.org/10.1186/s13229-015-0006-3)). The 90th **percentile** is a score as high as or higher than those of about 90 in 100 people of the same age.
+
+What did the first test ask of these children, besides ability? Answer in one line before you read on.
+
+It may have asked them, for example, to understand spoken instructions, or to point at an answer. A test whose instructions a child cannot follow has not measured what the child can do.
+
+So one number about a developing person needs four questions beside it: against whom, on which abilities, at what age, and in which population. The sections of this page ask them.
+
+This page gives no medical advice, and nothing on it tests you. It says "autistic people" because many autistic adults endorse that form, though not all do [supported]{.evidence key="c30"} ([Which terms should be used to describe autism?](https://doi.org/10.1177/1362361315588200)).
+
+## 1. Against whom?
+
+### Built over years {#c1-build}
+
+A brain is not finished at birth. It is built over many years, and its regions do not all mature at the same time. Synapses show it: their density first rises and then falls. One study compared two regions:
+
+| | The density reaches its peak | The fall |
+|---|----|----|
+| **Auditory cortex** | near 3 months of age | has ended by 12 years |
+| **A region of the frontal lobe** | after 15 months | goes on to the middle of adolescence |
+
+A later review describes an excess of synapses up to the third decade of life, in some neurons of the frontal lobe [supported]{.evidence key="c02"} ([the study](https://doi.org/10.1002/(SICI)1096-9861(19971020)387:2%3C167::AID-CNE1%3E3.0.CO;2-Z), [the review](https://doi.org/10.1007/978-3-031-36159-3_4)). Experience takes part in this building, because activity changes synapses, as [Lesson 2](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c4-rule) showed. The brain now has charts by age, like those of height, made from more than 100,000 people [supported]{.evidence key="c03"} ([Brain charts for the human lifespan](https://doi.org/10.1038/s41586-022-04554-y)).
+
+A **neurodevelopmental condition** is a way of developing that differs, from early life on. It is not damage to a finished brain. Lesson 11 asked "was it there, and lost?". Here the question is "how did it grow?", since each step builds on the ones before. In one influential view, a brain that develops differently should not be described as an adult brain with one part broken [supported]{.evidence key="c45"} ([Development itself is the key to understanding developmental disorders](https://doi.org/10.1016/S1364-6613(98)01230-3)).
+
+### The same answers, three scores {#c1-norms}
+
+A child answers 20 questions right. Is that many? It depends on the age of the children beside her.
+
+A test's **norms** say how people of each age do: their mean and their SD. A **score** says where a person is among people of the same age. It is Lesson 3's $z$, put on a scale with mean 100 and SD 15:
+
+$$
+\text{score} = 100 + 15 \cdot \frac{\text{right} - \text{mean}}{\text{SD}}
+$$
+
+Take the invented norms of a test. From 6 to 10 years, the mean child gets 4 times the age, minus 12, right, and the SD is 5. The means at 6, 8 and 10 years are then 12, 20 and 28. Here are the scores of 20 right answers at each age:
+
+$$
+\begin{aligned}
+\text{at 6 years} &= 100 + 15 \cdot \frac{20 - 12}{5} = 124 \\[12pt]
+\text{at 8 years} &= 100 + 15 \cdot \frac{20 - 20}{5} = 100 \\[12pt]
+\text{at 10 years} &= 100 + 15 \cdot \frac{20 - 28}{5} = 76
+\end{aligned}
+$$
+
+The answers are the same, and the scores are 124, 100 and 76.
+
+Now follow one invented child, Ana, through the same test:
+
+| Age | Ana's right answers | Mean of the age | Ana's score |
+|:---:|:---:|:---:|:---:|
+| 6 | 12 | 12 | 100 |
+| 8 | 16 | 20 | 88 |
+| 10 | 20 | 28 | 76 |
+
+![Ana's right answers and the mean of her age, with invented norms.](assets/l12_norms.svg){#fig-norms width="100%" fig-alt="Right answers, from 0 to 40, against age, from 6 to 10 years. The mean of the age is a black line that climbs from 12 to 20 to 28, inside a gray band of one SD, 5 answers, on each side. Ana, in orange, climbs from 12 to 16 to 20. She starts on the mean, with a score of 100; at 8 she is under it, inside the band, with 88; at 10 she is under the band, with 76."}
+
+Ana's line climbs, and the black line climbs faster. From 6 to 10 she came to answer 8 more questions, and her score fell by 24 points. The other children gained more each year. Nothing was lost: a loss would be fewer right answers than before.
+
+::: {.callout-important title="A falling score is not yet a loss"}
+Before you say that a child is losing an ability, look at the right answers. A score can fall while they rise.
+:::
+
+A **test age** is the age whose mean is that number of right answers, if the norms have one. The mean of 8 years is 20 right, so Ana at 10 has a test age of 8. This means the same number of right answers as the mean child of 8. It does not mean the mind of a child of 8.
+
+Run [Step 1 of the lab](l12_lab_neurodevelopment_intelligence.md#step-1-the-same-child-five-birthdays), which computes Ana's score at all five birthdays, from 6 to 10.
+
+### A score is a range {#c1-error}
+
+Give the same test twice to the same people, and their scores differ a little. The **reliability** $r$ of a test is the correlation between the two givings (1 when the first giving tells the second exactly, 0 when it tells nothing about it). This is not Lesson 5's $\frac{1}{\text{SD}^2}$, though both say how far to trust a measurement. The nearer $r$ is to 1, the smaller the **standard error**, the usual size of the error in a score:
+
+$$
+\text{standard error} = 15\sqrt{1 - r}
+$$
+
+A score is reported with a **range**: the score, minus and plus two standard errors. Take an invented test with $r = 0.96$, and a score of 72:
+
+$$
+\begin{aligned}
+\text{standard error} &= 15\sqrt{1 - 0.96} = 15 \cdot 0.2 = 3 \\
+\text{low end} &= 72 - 2 \cdot 3 = 66 \\
+\text{high end} &= 72 + 2 \cdot 3 = 78
+\end{aligned}
+$$
+
+The range is 66 to 78. Now draw a line at 70, two SDs under the mean. The score of 72 is over that line, and its range holds the line. Near a line, one score does not decide the side.
+
+Two standard errors are a rough guide, as if the errors followed a bell curve: about 95 in 100 of them would then be smaller than that.
+
+Norms also age. People measured with older norms score higher, by about 2.31 points for each decade on average [supported]{.evidence key="c04"} ([The Flynn effect: a meta-analysis](https://doi.org/10.1037/a0037173)). So ask when the norms were made, too.
+
+## 2. One number, several abilities
+
+### The same total, two people {#c2-total}
+
+An intelligence test has several parts. This lesson uses four invented tests: **words**; **puzzles**, with patterns to complete; **blocks**, building a pattern from pieces (a *visuospatial* ability); and **digits**, repeating numbers. The scores of one person in all of them are a **profile**. The **total** here is their mean, and the **gap** is the best score minus the worst.
+
+Two invented people take the four tests:
+
+| | Words | Puzzles | Blocks | Digits | Total | Gap |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| **A** | 100 | 100 | 100 | 100 | 100 | 0 |
+| **B** | 115 | 105 | 95 | 85 | 100 | 30 |
+
+By hand, for B:
+
+$$
+\begin{aligned}
+\text{total} &= \frac{115 + 105 + 95 + 85}{4} = 100 \\[6pt]
+\text{gap} &= 115 - 85 = 30
+\end{aligned}
+$$
+
+![Two invented people with the same total.](assets/l12_profiles.svg){#fig-profiles width="100%" fig-alt="Scores from 70 to 130 in four tests: words, puzzles, blocks and digits. A dashed gray line marks 100. Person A, in blue, is flat on that line. Person B, in orange, falls from 115 in words to 105 in puzzles, 95 in blocks and 85 in digits, and crosses the line between puzzles and blocks."}
+
+The two lines in the figure have the same mean height, and different shapes. A total is one number for several, and it forgets which. It cannot say which help each person needs.
+
+Is a gap of 30 a sign that something is wrong? Compare it with healthy people. Among simulated healthy people whose abilities correlate at 0.5, 19% have a gap of 30 or more. Call `gaps(line=30)` in [Step 2 of the lab](l12_lab_neurodevelopment_intelligence.md#step-2-how-common-is-a-gap) and it prints this. Real healthy people often have large gaps too [supported]{.evidence key="c05"} ([To err is human](https://doi.org/10.1093/arclin/acn001)).
+
+**Real totals are not means.** A real test adds up its parts and compares the sum with norms once more. Being low in everything is rarer than being low in one test. So when the mean of the parts is under 100, the real total lies lower still. Section 3 has an example.
+
+### Why do the tests go together? {#c2-together}
+
+*Read later.*
+
+People who do well in one test of ability tend to do well in the others. Why? There are two accounts, and the correlations alone do not choose between them [contested]{.evidence key="c06"} ([A dynamical model of general intelligence](https://doi.org/10.1037/0033-295X.113.4.842)):
+
+- **One general factor:** a single source is behind all the abilities, so a person who has more of it does better in each.
+- **Mutual help:** abilities help each other as they grow, so a gain in one brings gains in the others. No general factor is needed.
+
+A study that follows people can say more than one correlation. Among 785 people of 14 to 25 years, mutual help described the changes in vocabulary and reasoning best [supported]{.evidence key="c42"} ([Mutualistic coupling between vocabulary and reasoning](https://doi.org/10.1177/0956797617710785)).
+
+You know both accounts from [Lesson 4's list](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-cause) of ways for two things to go together: a third thing causes both, or one causes the other. [Exercise 2 of the lab](l12_lab_neurodevelopment_intelligence.md#exercise-2-two-worlds-where-the-abilities-go-together) builds a world of each kind.
+
+## 3. Three names
+
+### Three names, three kinds of definition {#c3-four}
+
+Three names come up often when a child develops differently. Ask of each what defines it: behavior, a deletion, or scores together with daily life.
+
+- **Autism** is defined by behavior and history. It is a combination of differences in social communication with repetitive behaviors, strong interests or unusual responses to the senses, from early life [established]{.evidence key="c08"} ([Autism spectrum disorder](https://doi.org/10.1038/s41572-019-0138-4)). For a diagnosis these must also make current life clearly harder [established]{.evidence key="c46"} ([same article](https://doi.org/10.1038/s41572-019-0138-4)). No test of genes or of the brain defines it.
+- **Williams syndrome** is defined by a deletion on chromosome 7: one copy of a row of neighboring genes is lost, 25 to 27 of them in most people, fewer or more in a few [established]{.evidence key="c11"} ([Williams syndrome](https://doi.org/10.1038/s41572-021-00276-z)). A test of genes shows it.
+- **Intellectual disability** is defined by two things together, begun during development: low scores of ability, and difficulty in the skills of daily life, or *adaptive behavior* [established]{.evidence key="c18"} ([The relation between intellectual functioning and adaptive behavior](https://doi.org/10.1352/1934-9556-54.6.381)). It is a description, not a cause, and a score alone does not show it.
+
+Here are Lesson 1's four levels for the three:
+
+| | Autism | Williams syndrome | Intellectual disability |
+|---|-----|-----|-----|
+| **Symptoms and signs** | differences in social communication, repetitive behaviors, strong interests, unusual responses to the senses | disease of the heart and vessels, a distinctive face, much friendliness, blocks hard | low scores, and difficulty in daily life |
+| **Syndrome: what defines it** | those behaviors, from early life, that make daily life harder | the deletion, seen in a test of genes | both, begun during development |
+| **Etiology** | in part many genetic variants, common and rare; for one person it can stay open | the loss of one copy of 25 to 27 genes in most people, of fewer or more in a few | many, Williams syndrome among them |
+| **Mechanism** | open | for the vessels, too little elastin; for the mind, open | depends on the etiology |
+
+Some cells need a comment.
+
+- **Williams syndrome: blocks hard.** Building with blocks is considerably weaker than the person's overall level leads one to expect [established]{.evidence key="c43"} ([Williams syndrome](https://doi.org/10.1038/s41572-021-00276-z)). The next part puts numbers on it.
+- **Williams syndrome: elastin.** This protein lets the walls of the vessels stretch. Its gene is one of those lost, and that loss is responsible for the disease of the heart and vessels.
+- **Autism: many variants.** A study of the genes of 35,584 people found 102 genes whose rare variants are associated with autism [supported]{.evidence key="c24"} ([Large-scale exome sequencing study](https://doi.org/10.1016/j.cell.2019.12.036)). Common variants, each of small effect, contribute too [supported]{.evidence key="c25"} ([Autism spectrum disorder](https://doi.org/10.1038/s41572-019-0138-4)).
+
+**Two names can meet in one person.** At 16 sites in the United States, 39.6% of the autistic children of 8 years whose level of ability was known had an intellectual disability [supported]{.evidence key="c10"} ([the report of the 16 sites](https://doi.org/10.15585/mmwr.ss7402a1)). The others did not: autistic people differ widely in their abilities.
+
+**Counts depend on the place.** In the same report, the sites went from 9.7 to 53.1 autistic children in every 1,000 [supported]{.evidence key="c09"} ([same report](https://doi.org/10.15585/mmwr.ss7402a1)).
+
+### Strong against what? {#c3-williams}
+
+You may read that people with Williams syndrome are "strong in language". Every strength has its comparison, so ask: strong against what?
+
+Here are the published mean scores of 120 people with Williams syndrome, of 4 to 17 years, in one test [supported]{.evidence key="c13"} ([Cognitive and behavioral characteristics of children with Williams syndrome](https://doi.org/10.1002/ajmg.c.30263)). The spatial part asks, for example, to build patterns.
+
+| Verbal | Reasoning | Spatial | Total |
+|:---:|:---:|:---:|:---:|
+| 74.06 | 78.89 | 54.82 | 64.56 |
+
+**Against the same age.** The mean is 100 and the SD is 15, so count in SDs:
+
+$$
+\begin{aligned}
+\text{verbal} &= \frac{74.06 - 100}{15} \approx -1.7 \\[12pt]
+\text{spatial} &= \frac{54.82 - 100}{15} \approx -3
+\end{aligned}
+$$
+
+Both are under the mean of the age, and spatial by much more.
+
+**Against the own total.** Now count in points:
+
+$$
+\begin{aligned}
+\text{verbal} &= 74.06 - 64.56 = +9.5 \\
+\text{spatial} &= 54.82 - 64.56 \approx -9.7
+\end{aligned}
+$$
+
+Verbal is now over, and spatial still under. Reasoning is over too, by $+14.3$. The same 74.06 is low in one comparison and high in the other.
+
+This total is the published one. The mean of the three parts is 69.3, and the total lies under it, for the reason that [section 2](#c2-total) gave. Does the choice matter?
+
+| Points | Verbal | Reasoning | Spatial |
+|---|:---:|:---:|:---:|
+| **Against the published total, 64.56** | $+9.5$ | $+14.3$ | $-9.7$ |
+| **Against the mean of the three, 69.3** | $+4.8$ | $+9.6$ | $-14.4$ |
+
+Each number is 4.7 lower in the second row, and the signs stay. Words and reasoning are over the total and over the mean of the three. They are **relative strengths**: over the mean of the person's own scores, and here still under the mean of the age. A total of 64.56, alone, masks this pattern.
+
+Two limits:
+
+- **"Language" is not one thing.** In children of 5 to 7 years with the syndrome, words for objects, actions and qualities came out about 30 points over words for relations, such as *under* or *before* [supported]{.evidence key="c15"} ([the same review](https://doi.org/10.1002/ajmg.c.30263)). Another review found little evidence that grammar is better than nonverbal ability predicts [supported]{.evidence key="c14"} ([Language abilities in Williams syndrome](https://doi.org/10.1017/S095457940707006X)).
+- **A mean is not each person's profile.** The totals of these 120 people went from 31 to 96.
+
+### A profile has a history {#c3-years}
+
+An adult with Williams syndrome may speak much better than she builds. Was it so when she was an infant? Follow one invented child with the syndrome, by test ages:
+
+| Age | Words | Blocks | Gap, in years |
+|:---:|:---:|:---:|:---:|
+| 3 | 2 | 2 | 0 |
+| 8 | 5 | 3 | 2 |
+| 13 | 8 | 4 | 4 |
+
+![Test ages of one invented child with Williams syndrome.](assets/l12_years.svg){#fig-years width="100%" fig-alt="Test age, from 0 to 14 years, against age, from 3 to 13. A dashed gray line shows where the two are equal. Words, in orange, climb from 2 to 5 to 8. Blocks, in blue, climb from 2 to 3 to 4. The two start at the same point, under the dashed line, and move apart; both end further under the dashed line than they began."}
+
+At 3 there was no strength to see. The gap grew, because the two abilities gained at different rates. In years of test age for each year of life:
+
+$$
+\begin{aligned}
+\text{words} &= \frac{8 - 2}{13 - 3} = 0.6 \\[12pt]
+\text{blocks} &= \frac{4 - 2}{13 - 3} = 0.2
+\end{aligned}
+$$
+
+Both abilities gained, and both lines in the figure fall further under the dashed line, where test age equals age. Take norms whose mean rises equally every year and whose SD stays the same. By them, both scores fell, as Ana's did.
+
+Real studies point the same way. In 15 people with the syndrome, followed for 40 months, vocabulary grew faster than the building of patterns [supported]{.evidence key="c16"} ([A longitudinal assessment of diverging verbal and non-verbal abilities](https://doi.org/10.1016/s0010-9452(08)70583-5)). In other studies, infants with the syndrome did well with small numbers of things and poorly in language. Adults did poorly with numbers and well in language [supported]{.evidence key="c17"} ([Cognitive modularity and genetic disorders](https://doi.org/10.1126/science.286.5448.2355)).
+
+So do not read the infant from the adult. "Her language is good, so that part of the brain was spared from birth" does not follow.
+
+### Where in the brain? {#c3-brain}
+
+*Read later.*
+
+For Williams syndrome, one study points to a place. It found less gray matter in and near the **intraparietal sulcus**, a fold of the parietal lobe. The part of the dorsal stream next to it was less active in visual tasks [supported]{.evidence key="c19"} ([Neural basis of genetically determined visuospatial construction deficit in Williams syndrome](https://doi.org/10.1016/j.neuron.2004.08.014)). That is the stream of [Lesson 5](../u02_perception/l05_concept_visual_pathways_perception.qmd#c2-streams) that guides action in space. The finding fits a difficulty with blocks. It does not make the fold "the center of" building.
+
+For autism, the finding is many small differences. A study compared the brains of 1,571 autistic people and 1,651 others. The means differed in several regions, and in none by more than 0.21 SD [supported]{.evidence key="c20"} ([Cortical and subcortical brain morphometry differences](https://doi.org/10.1176/appi.ajp.2017.17010100)). With a $d$ so small the two groups overlap almost wholly, as in [Lesson 7](../u02_perception/l07_concept_attention_bottlenecks.qmd#c4-groups). None of these measures, taken alone, tells who is autistic.
+
+:::: {#brain-l12-development .brain-explorer regions="SPL:network SMG:network AnG:network frontal-lobe:debated temporal-lobe:debated" side=both view=left others=10}
+![Regions around the intraparietal sulcus, seen from the left, with the frontal and temporal lobes marked as debated.](figures/l12_development.png)
+
+The left side of the brain, with the front at the left of the picture. At the top and back is the superior parietal lobule. Under it are the supramarginal gyrus and, behind that, the angular gyrus. The intraparietal sulcus runs between the lobule and the two gyri; the atlas does not name it. These three regions are marked as part of the network. In front is the frontal lobe, and below is the temporal lobe. Both are marked as *debated*: they stand for small mean differences in autism, not for a damage.
+::::
+
+This is the brain of one adult. It shows no development.
+
+## 4. Genes and differences
+
+### A share of the differences {#c4-share}
+
+"Is it in the genes?" sounds like a question about a person. The number that is usually given as the answer is about something else: the differences between people.
+
+**Heritability**, written $h^2$, is the share of the differences between people that goes with genetic differences, in one population and its environments. Differences are measured by the variance, the square of the SD:
+
+$$
+h^2 = \frac{\text{variance from genes}}{\text{total variance}}
+$$
+
+Take an invented trait whose variance is a sum of three parts: 135 from genes, 45 from the **shared** environment, which the children of one family have in common, and 45 from the **own** environment of each child, errors of measurement included. The total is 225, which is an SD of 15:
+
+$$
+h^2 = \frac{135}{135 + 45 + 45} = \frac{135}{225} = 0.6
+$$
+
+Nobody sees these parts in real people. Twins let one estimate them. **Identical** twins share almost all the genetic differences, and here we count all. **Fraternal** twins share half of them on average. Both kinds share the shared environment, which is here $\frac{45}{225} = 0.2$ of the variance. The correlation within pairs is the share of the variance that the two twins have in common. So for the invented trait:
+
+$$
+\begin{aligned}
+r_{\text{identical}} &= 0.6 + 0.2 = 0.8 \\
+r_{\text{fraternal}} &= \frac{0.6}{2} + 0.2 = 0.5
+\end{aligned}
+$$
+
+The shared environment is in both, so it drops out when we subtract. What stays is half of the genetic share, and twice that is the whole share:
+
+$$
+h^2 \approx 2(r_{\text{identical}} - r_{\text{fraternal}})
+$$
+
+For the invented trait this gives back the 0.6 of the variances:
+
+$$
+2(0.8 - 0.5) = 2 \cdot 0.3 = 0.6
+$$
+
+The rest divides in two:
+
+$$
+\begin{aligned}
+\text{shared environment} &= r_{\text{identical}} - h^2 = 0.8 - 0.6 = 0.2 \\
+\text{own environment and error} &= 1 - r_{\text{identical}} = 1 - 0.8 = 0.2
+\end{aligned}
+$$
+
+This estimate rests on two assumptions: the environments of the two kinds of pairs are equally similar, and the parts simply add up.
+
+**A real case: autism.** In a meta-analysis of twin studies, identical twins correlated 0.98. Fraternal twins correlated 0.53 or 0.67, if autism is taken to be present in 5% or in 1% of people [supported]{.evidence key="c23"} ([Heritability of autism spectrum disorders](https://doi.org/10.1111/jcpp.12499)). By the formula:
+
+$$
+\begin{aligned}
+2(0.98 - 0.67) &= 0.62 \\
+2(0.98 - 0.53) &= 0.9
+\end{aligned}
+$$
+
+The article's own models give 0.64 to 0.91. How common a condition is taken to be changes the answer.
+
+### What the share leaves open {#c4-not}
+
+A heritability answers one question. Three others sound close to it, and it leaves them open.
+
+**One person.** An $h^2$ of 0.6 does not make 60% of a child's score genetic. It divides the differences in a population, and one child has no differences to divide [established]{.evidence key="c21"} ([What is heritability?](https://medlineplus.gov/genetics/understanding/inheritance/heritability/), MedlinePlus).
+
+**A change.** Heritability does not say how hard a trait is to change. Hair color is highly heritable, and dye changes it [established]{.evidence key="c22"} ([same page](https://medlineplus.gov/genetics/understanding/inheritance/heritability/)). One more year of schooling raises scores in tests of ability by about 1 to 5 points [supported]{.evidence key="c07"} ([How much does education improve intelligence?](https://doi.org/10.1177/0956797618774253)).
+
+The number itself can change too. Make the environments of the children alike, and the genes' share of what is left rises, with the same genes. [Step 3 of the lab](l12_lab_neurodevelopment_intelligence.md#step-3-change-the-schools-not-the-genes) does it. In studies in the United States the heritability of ability was lower in poorer families. In Western Europe and Australia it was not [supported]{.evidence key="c28"} ([Large cross-national differences](https://doi.org/10.1177/0956797615612727)).
+
+**A difference between groups.** Sow the same three invented seeds in two fields:
+
+| Height, in cm | Seed 1 | Seed 2 | Seed 3 | Mean |
+|---|:---:|:---:|:---:|:---:|
+| **Rich soil** | 20 | 24 | 28 | 24 |
+| **Poor soil** | 12 | 16 | 20 | 16 |
+
+Inside each field the soil is the same, so all the differences come from the seeds. Between the fields the means differ by 8 cm, and the seeds are the same, so all of that comes from the soil. Someone who saw only the plants could not know it from the differences inside the fields.
+
+::: {.callout-important title="Inside groups, and between them"}
+A heritability inside groups says nothing, alone, about why the means of the groups differ.
+:::
+
+### Genetic, inherited, fixed {#c4-words}
+
+Three words are often used as if they were one. They ask three questions:
+
+- **genetic:** does a difference in the DNA contribute?
+- **inherited:** did that difference come from a parent?
+- **fixed:** is it true that nothing changes its effects?
+
+Ask them of three conditions. The last column asks the third question the other way round.
+
+| | A difference in the DNA? | From the parents? | Can it, or its effects, be changed? |
+|---|----|-----|-----|
+| **Phenylketonuria** | yes | yes, one changed copy from each | yes, by a diet |
+| **Williams syndrome** | yes | usually no, the deletion is new in the child | in part: the deletion stays, and abilities still grow |
+| **Autism** | in part, by many variants | some, and some are new | in part: abilities change with age |
+
+- **Phenylketonuria** is a condition in which one part of protein, which the body cannot break down as it should, builds up and harms the brain. With a diet begun early and kept up, intelligence is within normal limits with, on average, some slight weakness [established]{.evidence key="c27"} ([Phenylketonuria](https://doi.org/10.1038/s41572-021-00267-0)). It is genetic and inherited, and its effects are not fixed.
+- **Williams syndrome** is genetic, and in the vast majority of people neither parent has the deletion [established]{.evidence key="c12"} ([Williams syndrome](https://doi.org/10.1038/s41572-021-00276-z)).
+- **Autism:** the common variants come from the parents. By careful estimates, 10 to 20% of autistic people have a rare variant that is new in them and contributes ([Autism spectrum disorder](https://doi.org/10.1038/s41572-019-0138-4)).
+
+**Vaccines are not a cause of autism.** [A meta-analysis](https://doi.org/10.1016/j.vaccine.2014.04.085) found no link. Of 657,461 children born in Denmark, those vaccinated against measles, mumps and rubella were not diagnosed with autism more often than the others [established]{.evidence key="c26"} ([the Danish study](https://doi.org/10.7326/M18-2101)).
+
+## 5. How to describe a person
+
+### Told by what is missing {#c5-deficit}
+
+There are two ways to describe a person whose mind works differently. One lists deficits. The other, **neurodiversity**, sees one variation among many minds, with strengths, needs and a setting. How far this view should replace the medical one is debated [contested]{.evidence key="c31"} ([Shifting from "normal science" to neurodiversity in autism science](https://doi.org/10.1111/jcpp.13534)).
+
+Here is a report on an invented child, like those of [the opening](#why-this-matters), before and after a rewriting:
+
+| Before | After |
+|-----|---------|
+| "Nonverbal, untestable, low-functioning." | "Speaks a few words. Did no part of a test explained in words; completed one with pieces, in the middle of the range of the age. Needs help to ask for things." |
+
+The second text says what was asked and what helped, and it keeps the need.
+
+Which test was given matters. In one study, 38 autistic children scored on average 30 percentile points higher on a puzzle test than on a standard scale. Children who were not autistic showed no such difference [supported]{.evidence key="c29"} ([The level and nature of autistic intelligence](https://doi.org/10.1111/j.1467-9280.2007.01954.x)).
+
+### Two episodes, four lines {#c5-screen}
+
+*Read later.*
+
+You do not need the episodes to follow this part. Two episodes of the television series *Perception*, *Shiver* and *Curveball*, speak of Williams syndrome and autism. One tells a syndrome as a gift, and the other an interest as a price. The verdicts are Lesson 3's:
+
+- **fits the evidence:** the sentence claims no more than the evidence shows;
+- **too strong:** a weaker version of the same claim fits it;
+- **not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+**Striking abilities.** *Shiver* has a boy of 12 with Williams syndrome. The syndrome is described with a lower IQ and visuospatial impairments, "often accompanied by striking musical and verbal abilities" [fictional]{.evidence key="c37"} ([transcript of Shiver](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e03)). An **IQ** is the total score of an intelligence test, on the scale of mean 100 and SD 15. For the verbal abilities, *too strong*. Rewritten: "Words are often a relative strength." In [section 3](#c3-williams) the mean verbal score was over the own total and under the mean of the age. This page does not check the music.
+
+**He trusts everyone.** The boy's mother says of him: "He trusts everyone!" [fictional]{.evidence key="c38"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e03)). Said of the syndrome, *too strong*. Rewritten: "People with it often approach strangers without reserve" [supported]{.evidence key="c40"} ([Williams syndrome](https://doi.org/10.1038/s41572-021-00276-z)). To approach is not yet to trust, and the boy himself says that one of the men was not nice.
+
+**Three words for autism.** *Curveball* describes autism by communication difficulties, social deficits and repetitive behaviors [fictional]{.evidence key="c39"} ([transcript of Curveball](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e11)). *Fits the evidence.* All three are in the definition of [section 3](#c3-four), here told by deficits.
+
+**The price of trains.** The same episode says of a young man that he "devotes more of his brainpower to his love of trains than he does to forming relationships" ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e11)). *Not supported.* Nobody measured such a quantity. In the story he is accused of a killing. His diagnosis says nothing about whether he did it.
+
+## To read later {#to-read-later}
+
+**A score can open a door or close it.** A school gives extra help only to children with a score under 70. Write what goes wrong for three children: one with a score of 72, one with a wide profile, and one tested in a second language. Which of Lesson 4's three principles for research with people is at stake? (Justice: help should be shared fairly. The principle is borrowed here from research.)
+
+**For your dossier.** Find one study of a neurodevelopmental condition. Note who was compared with whom (the same age, or the same total), at what age, and whether the text names a strength.
+
+## Common errors {#common-errors}
+
+- **"Her score fell, so she is losing abilities."** Count the right answers. Ana's rose while her score fell.
+- **"His best and worst scores differ by 20 points, so something is wrong."** Gaps of that size are common in healthy people.
+- **"A score of 68 is an intellectual disability."** A score alone does not show it. Ask about daily life, and since when.
+- **"It is genetic, so nothing can be done."** Phenylketonuria is genetic, and it has a diet.
+- **"The heritability is 0.6, so 60% of my score is from my genes."** It is a share of the differences between people, not of one person's score.
+
+## A frequent question {#a-frequent-question}
+
+**"A test on the internet gave me an IQ of 130. Is it true?"** This page cannot say. Ask three things. Whose norms does it use: people of your age, or whoever clicked? What is its reliability, and so its range? How many abilities did it ask for? Without norms there is no score, only a number of right answers.
+
+## Exercises
+
+- **Compute what a test score says:** [Exercise 1 on the exercise page](l12_exercises_neurodevelopment_intelligence.qmd#exercise-1-basic), three birthdays; [Exercise 2 on the exercise page](l12_exercises_neurodevelopment_intelligence.qmd#exercise-2-intermediate), on which side of the line; and [Exercise 1 of the lab](l12_lab_neurodevelopment_intelligence.md#exercise-1-real-children-right-answers-and-scores), the right answers and scores of real children. [Step 1 of the lab](l12_lab_neurodevelopment_intelligence.md#step-1-the-same-child-five-birthdays) prepares them.
+- **Analyze a profile of scores:** [Exercise 3 on the exercise page](l12_exercises_neurodevelopment_intelligence.qmd#exercise-3-intermediate), Vera and Ugo; [Exercise 4 on the exercise page](l12_exercises_neurodevelopment_intelligence.qmd#exercise-4-intermediate), one child and two tests; [Exercise 5 on the exercise page](l12_exercises_neurodevelopment_intelligence.qmd#exercise-5-intermediate), from four to twelve; and [Exercise 2 of the lab](l12_lab_neurodevelopment_intelligence.md#exercise-2-two-worlds-where-the-abilities-go-together), two worlds where the abilities go together. [Step 2 of the lab](l12_lab_neurodevelopment_intelligence.md#step-2-how-common-is-a-gap) shows how common a gap is.
+- **Analyze a claim about genes:** [Exercise 7 on the exercise page](l12_exercises_neurodevelopment_intelligence.qmd#exercise-7-basic), two kinds of twins; and [Exercise 8 on the exercise page](l12_exercises_neurodevelopment_intelligence.qmd#exercise-8-intermediate), three questions about genes. [Step 3 of the lab](l12_lab_neurodevelopment_intelligence.md#step-3-change-the-schools-not-the-genes) prepares both.
+- **Distinguish autism, Williams syndrome and intellectual disability:** [Exercise 6 on the exercise page](l12_exercises_neurodevelopment_intelligence.qmd#exercise-6-intermediate), what makes the name; and [Exercise 9 on the exercise page](l12_exercises_neurodevelopment_intelligence.qmd#exercise-9-advanced), the case file of a boy of 31 months with a heart condition.
+- **Evaluate a claim about a score, a condition or a gene:** [Exercise 10 on the exercise page](l12_exercises_neurodevelopment_intelligence.qmd#exercise-10-advanced), an IQ for a program; Exercises 6 and 9 there; and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Neurodevelopmental condition** | a child develops differently from early life on | a way of developing that differs, not damage to a finished brain; ask how it grew |
+| **Score** | a number of right answers must be compared | $100 + 15z$, with $z$ the right answers minus the mean of the age, divided by the SD; it can fall while the right answers rise |
+| **Test age** | right answers are told in years | the age whose mean is that number of right answers, if the norms have one; not the mind of that age |
+| **Reliability, range** | a score is reported, or stands near a line | standard error $15\sqrt{1-r}$; range: the score, minus and plus two standard errors |
+| **Profile, total, gap** | one number stands for several | the same total can have different profiles; gap: best minus worst, often large in healthy people |
+| **General factor, mutual help** | abilities correlate | both give positive correlations, so the correlations alone do not choose |
+| **Autism** | what defines the name? | behavior and history, from early life, that make daily life harder; no test of genes or of the brain |
+| **Williams syndrome** | what defines the name? | the loss of one copy of neighboring genes on chromosome 7, 25 to 27 in most people |
+| **Intellectual disability** | what defines the name? | low scores and difficulty in daily life, both begun during development; a description, not a cause |
+| **Relative strength** | a strength is claimed | an ability over the mean of the person's own scores; it can still be under the mean of the age |
+| **Profile over the years** | an adult's profile is known | abilities that grow at different rates change the profile; do not read the infant from the adult |
+| **Heritability** | a trait differs between people | $h^2$: variance from genes over total variance; from twins, twice the identical correlation minus the fraternal one |
+| **What it leaves open** | a heritability is quoted | one person, a change, a difference between groups |
+| **Genetic, inherited, fixed** | someone says "it is genetic" | a difference in the DNA contributes; it came from a parent; nothing changes its effects: three questions |
+
+## Key points {#key-points}
+
+- A score compares a person with others of the same age, so it can fall while the right answers rise; and it is reported with a range, since a test never measures without error.
+- A total hides its profile: people with the same total can have opposite strengths, and a gap between the best and the worst score is common in healthy people.
+- Abilities can grow at different rates, so a profile changes with age: what an adult does well does not show what the infant did well.
+- Autism is defined by behavior and history, Williams syndrome by a deletion, and intellectual disability by low scores together with difficulty in daily life, both begun during development; one person can have two of them.
+- Heritability is a share of the differences between people in one population: it does not say how much of one person comes from genes, whether a trait can change, or why two groups differ.
+- Before you describe a person by a number or by what is missing, say what was asked, how, and against whom; a test whose instructions a child cannot follow has not measured what the child can do.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Autism:** [Autism spectrum disorder](https://doi.org/10.1038/s41572-019-0138-4), a review from genes to daily life.
+- **Williams syndrome:** [Williams syndrome](https://doi.org/10.1038/s41572-021-00276-z), a review, and the source of much of section 3.
+- **Heritability:** [What is heritability?](https://medlineplus.gov/genetics/understanding/inheritance/heritability/), a short page for the public.
+- **Neurodiversity:** [Shifting from "normal science" to neurodiversity in autism science](https://doi.org/10.1111/jcpp.13534), on what the change of view asks of research.
+- **Brain charts:** [Brain charts for the human lifespan](https://doi.org/10.1038/s41586-022-04554-y), the charts by age, from before birth to 100 years.
