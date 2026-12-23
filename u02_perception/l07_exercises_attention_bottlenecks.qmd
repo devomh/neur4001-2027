@@ -1,0 +1,696 @@
+---
+title: "Attention and Its Bottlenecks: exercises"
+unit: "II"
+lesson: 7
+type: exercises
+tags: [attention, bottleneck model, visual search, spatial neglect, inattentional blindness, working memory, sensitivity, criterion, ADHD, evidence]
+difficulty: introductory
+---
+
+# Attention and Its Bottlenecks: exercises
+
+> **Concept page:** [Attention and Its Bottlenecks: What Gets Through, and What It Costs](l07_concept_attention_bottlenecks.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, times and counts of Exercises 1 to 7 are invented.
+Exercise 8 uses real averages, the case of Exercise 9 is a published one, and the review of Exercise 10 is real.
+
+**A task has three stages:** look, decide, act. One decision is made at a time; looking and acting overlap freely with everything else
+([section 1 of the concept page](l07_concept_attention_bottlenecks.qmd#c1-two)). The **gap** is the time from the first signal to the second, and a **response time** runs from a task's own signal
+to its response. All times are in milliseconds (ms).
+
+**The number held** ([section 3 of the concept page](l07_concept_attention_bottlenecks.qmd#c3-held)) is the number of items shown times the hits minus the false alarms, both as shares:
+
+$$
+K = N(H - F)
+$$
+
+**Shares and their $z$** ([section 4 of the concept page](l07_concept_attention_bottlenecks.qmd#c4-watch)). Take a bell curve of mean 0 and SD 1. For a share $p$, $z_p$ is the point that has the share $p$ of the curve below it.
+Take every $z$ from this table:
+
+| share $p$ | 0.023 | 0.067 | 0.159 | 0.309 | 0.500 | 0.691 | 0.841 | 0.933 | 0.977 |
+|---|---|---|---|---|---|---|---|---|---|
+| $z_p$ | $-2$ | $-1.5$ | $-1$ | $-0.5$ | $0$ | $0.5$ | $1$ | $1.5$ | $2$ |
+
+**Sensitivity and criterion.** Sensitivity, $d'$, tells how well a watcher separates signals from the rest. The criterion, $c$, is 0 in the middle between the two curves, and higher when it takes more to say "there":
+
+$$
+d' = z_H - z_F, \qquad c = -\frac{z_H + z_F}{2}
+$$
+
+**Two groups** ([section 4 of the concept page](l07_concept_attention_bottlenecks.qmd#c4-groups)). The difference between their means, counted in SDs, is
+
+$$
+d = \frac{\text{mean}_1 - \text{mean}_2}{\text{SD}}
+$$
+
+These models use two bell curves of the same SD. Real scores need not follow them.
+
+**Odds,** as in [section 1 of the concept page of L04](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes):
+
+$$
+\text{odds after} = \text{likelihood ratio} \times \text{odds before},
+\qquad \text{probability} = \frac{\text{odds}}{1 + \text{odds}}
+$$
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, or is no evidence for it, and no such weaker version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *established* or *contested* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of L01](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## One decision at a time
+
+#### Exercise 1 (Basic)
+
+**A tone and a light.** In an invented experiment a tone comes first and a light second. The stages take, in ms:
+
+| | look (or listen) | decide | act |
+|---|---|---|---|
+| **tone** | 80 | 220 | 90 |
+| **light** | 90 | 160 | 100 |
+
+One decision is made at a time.
+
+**(a)** How long does the response to the tone take? And the response to the light, when the light comes alone?
+
+**(b)** How long does the response to the light take, from its own signal, at gaps of 0, 100 and 250?
+
+**(c)** From which gap on is there no wait?
+
+**(d)** At gap 0, how much of the response time to the light is waiting?
+
+::: {.solucion}
+**Answer:** (a) 390 ms and 350 ms. (b) 560, 460 and 350 ms. (c) From a gap of 210 ms on. (d) 210 ms.
+
+**(a)** With nothing in the way, the three stages add up. The tone first, then the light alone:
+
+$$
+\begin{aligned}
+80 + 220 + 90 &= 390 \\
+90 + 160 + 100 &= 350
+\end{aligned}
+$$
+
+**(b)** Count from the tone. The first decision ends at $80 + 220 = 300$. The light's decision starts when two things are over: the first decision, and the light's own look.
+
+| gap | the light's look ends at | its decision starts at | its decision ends at | its act ends at | minus the gap |
+|---|---|---|---|---|---|
+| 0 | 90 | 300 | 460 | 560 | **560** |
+| 100 | 190 | 300 | 460 | 560 | **460** |
+| 250 | 340 | 340 | 500 | 600 | **350** |
+
+The response time runs from the light, not from the tone, so the last step takes the gap away. At a gap of 250 the light takes as long as it does alone.
+
+**(c)** The light's look ends 90 ms after the light comes. There is no wait when that moment is not before 300:
+
+$$
+\begin{aligned}
+300 - 90 &= 210
+\end{aligned}
+$$
+
+**(d)** At gap 0 the look is over at 90, and the decision starts at 300. The wait is the time between them, $300 - 90 = 210$ ms. The first 90 ms are not waiting: the look is still going on.
+The wait is also the difference between the two response times, $560 - 350 = 210$.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**Where is the delay?** In another invented pair of tasks, the second response takes 610 ms at a gap of 50 and 420 ms at a gap of 600, where nothing waits. One decision is made at a time.
+
+**(a)** How long does the second decision wait at the gap of 50?
+
+**(b)** The second task is then changed in two ways, each alone:
+
+| | gap of 50 | gap of 600 |
+|---|---|---|
+| **as it was** | 610 | 420 |
+| **change A** | 610 | 480 |
+| **change B** | 690 | 500 |
+
+How long is the delay that each change makes? Is it in the look, or in the decision or after it?
+
+**(c)** Change C adds 230 ms to the look of the second task. Predict its response time at both gaps.
+
+**(d)** Judge: "At the gap of 50 change A cost nothing, so the second signal was seen as fast as before."
+
+::: {.solucion}
+**Answer:** (a) 190 ms. (b) A: 60 ms, in the look. B: 80 ms, in the decision or after it. (c) 650 and 650 ms: the same at both gaps. (d) Not supported.
+
+**(a)** The stages are the same at both gaps; what is added at the short one is the wait: $610 - 420 = 190$ ms.
+
+**(b)** The long gap shows the whole delay, because nothing waits there.
+
+- **A:** $480 - 420 = 60$ ms at the long gap, and $610 - 610 = 0$ at the short one. The delay is hidden in the wait, so it comes before the decision: in the look.
+- **B:** $500 - 420 = 80$ ms at the long gap, and $690 - 610 = 80$ at the short one. A delay that shows whole at both gaps comes after the wait: in the decision or in the act. These times do not tell which.
+
+**(c)** At the long gap the whole delay shows. At the short gap the wait hides 190 of the 230 ms, and the rest shows:
+
+$$
+\begin{aligned}
+420 + 230 &= 650 \\
+610 + (230 - 190) &= 650
+\end{aligned}
+$$
+
+A wait hides at most its own length: here a part of the delay, not all of it.
+
+**(d)** Not supported. The look took 60 ms more, as the long gap shows. At the gap of 50 it ended inside the wait, so the response came no later. A delay that does not show in the response is still a delay in seeing.
+:::
+
+## Where attention goes
+
+#### Exercise 3 (Basic)
+
+**Three searches.** The mean times to answer are invented, in ms:
+
+| | 8 items | 16 items | 24 items |
+|---|---|---|---|
+| **P:** a red letter among green ones | 462 | 461 | 463 |
+| **Q:** a T among Ls, present | 620 | 780 | 940 |
+| **R:** a T among Ls, absent | 780 | 1100 | 1420 |
+
+**(a)** What is the slope of each search, in ms for each item?
+
+**(b)** Where does the target stand out?
+
+**(c)** Predict the times of Q and R for 40 items.
+
+**(d)** Now only a quarter of the letters have the T's color, and attention goes to these alone. What are the slopes of Q and R, for each letter shown?
+
+**(e)** Judge: "R's slope is twice Q's, so the letters are examined one after another."
+
+::: {.solucion}
+**Answer:** (a) P 0.1, Q 20 and R 40 ms for each item. (b) In P. (c) 1260 ms and 2060 ms. (d) 5 and 10 ms for each item. (e) Too strong.
+
+**(a)** A slope is the added time divided by the added items. From 8 to 24 items there are 16 more. In the order P, Q, R:
+
+$$
+\begin{aligned}
+\frac{463 - 462}{16} &\approx 0.1 \\[6pt]
+\frac{940 - 620}{16} &= 20 \\[6pt]
+\frac{1420 - 780}{16} &= 40
+\end{aligned}
+$$
+
+Dividing a time by its items, as in $940 \div 24$, gives another number: it spreads over the items the time for seeing the display and pressing the key too.
+
+**(b)** In P: the time hardly changes when letters are added. What tells is the slope. A long time with a slope near 0 would also be a target that stands out, in a slow task.
+
+**(c)** From 24 to 40 items there are 16 more. For Q and for R:
+
+$$
+\begin{aligned}
+940 + 16 \cdot 20 &= 1260 \\
+1420 + 16 \cdot 40 &= 2060
+\end{aligned}
+$$
+
+**(d)** Of four letters added, one has to be examined. The slopes are a quarter of what they were: $20 \div 4 = 5$ and $40 \div 4 = 10$.
+
+**(e)** Too strong. What fits: "The slopes are those that one after another would give." Examined one by one, all the letters are gone through when the T is absent, and about half of them, on average, when it is present: that gives twice the slope.
+But other ways of searching could give it too. Two researchers who read such slopes as attention going from item to item add that this need not be the case
+[supported]{.evidence key="c08"} ([a review of visual search](https://doi.org/10.1038/s41562-017-0058)).
+:::
+
+#### Exercise 4 (Intermediate)
+
+**Not seen, or not looked for?** Four invented people have had an injury of the brain or of an eye's nerve. Each took three tests:
+
+- **dots:** the eyes stay still, each eye is tested alone, and dots appear in all parts of the field;
+- **lines:** the person crosses out all the lines on a sheet, with the eyes free to move;
+- **square:** the person describes from memory a square of the town that they know well.
+
+| | dots | lines | square |
+|---|---|---|---|
+| **A** | misses those on the left, with either eye | crosses out all | describes all of it |
+| **B** | sees all | leaves those on the left; crosses out more of them when told to look there | describes its right side |
+| **C** | misses those on the left, with either eye | leaves those on the left; crosses out more of them when told to look there | describes its right side |
+| **D** | misses all with the left eye, none with the right | crosses out all | describes all of it |
+
+A **homonymous field defect** is a loss of the same part of the field in both eyes (Lesson 5).
+
+**(a)** For each person: a homonymous field defect, neglect, both, or neither?
+
+**(b)** Where can the damage be in A and in D (Lesson 5)? On which side is it in B?
+
+**(c)** Which tests show that B's trouble is not a loss of sight? Why are the dots, with the eyes still, not enough to show neglect?
+
+**(d)** Judge: "C leaves the left of the square out because C does not see on the left."
+
+::: {.solucion}
+**Answer:** (a) A a homonymous field defect, B neglect, C both, D neither. (b) A: after the chiasm, on the right. D: before the chiasm, in the left eye or its nerve. B: on the right. (c) The dots and the square; dots are missed with a homonymous field defect alone. (d) Not supported.
+
+**(a)** Read the dots first, then the other two tests.
+
+- **A** loses the same half of the field with either eye, and leaves nothing out when free to look: a homonymous field defect.
+- **B** sees every dot, and leaves out the left of the sheet and of the remembered square: neglect.
+- **C** has both patterns, and so both conditions.
+- **D** has neither: the sight of one eye is lost. The other eye sees the whole field, so this is not the same part lost in both eyes, and nothing on the left is left out.
+
+**(b)** The left half of the field is not the left eye. Each eye sees both halves, and the left half goes to the right side of the brain ([section 2 of the concept page of L05](l05_concept_visual_pathways_perception.qmd#c2-cuts)).
+A's loss is the left half in both eyes: after the chiasm, on the right. D's is one whole eye: before the chiasm, in the left eye or its nerve. In B the damage is on the right, opposite the side left out
+([section 2 of the concept page](l07_concept_attention_bottlenecks.qmd#c2-neglect)).
+
+**(c)** The dots: B sees them all. And the square: it is told from memory, with nothing to see, and its left is missing too. The dots are not enough to show neglect, because A, with a homonymous field defect alone, misses them, and B, with neglect, misses none.
+
+**(d)** Not supported. A misses the same dots and describes all of the square. A loss of sight did not take the left out of what A remembers, so it does not explain C's omission.
+:::
+
+## What answers hide
+
+#### Exercise 5 (Basic)
+
+**Six squares.** In an invented test, 6 colored squares are shown and go away; then one is asked about: has its color changed? A hit is "changed" when it has, a false alarm "changed" when it has not.
+
+| | hits | false alarms |
+|---|---|---|
+| **Ines** | 0.80 | 0.30 |
+| **Omar** | 0.90 | 0.50 |
+
+**(a)** Compute $K$ for each.
+
+**(b)** Who holds more? Who says "changed" more often?
+
+**(c)** Ines now gets 12 squares. By the model, with the same number held and the same way of guessing, what are her hits and false alarms?
+
+**(d)** With 2 squares, what is the largest $K$ that the test can give?
+
+::: {.solucion}
+**Answer:** (a) 3.0 and 2.4. (b) Ines holds more; Omar says "changed" more often. (c) Hits 0.70, false alarms 0.45. (d) 2.
+
+**(a)** Items shown times hits minus false alarms, for Ines and for Omar:
+
+$$
+\begin{aligned}
+6(0.80 - 0.30) &= 3.0 \\
+6(0.90 - 0.50) &= 2.4
+\end{aligned}
+$$
+
+**(b)** Ines holds more: 3.0 against 2.4. Omar says "changed" more often, both when the color has changed and when it has not. His hits are higher than hers, and they come with more false alarms.
+
+**(c)** With 6 squares Ines held half. When she is asked about one that she holds, she knows the answer. False alarms come from the other half, when she guesses "changed". So her false alarms, 0.30, are half of her share of guesses "changed":
+
+$$
+\begin{aligned}
+0.30 \div 0.5 &= 0.6
+\end{aligned}
+$$
+
+With 12 squares she holds 3 of 12, a share of 0.25, and guesses for the other 0.75. Hits first, then false alarms:
+
+$$
+\begin{aligned}
+0.25 + 0.75 \cdot 0.6 &= 0.70 \\
+0.75 \cdot 0.6 &= 0.45
+\end{aligned}
+$$
+
+The formula gives the same number held: $12(0.70 - 0.45) = 3.0$.
+
+**(d)** The largest difference is hits 1 and false alarms 0, so $2(1 - 0) = 2$. A person who can hold 4 and one who can hold 2 would score alike: to measure what is held, show more items than that.
+:::
+
+#### Exercise 6 (Intermediate)
+
+**What the forty-eight knew.** In an invented experiment, people do a task on a screen. For 120 of them an extra shape appears during the task, on the left or on the right; for another 120 none appears. Then all are asked: "Did you notice anything else?"
+
+- Of the first 120, 72 say yes. Of the second 120, 6 say yes.
+- The 48 of the first group who said no are asked for the side of the shape. 33 of them are right.
+
+**(a)** How many of the 48 would guessing alone get right, on average?
+
+**(b)** If some of the 48 knew the side and the rest guessed evenly, how many knew?
+
+**(c)** What are the hits and the false alarms of the first question? What does the low share of false alarms, together with (b), say about the criterion for "yes"?
+
+**(d)** Judge each sentence:
+
+1. "As a group, those who said no had information on where the shape was."
+2. "Each of the 33 knew it."
+3. "They saw it and will not admit it."
+
+::: {.solucion}
+**Answer:** (a) 24. (b) 18. (c) Hits 0.60, false alarms 0.05; the criterion is high. (d) 1 fits the evidence; 2 is too strong; 3 is not supported.
+
+**(a)** Two sides, so half: $48 \div 2 = 24$.
+
+**(b)** Let $k$ be the number who knew. The other $48 - k$ guess, and half of them are right:
+
+$$
+\begin{aligned}
+k + \frac{48 - k}{2} &= 33 \\[6pt]
+2k + 48 - k &= 66 \\
+k &= 18
+\end{aligned}
+$$
+
+Check: the rest are $48 - 18 = 30$, half of them is 15, and $18 + 15 = 33$. Taking away the 24 of (a), $33 - 24 = 9$, does not give the number who knew: those 24 count lucky guesses of all 48, and the ones who knew did not guess.
+
+**(c)** For hits, the 72 of 120; for false alarms, the 6 of 120:
+
+$$
+\begin{aligned}
+72 \div 120 &= 0.60 \\
+6 \div 120 &= 0.05
+\end{aligned}
+$$
+
+When no shape appeared, few said yes: people say "yes" only with much evidence. By (b), some of those who said no had a little evidence, enough for the side. So the criterion is high, and some with a little evidence say "no".
+
+**(d)**
+
+1. **Fits the evidence.** 33 of 48 is more than the 24 of guessing, and the sentence is about the group. In a real experiment, 63.6% of those who said that they had noticed nothing chose the right side, against 50% by chance
+   [supported]{.evidence key="c27"} ([a study of inattentional blindness](https://doi.org/10.7554/eLife.100337)).
+2. **Too strong.** What fits: "Some of the 33 knew it." By (b), about 15 of the 33 guessed, and nothing here says which.
+3. **Not supported.** A high criterion is no lie. "No" can be the honest answer of someone with too little evidence to say "yes".
+:::
+
+## A long watch
+
+#### Exercise 7 (Intermediate)
+
+**Three watchers.** Three invented people watch a screen for rare signals. Their shares of hits and false alarms, in the first hour and in the last:
+
+| | first hour: hits | first hour: false alarms | last hour: hits | last hour: false alarms |
+|---|---|---|---|---|
+| **R** | 0.841 | 0.067 | 0.691 | 0.023 |
+| **S** | 0.933 | 0.067 | 0.841 | 0.159 |
+| **T** | 0.933 | 0.023 | 0.691 | 0.067 |
+
+**(a)** Take each $z$ from the table at the top of this page. Then compute $d'$ and $c$ for each person, in both hours.
+
+**(b)** For each: did the person become less sensitive, stricter, or both?
+
+**(c)** The last hour had 20 signals and 980 other events. What are R's hits and false alarms, as counts? What share of R's alarms was real?
+
+**(d)** Judge: "The hits fell in all three, so all three see less well than at the start."
+
+::: {.solucion}
+**Answer:** (a) The table below. (b) R stricter, S less sensitive, T both. (c) About 14 hits and 23 false alarms; about 38%. (d) Too strong.
+
+**(a)** R in the first hour: $z_H = 1$ and $z_F = -1.5$. Sensitivity, then criterion:
+
+$$
+\begin{aligned}
+1 - (-1.5) &= 2.5 \\[6pt]
+-\frac{1 + (-1.5)}{2} &= 0.25
+\end{aligned}
+$$
+
+R in the last hour: $z_H = 0.5$ and $z_F = -2$.
+
+$$
+\begin{aligned}
+0.5 - (-2) &= 2.5 \\[6pt]
+-\frac{0.5 + (-2)}{2} &= 0.75
+\end{aligned}
+$$
+
+S and T go the same way:
+
+| | hour | $z_H$ | $z_F$ | $d'$ | $c$ |
+|---|---|---|---|---|---|
+| **R** | first | $1$ | $-1.5$ | 2.5 | 0.25 |
+| | last | $0.5$ | $-2$ | 2.5 | 0.75 |
+| **S** | first | $1.5$ | $-1.5$ | 3.0 | 0.0 |
+| | last | $1$ | $-1$ | 2.0 | 0.0 |
+| **T** | first | $1.5$ | $-2$ | 3.5 | 0.25 |
+| | last | $0.5$ | $-1.5$ | 2.0 | 0.5 |
+
+**(b)** Compare the two hours of each.
+
+- **R:** $d'$ stays at 2.5 and $c$ rises. R is stricter: hits and false alarms fell together.
+- **S:** $d'$ falls and $c$ stays at 0.0. S is less sensitive: fewer hits, more false alarms.
+- **T:** $d'$ falls and $c$ rises. T is both.
+
+**(c)** Shares times counts, for hits and for false alarms:
+
+$$
+\begin{aligned}
+20 \cdot 0.691 &= 13.82 \\
+980 \cdot 0.023 &= 22.54
+\end{aligned}
+$$
+
+About 14 hits and 23 false alarms. The share of real alarms:
+
+$$
+\begin{aligned}
+\frac{13.82}{13.82 + 22.54} &\approx 0.38
+\end{aligned}
+$$
+
+About 38%. The false alarms are a small share of the other events, but there are many such events.
+
+**(d)** Too strong. What fits: "S and T separate signals less well than at the start." R is the counterexample: the hits fell and $d'$ is the same. R asks for more before saying "there".
+:::
+
+## Groups and persons
+
+#### Exercise 8 (Advanced)
+
+**A score and an adult.** Reaction times vary more in adults with ADHD than in adults who develop typically ("without it" here), by 0.46 SD on average [established]{.evidence key="c41"}
+([a review of 319 studies](https://doi.org/10.1016/j.cpr.2013.06.001)). ADHD affects about 2.5% of adults [established]{.evidence key="c53"} ([a review of ADHD](https://doi.org/10.1038/nrdp.2015.20)): take 25 in 1,000.
+
+As a model, take two bell curves of SD 1, and draw a line at 1 SD over the mean of the adults without ADHD. For a bell curve of mean 0 and SD 1, a share of 0.159 is above 1, and a share of 0.295 is above 0.54.
+
+**(a)** What share of each group is beyond the line, and why?
+
+**(b)** Of 1,000 adults, how many are beyond the line, with ADHD and without it?
+
+**(c)** What is the probability of ADHD in an adult beyond the line? And in one on the usual side of it?
+
+**(d)** In a sample of children and adults together, the mean volume of the amygdala was smaller with ADHD, by 0.19 SD; in the adults alone the difference was not significant
+[supported]{.evidence key="c43"} ([a study of 3,242 people](https://doi.org/10.1016/S2215-0366(17)30049-4)). A share of 0.575 of a bell curve is below 0.19. In the same model, what share of the people with ADHD has a volume under the mean of those without it? What would it be with no difference?
+
+**(e)** Judge each sentence:
+
+1. "An adult whose times vary much probably has ADHD."
+2. "No test settles it, so ADHD is not real."
+
+::: {.solucion}
+**Answer:** (a) Without ADHD 0.159, with ADHD 0.295. (b) About 7 of the 25 with ADHD, and 155 of the 975 without. (c) 4.5%; on the usual side, 2.1%. (d) 57.5%; with no difference, 50%. (e) 1 is too strong; 2 is not supported.
+
+**(a)** The line is 1 SD over the mean without ADHD, so 0.159 of that group is beyond it. The mean with ADHD is 0.46 SD higher, so for that group the line is nearer:
+
+$$
+\begin{aligned}
+1 - 0.46 &= 0.54
+\end{aligned}
+$$
+
+The share above 0.54 is 0.295.
+
+**(b)** Shares times counts, with ADHD and without it:
+
+$$
+\begin{aligned}
+25 \cdot 0.295 &= 7.375 \\
+975 \cdot 0.159 &= 155.025
+\end{aligned}
+$$
+
+**(c)** Beyond the line there are $7.375 + 155.025 = 162.4$ adults of the 1,000, and 7.375 of them have ADHD:
+
+$$
+\begin{aligned}
+\frac{7.375}{162.4} &\approx 0.045
+\end{aligned}
+$$
+
+So 4.5%. On the usual side are the other $25 - 7.375 = 17.625$ with ADHD and the other $975 - 155.025 = 819.975$ without it:
+
+$$
+\begin{aligned}
+\frac{17.625}{17.625 + 819.975} &\approx 0.021
+\end{aligned}
+$$
+
+So 2.1%, nearly the 25 in 1,000 of the start. The share 0.295 answers another question: how many of those with ADHD are beyond the line, not how many of those beyond the line have ADHD.
+
+**(d)** In the model the mean without ADHD is 0.19 SD over the mean with it. A share of 0.575 of the curve with ADHD is below that point: 57.5%. With no difference the two means are the same point, and half of the curve is below it: 50%.
+A small $d$ is not the same as no difference. It says little about one person.
+
+**(e)**
+
+1. **Too strong.** What fits: "An adult whose times vary much is more likely to have ADHD than one whose times do not, and still most have none." The two probabilities are 4.5% and 2.1%.
+2. **Not supported.** The diagnosis does not rest on this score. It rests on symptoms that do not fit the person's age, last at least six months, appear in different settings and cause impairment
+   [established]{.evidence key="c36"} ([an international consensus statement](https://doi.org/10.1016/j.neubiorev.2021.01.022)). That one score separates two groups poorly says nothing against the condition.
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**Case file: a teacher of 58.** This is a published case, L J ([the published report](https://doi.org/10.1146/annurev-neuro-061010-113731); open it last, it gives the results away). While at school he suddenly became unwell and confused.
+In the hospital, asked what was the matter, he was not sure why he had been brought in. His gaze tended to turn to the right [supported]{.evidence key="c19"} (the same report).
+
+**(1)** Write your hypothesis: is the trouble in sight, in movement, or in attention? Which result would change it?
+
+Then open the four results one at a time. After each one, decide whether it changes your hypothesis, and only then open the reply to it.
+
+::: {.solucion title="Result 1: his visual fields, and two objects"}
+His visual fields were normal. Shown two objects, one on each side, he always looked first at the right one, and denied that there was one on the left [supported]{.evidence key="c20"} (the same report).
+
+**Does it change your hypothesis?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It should, if you chose sight. His fields are normal, and yet he looks first at the right object and denies the left one.
+:::
+
+::: {.solucion title="Result 2: asked to look to the left"}
+When asked, he could move his eyes to the left, and then he reported seeing the object there (the same report).
+
+**Does it change your hypothesis?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It should, if you thought that his eyes could not move to the left. He can move them there, and then reports the object. What he did not do was look there first, unasked.
+:::
+
+::: {.solucion title="Result 3: a search without sight, touches, strength"}
+Blindfolded, he searched a table for objects mainly on its right side, with either hand, and moved to the center only when the things on the right had been removed. Touches on his left hand were noticed inconsistently.
+His strength and coordination were normal on both sides [supported]{.evidence key="c21"} (the same report).
+
+**Does it change your hypothesis?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It should, if you still held sight or movement. The search stays mainly on the right with either hand and with nothing to see, some touches on the left hand are missed, and his strength is normal.
+:::
+
+::: {.solucion title="Result 4: the MRI"}
+The MRI fitted an acute ischemic stroke, in the right inferior and middle frontal gyrus and the anterior insula [supported]{.evidence key="c22"} (the same report).
+
+**Does it change your hypothesis?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 4"}
+It gives the cause, a stroke, and a side: the right, opposite the side that he leaves out. What kind of trouble it is, you had from the first three results.
+:::
+
+**(2)** Which result speaks best against a field defect? Which one shows that the trouble is not in sight alone?
+
+**(3)** Judge: "He cannot see on the left."
+
+**(4)** Judge: "The damage is mostly in the frontal lobe, so that is the center of attention."
+
+**(5)** Fill four rows for his case: symptoms and signs; syndrome; etiology; mechanism.
+
+::: {.solucion}
+**Answer:** (1) Open. (2) The normal visual fields; the search without sight. (3) Not supported. (4) Too strong. (5) The table below.
+
+**(1)** Any of the three is a fair start, if you wrote what would change it.
+
+**(2)** A field defect is a loss of part of the field, and his visual fields were normal. The blindfolded search shows that the trouble is not in sight alone: with nothing to see, he still searched mainly on the right.
+
+**(3)** Not supported. His visual fields were normal, and he reported the object on the left once he looked there. To call neglect blindness is a common error.
+
+**(4)** Too strong. What fits: "His attention to the left depended on something there." A lesion shows that something in that place was needed, not that the place is the seat of a function
+([section 4 of the concept page of L01](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center)). Two more reasons:
+
+- Strokes in a number of different areas cause neglect [established]{.evidence key="c12"} (the same report).
+- Two researchers argue that neglect is better explained by disturbed networks for attention than by damage to particular regions [supported]{.evidence key="c14"} (the same report).
+
+**(5)**
+
+| Row | His case |
+|---|---|
+| **symptoms and signs** | signs: the object on the left denied until he looked there, some touches on the left hand missed, search mainly on the right; he is not sure why he is in the hospital |
+| **syndrome** | spatial neglect |
+| **etiology** | an acute ischemic stroke |
+| **mechanism** | proposed: a disturbance of the networks for attention |
+
+The object and the touches missed are signs: an examiner found them.
+:::
+
+## Judge a result
+
+#### Exercise 10 (Advanced)
+
+**Do action games train attention?** A real review put together many studies. People who habitually play action video games did better on cognitive tests than others, by 0.55 SD on average. People who were trained with such games did better than people trained with other commercial games,
+by 0.34 SD [contested]{.evidence key="c46"} ([the review of action games](https://doi.org/10.1037/bul0000130)).
+
+The authors estimate that average effects in the published literature are 30% larger than in the full literature [supported]{.evidence key="c47"} (the same review). Another team corrected the same studies in another way, and found minimal evidence that the training carries over to tests of
+cognitive ability [contested]{.evidence key="c54"} ([the reanalysis](https://doi.org/10.1525/collabra.231)).
+
+**(a)** What else, besides the games, can explain the first number? Why is the second number better evidence for a cause?
+
+**(b)** Divide the second number by 1.3. Why would one do that?
+
+**(c)** Suppose that the result of (b) is the difference. What share of the trained people is above the mean of the others? A share of 0.603 of a bell curve is below 0.26. What would the share be with no effect?
+
+**(d)** Judge each sentence:
+
+1. "The first number shows what playing does."
+2. "Training with action games raises the scores a little, on average."
+3. "So action games would treat ADHD."
+
+::: {.solucion}
+**Answer:** (a) People good at such tests may like such games, or a third cause moves both; in training, the playing is assigned. (b) 0.26, to take out the excess of what gets published. (c) About 60 of 100; with no effect, 50 of 100. (d) 1 is not supported; 2 is too strong; 3 is not supported.
+
+**(a)** The habitual players chose to play. People who are good at such tests may like such games, so the arrow may run the other way. Or a third cause moves both, such as an interest in fast tasks (an example of this page, not of the review).
+In the training studies the playing is assigned, and the others play too, with other games. That leaves fewer other explanations ([section 4 of the concept page of L04](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-designs)).
+
+**(b)** Published effects are estimated to be 1.3 times those of the full literature, so dividing takes the excess out:
+
+$$
+\begin{aligned}
+\frac{0.34}{1.3} &\approx 0.26
+\end{aligned}
+$$
+
+This holds if this effect has the average excess. How to correct is disputed: the other team, with other corrections, found minimal evidence.
+
+**(c)** With a difference of 0.26 SD, the mean of the others is 0.26 SD under the mean of the trained. A bell curve is symmetric, so the share above a point 0.26 under its mean is the share below 0.26: 0.603, about 60 of 100. With no effect it is 50 of 100.
+A difference of a third of an SD, such as 0.34, does not mean a third better: it counts SDs of the scores, not parts of a score.
+
+**(d)**
+
+1. **Not supported.** The players chose to play, so this number is no evidence of what playing does, and no weaker version about that is left. "Players do better" is another claim.
+2. **Too strong.** What fits: "In the studies found, trained people did a little better on average; whether the training did it is disputed."
+3. **Not supported.** No number here is about ADHD.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**The gap not taken away** (Exercise 1). "At a gap of 250 the act ends at 600, so the response to the light takes 600 ms."
+
+Incorrect: 600 is counted from the tone. A response time runs from the task's own signal, and the light came 250 ms later.
+
+Right: $600 - 250 = 350$ ms.
+:::
+
+::: {.error-comun}
+**The number held from the hits alone** (Exercise 5). "Ines has 0.80 hits with 6 squares, so she holds $6 \cdot 0.80 = 4.8$."
+
+Incorrect: some of her hits are guesses. The false alarms show how often she says "changed" without knowing, and they have to be taken away.
+
+Right: $6(0.80 - 0.30) = 3.0$.
+:::
+
+::: {.error-comun}
+**Sensitivity as a difference of shares** (Exercise 7). "In the last hour R's hits are 0.691 and the false alarms 0.023, so $d'$ is $0.691 - 0.023 = 0.668$."
+
+Incorrect: $d'$ is the difference of the $z$ values, not of the shares.
+
+Right: $0.5 - (-2) = 2.5$.
+:::
+
+::: {.error-comun}
+**The prior left out** (Exercise 8). "0.295 of those with ADHD are beyond the line and 0.159 of those without, so the odds are 0.295 to 0.159, and the probability of ADHD beyond the line is 65%."
+
+Incorrect: 0.295 to 0.159 is the likelihood ratio, not the odds after. The two are equal only if as many adults have ADHD as do not. The odds before, 25 to 975, were left out.
+
+Right: 7.375 of the 162.4 adults beyond the line have ADHD, 4.5%.
+:::
+
+**Special case: equal hits and false alarms.** Take shares that are equal and are not 0 or 1. Then $K = N(H - F) = 0$ and $d' = z_H - z_F = 0$. The person says "changed", or "there", as often with a signal as without one: the answers tell nothing about the signals.

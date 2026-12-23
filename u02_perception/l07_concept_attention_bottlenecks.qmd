@@ -1,0 +1,488 @@
+---
+title: "Attention and Its Bottlenecks: What Gets Through, and What It Costs"
+unit: "II"
+lesson: 7
+type: concept
+tags: [attention, bottleneck, dual task, visual search, spatial neglect, inattentional blindness, change blindness, working memory, vigilance, ADHD]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Use** the bottleneck model of two tasks: (a) compute when the second response comes, for a given gap between the signals; (b) predict what a delay costs, and from times at a short and a long gap tell whether it comes before the decision. *(Apply)*
+- **Analyze** what attention selects: (a) from search times, tell a target that stands out from one that costs time for each item; (b) from findings, tell spatial neglect from a loss of part of the visual field. *(Analyze)*
+- **Compute** what answers hide: (a) correct for guessing, to estimate how many items are held and what people who noticed nothing still know; (b) compute sensitivity and criterion, and tell which of them a fall in hits comes from. *(Apply)*
+- **Use** a difference between two groups: (a) compute the share of each group beyond a line; (b) compute how probable the condition is in a person beyond it, and say what the test can and cannot decide. *(Apply)*
+- **Evaluate** a claim about attention or ADHD: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 6 went from a face that is seen well to the person it belongs to. This lesson asks what comes before that: of all that reaches the senses, what is worked on, and what waits or is missed.
+
+> **Practice:** [Lab — Attention and Its Bottlenecks](l07_lab_attention_bottlenecks.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u02_perception/l07_lab_attention_bottlenecks.ipynb) ·
+> [Exercises with solutions](l07_exercises_attention_bottlenecks.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with Steps 1 and 2 of the lab where the page calls for them, and closes with the
+> **Key points**. Section 5, the closing sections from **To read later** on, Steps 3 to 5, the lab's two exercises and the exercise page are for studying on your own. This page works every small
+> example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+Three ideas of Lessons 4, 5 and 6 come back here. Answer before you open the box.
+
+1. From Lesson 6: someone says that a face is not known, and the skin answers more to it than to strangers. What does the spoken answer alone leave out?
+2. From Lesson 4: people who do X are better at Y. Which explanations are there besides "X causes Y"?
+3. From Lesson 5: there is damage after the chiasm, on the right. What part of the visual field is lost?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. What an indirect measure shows: hidden recognition.
+2. Y leads to X, a third cause leads to both, or it is chance.
+3. A part of the left half, or all of it, the same in both eyes.
+:::
+
+## Why this matters {#why-this-matters}
+
+**The light that was not there.** Here is an invented driver. She talks on the phone, hands-free: both hands on the wheel, eyes on the road. A traffic light turns red in the middle of what she sees. She says later, and honestly: "There was no red light." Eyes open, hands free. What was not free? Write down your answer before you read on.
+
+Open eyes are not enough. In simulated driving, a conversation doubled the failures to detect traffic signals, on a hands-free phone as on a handheld one [supported]{.evidence key="c04"} ([2001 study of simulated driving](https://doi.org/10.1111/1467-9280.00386)). Over 93 studies, both kinds of phone had costs [established]{.evidence key="c05"} ([review of 93 studies](https://doi.org/10.1177/0018720817748145)).
+
+The senses bring more than can be worked on at once. So something is chosen, and something waits or is missed. Each section of this lesson looks at one such limit, and at the mark it leaves in the data.
+
+## 1. One decision at a time
+
+### Two signals, one decision at a time {#c1-two}
+
+A tone calls for one response, and a light, soon after, for another. Can you do both at once?
+
+Cut each task into three stages: **look** (take in the signal), **decide** (choose the response) and **act** (carry it out). In the **bottleneck model**, looking and acting can overlap with anything, but only one decision runs at a time. So the second decision starts when two things are done: its own look, and the first decision. If the first decision is the later of the two, the second task **waits**.
+
+The **gap** is the time from the first signal to the second. A **response time** runs from a task's own signal to its response.
+
+Take two invented tasks, in ms:
+
+| Task | look | decide | act | alone |
+|---|---|---|---|---|
+| first | 100 | 150 | 100 | 350 |
+| second | 100 | 200 | 100 | 400 |
+
+Nothing holds up the first task, so its response always comes at 350 ms. Its decision ends at $100 + 150 = 250$ ms. Now let both signals come together, at gap 0. The second look is over at 100 ms, and the decision stage is taken until 250 ms. The second task waits 150 ms:
+
+$$
+\begin{aligned}
+\text{second response time} &= 100 + 150 + 200 + 100 \\
+&= 550
+\end{aligned}
+$$
+
+With a longer gap, less of the first task is left when the second signal comes. Count from the second signal: the first decision ends at 250 minus the gap, the look ends at 100, and the wait is what lies between.
+
+| Gap | First decision ends, after the second signal | Wait | Second response time |
+|---|---|---|---|
+| 0 | 250 | 150 | 550 |
+| 50 | 200 | 100 | 500 |
+| 100 | 150 | 50 | 450 |
+| 150 | 100 | 0 | 400 |
+| 300 | already over | 0 | 400 |
+
+The shorter the gap, the longer the wait. From a gap of 150 ms on, nobody waits, and the second task is as fast as alone. The slowing of the second response at short gaps is called the *psychological refractory period*.
+
+![The two tasks' stages at gap 0 and at gap 300. The hatched bar is the wait.](assets/l07_two.svg){#fig-two width="100%" fig-alt="Two panels of bars against the time from the first signal, 0 to 700 ms. In both, the first task looks from 0 to 100, decides from 100 to 250 and acts from 250 to 350. At gap 0, the second task looks from 0 to 100, waits, hatched, from 100 to 250, decides from 250 to 450 and acts from 450 to 550. At gap 300, it looks from 300 to 400, decides from 400 to 600 and acts from 600 to 700, with no wait."}
+
+In @fig-two, look at where the two "decide" bars lie: they never overlap. At gap 0 the second one is pushed to the right, and at gap 300 it does not have to be.
+
+**A delay can hide in the wait.** Make the second signal dim, so that its look takes 60 ms more. At gap 0 the look now ends at 160 ms, still before 250. The second decision starts when it did before, and the response time is still 550. At gap 300 there is no wait to hide in, and the dim signal costs its 60 ms. Now make the second *decision* 60 ms longer instead. It comes after the wait, so it costs 60 ms at both gaps.
+
+| Second task | Gap 0 | Gap 300 |
+|---|---|---|
+| as it was | 550 | 400 |
+| look 60 ms longer | 550 | 460 |
+| decision 60 ms longer | 610 | 460 |
+
+::: {.callout-important title="Read the two gaps together"}
+In this model, a delay in the second task that costs time at a long gap, and none at a short one, sits before the decision. It stays hidden as long as it is no longer than the wait. Of a longer one, the short gap shows only what exceeds the wait.
+:::
+
+Do people work like this? In real studies the data point to a bottleneck that includes the choice of the response, and other limits can add to it [supported]{.evidence key="c01"} ([review of two tasks done together](https://doi.org/10.1037/0033-2909.116.2.220)).
+
+**Run [Step 1 of the lab](l07_lab_attention_bottlenecks.md#step-1-one-decision-at-a-time) now; predict its (a) first.**
+
+### Or two decisions, each at half speed? {#c1-share}
+
+A slow second response fits a queue. Does it prove one?
+
+A rival model says no. Both decisions run at once and share one capacity, as [two tests shared one resource in Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-resource). Take the same two tasks at gap 0, and give each decision half of the capacity while both run. Both looks end at 100 ms.
+
+- The first decision needs 150 ms of work. At half speed it takes 300 ms, and ends at 400 ms.
+- By then the second has also done 150 of its 200 ms of work. The other 50 ms run at full speed, and it ends at 450 ms.
+
+Each response comes 100 ms after its decision:
+
+| Model, gap 0 | (first, second) response time |
+|---|---|
+| one decision at a time | (350, 550) |
+| shared in halves | (500, 550) |
+
+The second response is the same in both. The *first* tells them apart: sharing slows it, and a queue leaves it alone.
+
+Which model is right is contested. The rival predicts the slow second response as well, and its authors call it a viable alternative [contested]{.evidence key="c02"} ([capacity sharing model](https://doi.org/10.1037/0096-1523.29.1.3)). In one brain-imaging study, an area at the side of the frontal lobe could not process two decisions at once [supported]{.evidence key="c03"} ([functional MRI study](https://doi.org/10.1016/j.neuron.2006.11.009)).
+
+## 2. Where attention goes
+
+### Find the odd one {#c2-search}
+
+Try it first. In the left display of @fig-search, find the letter with another color. In the right one, find the T.
+
+![Two searches, with 20 letters each.](assets/l07_search.svg){#fig-search width="100%" fig-alt="Two displays of 20 letters, in 4 rows of 5. Left: 19 blue Ts and one orange T, in row 2, column 4. Right: all letters are blue, 19 Ls turned in four directions and one upright T, in row 3, column 2."}
+
+On the left, the orange T is in row 2, column 4. On the right, the T is in row 3, column 2. Most likely the first was there at once, and the second had to be looked for.
+
+**Selective attention** works further on some of what reaches the senses, and less on the rest. A **search** shows it at work: a display has a number of **items**, and one of them may be the **target**. The question to ask is not how long one search takes, but how the time grows with the number of items. That growth, in ms for each added item, is the **slope**.
+
+Take an invented search. Seeing the display and pressing the key take 400 ms. Each item takes 50 ms to examine, one after another, until the target is found.
+
+- **No target.** All $N$ items are examined.
+- **A target, anywhere.** It may be the first item examined, or the last, or any in between. On average, $\frac{N + 1}{2}$ items are examined.
+
+$$
+T_{\text{absent}} = 400 + 50N, \qquad T_{\text{present}} = 400 + 50 \cdot \frac{N + 1}{2}
+$$
+
+With 8 items, $\frac{8 + 1}{2} = 4.5$ are examined on average, and with 16 items, 8.5. So:
+
+| | 8 items | 16 items | slope |
+|---|---|---|---|
+| target absent | 800 ms | 1200 ms | $\frac{1200 - 800}{8} = 50$ |
+| target present | 625 ms | 825 ms | $\frac{825 - 625}{8} = 25$ |
+| target that stands out | 450 ms | 450 ms | 0 |
+
+The last row is a target that is examined first, whatever the number of items: $400 + 50 = 450$ ms. The orange T is of this kind.
+
+Real searches show both kinds. In some, the number of items has little or no effect. When every item has to be looked at in order, the time grows with each item, and about half as much when the target is there [established]{.evidence key="c07"} ([Guided Search 6.0](https://doi.org/10.3758/s13423-020-01859-9)). Finding a T among Ls takes some 20 to 50 ms more for each item, which two researchers read as item by item, though, they add, it need not be [supported]{.evidence key="c08"} ([review of what guides attention](https://doi.org/10.1038/s41562-017-0058)). Section 1 gave the reason for such care: two different models can give the same slow response. A slope is what examining the items in turn would give, not a proof of it.
+
+A guide helps. If only half of the items have the target's color, and the guidance to that color is perfect, the other half is never examined, and the slope is about halved [supported]{.evidence key="c09"} ([same review](https://doi.org/10.1038/s41562-017-0058)).
+
+**Run [Step 2 of the lab](l07_lab_attention_bottlenecks.md#step-2-search) now; predict its (a) first.**
+
+### Networks that choose {#c2-brain}
+
+What does it change in the brain, to attend to one thing and not to another?
+
+It changes how much a thing counts further on. A cell's *receptive field* is the part of the view that it answers to. In monkeys, two things were put in one cell's receptive field, one attended and one ignored. Cells of V4 and of the inferior temporal cortex, on the [ventral stream of Lesson 5](l05_concept_visual_pathways_perception.qmd#c2-streams), answered much less to the ignored one. In that study cells of V1 were not affected; a later one found a smaller effect there than in V4 [supported]{.evidence key="c11"} ([1985 study](https://doi.org/10.1126/science.4023713), [later study](https://doi.org/10.1073/pnas.0907658106)).
+
+And what does the choosing? Two partly separate networks are distinguished. One prepares and applies a choice by our goals: you look for a T. The other, largely on the right, detects relevant things, particularly when they are salient or unexpected [supported]{.evidence key="c10"} ([review of the two networks](https://doi.org/10.1038/nrn755)). An example of our own for the second: a red light that you did not expect.
+
+::: {#brain-l07-attention .brain-explorer regions="SPL SFG SMG AnG ifg" side=right view=right others=20 zoom=0.8}
+![Places of the two attention networks, on the right side of the brain: the upper two regions for the first, the lower three for the second.](figures/l07_attention.png)
+
+The right side of the brain, with the front at the right of the picture. High up lie the superior parietal lobule and, in front, the superior frontal gyrus: they stand for the first network, the one for our goals. Lower lie the supramarginal and angular gyri and, in front, the inferior frontal gyrus: they stand for the second. The model names whole gyri and lobules, which are larger than the areas in the studies. Its two halves are mirrored, so it cannot show which side leads.
+:::
+
+As in Lesson 3, a task runs on a network. None of these places is "the center of attention".
+
+### Half a world, not looked for {#c2-neglect}
+
+After a stroke, an invented person combs only the right side of their hair. Is the left side not felt or seen, or is it not attended to?
+
+In **spatial neglect**, after a lesion of the brain on one side, a person does not attend to or report what is on the opposite side, although sight there can be normal. [Lesson 1's four questions](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words) keep the parts apart:
+
+| | Spatial neglect |
+|---|---|
+| **Symptoms and signs** | The person does not attend to or report things on the side opposite the lesion, and may be unaware of being ill [established]{.evidence key="c12"} ([review of neglect](https://doi.org/10.1146/annurev-neuro-061010-113731)). |
+| **Syndrome** | Spatial neglect, in short *neglect*. |
+| **Etiology** | A lesion, typically a stroke ([same review](https://doi.org/10.1146/annurev-neuro-061010-113731)). In 41 studies of people with a stroke, neglect was found in 38% after damage on the right, and in 18% after damage on the left [established]{.evidence key="c13"} ([review of 41 studies](https://doi.org/10.1016/j.rehab.2020.10.010)). |
+| **Mechanism** | Proposed: disturbed networks for attention, more than damage to particular regions [supported]{.evidence key="c14"} ([same review of neglect](https://doi.org/10.1146/annurev-neuro-061010-113731)). |
+
+So neglect is more often of the left. But damage on the right can also cost the left half of the visual field, as [Lesson 5's cuts](l05_concept_visual_pathways_perception.qmd#c2-cuts) showed. How do we tell the two apart?
+
+| Test | Field defect alone, on the left | Neglect of the left |
+|---|---|---|
+| the eyes are free to move | the person can turn them and find the left | leaves the left out |
+| the person is encouraged to attend to the left | no need | this can lessen it [established]{.evidence key="c23"} ([review of neglect](https://doi.org/10.1146/annurev-neuro-061010-113731)) |
+| familiar surroundings are imagined and described | expected to be complete | left details largely left out, in two people [supported]{.evidence key="c18"} ([1978 study](https://doi.org/10.1016/S0010-9452(78)80016-1)) |
+
+The third test needs no sight at all. What is missing there was not lost by the eyes or on the way from them.
+
+The two can come together. P.S., a woman with damage in the right half of the brain, had lost the left half of the visual field, and her neglect persisted with head and eyes free to move. So the lost field does not directly explain it [supported]{.evidence key="c15"} ([1988 case](https://doi.org/10.1038/336766a0)).
+
+She was shown two drawings of a house, one with its left side on fire. She judged them identical, and yet she reliably chose to live in the other one [supported]{.evidence key="c16"} ([same case](https://doi.org/10.1038/336766a0)). Four other people with neglect were sometimes influenced in this way [supported]{.evidence key="c17"} ([study of four people](https://doi.org/10.1016/s0010-9452(13)80313-9)). As in the [hidden recognition of Lesson 6](l06_concept_recognition_prosopagnosia_capgras.qmd#c3-hidden), an answer is not all that was taken in.
+
+## 3. In front of your eyes
+
+### Right there, and not reported {#c3-unseen}
+
+Neglect follows a lesion. But any of us can miss what is in plain view.
+
+In **inattentional blindness**, people whose attention is on a task do not report a visible thing that they did not expect. In one study 24 radiologists looked for nodules in images of lungs. 83% did not see a gorilla that had been put in the last case, and most of those had looked at its place [supported]{.evidence key="c25"} ([study of radiologists](https://doi.org/10.1177/0956797613479386)). Whether people notice depends on how hard the task is, and on how similar the object is to the others [supported]{.evidence key="c24"} ([1999 study](https://doi.org/10.1068/p281059)).
+
+Does "no" mean that nothing was perceived? Here is an invented experiment. During a task, 100 people are shown an extra shape at one side. Afterwards 40 of them say that they noticed nothing. These 40 are asked all the same: "left or right?" Of them, 28 answer correctly.
+
+Guessing alone would give half of 40, which is 20. So 8 more are right than guessing gives. That does not mean that 8 knew: those who know are never among the wrong, and those who guess are right half of the time. Suppose that $k$ of them know the side, and that the rest guess:
+
+$$
+\begin{aligned}
+k + \frac{40 - k}{2} &= 28 \\[6pt]
+40 + k &= 56 \\
+k &= 16
+\end{aligned}
+$$
+
+Check it: 16 know, and half of the other 24, which is 12, are right by luck. Together they make 28.
+
+In a real experiment, 63.6% of those who said that they noticed nothing chose the correct side, against 50% by chance [supported]{.evidence key="c27"} ([2025 experiments](https://doi.org/10.7554/eLife.100337)). As a group they knew something. That does not say who.
+
+::: {.callout-important title="An answer has a criterion"}
+"I noticed nothing" is an answer. As with [Lesson 5's detector](l05_concept_visual_pathways_perception.qmd#c3-faces), it depends on the evidence *and* on how much evidence a person asks for before saying "there".
+:::
+
+In such tasks people lean toward saying "no": their criterion is high. For this reason the authors of those experiments dispute that inattentional blindness shows that awareness needs attention. The question is contested [contested]{.evidence key="c26"} ([same experiments](https://doi.org/10.7554/eLife.100337)).
+
+### A blink hides a change {#c3-change}
+
+In **change blindness**, people do not see a large change in front of them. It happens often, and under a variety of conditions [established]{.evidence key="c28"} ([review of change detection](https://doi.org/10.1146/annurev.psych.53.100901.135125)).
+
+One way to produce it: show a view, then a blank for a moment, then the view with one change. Why would a blank hide a change?
+
+```{mermaid}
+%%| label: fig-change
+%%| fig-cap: "The same change, without a blank (above) and with one (below)."
+%%| fig-alt: "Two chains of three boxes, each read from left to right. First chain: view, then view with one change; one place signals; found at once. Second chain: view, blank, changed view; every place signals; compare a few places at a time."
+%%{init: {"flowchart": {"nodeSpacing": 30, "rankSpacing": 40, "padding": 10}}}%%
+flowchart LR
+  A1["view, then<br/>view with one change"] --> A2["one place signals"] --> A3["found at once"]
+  B1["view, blank,<br/>changed view"] --> B2["every place signals"] --> B3["compare a few places<br/>at a time"]
+```
+
+Without the blank, the light changes in one place, and that place stands out like the orange T. With the blank, the light changes in every place, twice, and the one change that matters is lost among them.
+
+What is left is to compare. A review argues that detecting a change needs focused attention [supported]{.evidence key="c29"} ([same review](https://doi.org/10.1146/annurev.psych.53.100901.135125)). Our own reading is that you must compare, place by place, the view with what you still hold of the one before. An invented example: a view has 54 places, you can hold 4 of them at each look, and you take none twice. Then $\frac{54}{4} = 13.5$, so you may need up to 14 looks.
+
+*Later,* [Step 3 of the lab](l07_lab_attention_bottlenecks.md#step-3-a-change-in-a-photograph) does the same on a photograph.
+
+### How many can you hold? {#c3-held}
+
+**Working memory** holds a little for a short time, to use it. How little? We cannot just count right answers, because some of them are guesses. Take the guesses out before you count.
+
+An invented person sees eight colored squares, which then go away. One of them is asked about: has its color changed? She holds 4 of the 8, and for those she knows the answer. For the others she guesses, and says "changed" in 0.4 of the times.
+
+- **The square has changed.** In half of the times it is one that she holds, and she says "changed". In the other half she guesses. The hits are $0.5 + 0.5 \cdot 0.4 = 0.70$.
+- **The square has not changed.** If she holds it, she says "the same". Only the guesses give false alarms: $0.5 \cdot 0.4 = 0.20$.
+
+The same guesses, $0.5 \cdot 0.4$, are in both numbers. The difference takes them out: $0.70 - 0.20 = 0.50$. She knew the answer half of the time, and half of 8 squares is 4.
+
+In general, with $N$ items shown, hits $H$ and false alarms $F$, both as shares, the **number held** is estimated as
+
+$$
+K = N(H - F)
+$$
+
+Here:
+
+$$
+\begin{aligned}
+K &= 8 \cdot (0.70 - 0.20) \\
+&= 4
+\end{aligned}
+$$
+
+The hits alone would say $8 \cdot 0.70 = 5.6$, which is too many. The formula rests on a model in which an item is either held or guessed, and the model itself has been criticized [supported]{.evidence key="c32"} ([how to measure what is held](https://doi.org/10.3758/s13423-011-0055-3)). And if fewer items are shown than she could hold, $K$ cannot show it: it is never more than $N$.
+
+For people, a review puts the limit at about four on average, when things cannot be grouped or rehearsed [supported]{.evidence key="c30"} ([The magical number 4](https://doi.org/10.1017/S0140525X01003922)). Whether the limit is a number at all is contested. In a rival view it is a resource shared among all the things, so that what suffers is how well each is held [contested]{.evidence key="c31"} ([review of working memory](https://doi.org/10.1038/nn.3655)).
+
+*Later,* [Step 4 of the lab](l07_lab_attention_bottlenecks.md#step-4-how-many-are-held) simulates such a person, who guesses "changed" a little less often, in 0.3 of the times. The hits and the false alarms differ from those here, and $K$ is again 4.
+
+## 4. Keeping at it
+
+### An hour at the screen {#c4-watch}
+
+Someone watches a screen for a rare signal: a guard, a pilot, a radiologist. In long watches the share of signals that people detect tends to fall with time [established]{.evidence key="c33"} ([review of long watches](https://doi.org/10.1037/rev0000021), [study of 99 adults](https://doi.org/10.1177/09567976211007559)). This fall is called the *vigilance decrement*. Do they see worse, or do they say less?
+
+Hits alone do not tell. Two invented watchers begin with the same shares: hits 0.841, false alarms 0.159. An hour later:
+
+| Watcher | (hits, false alarms) at the start | (hits, false alarms) an hour later |
+|---|---|---|
+| A | (0.841, 0.159) | (0.500, 0.023) |
+| B | (0.841, 0.159) | (0.691, 0.309) |
+
+Both have fewer hits. But A's false alarms fell too, and B's rose. To read this, take the picture of Lesson 5's detector: the evidence varies, with or without a signal, and the watcher says "there" from a criterion up. Let the evidence follow two bell curves of the same SD, one for "no signal" and one for "signal". (That is a model; real scores need not follow it.)
+
+Then two things can change. **Sensitivity** is how far apart the two curves are: how well the watcher separates signals from the rest. The **criterion** is how much it takes to say "there". Both come from the shares, through this table. For a share $p$, $z_p$ is the point of a bell curve of mean 0 and SD 1 that has the share $p$ below it.
+
+| Share | 0.023 | 0.067 | 0.159 | 0.309 | 0.500 | 0.691 | 0.841 | 0.933 | 0.977 |
+|---|---|---|---|---|---|---|---|---|---|
+| $z$ | $-2$ | $-1.5$ | $-1$ | $-0.5$ | 0 | 0.5 | 1 | 1.5 | 2 |
+
+Write $z_H$ for the $z$ of the hits and $z_F$ for that of the false alarms. Put both curves on a scale in SDs, with "no signal" centered at 0. Draw a line where the watcher begins to say "there". The share $F$ of the "no signal" curve is above it, and the curve is symmetric, so the line stands at $-z_F$. The share $H$ of the "signal" curve is above it too, so, counted from the center of that curve, the line stands at $-z_H$ (a negative number is to the left).
+
+The two centers are therefore $z_H - z_F$ apart: this is the sensitivity, $d'$. The criterion, $c$, is how far the line stands from the midpoint between the centers. Counted from there, its position is the mean of the two just found, $-z_F$ and $-z_H$:
+
+$$
+d' = z_H - z_F, \qquad c = -\frac{z_H + z_F}{2}
+$$
+
+The criterion $c$ is 0 in the middle between the two curves, and higher when it takes more to say "there".
+
+| Watcher | $z_H$ | $z_F$ | $d'$ | $c$ |
+|---|---|---|---|---|
+| both, at the start | 1 | $-1$ | $1 - (-1) = 2.0$ | $-\frac{1 + (-1)}{2} = 0$ |
+| A, an hour later | 0 | $-2$ | $0 - (-2) = 2.0$ | $-\frac{0 + (-2)}{2} = 1.0$ |
+| B, an hour later | 0.5 | $-0.5$ | $0.5 - (-0.5) = 1.0$ | $-\frac{0.5 + (-0.5)}{2} = 0.0$ |
+
+In pairs $(d', c)$, A ends at (2.0, 1.0) and B at (1.0, 0.0). A separates signals as well as before, and says "there" less easily. B separates half as well, and $c$ is still 0: the line is still midway.
+
+![The two watchers after an hour. The shaded part of the "signal" curve is the hits.](assets/l07_watch.svg){#fig-watch width="100%" fig-alt="Two panels, each with a blue bell curve for no signal, centered at 0, and an orange one for signal, over the evidence in SDs. A: the curves are 2 SDs apart, and the dashed criterion stands at 2, on the middle of the signal curve; half of that curve is shaded as hits. B: the curves are 1 SD apart and overlap much more, and the criterion stands at 0.5, midway between them; about two thirds of the signal curve is shaded."}
+
+@fig-watch shows only the hour later. At the start both watchers had the "signal" curve at 2 and the line at 1, midway. Now A's curve is still at 2, and the line has moved to 2. B's curve has moved to 1 and the line to 0.5, still midway.
+
+The figure counts the line from 0, and $c$ counts it from the midpoint. So the line stands at the midpoint plus $c$: $1 + 1 = 2$ for A, and $0.5 + 0 = 0.5$ for B.
+
+::: {.callout-important title="Look at the false alarms too"}
+A fall in hits alone does not tell which of the two has changed.
+:::
+
+In real watches the cause is disputed: a shift of the criterion can be mistaken for a loss of sensitivity [contested]{.evidence key="c34"} ([review of long watches](https://doi.org/10.1037/rev0000021)), so the criterion alone may be enough. One study of 99 young adults found three changes at once: a stricter criterion, less sensitivity, and more lapses of attention [supported]{.evidence key="c35"} ([study of 99 adults](https://doi.org/10.1177/09567976211007559)). A lapse is a moment when the watcher is not looking. If nothing is reported in those moments, lapses lower the hits and the false alarms alike.
+
+*Later,* [Step 5 of the lab](l07_lab_attention_bottlenecks.md#step-5-sensitivity-criterion-lapses) goes back and forth between shares and measures, and adds lapses.
+
+### ADHD {#c4-adhd}
+
+A long watch wears people out. **Attention-deficit/hyperactivity disorder** (ADHD) is something else: a pattern over years and places, not a bad hour.
+
+| | ADHD |
+|---|---|
+| **Symptoms** | Inattention, or hyperactivity and impulsivity, or both, beyond what fits the person's age. They last at least six months, appear in different settings and cause impairment; some of them have been there since early or middle childhood, and no other disorder explains them better [established]{.evidence key="c36"} ([international consensus statement](https://doi.org/10.1016/j.neubiorev.2021.01.022)). |
+| **Syndrome** | Attention-deficit/hyperactivity disorder. |
+| **Etiology** | Rarely one cause: in most cases many genetic variants, each with a very small effect, add up to the risk [established]{.evidence key="c38"} ([same statement](https://doi.org/10.1016/j.neubiorev.2021.01.022)). It runs in families, with a heritability of about 75% [established]{.evidence key="c39"} ([review of its genetics](https://doi.org/10.1038/s41380-018-0070-0)). Many environmental factors are associated with it, and whether they are causes is uncertain [established]{.evidence key="c55"} ([2026 update of the statement](https://doi.org/10.1016/j.neubiorev.2026.107083)). |
+| **Mechanism** | Not settled. Several large networks are implicated [supported]{.evidence key="c45"} ([review of ADHD](https://doi.org/10.1016/S0140-6736(19)33004-1)). |
+
+The heritability is a number about the differences between people. It does not say that 75% of one person's ADHD comes from the genes.
+
+*Executive functions*, such as planning and holding back a response, are weaker with ADHD on average. The difference is moderate, and not everyone with ADHD has it, which suggests that such a weakness is neither necessary nor sufficient to cause all cases [established]{.evidence key="c40"} ([review of 83 studies](https://doi.org/10.1016/j.biopsych.2005.02.006)).
+
+How common is ADHD? For children and adolescents the estimates run from about 5%, in a review of 2015, to about 8% in newer ones [supported]{.evidence key="c44"} ([2015 review](https://doi.org/10.1038/nrdp.2015.20), [2026 update](https://doi.org/10.1016/j.neubiorev.2026.107083)). For adults it is about 2.5% [established]{.evidence key="c53"} ([2015 review](https://doi.org/10.1038/nrdp.2015.20)).
+
+ADHD is diagnosed by a clinician who interviews the person or a caregiver, not by a test alone or an image [established]{.evidence key="c37"} ([consensus statement](https://doi.org/10.1016/j.neubiorev.2021.01.022)). Tests of attention or executive functions, in which a performance is measured, neither make nor exclude the diagnosis [established]{.evidence key="c56"} ([2026 update](https://doi.org/10.1016/j.neubiorev.2026.107083)). Why not, if the groups differ? The next part answers that.
+
+### Two groups, one person {#c4-groups}
+
+A difference between means is not a border between people.
+
+Take a published difference. The reaction times of one child vary from trial to trial. In children and adolescents with ADHD ("children" from here on) they vary more than in those who develop typically ("without ADHD"): the mean is 0.76 SD higher [established]{.evidence key="c41"} ([review of 319 studies](https://doi.org/10.1016/j.cpr.2013.06.001)). A **difference between two groups** is often given like this, counted in SDs:
+
+$$
+d = \frac{\text{mean}_1 - \text{mean}_2}{\text{SD}}
+$$
+
+Again we use two bell curves of the same SD, here 1. The mean without ADHD is 0, and with ADHD it is 0.76. Draw a line at 1 SD, and call a child "beyond the line" whose reaction times vary more than that.
+
+- **Without ADHD:** the table of section 4 has 0.841 below $z = 1$, so 0.159 are above it: 16%.
+- **With ADHD:** the line is only $1 - 0.76 = 0.24$ SD above their mean. A computer gives the share of a bell curve above 0.24: 41%.
+
+![The two groups of children, and a line at 1 SD. The shaded parts are the shares beyond the line, one for each group, darker where they overlap.](assets/l07_groups.svg){#fig-groups width="100%" fig-alt="Two bell curves of the same width over how much the reaction times vary, from -4 to 5 SDs: blue, without ADHD, centered at 0, and orange, with ADHD, centered at 0.76. They overlap over most of their width. A dashed line stands at 1. Beyond it, 16% of the blue curve and 41% of the orange one are shaded."}
+
+@fig-groups shows how widely the two groups overlap. More than half of the children with ADHD are on the usual side of the line, and some children without ADHD are beyond it.
+
+Now one child is beyond the line. How probable is ADHD? That is [Lesson 4's question](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes), and it needs the odds before. Suppose that 5 children in 100 have ADHD, a round value: the odds are 5 to 95, that is, 1 to 19. The likelihood ratio compares the two shares beyond the line, $\frac{41}{16} \approx 2.6$. The odds after are the ratio times the odds before:
+
+$$
+\begin{aligned}
+\text{odds after} &= 2.6 \cdot \frac{1}{19} \approx 0.137 \\[6pt]
+\text{probability} &= \frac{0.137}{1 + 0.137} \approx 0.12
+\end{aligned}
+$$
+
+The probability of ADHD is 12%, up from 5%. If 8 children in 100 have it, the same steps give 18%. Either way, most children beyond the line have no ADHD.
+
+::: {.callout-important title="What the test can do"}
+It moves the odds, and decides nothing. The probability after the test also depends on how common the condition is.
+:::
+
+A clinic has a harder question still: not "ADHD or typical?" but "ADHD or another condition?" Against children with other clinical conditions the difference is only 0.25 SD, and adolescents with ADHD could not be told from such groups [established]{.evidence key="c42"} ([same review](https://doi.org/10.1016/j.cpr.2013.06.001)).
+
+How far apart would the groups have to be? [Exercise 2 of the lab](l07_lab_attention_bottlenecks.md#exercise-2-how-far-apart-is-far-enough) lets you try.
+
+## 5. Judge what the screen says
+
+### Two episodes, four lines {#c5-screen}
+
+*Read later.* You do not need the episodes to follow this part. In two episodes of the television series *Perception*, people talk about attention. They tend to be right about the phenomenon, and quick about the cause. The verdicts are Lesson 3's:
+
+- **fits the evidence:** the sentence claims no more than the evidence shows;
+- **too strong:** a weaker version of the same claim fits it;
+- **not supported:** the evidence goes against it, or is no evidence for it, and no such version is left.
+
+**Blindness: why a change is missed.** Change blindness, it is said, happens when a change goes unnoticed because the observer is focused on other things [fictional]{.evidence key="c49"} ([transcript of Blindness](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e03)). *Too strong.* The phenomenon is right. The "because" is one account: that attention is what is needed is argued, as [section 3](#c3-change) says, not settled. Rewritten: "Under a variety of conditions people often miss large changes in front of them."
+
+**Blindness: hands or brain.** The danger of a phone at the wheel, a guest on a talk show says, is less about the hands and more about whether the brain is free [fictional]{.evidence key="c50"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e03)). The guest speaks of "talking on your cell". For talking, the sentence *fits the evidence.* In the [simulator study](https://doi.org/10.1111/1467-9280.00386) of the opening, repeating speech on a handheld phone did not disrupt the driving, and conversing did, hands free or not. Dialing is another matter: it had large costs ([review of 93 studies](https://doi.org/10.1177/0018720817748145)).
+
+**Blindness: 37%.** Using a phone, it is said in the same scene, reduces the brain activity associated with driving by 37% [fictional]{.evidence key="c51"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e03)). *Too strong.* The number is real, and what it counts is smaller: not all of driving's activity, and not a phone [supported]{.evidence key="c06"} ([functional MRI study](https://doi.org/10.1016/j.brainres.2007.12.075)). Rewritten: "In one study, listening to sentences and judging them lowered by 37% the parietal activation associated with spatial processing in simulated driving."
+
+**Caleidoscope: games and ADHD.** One character calls an online game a delivery system for "attention-deficit disorder". Another answers that it is an old wives' tale that video games cause it [fictional]{.evidence key="c52"} ([transcript of Caleidoscope](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e05)). *Both are too strong.*
+
+- The first names a single cause, and [a single cause is rare](#c4-adhd). Rewritten: "In children and adolescents followed over time, problematic use of digital media and ADHD symptoms go together, in both directions." For screen time this is less consistent [supported]{.evidence key="c48"} ([review of studies over time](https://doi.org/10.1007/s00787-022-02130-3)).
+- The second calls the idea false. Rewritten: "The studies cited on this page do not show that video games cause it." Many environmental factors are associated with ADHD, and whether they are causes is uncertain, as [the row on etiology in section 4](#c4-adhd) says. Associations do not settle a cause, in either direction: [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-cause) listed what else can be behind them.
+
+## To read later {#to-read-later}
+
+Three things that the toys leave out.
+
+- **The bottleneck is not alone.** Our two tasks have one limit and fixed times. In real tasks other limits can add to the bottleneck, as section 1 says, and the times of the stages vary from trial to trial.
+- **Two bell curves of one SD are a choice.** If the watcher sometimes looks away, or if the two curves have different widths, $d'$ and $c$ mix: one real change can move both numbers. [Step 5 of the lab](l07_lab_attention_bottlenecks.md#step-5-sensitivity-criterion-lapses) shows it with lapses.
+- **"Attention" names several things here:** choosing, noticing, and going on. One score does not measure them all.
+
+## Common errors {#common-errors}
+
+- **"Hands-free means attention-free."** Both kinds of phone have costs. The conversation takes something that the hands do not.
+- **"In neglect the left cannot be seen."** Sight there can be normal. Told to look to the left, a person with neglect can find more.
+- **"She said that she saw nothing, so nothing was perceived."** An answer has a criterion. Ask "left or right?" as well, and correct for guessing.
+- **"Fewer hits, so worse attention."** Look at the false alarms. If they fall too, the criterion may have moved, and the sensitivity may be the same.
+- **"41% of the children with ADHD are beyond the line, so a child beyond the line has ADHD with probability 41%."** It is 12% if 5 in 100 have it. The 41% is a share of the children *with* ADHD, and the prior is left out.
+
+## A frequent question {#a-frequent-question}
+
+**"I cannot concentrate for an hour. Do I have ADHD?"** Nothing on this page can tell, and nothing here is a test. When people watch for rare signals, detection tends to fall with time, as [section 4](#c4-watch) says, so a hard hour alone says little. The diagnosis asks for much more: symptoms that last, in different settings, some of them since childhood, with impairment, and a clinician's interview ([section 4, ADHD](#c4-adhd)). Someone who is troubled by it can ask a professional.
+
+## Exercises
+
+- **Use the bottleneck model of two tasks:** [Exercise 1 on the exercise page](l07_exercises_attention_bottlenecks.qmd#exercise-1-basic), a tone and a light; [Exercise 2 on the exercise page](l07_exercises_attention_bottlenecks.qmd#exercise-2-intermediate), where the delay is; and [Exercise 1 of the lab](l07_lab_attention_bottlenecks.md#exercise-1-one-at-a-time-or-shared), one at a time or shared.
+- **Analyze what attention selects:** [Exercise 3 on the exercise page](l07_exercises_attention_bottlenecks.qmd#exercise-3-basic), three searches; [Exercise 4 on the exercise page](l07_exercises_attention_bottlenecks.qmd#exercise-4-intermediate), not seen or not looked for; and [Exercise 9 on the exercise page](l07_exercises_attention_bottlenecks.qmd#exercise-9-advanced), a case file.
+- **Compute what answers hide:** [Exercise 5 on the exercise page](l07_exercises_attention_bottlenecks.qmd#exercise-5-basic), six squares; [Exercise 6 on the exercise page](l07_exercises_attention_bottlenecks.qmd#exercise-6-intermediate), what the forty-eight knew; and [Exercise 7 on the exercise page](l07_exercises_attention_bottlenecks.qmd#exercise-7-intermediate), three watchers.
+- **Use a difference between two groups:** [Exercise 8 on the exercise page](l07_exercises_attention_bottlenecks.qmd#exercise-8-advanced), a score and an adult; [Exercise 10 on the exercise page](l07_exercises_attention_bottlenecks.qmd#exercise-10-advanced), whether action games train attention; and [Exercise 2 of the lab](l07_lab_attention_bottlenecks.md#exercise-2-how-far-apart-is-far-enough), how far apart is far enough.
+- **Evaluate a claim about attention or ADHD:** Exercises 9 and 10 on the exercise page, and the claims to judge in both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|---|
+| **Bottleneck, gap** | two signals come close together | one decision at a time: the shorter the gap, the longer the second waits; a delay before its decision is hidden as long as it is no longer than the wait |
+| **Selective attention, search, slope** | to read search times | a target that stands out: about the same time among few or many items; a slope is what examining in turn would give, not a proof of it |
+| **Spatial neglect** | one side is left out after a lesion on the other | not attended to or reported, although sight there can be normal; a field defect alone, which turning the eyes can make up for, does not explain it |
+| **Inattentional blindness, change blindness** | something in plain view is not reported | "I noticed nothing" is an answer with a criterion; correct for guessing; whether awareness needs attention is contested |
+| **Working memory, number held** | one item of $N$ is asked about | $K=N(H-F)$; whether the limit is a number or a shared resource is contested |
+| **Sensitivity** | hits fall in a long watch | $d'=z_H-z_F$: how well signals are separated from the rest |
+| **Criterion** | hits fall in a long watch | $c=-\frac{z_H+z_F}{2}$: how much it takes to say "there" |
+| **ADHD** | to read a claim about it | symptoms that do not fit the age, last, appear in different settings, some since childhood, and cause impairment; in most cases many genetic variants with very small effects add up to the risk |
+| **Group difference, overlap** | to go from two groups to one person | $d=\frac{\text{mean}_1-\text{mean}_2}{\text{SD}}$; under 1, the groups overlap widely; odds after: likelihood ratio times odds before; $\text{probability}=\frac{\text{odds}}{1+\text{odds}}$ |
+
+## Key points {#key-points}
+
+- If decisions are made one at a time, a second signal that follows soon after the first has to wait, the sooner the longer, and a delay before its decision can be hidden in the wait.
+- A target that stands out is found about as fast among many items as among few; when each item adds time, the items may be examined in turn, but the times alone do not prove it.
+- In spatial neglect a person does not attend to or report one side, more often the left; a field defect does not explain it, because sight on that side can be normal.
+- "I noticed nothing" is an answer, not a measure of what was seen, and right answers include guesses: correct for guessing before saying what people know or hold.
+- Hits alone cannot tell a stricter criterion from a loss of sensitivity: look at the false alarms too. With lapses, both measures can change, though neither did while the watcher looked.
+- Groups with and without ADHD differ on average in several tests, and the groups overlap so widely that no such test makes or excludes the diagnosis in one person.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Two tasks at once:** [Dual-task interference in simple tasks: data and theory](https://doi.org/10.1037/0033-2909.116.2.220), a review of the evidence for a bottleneck.
+- **Visual search:** [Five factors that guide attention in visual search](https://doi.org/10.1038/s41562-017-0058), on what makes a target easy to find.
+- **Neglect:** [Spatial neglect and attention networks](https://doi.org/10.1146/annurev-neuro-061010-113731), a review of the signs and the networks. Read it after Exercise 9 on the exercise page.
+- **Inattentional blindness, measured again:** [Sensitivity to visual features in inattentional blindness](https://doi.org/10.7554/eLife.100337), the experiments behind "left or right?".
+- **ADHD:** [The World Federation of ADHD International Consensus Statement](https://doi.org/10.1016/j.neubiorev.2021.01.022), 208 conclusions, each with its evidence.
