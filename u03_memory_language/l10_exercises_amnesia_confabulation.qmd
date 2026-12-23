@@ -1,0 +1,628 @@
+---
+title: "Amnesia and Confabulation: exercises"
+unit: "III"
+lesson: 10
+type: exercises
+tags: [memory, amnesia, anterograde amnesia, retrograde amnesia, temporal gradient, Korsakoff syndrome, thiamine, confabulation, false memory, dissociation, two stores]
+difficulty: introductory
+---
+
+# Amnesia and Confabulation: exercises
+
+> **Concept page:** [Amnesia and Confabulation: Which Memories Are Lost, and Which Are Wrong](l10_concept_amnesia_confabulation.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, scores and stores are invented, except where a study is linked: Exercise 6 uses real
+counts, and the case of Exercise 9 is a published one.
+
+**Loss** ([section 1 of the concept page](l10_concept_amnesia_confabulation.qmd#c1-line)), in points: the healthy people's score in a period, minus the person's. In this lesson a loss is **clear** if it is at least 20 points.
+
+**Two stores** ([section 2 of the concept page](l10_concept_amnesia_confabulation.qmd#c2-life)). At each step the slow store $S$ gains a share $g$ of what the fast store $F$ holds, and the fast store keeps half of it:
+
+$$
+S_{\text{next}} = S + gF, \qquad F_{\text{next}} = \frac{F}{2}
+$$
+
+The event is recalled if what is left of it in the stores that can be read is at least a limit.
+
+**Two runs** ([section 4 of the concept page](l10_concept_amnesia_confabulation.qmd#c4-runs)). The same pictures are shown in two runs, and the question is always "already shown in this run?". The strength of a picture is the sum of what counts: $n$ (now) if it was already shown in this run, and $e$ (earlier) if it was shown in an earlier run. The answer is yes if the strength is at least the criterion. A yes to a first showing is a **false yes**.
+
+**Rise**, in points: the share of first showings that got a false yes in run 2, minus the same share in run 1, times 100:
+
+$$
+\text{rise} = 100\left(\frac{\text{false yeses, run 2}}{\text{first showings, run 2}} - \frac{\text{false yeses, run 1}}{\text{first showings, run 1}}\right)
+$$
+
+**Scores in $z$,** as in [section 2 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms): a higher $z$ is better. An ability is *lost* if $z \le -2$ and *preserved* if $z \ge -1$; between the two it is *undecided*.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, or is no evidence for it, and no such weaker version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *contested* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before and after
+
+#### Exercise 1 (Basic)
+
+**Which side of the date?** Ruth, an invented person, had a stroke on 3 March. It is now October.
+
+1. She cannot tell of the move to her new house, in January.
+2. She forgets each visit within the hour.
+3. She repeats a telephone number while she dials it.
+4. Since May she has learned to use a new loom, and says each week that she has never seen it.
+5. She tells of her school years, and her sister confirms it.
+6. She does not know what she did at breakfast on 3 March, an hour before the stroke.
+
+**(a)** For each report: is it an anterograde loss, a retrograde loss, or a memory that is kept? If one is kept, of which kind is it ([section 1 of the concept page of Lesson 9](l09_concept_memory_systems_implicit_learning.qmd#c1-kinds))?
+
+**(b)** What would you need to know before you call (6) a finding?
+
+**(c)** How far back do these reports show a loss, and what is not known?
+
+**(d)** Judge: "She learned the loom, so she has no anterograde amnesia."
+
+::: {.solucion}
+**Answer:** (a) 1 and 6 retrograde; 2 anterograde; 3 and 5 kept; 4 a skill kept, and the events of learning it lost, which is anterograde. (b) Whether healthy people still know it seven months later. (c) To January, about two months before the stroke. (d) Not supported.
+
+**(a)** Ask when the event happened: before or after 3 March.
+
+| | Report | When | What it is |
+|-|----|----|--------|
+| 1 | the move | January, before | retrograde loss |
+| 2 | the visits | after | anterograde loss |
+| 3 | the telephone number | only held now | kept: working memory |
+| 4 | the loom | since May, after | the skill is kept; the events of learning it are lost, an anterograde loss |
+| 5 | the school years | long before | kept: episodic memory |
+| 6 | breakfast on 3 March | an hour before | retrograde loss |
+
+Report 6 is from the day of the stroke, and that decides nothing. The breakfast came before the damage, so its loss is retrograde.
+
+**(b)** Whether healthy people of her age still know, seven months later, what they did at one breakfast. A loss is measured against them, and they forget too. If most of them could not tell either, (6) shows nothing about the stroke.
+
+**(c)** To January, about two months before the stroke: the move is the oldest event that she is shown to have lost. Her school years are kept. Where the loss begins, between school and January, is not known, because no report is about those years.
+
+**(d)** Not supported. She loses the visits, and she does not know that she has used the loom: both are events from after the damage. A new skill can be learned in amnesia, so it does not rule out an anterograde loss of events.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**Two losses that shrink.** An invented test asks about public events of six periods. The table has the percent of questions right. Lena's damage was 9 years ago, and Hugo's 2 years ago; the healthy people are of their age.
+
+| Events of | Healthy people | Lena | Hugo |
+|---|---|---|---|
+| 3 years ago | 84 | 10 | 40 |
+| 8 years ago | 80 | 12 | 41 |
+| 13 years ago | 74 | 26 | 40 |
+| 18 years ago | 66 | 50 | 42 |
+| 28 years ago | 54 | 50 | 40 |
+| 38 years ago | 44 | 43 | 39 |
+
+**(a)** Compute the loss of each person in each period.
+
+**(b)** In which periods is the loss clear, and of which amnesia is it? What is the extent of each retrograde loss, in years before the damage?
+
+**(c)** Both losses from before the damage shrink toward old events: two temporal gradients. Whose own scores rise toward the old events, and whose do not? What makes Hugo's loss shrink?
+
+**(d)** Judge:
+
+- **(1)** "Lena's worst scores are for the last years, so her retrograde amnesia is worst there."
+- **(2)** "Hugo's oldest memories were kept better than his recent ones."
+
+::: {.solucion}
+**Answer:** (a) From 3 to 38 years ago, Lena $74, 68, 48, 16, 4, 1$ and Hugo $44, 39, 34, 24, 14, 5$ points. (b) Lena: 3 and 8 years ago, anterograde, and 13, retrograde, with an extent of 4 years. Hugo: 3 to 18 years ago, all retrograde, with an extent of 16 years. (c) Lena's rise and Hugo's do not; his loss shrinks because the healthy scores fall. (d) (1) and (2) are not supported.
+
+**(a)** In each period, the healthy score minus the person's:
+
+| Events of | Lena's loss | Hugo's loss |
+|---|---|---|
+| 3 years ago | $84 - 10 = 74$ | $84 - 40 = 44$ |
+| 8 years ago | $80 - 12 = 68$ | $80 - 41 = 39$ |
+| 13 years ago | $74 - 26 = 48$ | $74 - 40 = 34$ |
+| 18 years ago | $66 - 50 = 16$ | $66 - 42 = 24$ |
+| 28 years ago | $54 - 50 = 4$ | $54 - 40 = 14$ |
+| 38 years ago | $44 - 43 = 1$ | $44 - 39 = 5$ |
+
+**(b)** A loss is clear from 20 points up. First find those periods; then place the damage among them.
+
+- Lena, damage 9 years ago: clear at 3, 8 and 13 years ago. The events of 3 and 8 years ago came after the damage, so that loss is anterograde. The events of 13 years ago came before it: a retrograde loss, with an extent of $13 - 9 = 4$ years.
+- Hugo, damage 2 years ago: clear at 3, 8, 13 and 18 years ago. All of them came before the damage, so his whole clear loss is retrograde. Its extent is $18 - 2 = 16$ years.
+
+This test has no period after Hugo's damage, so it says nothing about anterograde amnesia in him.
+
+**(c)** Read each person's own scores from 13 years ago back.
+
+- Lena's go up, from 26 to about 50, and at 28 and 38 years ago she is close to the healthy people. Her older memories were spared.
+- Hugo's stay between 39 and 42 in every period. What changes is the other side of the subtraction: the healthy scores fall by $84 - 44 = 40$ points from the newest period to the oldest. His loss shrinks because healthy people forget.
+
+[Step 1 of the lab](l10_lab_amnesia_confabulation.md#step-1-before-or-after) prints the same comparison for three other people.
+
+**(d)**
+
+- **(1)** Not supported. Her worst scores are for 3 and 8 years ago, and those years came after the damage. They measure the anterograde loss.
+- **(2)** Not supported. He scores no higher for the oldest events (39) than for the newest (40). Only the comparison changed.
+:::
+
+#### Exercise 3 (Intermediate)
+
+**Four people, five tests.** The table has invented $z$ scores. The new story is told again after half an hour. The old events are events of the person's life from before the damage. The star is traced in a mirror, after practice.
+
+| | A | B | C | D |
+|---|---|---|---|---|
+| **Digits repeated** | $-0.3$ | $-0.4$ | $-0.2$ | $-0.5$ |
+| **A new story** | $-3.4$ | $-3$ | $-0.6$ | $-1.4$ |
+| **Old events** | $-0.8$ | $-3.1$ | $-2.7$ | $-0.9$ |
+| **General facts** | $-0.2$ | $-0.6$ | $-0.4$ | $-3.2$ |
+| **The star** | $-0.5$ | $-0.3$ | $-0.7$ | $-0.6$ |
+
+**(a)** What is lost, preserved or undecided in each person?
+
+**(b)** Which two people form a double dissociation of a new story and old events? And of old events and general facts?
+
+**(c)** Which one resembles the first reports on H.M., and which one K.C. ([section 1 of the concept page](l10_concept_amnesia_confabulation.qmd#c1-cases))?
+
+**(d)** Take A alone. Which simpler explanation of the scores is left, and who speaks against it?
+
+**(e)** A's damage takes the hippocampus and the amygdala on both sides. What does it show about the hippocampus?
+
+**(f)** Judge: "B has lost his memory."
+
+::: {.solucion}
+**Answer:** (a) Lost: the story in A, the story and the old events in B, the old events in C, the facts in D. Undecided: the story in D. The rest is preserved. (b) A and C; then B and D, and also C and D. (c) A; B. (d) One shared resource, of which a new story needs more; C speaks against it. (e) That a new story needed something in the whole damaged area, not which part. (f) Too strong.
+
+**(a)** Compare each $z$ with $-2$ and $-1$. The one score between the two is D's new story, $-1.4$: it is undecided, which is not the same as preserved.
+
+**(b)** In a double dissociation, each person has lost the test that the other has preserved.
+
+- A new story and old events: A lost the story and kept the old events; C lost the old events and kept the story.
+- Old events and general facts: B lost the old events and kept the facts; D lost the facts and kept the old events. C and D form the same pattern.
+
+**(c)** A resembles the first reports on H.M.: new events are lost, and old ones are kept. B resembles K.C.: events are lost, new and old, and general facts are kept.
+
+**(d)** One resource may serve both tests, with a new story needing more of it ([section 2 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-resource)). With a little less of it, the story goes first, and that is A. C speaks against it: with less of the resource, C could not lose the old events and keep the story.
+
+**(e)** That a new story needed something in the whole damaged area. The hippocampus and the amygdala were damaged together, so A does not show which of the two it was, or whether it was both.
+
+**(f)** Too strong. "He has lost events, new and old." His digits, his general facts and his skill with the star are preserved, and they are memory too.
+:::
+
+## Two stores
+
+#### Exercise 4 (Intermediate)
+
+**A store that stops, by hand.** In this invented model the fast store starts at 96 and keeps half at each step. The slow store starts at 0 and gains a quarter of what the fast one held. An event is recalled if at least 40 is left. One event is stored at each step. A blocked store goes on halving and being copied, but it is not read and takes in no new event.
+
+**(a)** Kim's fast store stops for good at step 0: the slow store gains its share first, and then the contents of the fast store are lost. What is left of the events of steps $-4$, $-3$, $-2$ and $-1$? Which are recalled? And the event of step 1?
+
+**(b)** Undamaged, what would be left of the same four events at step 0? Is the loss due to the damage?
+
+**(c)** Lou's fast store is blocked during step 0 only, and its contents are kept. Tested during step 0, which of the events of steps $-2$, $-1$ and 0 are recalled? And tested at step 2, which of these and of step 1?
+
+**(d)** Max's store also stopped at step 0. At step 2 his events of steps $-2$, $-1$ and 0 are lost, and that of step 1 is recalled. Were the contents of the store kept? Does it work again?
+
+**(e)** Judge: "Once the store works again, every event returns."
+
+::: {.solucion}
+**Answer:** (a) Left: $45, 42, 36, 24$; the events of steps $-4$ and $-3$ are recalled, and nothing is left of the event of step 1. (b) $51, 54, 60, 72$, all recalled, so the loss is due to the damage. (c) During step 0, none; at step 2, those of steps $-2$, $-1$ and 1, and never that of step 0. (d) The contents were not kept; the store works again. (e) Too strong.
+
+**(a)** Follow one event. One step after it was stored, the slow store has a quarter of 96, and the fast one half of 96:
+
+$$
+\begin{aligned}
+S &= 0 + \frac{96}{4} = 24 \\[6pt]
+F &= \frac{96}{2} = 48
+\end{aligned}
+$$
+
+The next step starts from these two numbers: $S = 24 + \frac{48}{4} = 36$ and $F = \frac{48}{2} = 24$. Go on in the same way:
+
+| Steps since it was stored | Fast, $F$ | Slow, $S$ | Both |
+|---|---|---|---|
+| 0 | 96 | 0 | 96 |
+| 1 | 48 | 24 | 72 |
+| 2 | 24 | 36 | 60 |
+| 3 | 12 | 42 | 54 |
+| 4 | 6 | 45 | 51 |
+
+At step 0 the event of step $-4$ is 4 steps old, that of step $-3$ is 3 steps old, and so on. The slow store has just gained its share, and the fast one is lost. So the column $S$ is what is left: $45, 42, 36, 24$. The first two are at least 40, so the events of steps $-4$ and $-3$ are recalled, and those of steps $-2$ and $-1$ are not. At step 1 there is no fast store to take in the event: nothing of it is stored.
+
+One stop gives both amnesias: the events of steps $-2$ and $-1$ are a retrograde loss, and the event of step 1 is an anterograde one.
+
+**(b)** Undamaged, both stores are read, so take the last column: $51, 54, 60, 72$. All four are at least 40. Without the damage the events of steps $-2$ and $-1$ would be recalled, so their loss is due to it.
+
+**(c)** During step 0 only the slow store is read. It has 36 of the event of step $-2$ and 24 of that of step $-1$, both under 40. The event of step 0 is not taken in. None of the three is recalled.
+
+At step 2 both stores are read again. The contents went on halving and being copied, so the table still holds:
+
+| Event of step | Steps since it was stored | Left at step 2 | Recalled |
+|---|---|---|---|
+| $-2$ | 4 | 51 | yes |
+| $-1$ | 3 | 54 | yes |
+| 0 | never stored | 0 | no |
+| 1 | 1 | 72 | yes |
+
+**(d)** The contents were not kept. With them, the events of steps $-2$ and $-1$ would be back at step 2, as they are for Lou. The store does work again, since the event of step 1 was stored. The two questions have two answers: a store can lose what it held and still take in new events later.
+
+**(e)** Too strong. "Events from before the stop that would still be recalled without it return, if the contents were kept." Lou's event of step 0 does not return, because it was never stored, and none of Max's three does.
+
+[Step 2 of the lab](l10_lab_amnesia_confabulation.md#step-2-stop-the-fast-store) stops the store with other numbers.
+:::
+
+## Korsakoff syndrome
+
+#### Exercise 5 (Basic)
+
+**Four rows without alcohol.** Mara, an invented person, is 31 and drinks no alcohol. She has vomited for weeks in her pregnancy.
+
+1. "I see everything double."
+2. The examiner finds jerking eyes and an unsteady walk.
+3. Food does not stay down, and her thiamine is very low.
+4. Four months later she cannot tell a new story after ten minutes; her other tests are normal.
+5. Her doctors write "Korsakoff syndrome".
+6. A scan of her thalamus and mammillary bodies suggests damage along the memory circuit.
+
+**(a)** For each statement: is it a symptom, a sign, the syndrome, the etiology or the mechanism?
+
+**(b)** What is the acute state of (1) and (2) called?
+
+**(c)** Judge:
+
+- **(i)** "She cannot have it, since she drinks no alcohol."
+- **(ii)** "Thiamine cures it."
+- **(iii)** "Without the three classic signs together, the acute state can be ruled out."
+
+::: {.solucion}
+**Answer:** (a) 1 symptom; 2 signs; 3 etiology; 4 sign; 5 syndrome; 6 mechanism. (b) Wernicke encephalopathy. (c) (i) Not supported. (ii) Too strong. (iii) Not supported.
+
+**(a)** Ask who finds it, and what it says ([section 3 of the concept page](l10_concept_amnesia_confabulation.qmd#c3-four)).
+
+- **1, symptom:** she notices it and tells it.
+- **2 and 4, signs:** an examiner finds them, with a look or with a test.
+- **3, etiology:** where the damage comes from. She vomits, and so lacks thiamine. The vomiting is on the side of the cause; it is not a sign of the damage in her brain.
+- **5, syndrome:** the name of a group of findings that go together. The name is not their cause.
+- **6, mechanism:** what the scan suggests of how the loss comes about.
+
+**(b)** Wernicke encephalopathy.
+
+**(c)**
+
+- **(i)** Not supported. The syndrome is caused by a severe lack of thiamine, after an incomplete recovery from the acute state [established]{.evidence key="c18"} ([a review](https://doi.org/10.2147/NDT.S130078)). Heavy use of alcohol is the most important context, and it is not essential: persistent vomiting in pregnancy is another [established]{.evidence key="c19"} ([the same review](https://doi.org/10.2147/NDT.S130078)).
+- **(ii)** Too strong. "Given within hours of the start of the acute state, it makes a full recovery likely" [supported]{.evidence key="c21"} ([the same review](https://doi.org/10.2147/NDT.S130078)). The syndrome that may follow is largely irreversible (the same review).
+- **(iii)** Not supported. The three signs are disturbed eye movements, an unsteady walk and confusion. In most confirmed cases there was only confusion, and the state may be missed [established]{.evidence key="c20"} ([the same review](https://doi.org/10.2147/NDT.S130078)).
+:::
+
+#### Exercise 6 (Intermediate)
+
+**Which loss goes with the amnesia?** These are real counts of neurons, made after death. The people had had Wernicke encephalopathy, with heavy use of alcohol; some had Korsakoff syndrome and others did not. Each number is a percentage of the count in healthy people [supported]{.evidence key="c26"} ([a review](https://doi.org/10.2147/NDT.S130078)). The mediodorsal thalamus is a nucleus of the thalamus, but it is not one of the five places in the chain of [section 3 of the concept page](l10_concept_amnesia_confabulation.qmd#c3-network).
+
+| Place | Without Korsakoff syndrome | With Korsakoff syndrome |
+|---|---|---|
+| Hippocampus | 100 | 100 |
+| Mediodorsal thalamus | 52 | 36 |
+| Anterior thalamus | 86 | 47 |
+| Mammillary bodies | 53 | 32 |
+
+**(a)** Against healthy people, how much has each place lost in the people with the syndrome? Which one lost most?
+
+**(b)** Between the two groups, which place differs most, and by how much?
+
+**(c)** Why does (b) say more about the amnesia than (a)?
+
+**(d)** No neurons are lost in the hippocampus. How can these people have amnesia?
+
+**(e)** Judge:
+
+- **(1)** "The anterior thalamus is the center of memory."
+- **(2)** "The mammillary bodies have nothing to do with it."
+
+::: {.solucion}
+**Answer:** (a) In the order of the table, $0, 64, 53, 68$ points; the mammillary bodies. (b) The anterior thalamus, by 39 points. (c) The first group had the acute illness and no amnesia, so what both groups lost was not enough for it. (d) The circuit breaks further on, and an intact place can be cut off. (e) (1) Too strong. (2) Not supported.
+
+**(a) and (b)** Two comparisons, with two different numbers to subtract from:
+
+| Place | (a) Healthy people minus with the syndrome | (b) Without minus with the syndrome |
+|---|---|---|
+| Hippocampus | $100 - 100 = 0$ | $100 - 100 = 0$ |
+| Mediodorsal thalamus | $100 - 36 = 64$ | $52 - 36 = 16$ |
+| Anterior thalamus | $100 - 47 = 53$ | $86 - 47 = 39$ |
+| Mammillary bodies | $100 - 32 = 68$ | $53 - 32 = 21$ |
+
+The mammillary bodies lost most against healthy people. The anterior thalamus differs most between the groups.
+
+**(c)** Both groups had the acute illness, and only the second had the syndrome. The mediodorsal thalamus and the mammillary bodies had already lost about half of their neurons without the syndrome, so losing that much was not enough for the amnesia. The comparison in (b) leaves out what both groups share.
+
+**(d)** The hippocampus is one place on a circuit, and the circuit breaks further on, in the mammillary bodies and the thalamus ([section 3 of the concept page](l10_concept_amnesia_confabulation.qmd#c3-network)). An intact place can be cut off, as in [section 1 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c1-network). Also, a count of neurons does not show how they work.
+
+**(e)**
+
+- **(1)** Too strong. "Loss there went with the amnesia, in this comparison." In a published study, a loss in the anterior thalamus was found consistently only with the syndrome [supported]{.evidence key="c25"} ([the study](https://doi.org/10.1093/brain/123.1.141)). That is an association, in one part of a network.
+- **(2)** Not supported. Both groups lost many neurons there, and the group with amnesia lost more.
+:::
+
+## Confabulation
+
+#### Exercise 7 (Basic)
+
+**Three people, two runs.** Three invented people do the task of two runs. Each run has 50 first showings and 50 repeats. The table has the number of yeses.
+
+| | Run 1: first showings | Run 1: repeats | Run 2: first showings | Run 2: repeats |
+|---|---|---|---|---|
+| **Mila** | 2 | 47 | 40 | 48 |
+| **Noah** | 3 | 19 | 5 | 21 |
+| **Iris** | 27 | 49 | 41 | 50 |
+| **Healthy people** | 1 | 49 | 3 | 49 |
+
+**(a)** Write the yeses of the three people in percent, and compute each one's rise.
+
+**(b)** Which of the three failures of the model fits each person: a weak trace, a low criterion, or an earlier run that counts as now? Which numbers decide?
+
+**(c)** Iris's false yeses rise too. Why is that no sign of the same failure as Mila's?
+
+**(d)** Judge: "Noah stores least, so he must confabulate most."
+
+::: {.solucion}
+**Answer:** (a) The rise is 76 points for Mila, 4 for Noah and 28 for Iris. (b) Mila: an earlier run that counts as now. Noah: a weak trace. Iris: a low criterion. (c) Every picture is a little stronger in run 2, and a low criterion lets more of them pass; her first run is wrong as well. (d) Not supported.
+
+**(a)** Each count is out of 50, so the percent is twice the count.
+
+| | Run 1: first showings | Run 1: repeats | Run 2: first showings | Run 2: repeats |
+|---|---|---|---|---|
+| **Mila** | 4 | 94 | 80 | 96 |
+| **Noah** | 6 | 38 | 10 | 42 |
+| **Iris** | 54 | 98 | 82 | 100 |
+
+The rise uses the false yeses only, which are the yeses to first showings. For Mila:
+
+$$
+\begin{aligned}
+\text{rise} &= 100\left(\frac{40}{50} - \frac{2}{50}\right) \\[6pt]
+&= 80 - 4 \\
+&= 76
+\end{aligned}
+$$
+
+For Noah it is $10 - 6 = 4$ points, and for Iris $82 - 54 = 28$ points.
+
+**(b)** Look at run 1 first, then at the repeats, then at run 2.
+
+- **Mila, an earlier run that counts as now.** Her first run is right: 4 percent false yeses, and 94 percent of the repeats found. In run 2 she says yes to 80 percent of the first showings, pictures that she saw in run 1.
+- **Noah, a weak trace.** He misses most of the repeats in both runs, since he finds only 38 and 42 percent of them. His false yeses are few.
+- **Iris, a low criterion.** She says yes to 54 percent of the first showings already in run 1, when no picture has an earlier run.
+
+**(c)** In run 2 every first showing has a little strength from run 1, for everybody. A low criterion lets more of these pictures pass, so her false yeses rise. What tells her from Mila is run 1: Mila's is right, and Iris's is wrong as well.
+
+**(d)** Not supported. Noah misses repeats, and he has few false yeses in both runs. In a study of people with amnesia, confabulation did not go with a failure to store new information, as recognition tasks measure it [supported]{.evidence key="c34"} ([the study](https://doi.org/10.1093/brain/119.4.1365)).
+
+[Step 3 of the lab](l10_lab_amnesia_confabulation.md#step-3-two-runs-three-failures) runs the three failures.
+:::
+
+#### Exercise 8 (Intermediate)
+
+**Six reports.** The people are invented.
+
+1. Paul says that he was ill on Monday; he knows that he was at the beach.
+2. Omar has amnesia, and spent Sunday in bed in a clinic. Asked about Sunday, he tells of a fishing trip, and means it.
+3. Tess has amnesia. Each evening, unasked, she goes out to feed a horse that she sold ten years ago.
+4. Sara, who is healthy, is sure that the list she heard had "sugar". It had "honey, cake, candy, syrup".
+5. Ulf's memory tests are normal. He is certain, whatever he is shown, that a news reader sends him messages.
+6. Vic has amnesia. He gives a wrong date for a meeting.
+
+**(a)** Name each one: a lie, a false memory of a healthy person, a provoked confabulation, a spontaneous confabulation, a delusion, or not decided.
+
+**(b)** For (6), what two things would you find out?
+
+**(c)** In (3), what may be true in it?
+
+**(d)** Judge: "People who confabulate want to hide the holes in their memory."
+
+::: {.solucion}
+**Answer:** (a) 1 a lie; 2 a provoked confabulation; 3 a spontaneous confabulation; 4 a false memory of a healthy person; 5 a delusion; 6 not decided. (b) Whether he believes the date, and whether he is guessing or remembers it. (c) The horse: a real memory of another time. (d) Not supported.
+
+**(a)** Ask the three questions of [section 4 of the concept page](l10_concept_amnesia_confabulation.qmd#c4-what): does the person know better, is a memory at stake, and has an illness or an injury damaged that memory? For a confabulation, ask also whether somebody asked: provoked or spontaneous.
+
+- **1:** Paul knows better: he says what he knows to be false.
+- **2:** Omar believes what he tells, and his memory is damaged. It came as the answer to a question: provoked.
+- **3:** Tess believes it too, and her memory is damaged. She acts on it, unasked: spontaneous.
+- **4:** Sara believes it as well, but no illness or injury has damaged her memory. The word fits the others on the list.
+- **5:** Ulf keeps a belief against all that he is shown, and his memory is normal. That his belief sounds strange is not what decides.
+- **6:** A wrong date from a person with amnesia may be a confabulation, a guess or a plain error.
+
+**(b)** Whether he believes the date, and whether he is guessing or remembers it. If he offers it as a guess, it is no false memory.
+
+**(c)** The horse. She did have one, so the outing may come from a real memory of another time, taken for now.
+
+**(d)** Not supported. Wanting to hide something is an intention to deceive, and confabulations are false memories told without that intention [established]{.evidence key="c27"} ([a review](https://doi.org/10.1080/13854046.2021.1948612)). Whether some of these answers fill gaps is another question, and a contested one. One study found no greater tendency to fill gaps in people who confabulate [contested]{.evidence key="c31"} ([the study](https://doi.org/10.1093/brain/119.4.1365)). A later one, by the same group, associated confabulatory answers to questions with such a tendency [contested]{.evidence key="c32"} ([the later study](https://doi.org/10.1016/j.neuropsychologia.2012.06.026)).
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**Case file: a man who says it is 1976.** This is a published case ([the published report](https://doi.org/10.3390/jcm12196310); open it last, it gives the results away). C, a man of 61, was found collapsed. He was confused, with jerking eyes and a very unsteady walk, after heavy use of alcohol. It was the early 2000s. He said that the year was 1976 and that he was 42 [supported]{.evidence key="c39"} (the same report).
+
+**(1)** Commit to a hypothesis in writing, and say which result would change it:
+
+- **(i)** he hides that he does not know
+- **(ii)** all his abilities have failed
+- **(iii)** a loss of memory, with memories of other times taken for now
+
+Then open the three results one at a time. After each one, decide what it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: a general score and a new story"}
+C's IQ was 90; before the illness it was estimated at 101. When he told a new story again after a delay, he was at the 1st percentile: about 1 person in 100 scores that low [supported]{.evidence key="c40"} (the same report).
+
+**What does it speak for, and against?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks against (ii): the general score is close to the one estimated before, and the new story is almost lost. The loss is out of proportion to the rest.
+:::
+
+::: {.solucion title="Result 2: an interview about his life"}
+The interview scores facts of his own life, out of 21, and events of it, out of 9 [supported]{.evidence key="c41"} (the same report).
+
+| | Childhood | Young adulthood | Recent years |
+|---|---|---|---|
+| **Facts**, of 21 | 21 | 7 | 0 |
+| **Events**, of 9 | 2 | 4 | 0.5 |
+
+**What does it speak for, and against?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks for a loss of memory that takes recent facts. It says nothing of (i): a low score does not tell why an answer is missing.
+:::
+
+::: {.solucion title="Result 3: false answers, and what he told"}
+A battery of questions counts the false answers that it scores as confabulations [supported]{.evidence key="c42"} (the same report).
+
+| | C | Two controls of his age, mean |
+|---|---|---|
+| **Facts of his life** | 7 | 0 |
+| **Events of his life** | 11 | 0 |
+| **Time and place** | 9 | 0 |
+| **General facts** | 2 | 5 |
+
+He also said that he had taken his girlfriend to his parents' house at Christmas, and that he had recently married. Both had been true in the distant past [supported]{.evidence key="c43"} (the same report).
+
+**What does it speak for, and against?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks for (iii): his false answers are about his life, the time and the place, and not about general facts. What he told had been true long before. It speaks against (i), without proof: no score shows an intention.
+:::
+
+When you have opened the three results:
+
+**(2)** Is there a temporal gradient in his facts? In his events?
+
+**(3)** In one part of the battery the two controls of his age gave, on average, more false answers than he did. Which part, and what does it say about calling every false answer a confabulation?
+
+**(4)** The diagnosis was Wernicke-Korsakoff syndrome. Fill the four rows: symptoms and signs, syndrome, etiology, mechanism.
+
+**(5)** Judge:
+
+- **(a)** "He lives in 1976."
+- **(b)** "His loss of tissue in the frontal cortex shows that the frontal lobe holds the time of our memories."
+
+::: {.solucion}
+**Answer:** (1) Open: what counts is what you did with each result. (2) In the facts, yes; in the events, not a clear one. (3) General facts, 2 against 5: controls err too. (4) The table below. (5) (a) and (b) are too strong.
+
+**(1)** The replies above compare each result with the three hypotheses. Result 1 speaks against (ii), result 3 speaks against (i) without proof, and (iii) still fits.
+
+**(2)** The interview's scores come here without those of controls, so the losses cannot be computed. His own scores still say something.
+
+- **Facts:** 21, 7 and 0 of 21. Full marks for childhood leave no loss there, and his own scores rise toward it. That is a temporal gradient.
+- **Events:** 2, 4 and 0.5 of 9. The lowest score is for recent years, but childhood is below young adulthood. That is not a clear gradient.
+
+**(3)** General facts: C gave 2 false answers, and the mean of the two controls was 5. Controls err too, so a false answer alone is not a confabulation. A score is read beside the controls'.
+
+**(4)**
+
+| | In C |
+|---|---|
+| **Symptoms and signs** | confusion, jerking eyes, an unsteady walk, amnesia, confabulation |
+| **Syndrome** | Wernicke-Korsakoff syndrome |
+| **Etiology** | a lack of thiamine, here with heavy use of alcohol |
+| **Mechanism** | the syndrome's: damage along the memory circuit (Exercise 6 has the evidence). The circuit runs from the hippocampus by the fornix to the mammillary bodies, and on to the anterior thalamus [established]{.evidence key="c23"} ([a review](https://doi.org/10.2147/NDT.S130078)) |
+
+This mechanism is what is known of the syndrome; it was not read from his scan. For the confabulation, the author of the report points to a striking loss of tissue in the frontal cortex, seen on the scan [supported]{.evidence key="c44"} ([the published report](https://doi.org/10.3390/jcm12196310)).
+
+**(5)**
+
+- **(a)** Too strong. "He gave answers that fitted other years." They do not all fit the same year: a man of 61 in the early 2000s was not yet 40 in 1976, and he said that he was 42.
+- **(b)** Too strong. "In one person, confabulation came with a loss of tissue there." One case is an association. It does not show that the lost tissue was the cause, and still less what a whole lobe holds.
+:::
+
+## Judge a claim
+
+#### Exercise 10 (Advanced)
+
+**Does a chatbot confabulate?** In this invented example, a chatbot is asked for a study on sleep. It gives an author, a journal and a year. The journal exists; the study does not.
+
+What is given about it: it writes word after word, each one likely after those before. It was trained on much text, and the conversation is kept as text.
+
+A newspaper writes: "The machine confabulates, like a person with Korsakoff syndrome."
+
+**(a)** Compare the answer with a confabulation on five features. For each: alike, not alike, or cannot tell?
+
+- **(i)** The statement is false.
+- **(ii)** It comes when something is asked.
+- **(iii)** There is no sign of an intention to deceive.
+- **(iv)** It follows a damage that caused a loss of memory.
+- **(v)** It is a real memory of another time.
+
+**(b)** Adapt the task of two runs to the chatbot. What is a first showing, a repeat, the first run and the second? Which answer would show that earlier counts as now?
+
+**(c)** Judge:
+
+- **(1)** "The chatbot lied."
+- **(2)** "It confabulates, like a person with Korsakoff syndrome."
+- **(3)** "So by studying it we learn what is damaged in that syndrome."
+
+::: {.solucion}
+**Answer:** (a) (i), (ii) and (iii) alike; (iv) not alike; (v) cannot tell. (b) One way is below; the answer is a yes to a name given for the first time in the second conversation. (c) (1) Not supported. (2) Too strong. (3) Not supported.
+
+**(a)**
+
+| Feature | Verdict | Why |
+|---|---|---|
+| (i) false | alike | the study does not exist |
+| (ii) when asked | alike | as in a provoked confabulation |
+| (iii) no sign of deceit | alike | nothing given here shows an intention |
+| (iv) after a damage | not alike | no damage took a memory that it had |
+| (v) a real memory of another time | cannot tell | parts of it may come from real texts; nothing here shows it |
+
+**(b)** For example:
+
+- **First run:** one conversation. You give names one by one, some of them twice, and ask each time: "Already given in this conversation?"
+- **First showing and repeat:** a name given for the first time in this conversation, and a name given again in it.
+- **Second run:** a second conversation with the same names, if the first one is still available to the chatbot. Without that there is no earlier run to confuse.
+- **The answer that shows it:** a yes to a name given for the first time in the second conversation, with a first conversation that was right. If the first was wrong as well, the yes may come from a low criterion.
+
+**(c)**
+
+- **(1)** Not supported. Paul lied in Exercise 8, since he knew better. Nothing shows that the chatbot did.
+- **(2)** Too strong. "Like a confabulation, it is a false statement with no sign of deceit." The cause is another: no damage and no lost memory. The same word does not make it the same cause. And "no intention" does not mean "no error": the study still does not exist.
+- **(3)** Not supported. A like result is not a like mechanism ([section 2 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c2-brain)). What makes the chatbot's answer false tells nothing, by itself, of what is damaged in a person.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**The extent counted from today** (Exercise 2). "Lena's oldest clear loss is for events of 13 years ago, so her retrograde loss reaches back 13 years."
+
+Incorrect: the 13 years start today, and 9 of them came after the damage.
+
+Right: count from the damage, $13 - 9 = 4$ years.
+:::
+
+::: {.error-comun}
+**A share of the wrong value** (Exercise 4). "At step 0 the fast store goes from 96 to 48, so the slow store gains a quarter of 48: 12 is left of the event of step $-1$."
+
+Incorrect: the slow store gains a quarter of what the fast one held at the start of the step, not of its new value.
+
+Right: $\frac{96}{4} = 24$ is left.
+:::
+
+::: {.error-comun}
+**The largest loss taken for the one that goes with the amnesia** (Exercise 6). "The mammillary bodies differ most, by 68 points."
+
+Incorrect: 68 points is the loss against healthy people. Most of it was there without the amnesia too.
+
+Right: compare the two groups. The mammillary bodies differ by $53 - 32 = 21$ points, and the anterior thalamus by $86 - 47 = 39$.
+:::
+
+::: {.error-comun}
+**Run 1 left out** (Exercise 7). "Mila says yes to 80 percent of the first showings in run 2, so her rise is 80 points."
+
+Incorrect: a rise is a difference between two runs, and she had some false yeses in run 1 too.
+
+Right: $80 - 4 = 76$ points.
+:::
+
+**A special case: tested soon after the damage.** A test by periods needs events from both sides of the date. A person tested soon after the damage has no period after it, so such scores say nothing about anterograde amnesia. A new story, asked again after a delay, can test for it.

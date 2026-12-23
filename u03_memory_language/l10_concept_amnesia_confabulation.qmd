@@ -1,0 +1,432 @@
+---
+title: "Amnesia and Confabulation: Which Memories Are Lost, and Which Are Wrong"
+unit: "III"
+lesson: 10
+type: concept
+tags: [amnesia, anterograde, retrograde, temporal gradient, Korsakoff syndrome, thiamine, memory circuit, confabulation, false memory]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** which memories an amnesia takes: (a) from dates and scores, tell anterograde from retrograde amnesia and say how far back it reaches, against healthy people; (b) from the tests of several people, say what is lost and kept, and what their dissociations show. *(Analyze)*
+- **Use** the model of two stores and the scores by period: (a) predict which events are lost when the fast store stops, for good or for a time; (b) tell a loss that spares old memories from one that shrinks because healthy people forget. *(Apply)*
+- **Analyze** Korsakoff syndrome: (a) separate its symptoms and signs, syndrome, etiology and mechanism; (b) from damage in a network and a comparison of groups, say which damage goes with the amnesia. *(Analyze)*
+- **Analyze** a false memory: (a) tell a confabulation, provoked or spontaneous, from a lie, a delusion and the false memory of a healthy person; (b) from the yeses in two runs of a task, compute the rise and say which failure fits. *(Analyze)*
+- **Evaluate** a claim about amnesia or confabulation: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 9 told the kinds of memory apart, and copied a memory from a fast store into a slow one. This lesson asks what is lost when damage comes, from which time, and what it means when a memory is there and is wrong.
+
+> **Practice:** [Lab — Amnesia and Confabulation](l10_lab_amnesia_confabulation.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u03_memory_language/l10_lab_amnesia_confabulation.ipynb) ·
+> [Exercises with solutions](l10_exercises_amnesia_confabulation.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with Step 2 of the lab where the page calls for it, and closes with the
+> **Key points**. The part marked *Read later* in section 4, section 5, the closing sections from **To read later** on, Steps 1 and 3, the lab's two exercises and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: what was copied, where the criterion is, and which level a word names. Answer before you open the box.
+
+1. From Lesson 9: two memories are equally old. The fast store is lost, and only one of them is still recalled. Why?
+2. From Lesson 7: a watcher begins to say "there" more often, with a signal and without one alike. What moved?
+3. From Lesson 1: an examiner finds a weak left hand. Is that a symptom, a sign, a syndrome or an etiology?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. More of it had been copied into the slow store.
+2. The criterion.
+3. A sign.
+:::
+
+## Why this matters {#why-this-matters}
+
+For months a man worries about one obligation that he thinks he must respond to. He had already assumed it, twenty years before [supported]{.evidence key="c38"} ([Isolated prospective confabulation in Wernicke-Korsakoff syndrome](https://doi.org/10.1080/13554794.2011.654221)). He is not lying. What has gone wrong?
+
+Answer in one line before you read on. Was something not stored? Was it stored and not kept? Or was it kept, but taken wrongly?
+
+Section 4 comes back to him. The answer is the third: the obligation was kept, and taken for a present one. A memory can come from a real event and still be wrong, because its time is not now.
+
+This page gives no medical advice. Forgetting a name or a date now and then does not, by itself, show an amnesia.
+
+## 1. Before and after the damage
+
+### Two sides of one date {#c1-line}
+
+**Amnesia** is a severe loss of memory for events and facts. Working memory, skills and priming can remain. To describe an amnesia, first put the date of the damage on a line. The date has two sides, and each side has its own word:
+
+- **retrograde amnesia** takes memories from *before* the damage;
+- in **anterograde amnesia** few or no new memories last *after* it.
+
+Damage to the hippocampus and the structures next to it impairs both: new learning, and memory for what was acquired before [established]{.evidence key="c01"} ([The fate of old memories after medial temporal lobe damage](https://doi.org/10.1523/jneurosci.4262-06.2006)).
+
+Now the scores. Nora is invented. She was injured 12 years ago. Today she answers questions on public events of six periods, and healthy people of her age take the same test. Healthy people forget too, and here they know less of older years. So each period needs its own comparison. The **loss** in a period is a difference, in points:
+
+$$
+\text{loss} = \text{healthy people's score} - \text{the person's score}
+$$
+
+For the events of 5 years ago it is $82 - 12 = 70$ points. We call a loss **clear** if it is at least 20 points: that line is this lesson's choice.
+
+| Years ago | 5 | 10 | 15 | 20 | 30 | 40 |
+|---|--:|--:|--:|--:|--:|--:|
+| Healthy people, % right | 82 | 78 | 74 | 70 | 66 | 62 |
+| Nora, % right | 12 | 14 | 38 | 60 | 64 | 62 |
+| Loss, in points | 70 | 64 | 36 | 10 | 2 | 0 |
+
+![Nora and healthy people, period by period.](assets/l10_loss.svg){#fig-loss width="100%" fig-alt="Percentage right against years ago, from 40 at the left to 5 at the right. Healthy people, in black, rise from 62 to 82. Nora, in orange, stays close to them at 40, 30 and 20 years ago, with 62, 64 and 60, and then falls to 38 at 15 years, 14 at 10 and 12 at 5. A dashed gray line marks the injury, 12 years ago, between the periods of 15 and 10 years ago."}
+
+@fig-loss puts the injury between two periods. Read each side of the dashed line by itself:
+
+- **After the injury:** the events of 5 and 10 years ago. The losses are 70 and 64 points. This is anterograde amnesia. A test with new material, asked for after a delay, shows it too.
+- **Before the injury:** the events of 15, 20, 30 and 40 years ago. Only those of 15 years ago have a clear loss, 36 points. This is retrograde amnesia.
+
+The **extent** of a retrograde amnesia is how far back before the damage a clear loss reaches. Here it is $15 - 12 = 3$ years, and not 15: the extent is counted from the damage, not from today.
+
+::: {.callout-important title="Place the damage first"}
+"Her memory improves the older the event is" reads Nora's row as one single loss. It is two: new events that did not last, and events from shortly before the injury that were lost.
+:::
+
+A real case shows the same two sides. The man known as H.M., from Lesson 9, was asked for faces that became famous in different decades. He was severely impaired for the years after his operation, and not for those before it [supported]{.evidence key="c04"} ([The legacy of patient H.M.](https://doi.org/10.1016/j.neuron.2008.12.023)).
+
+### Two people, two patterns {#c1-cases}
+
+"He lost his memory" says too little. Ask of each kind of memory, and of each time, whether it is lost. Two people whose cases are published show why.
+
+- **H.M.** was operated on in 1953, at the age of 27, to control his seizures. Afterwards he forgot daily events nearly as fast as they occurred, apparently with no general intellectual loss [established]{.evidence key="c02"} ([The legacy of patient H.M.](https://doi.org/10.1016/j.neuron.2008.12.023)).
+- **K.C.** had an accident that left widespread brain damage, with large lesions of the hippocampus on both sides. He could not recollect any event of his life, while a good deal of his general knowledge was preserved [supported]{.evidence key="c08"} ([The case of K.C.](https://doi.org/10.1016/j.neuropsychologia.2004.10.007)).
+
+| Kind of memory | H.M. | K.C. |
+|---|-----|-----|
+| **Held now** | Kept: he repeated six or seven digits [established]{.evidence key="c03"} ([same review](https://doi.org/10.1016/j.neuron.2008.12.023)). | Not told here. |
+| **New events** | Lost nearly as fast as they occurred. | Lost. |
+| **Events before the damage** | At first, a partial loss for the 3 years before the operation, and early memories "seemingly normal" [supported]{.evidence key="c05"} ([same review](https://doi.org/10.1016/j.neuron.2008.12.023)). At 76 he was said to be unable to tell a single event of a specific time and place. By then his brain had changed, which makes this hard to interpret [contested]{.evidence key="c06"} ([same review](https://doi.org/10.1016/j.neuron.2008.12.023)). | Lost: no event of his whole life. |
+| **General knowledge and intellect** | Apparently no general intellectual loss. | A good deal of his general knowledge kept. |
+| **Shown in performance** | A skill kept: the star traced in a mirror. | Strong priming. He also learned some new facts [supported]{.evidence key="c09"} ([Long-lasting perceptual priming and semantic learning in amnesia](https://doi.org/10.1037//0278-7393.17.4.595)). |
+
+The partial loss of 3 years is a first description of H.M., and the famous faces are another measure. The two need not agree.
+
+What do the two show? An amnesia need not take everything. And old events can be lost while old facts are kept, as in K.C. One person like that shows what can be lost while the rest is kept. A second person with the opposite pattern would show that the two needs are at least partly separate, as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people).
+
+They do not show which structure did it. H.M.'s lesion was not of the hippocampus alone: it included, by the surgeon's description, the amygdala and the parahippocampal gyrus next to it [established]{.evidence key="c07"} ([The legacy of patient H.M.](https://doi.org/10.1016/j.neuron.2008.12.023)). K.C.'s damage was widespread. A lesion that takes several structures does not tell which one was needed.
+
+## 2. Why recent memories go first
+
+### One damage, both amnesias {#c2-life}
+
+Nora has two losses and had one injury. Can one damage do both? Take the two stores of [Lesson 9](l09_concept_memory_systems_implicit_learning.qmd#c3-consolidate). A new event goes into the **fast store**. At each step the **slow store** gains a share $g$ of what the fast one holds, and the fast one keeps half of it:
+
+$$
+S_{\text{next}} = S + gF, \qquad F_{\text{next}} = \frac{F}{2}
+$$
+
+In our example, which is invented, an event starts at 80 in the fast store and at 0 in the slow one, and the share is one quarter. It is recalled if at least 25 is left, in both stores together. There is one event at each step.
+
+The damage comes at step 0, before that step's event is stored. The slow store gains its share first. Then the contents of the fast store are lost, and it **stops for good**: it takes in nothing more.
+
+**The event of step $-1$.** When the damage comes, the fast store holds 80 of it. One quarter is copied:
+
+$$
+0 + \frac{80}{4} = 20
+$$
+
+That is all that is left. It is under 25, so the event is lost.
+
+**The event of step $-2$.** It had one more step. By step $-1$ the slow store has 20 of it, and the fast one holds 40. At step 0 one quarter of that is added:
+
+$$
+20 + \frac{40}{4} = 30
+$$
+
+It is recalled. The rest of the table is worked in the same way:
+
+| Event of step | $-4$ | $-3$ | $-2$ | $-1$ | 0 | 1 | 2 |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| Left after the damage | 37.5 | 35 | 30 | 20 | 0 | 0 | 0 |
+| Recalled? | yes | yes | yes | no | no | no | no |
+
+![What is left of each event at step 4.](assets/l10_life.svg){#fig-life width="100%" fig-alt="What is left at step 4 against the step of the event, from -5 to 4. Without damage, in black, it rises from about 40 at the left to 80 at step 4, always above the dashed line of the limit for recall, 25. After damage for good, in blue, it falls from 38.75 at step -5 to 37.5, 35 and 30 at step -2, and is 20 at step -1, under the limit. From step 0 on it is 0. A dashed gray line marks the damage at step 0."}
+
+Without damage, every one of these events would still be recalled at step 4, as the black points of @fig-life show. So this one damage gives two losses:
+
+- a **retrograde** loss of one step, the most recent one, because too little had been copied;
+- an **anterograde** loss of all that follows, because none of it was stored.
+
+Real extents differ. On a test of news events, six people with damage limited primarily to the hippocampal region had a retrograde amnesia of about 5 years. Two people with large lesions of the medial temporal lobe had one of decades [supported]{.evidence key="c10"} ([The fate of old memories after medial temporal lobe damage](https://doi.org/10.1523/jneurosci.4262-06.2006)).
+
+**What if the store comes back?** Now the fast store is only **blocked for a time**: at step 0 and no longer, with its contents kept. They go on halving and being copied. But during that step the store is not read, and it takes in no new event.
+
+- *During step 0* only the slow store can be read. It has 20 of the event of step $-1$, so that event is out of reach.
+- *Afterwards* the event of step $-1$ is back: it is where it would be without the episode, and there it is still recalled.
+- The event of step 0 never comes back. It was not stored.
+
+What is never stored cannot come back, and what was copied can stay.
+
+This resembles **transient global amnesia** (TGA). It begins suddenly, with anterograde and retrograde amnesia, and lasts from one to at most 24 hours; learned activities such as driving can be performed [established]{.evidence key="c16"} ([guideline on TGA](https://doi.org/10.1186/s42466-023-00240-0)). Afterwards a permanent gap remains, usually of several hours, which covers the episode, and the cause is unknown [established]{.evidence key="c17"} ([same guideline](https://doi.org/10.1186/s42466-023-00240-0)). The likeness is this lesson's, and it does not explain TGA. The model also leaves out details, emotion, and how long a step is in real time.
+
+Now run [Step 2 of the lab](l10_lab_amnesia_confabulation.md#step-2-stop-the-fast-store).
+
+### When a loss shrinks {#c2-gradient}
+
+In the model the recent memory went and the old ones stayed. A loss, among memories from before the damage, that takes recent ones more than old ones is called a **temporal gradient** [supported]{.evidence key="c11"} ([Korsakoff's syndrome: a critical review](https://doi.org/10.2147/NDT.S130078)). Does a temporal gradient show that the old memories were kept better?
+
+Ada and Ben are invented. Both are asked about the four decades before their damage:
+
+| Decades before the damage | 1 | 2 | 3 | 4 |
+|---|--:|--:|--:|--:|
+| Healthy people, % right | 84 | 72 | 60 | 48 |
+| Ada, % right | 30 | 46 | 54 | 47 |
+| Ada's loss, in points | 54 | 26 | 6 | 1 |
+| Ben, % right | 40 | 41 | 40 | 39 |
+| Ben's loss, in points | 44 | 31 | 20 | 9 |
+
+Both losses shrink toward the older decades, so both people have a temporal gradient. Now look at each person's own scores in @fig-gradient.
+
+![Two losses that shrink, for two reasons.](assets/l10_gradient.svg){#fig-gradient width="100%" fig-alt="Two panels, Ada and Ben: percentage right against decades before the damage, from 4 at the left to 1 at the right. In both, healthy people, in black, rise from 48 to 84. Ada, in orange, has 47 at decade 4 and 54 at decade 3, close to healthy people, and falls to 46 and 30 at the recent decades. Ben, in orange, is flat, near 40 in all four."}
+
+- **Ada's scores rise** by $54 - 30 = 24$ points from the first decade to the third. She knows more of the older years than of the most recent ones: her older memories were kept better.
+- **Ben's scores are flat.** He knows no more of the oldest years than of the most recent ones. His loss shrinks because healthy people fall, by $84 - 48 = 36$ points: they have forgotten more of the old years.
+
+::: {.callout-important title="Before you say that memories were spared"}
+Look at the person's own scores. A temporal gradient shows that old memories were kept better only if those scores rise toward them.
+:::
+
+How often is it Ada, and how often Ben? A reanalysis of published tests of retrograde amnesia sorted the results into patterns.
+
+- 68% of the data, where each person counts once for each result, did not follow the patterns in which the scores for old memories rise toward those of healthy people [supported]{.evidence key="c12"} ([Human retrograde amnesia and memory consolidation](https://doi.org/10.3758/s13423-024-02567-4)).
+- In two of the other patterns the loss shrinks all the same: the person's scores stay flat, as Ben's do, or fall more slowly than those of healthy people [supported]{.evidence key="c13"} ([same reanalysis](https://doi.org/10.3758/s13423-024-02567-4)).
+- A few values can decide the pattern. In recall of public events, with all the data, the patients' scores fall by 3 points for each decade back, and healthy people's by 12. Without the extreme values of the oldest memories, the patients' scores rise [supported]{.evidence key="c15"} ([same reanalysis](https://doi.org/10.3758/s13423-024-02567-4)).
+- The patterns with a rise were more likely with damage to the temporal lobes or the hippocampal complex [supported]{.evidence key="c14"} ([same reanalysis](https://doi.org/10.3758/s13423-024-02567-4)).
+
+[Exercise 1 of the lab](l10_lab_amnesia_confabulation.md#exercise-1-how-often-does-a-real-loss-spare-old-memories) counts them.
+
+## 3. Korsakoff syndrome
+
+### Four levels again {#c3-four}
+
+The man of the obligation had an illness with a name. A name is one level of four, as in [Lesson 1's table](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words). Here are the four for **Korsakoff syndrome**, from the [review](https://doi.org/10.2147/NDT.S130078) that gave us the word *temporal gradient*.
+
+| | Korsakoff syndrome |
+|---|-------|
+| **Symptoms and signs** | New events do not last. In most studies memories of recent years are lost more than old ones. Some people confabulate ([section 4](#c4-what)). Knowledge of facts is relatively preserved, and the learning of skills was preserved in some studies and impaired in others [supported]{.evidence key="c22"} ([review](https://doi.org/10.2147/NDT.S130078)). |
+| **Syndrome** | A severe, largely lasting amnesia for events, out of all proportion to the other losses. It follows an incomplete recovery from Wernicke encephalopathy, and its cause is a severe lack of thiamine [established]{.evidence key="c18"} ([review](https://doi.org/10.2147/NDT.S130078)). |
+| **Etiology** | The severe lack of **thiamine** (vitamin B1). Heavy use of alcohol is its most important context, and not a necessary one: it also comes with conditions of the stomach and bowel, cancer, or persistent vomiting in pregnancy [established]{.evidence key="c19"} ([review](https://doi.org/10.2147/NDT.S130078)). |
+| **Mechanism** | Damage along a memory circuit, the subject of the next part. How the lack of thiamine picks these places is not told here. |
+
+The syndrome's name says the pattern. The cause is a vitamin that is missing.
+
+**Before it: Wernicke encephalopathy.** This is an acute state. It was described by three signs: disturbed eye movements, an unsteady walk and confusion. In most confirmed cases only confusion occurs, and the state may be missed [established]{.evidence key="c20"} ([review](https://doi.org/10.2147/NDT.S130078)). Some reports join the two names, *Wernicke-Korsakoff syndrome*, as the report of the man of the obligation does.
+
+It matters that the acute state may be missed, because it can be treated. With large amounts of thiamine into a vein or a muscle within hours of its start, a full recovery is likely. With more delay a person may die or recover only partially [supported]{.evidence key="c21"} ([review](https://doi.org/10.2147/NDT.S130078)).
+
+### A route, and where it breaks {#c3-network}
+
+The hippocampus does not work alone. A memory circuit runs from it by the **fornix** to the **mammillary bodies**, and from them by the mammillothalamic tract to the **anterior thalamus**, which projects to the **cingulate cortex**. A branch of the fornix reaches the anterior thalamus directly [established]{.evidence key="c23"} ([Korsakoff's syndrome: a critical review](https://doi.org/10.2147/NDT.S130078)). The mammillary bodies are not only a relay of the hippocampus: other inputs to them matter for memory as well [supported]{.evidence key="c24"} ([The mammillary bodies and memory](https://doi.org/10.1016/bs.pbr.2015.03.006)).
+
+Put the five places in a row, and cut one link:
+
+```{mermaid}
+%%| label: fig-circuit
+%%| fig-cap: "The five places in a row, with one link cut: the mammillothalamic tract. The cut is the lesson's toy."
+%%| fig-alt: "Five boxes from left to right: hippocampus, fornix, mammillary bodies, anterior thalamus, cingulate cortex. Arrows join each box to the next. The link from the mammillary bodies to the anterior thalamus is dashed and dark red, ends in a cross, and is labeled cut. Another arrow, labeled direct branch, goes from the fornix to the anterior thalamus."
+%%{init: {"flowchart": {"nodeSpacing": 50, "rankSpacing": 55, "padding": 10}}}%%
+flowchart LR
+  H["hippocampus"] --> F["fornix"]
+  F --> M["mammillary<br>bodies"]
+  M -. "cut" .-x A["anterior<br>thalamus"]
+  F -- "direct branch" --> A
+  A --> C["cingulate<br>cortex"]
+  linkStyle 2 stroke:#8b0000,stroke-width:2px
+```
+
+In @fig-circuit the order is: hippocampus, fornix, mammillary bodies, anterior thalamus, cingulate cortex. The cut is after the mammillary bodies. Every place is intact, the hippocampus too. Yet the hippocampus no longer reaches the anterior thalamus by that way. The direct branch of the fornix is left: a cut link and a spare route, as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c1-network). So damage along the route can cost memory while the hippocampus is intact.
+
+:::: {#brain-l10-circuit .brain-explorer regions="hippocampus:network fx:network HTHma:damaged mtt:network ANC:damaged cingulate:network" view=left others=5 zoom=1.3}
+![A memory circuit, seen from the left: two of its places are marked as damaged in Korsakoff syndrome.](figures/l10_circuit.png)
+
+The brain from the left, with the front at the left of the picture. The hippocampus lies deep in the temporal lobe. The fornix arches up and forward from it, over the thalamus, and down to the mammillary region, at the base of the brain. The mammillothalamic tract climbs from there to the front of the thalamus. The cingulate gyrus lies above. The mammillary region stands here for the mammillary bodies. It and the anterior thalamus are marked as damaged; the other places are marked as part of the network.
+::::
+
+**Which damage goes with the amnesia?** Several places can be damaged in one illness. A comparison with healthy people tells what the illness damages. To find what goes with the amnesia, compare people who have it with people who have the same illness and no amnesia.
+
+An invented example, with two places. The numbers are the neurons left, as a percentage of healthy people's:
+
+| | Same illness, no amnesia | Same illness, with amnesia | Difference, in points |
+|---|--:|--:|--:|
+| **Place P** | 40 | 35 | 5 |
+| **Place Q** | 90 | 45 | 45 |
+
+Against healthy people, place P lost more: with the amnesia, 35% is left there, and 45% in place Q. But P is almost as damaged in the people who have no amnesia. Between the groups P differs by 5 points and Q by 45. Q is the better candidate. This is still a comparison, not a proof.
+
+In a published comparison, of people with heavy use of alcohol after Wernicke encephalopathy, the mammillary bodies and another nucleus of the thalamus, the mediodorsal one, had lost many neurons with and without amnesia. A loss in the anterior thalamus was found consistently only with Korsakoff syndrome [supported]{.evidence key="c25"} ([Degeneration of anterior thalamic nuclei](https://doi.org/10.1093/brain/123.1.141)). [Exercise 6 on the exercise page](l10_exercises_amnesia_confabulation.qmd#exercise-6-intermediate) has counts from such a comparison.
+
+## 4. Memories that are wrong
+
+### Not a lie {#c4-what}
+
+Confabulations are false memories, told without the intention to deceive, which arise after brain damage or psychological dysfunction [established]{.evidence key="c27"} ([review of interventions for confabulation](https://doi.org/10.1080/13854046.2021.1948612)). In this lesson a **confabulation** is a false memory told without the intention to deceive by a person whose memory an illness or an injury has damaged.
+
+It has two forms. A **provoked** confabulation answers a question. A **spontaneous** one is told unasked, or acted on. In 16 people with amnesia, each form could occur without the other [supported]{.evidence key="c28"} ([The mechanisms of spontaneous and provoked confabulations](https://doi.org/10.1093/brain/119.4.1365)).
+
+Other false reports look alike from outside. Three questions tell them apart. The sentences are invented:
+
+| What is said or done | Does the person know better? | Is a memory at stake? | Has an illness or an injury damaged that memory? |
+|------|--|--|--|
+| **Lie.** "I was at work", says someone who knows that he was at the cinema. | yes | no | no |
+| **False memory of a healthy person.** Someone "remembers" a word from a list that did not have it. Healthy people make this error [supported]{.evidence key="c30"} ([study of false memories](https://doi.org/10.1073/pnas.1314373110)). | no | yes | no |
+| **Provoked confabulation.** Asked about yesterday, a person with amnesia tells of a day at the office, after a month in hospital. | no | yes | yes |
+| **Spontaneous confabulation.** A person with amnesia, unasked, leaves for that office. | no | yes | yes |
+| **Delusion.** "My father has been replaced by a double", as in [Lesson 6](../u02_perception/l06_concept_recognition_prosopagnosia_capgras.qmd#c4-capgras). | no | not needed | not needed |
+
+Some authors use "provoked confabulation" for the errors of healthy people too, when their memory is weak [supported]{.evidence key="c29"} ([Korsakoff's syndrome: a critical review](https://doi.org/10.2147/NDT.S130078)). This lesson keeps the word for damaged memories.
+
+**Back to the obligation.** The man had Wernicke-Korsakoff syndrome. Does he know better? No. Is a memory at stake? Yes. Has an illness damaged that memory? Yes. It is a confabulation: an obligation that he had really assumed, with a wrong time.
+
+**Do people confabulate to fill gaps?** One study found no greater tendency to fill gaps in people who confabulate [contested]{.evidence key="c31"} ([The mechanisms of spontaneous and provoked confabulations](https://doi.org/10.1093/brain/119.4.1365)). A later study by the same group did associate confabulated answers to questions with such a tendency [contested]{.evidence key="c32"} ([Forms of confabulation](https://doi.org/10.1016/j.neuropsychologia.2012.06.026)). The question is open.
+
+### Seen now, or seen before? {#c4-runs}
+
+How can a test catch a memory with a wrong time? Show the same pictures twice over. In each run some pictures come back, and the person says for each one whether it was already seen *in this run*. The second run has the same pictures, in another order. Now even a picture that comes for the first time in the run was seen before, in the first run. The second run asks for more than memory: it asks for the right time.
+
+**A model of the task.** In each run a picture has a **first showing**, where the right answer is no, and a **repeat**, where it is yes. A picture has a strength, and the strength is the sum of what counts:
+
+- $n$ ("now"), if the picture was already shown in this run;
+- $e$ ("earlier"), if it was shown in an earlier run.
+
+As with the watcher of [Lesson 7](../u02_perception/l07_concept_attention_bottlenecks.qmd#c4-watch), a **criterion** decides: the answer is **yes** if the strength is at least the criterion. A yes to a first showing is a **false yes**. A no to a repeat is a **missed repeat**.
+
+Take $n = 2$, $e = 0.4$ and a criterion of 1, as in healthy people. The numbers are invented:
+
+| | First showing | Repeat |
+|---|---|---|
+| **Run 1** | nothing counts: 0, no | $n$ counts: 2, yes |
+| **Run 2** | $e$ counts: 0.4, no | both count: 2.4, yes |
+
+All four answers are right. Now break the model in three ways, one at a time:
+
+1. **A weak trace:** $n = 0.5$. Run 1 has strengths 0 and 0.5, and run 2 has 0.4 and 0.9. All are under 1, so every answer is no. The repeats are missed in both runs.
+2. **A criterion of 0.** The strengths are those of the table, and all of them reach 0. Every answer is yes, in both runs.
+3. **Earlier counts as now:** $e = 1.6$. Run 2 has strengths 1.6 and 3.6, so the answer is yes to every picture. Run 1 is right, since no earlier run counts in it.
+
+![Four settings of the model, with the criterion of each. 1 above a dot: the first run; 2 below it: the second run.](assets/l10_runs.svg){#fig-runs width="100%" fig-alt="Four rows of dots on a scale of strength from 0 to 4. Empty dots are first showings and filled dots are repeats; a 1 above a dot means run 1, and a 2 below it means run 2. As in healthy people: 0 and 2 in run 1, 0.4 and 2.4 in run 2, with the criterion at 1 between the empty and the filled dots. Weak trace: 0 and 0.5, 0.4 and 0.9, all under the criterion of 1. Criterion of 0: the strengths of the first row, all at or above the criterion. Earlier counts as now: 0 and 2 in run 1, 1.6 and 3.6 in run 2, so that the empty dot of run 2 is above the criterion of 1."}
+
+In @fig-runs, look for empty dots at the criterion or to the right of it: those are the false yeses. Of these three breaks only the third spares the first run.
+
+**A score for it.** The **rise** is the percentage of false yeses in run 2 minus that in run 1, in points:
+
+$$
+\text{rise} = 100\left(\frac{\text{false yeses, run 2}}{\text{first showings, run 2}} - \frac{\text{false yeses, run 1}}{\text{first showings, run 1}}\right)
+$$
+
+An invented person has 40 first showings in each run, with 2 false yeses in run 1 and 30 in run 2. That is 5% and 75%:
+
+$$
+100\left(\frac{30}{40} - \frac{2}{40}\right) = 75 - 5 = 70
+$$
+
+The rise is 70 points. Few false yeses in the first run and many in the second fit the third break. When the runs were repeated, people who act on their confabulations had an increase of this kind: a specific increase of false yeses from the second run on [supported]{.evidence key="c33"} ([study of orbitofrontal reality filtering](https://doi.org/10.3389/fnbeh.2016.00098)).
+
+A rise is a hint, and not yet a proof: a criterion that is only a little too low can also give a moderate one. In this section each strength is one number, so the model says yes to all the first showings of a run or to none. In the lab chance is added to each strength, as the evidence varies for the watcher of Lesson 7. Then a criterion a little too low lets through some of the first showings of run 2, whose strength is $e$ before the chance is added, and few of those of run 1, where it is 0. [Exercise 2 of the lab](l10_lab_amnesia_confabulation.md#exercise-2-is-the-rise-a-signature) tries such smaller changes.
+
+And the first break? Neither form of confabulation went with a failure to store new information, as recognition tasks measure it [supported]{.evidence key="c34"} ([The mechanisms of spontaneous and provoked confabulations](https://doi.org/10.1093/brain/119.4.1365)).
+
+### Two accounts of confabulation {#c4-accounts}
+
+*Read later.*
+
+Is a wrong time the cause of confabulation, or one symptom among others? Two accounts disagree.
+
+| | A memory of another time is not held back | Search and checking fail |
+|---|-----|-----|
+| **What goes wrong** | A memory from an earlier time counts as if it belonged to now. | The search for a memory, and the check of what comes up, fail. The confusion of times is one symptom of that. |
+| **What speaks for it** | The false yeses of the second run, as above. Also, eight people with spontaneous confabulation were examined again after 18 months. Seven eventually stopped confabulating, and the confusion of times had followed the course of the confabulations [supported]{.evidence key="c35"} ([Recovery from spontaneous confabulations](https://doi.org/10.1212/wnl.55.1.74)). | In the study of this account, the confusion of times went with confabulation, but was not specific to it. People who confabulate also accepted implausible events with confidence [contested]{.evidence key="c36"} ([a strategic retrieval account](https://doi.org/10.1093/brain/awl093)). |
+
+A score that moves with an illness need not be its cause, nor belong to it alone. Lesson 4 met the same limit: [a model that predicts well](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c2-brain) need not work as the brain does.
+
+**Where in the brain?** In many places, and one network. Twenty-five lesions followed by spontaneous confabulation lay in many different places, and all of them were connected to the mammillary bodies of section 3 [supported]{.evidence key="c37"} ([Network Localization of Spontaneous Confabulation](https://doi.org/10.1176/appi.neuropsych.20220160)).
+
+**What would tell the two accounts apart?** False yeses about things that have nothing to do with time. A failure of checking would give them, and a wrong time would not explain them. The two may also both hold, in different people.
+
+## 5. What a screen says
+
+*Read later.*
+
+### Two episodes, three lines {#c5-screen}
+
+You do not need the episodes to follow this part. Two episodes of the television series *Perception*, *Pilot* and *86'd*, speak about amnesia. The verdicts are Lesson 3's:
+
+- **fits the evidence:** the sentence claims no more than the evidence shows;
+- **too strong:** a weaker version of the same claim fits it;
+- **not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+**A drug and a vitamin.** In *Pilot* a person's false memory is put down to Korsakoff syndrome, and a drug is said to have depleted patients' thiamine [fictional]{.evidence key="c45"} ([transcript of Pilot](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e01)). The episode does not link the two. The claim to judge is this lesson's: "A drug that depletes thiamine could lead to Korsakoff syndrome." *Fits the evidence.* The lack can come about without alcohol, as in [the table of section 3](#c3-four). That a certain drug causes it is another claim, and needs its own evidence.
+
+**No new memories.** In *86'd*, anterograde amnesia is explained as a rare disorder in which one is unable to create new memories [fictional]{.evidence key="c46"} ([transcript of 86'd](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e03)). *Too strong.* H.M. kept a new skill, and K.C. learned some new facts, as in [the table of section 1](#c1-cases). Rewritten: "New events do not last; a skill, and in one person some new facts, were learned."
+
+**As fresh as this morning.** In the same episode, everything that happened to a woman in the week before her injury is said to be as fresh in her mind as this morning is for others [fictional]{.evidence key="c47"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e03)). *Too strong.* The time just before the damage is the one to doubt first: H.M. was described as having lost part of the 3 years before his operation. Rewritten: "Memories from long before can be clear."
+
+## To read later {#to-read-later}
+
+**A person who will forget the study.** H.M. forgot daily events nearly as fast as they occurred, and he took part in studies of his memory. How can a person agree to a study that he will forget? He is still the one who is asked. Take Lesson 4's three principles for research with people, and write one safeguard for each.
+
+**For your dossier.** Find one published case of an amnesia. Note three things: the date of the damage, what was tested for each time, and against whom.
+
+## Common errors {#common-errors}
+
+- **"Anterograde means the events that came before."** It is about the memories that would have formed *after* the damage.
+- **"The loss is from 15 years ago, so the extent is 15 years."** Count from the damage, not from today. Nora's extent is 3 years.
+- **"The loss shrinks, so the old memories were kept better."** Look at the person's own scores. Ben's are flat: it is healthy people who fall.
+- **"Korsakoff syndrome means alcohol."** It means a severe lack of thiamine. Heavy use of alcohol is a common context, and the lack also comes without any.
+- **"He says something false, so he is lying."** Ask first whether he knows better.
+
+## A frequent question {#a-frequent-question}
+
+**"I remember a day in detail, and my brother says that it never happened. Am I confabulating?"** This page cannot say who is right. Healthy people accept as remembered words that were not shown, and so do people with a highly superior memory for their own life ([the study of section 4](https://doi.org/10.1073/pnas.1314373110)). Such an error is a false memory. It does not show an illness, and it is not what this lesson calls a confabulation. A vivid memory is not a proof: a photograph or a letter tells more than how sure one feels.
+
+## Exercises
+
+- **Analyze which memories an amnesia takes:** [Exercise 1 on the exercise page](l10_exercises_amnesia_confabulation.qmd#exercise-1-basic), which side of the date; [Exercise 2 on the exercise page](l10_exercises_amnesia_confabulation.qmd#exercise-2-intermediate), two losses that shrink; and [Exercise 3 on the exercise page](l10_exercises_amnesia_confabulation.qmd#exercise-3-intermediate), four people and five tests. [Step 1 of the lab](l10_lab_amnesia_confabulation.md#step-1-before-or-after) prepares the first two.
+- **Use the model of two stores and the scores by period:** [Exercise 4 on the exercise page](l10_exercises_amnesia_confabulation.qmd#exercise-4-intermediate), a store that stops, by hand; Exercise 2 there; and [Exercise 1 of the lab](l10_lab_amnesia_confabulation.md#exercise-1-how-often-does-a-real-loss-spare-old-memories), how often a real loss spares old memories. [Step 2 of the lab](l10_lab_amnesia_confabulation.md#step-2-stop-the-fast-store) prepares the first.
+- **Analyze Korsakoff syndrome:** [Exercise 5 on the exercise page](l10_exercises_amnesia_confabulation.qmd#exercise-5-basic), four rows without alcohol; [Exercise 6 on the exercise page](l10_exercises_amnesia_confabulation.qmd#exercise-6-intermediate), which loss goes with the amnesia; and [Exercise 9 on the exercise page](l10_exercises_amnesia_confabulation.qmd#exercise-9-advanced), a case file.
+- **Analyze a false memory:** [Exercise 7 on the exercise page](l10_exercises_amnesia_confabulation.qmd#exercise-7-basic), three people and two runs; [Exercise 8 on the exercise page](l10_exercises_amnesia_confabulation.qmd#exercise-8-intermediate), six reports; Exercise 9 there; and [Exercise 2 of the lab](l10_lab_amnesia_confabulation.md#exercise-2-is-the-rise-a-signature), whether the rise is a signature. [Step 3 of the lab](l10_lab_amnesia_confabulation.md#step-3-two-runs-three-failures) prepares the runs.
+- **Evaluate a claim about amnesia or confabulation:** [Exercise 10 on the exercise page](l10_exercises_amnesia_confabulation.qmd#exercise-10-advanced), whether a chatbot confabulates; also Exercise 9 there, and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Amnesia, anterograde, retrograde** | someone has a severe loss of memory for events and facts | put the date of the damage first; retrograde: memories from before it; anterograde: few or no new ones last after it |
+| **Loss by periods, extent** | there are scores for several times | loss: healthy people's score minus the person's, period by period; clear from 20 points; the extent is counted back from the damage |
+| **Dissociations in amnesia** | several kinds of memory are tested | one person shows what can be lost while the rest is kept; a second with the opposite pattern, that the two needs are at least partly separate; a lesion of several structures does not tell which was needed |
+| **A fast store that stops** | to predict which events are lost | $S_{\text{next}}=S+gF$ and $F_{\text{next}}=\frac{F}{2}$; stopped for good: later events are never stored, earlier ones need enough copied; blocked for a time: earlier events that would still be recalled come back, those of the episode do not |
+| **Temporal gradient** | a loss is larger for recent memories than for old ones | old memories were kept better only if the person's own scores rise toward them |
+| **Korsakoff syndrome, Wernicke encephalopathy** | to keep pattern and cause apart | syndrome: a severe amnesia out of proportion to the rest; etiology: a severe lack of thiamine, with or without alcohol; before it, an acute state that can be treated |
+| **Memory circuit** | the hippocampus is intact and memory is lost | hippocampus, fornix, mammillary bodies, anterior thalamus, cingulate cortex; compare people with the amnesia to people with the same illness and no amnesia |
+| **Confabulation** | a person tells something false | does the person know better, is a memory at stake, has an illness or an injury damaged it? no, yes, yes; provoked: in answer to a question; spontaneous: unasked, or acted on |
+| **Two runs, rise** | to test for a wrong time | yes if the strength is at least the criterion; rise: percentage of false yeses in run 2 minus that in run 1 |
+
+## Key points {#key-points}
+
+- Retrograde amnesia takes memories from before the damage, and in anterograde amnesia few or no new ones last after it; both are measured against healthy people, who forget too, and the loss of old memories period by period.
+- An amnesia is not a loss of all memory: a person can lose events, new and old, and keep working memory, skills, priming and much of what they know; the pattern differs from one person to another.
+- In the model of two stores one damage can give both amnesias, because later events are never stored and recent ones were not copied enough; and a temporal gradient shows that old memories were kept better only if the person's own scores rise toward them.
+- Korsakoff syndrome is a pattern, a severe amnesia out of proportion to the rest; its etiology is a severe lack of thiamine, with or without alcohol, and its damage lies along a memory circuit, not only in one place.
+- A confabulation is a false memory told without the intention to deceive by a person whose memory is damaged; in two runs of one task, false yeses that rise in the second fit an earlier time that counts as now, and a criterion that is a little too low can raise them as well.
+- Detail and confidence do not show that a memory is true, and a false report does not show a lie or an illness.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **H.M.:** [The legacy of patient H.M. for neuroscience](https://doi.org/10.1016/j.neuron.2008.12.023), on what he kept and lost, and on what his lesion included.
+- **K.C.:** [The case of K.C.: contributions of a memory-impaired person to memory theory](https://doi.org/10.1016/j.neuropsychologia.2004.10.007), on facts kept without events.
+- **Korsakoff syndrome:** [Korsakoff's syndrome: a critical review](https://doi.org/10.2147/NDT.S130078), the source of most of section 3.
+- **The reanalysis:** [Human retrograde amnesia and memory consolidation](https://doi.org/10.3758/s13423-024-02567-4), on how often old memories are spared.
+- **The two runs:** [No Influence of Positive Emotion on Orbitofrontal Reality Filtering: Relevance for Confabulation](https://doi.org/10.3389/fnbeh.2016.00098), which uses the task.
+- **The rival account:** [Mechanisms of spontaneous confabulations: a strategic retrieval account](https://doi.org/10.1093/brain/awl093), on search and checking.
