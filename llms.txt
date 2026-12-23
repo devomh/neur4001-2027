@@ -48,3 +48,9 @@
 - [L12 · Neurodevelopment and intelligence](https://devomh.github.io/neur4001-2027/u03_memory_language/l12_concept_neurodevelopment_intelligence.md)
 - [L12 · Exercises](https://devomh.github.io/neur4001-2027/u03_memory_language/l12_exercises_neurodevelopment_intelligence.md)
 - [L12 · Lab](https://devomh.github.io/neur4001-2027/u03_memory_language/l12_lab_neurodevelopment_intelligence.md)
+
+## Unit IV — Emotion, Behavior, and Neuropsychiatry (L14)
+
+- [L14 · Emotion, motivation, and reward](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l14_concept_emotion_motivation_reward.md)
+- [L14 · Exercises](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l14_exercises_emotion_motivation_reward.md)
+- [L14 · Lab](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l14_lab_emotion_motivation_reward.md)

@@ -1,0 +1,466 @@
+---
+title: "Emotion, Motivation, and Reward: Learning from Surprise"
+unit: "IV"
+lesson: 14
+type: concept
+tags: [emotion, reward prediction error, dopamine, wanting, liking, attachment, learning rate, impulse control disorder]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Compute** what a learner takes from rewards: (a) the surprise and the new value after each reward; (b) the probability of a choice from two values. *(Apply)*
+- **Analyze** what dopamine neurons tell: (a) predict when their activity rises, stays or falls, at the cue and at the reward; (b) say what a recording, an intervention and a lesion each show. *(Analyze)*
+- **Take apart** what one word joins: (a) an emotion, into body, action and feeling; (b) a reward, into wanting, liking and learning. *(Analyze)*
+- **Explain** a change of behavior: (a) by a learner that takes more from gains than from losses; (b) by the four levels, for the impulse control disorders of people treated for Parkinson's disease, saying which stay open. *(Analyze)*
+- **Evaluate** a claim about love, desire or dopamine: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 12 asked what one number can say about a person who is developing. This lesson asks what moves a person to act, and how that can change.
+
+> **Practice:** [Lab — Emotion, Motivation, and Reward](l14_lab_emotion_motivation_reward.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u04_emotion_behavior/l14_lab_emotion_motivation_reward.ipynb) ·
+> [Exercises with solutions](l14_exercises_emotion_motivation_reward.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with Step 1 of the lab where the page calls for it, and closes with the
+> **Key points**. The parts marked *Read later*, the closing sections from **To read later** on, Steps 2 and 3, the lab's two exercises and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: what was copied, what is fixed, and what an active place says. Answer before you open the box.
+
+1. From [Lesson 12](../u03_memory_language/l12_concept_neurodevelopment_intelligence.qmd#c4-words): a condition comes from a difference in the DNA. Can its effects not be changed?
+2. From [Lesson 10](../u03_memory_language/l10_concept_amnesia_confabulation.qmd#c2-life): in the model of two stores, the fast store is lost for good. Why are some old events still recalled?
+3. From [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c3-reverse): a place is active in fear, and in many other situations. It is active now. Is the person afraid?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. They can. The diet of phenylketonuria changes them, and the condition is genetic.
+2. Enough of them had been copied into the slow store, a share at each step.
+3. Its activity says little: the place is not selective.
+:::
+
+## Why this matters {#why-this-matters}
+
+In Parkinson's disease neurons of the substantia nigra, in the midbrain, are lost, and dopamine is lacking. The medicines replace dopamine or imitate it [established]{.evidence key="c04"} ([Parkinson disease](https://doi.org/10.1038/nrdp.2017.13)). One kind is a **dopamine agonist**: a medicine that acts on dopamine's receptors as dopamine does. It is given to help a person move.
+
+A study looked at 3,090 people with Parkinson's disease. It asked who had an **impulse control disorder**: gambling, buying, eating or sex that a person cannot hold back though it does harm. One was found in 17.1% of those who took a dopamine agonist, and in 6.9% of the others [supported]{.evidence key="c01"} ([a study of 3,090 patients](https://doi.org/10.1001/archneurol.2010.65)).
+
+How can a medicine for movement change what a person wants? Commit first, in one line: **what would have to change in a person for a losing game to look worth playing?** Section 4 comes back to your line. Whatever the answer is, a change that comes with a medicine is not a flaw of character.
+
+This page is not medical advice. Whoever notices such a change should talk to the doctor who prescribes the medicine.
+
+## 1. An emotion has parts
+
+### Fear without the amygdala {#c1-parts}
+
+"She was afraid" sounds like one fact. It joins at least three. Ask of an emotion:
+
+- **body:** what does the body do? The heart, the breath, the sweat.
+- **action:** what does the person do? The face and the voice count as action.
+- **feeling:** what does the person feel? Usually we learn it from what the person says.
+
+Put the three questions to SM, a woman with damage to both amygdalae. She met live snakes and spiders, and walked through a haunted house [supported]{.evidence key="c17"} ([The human amygdala and the induction and experience of fear](https://doi.org/10.1016/j.cub.2010.11.042)). In another study she took one breath of a gas with 35% carbon dioxide [supported]{.evidence key="c18"} ([Fear and panic in humans with bilateral amygdala damage](https://doi.org/10.1038/nn.3323)).
+
+| SM | Body | Action | Feeling |
+|---|---|---|---|
+| **Snakes, spiders, a haunted house** | not told | no sign of fear | at most minimal fear |
+| **A breath of the gas** | a stronger response than to air | gasps, a distressed face, escape | fear |
+
+After the gas SM had a panic attack, and so did two more people with such damage. Of 12 comparison people, without such damage, 3 did. So the feeling of fear can come without the amygdala. The amygdala is not *the* place of fear, though what is missing in the first row may well depend on it.
+
+In both rows of the table, SM's action and her feeling agree. Do the parts always go together? In people watching a film that amused and saddened them, the feeling and the face went closely together. The body went only modestly with either [supported]{.evidence key="c19"} ([The tie that binds?](https://doi.org/10.1037/1528-3542.5.2.175)). So a measure of the body does not stand for the feeling.
+
+Two authors propose another way to divide the parts, for fear: a threat starts responses of body and behavior, and a conscious feeling, with circuits to be told apart [contested]{.evidence key="c20"} ([A two-system framework](https://doi.org/10.1176/appi.ajp.2016.16030353)). The film divided them otherwise: there the face went with the feeling. And is there a place for each emotion? A meta-analysis of brain imaging found little evidence of one [supported]{.evidence key="c16"} ([The brain basis of emotion](https://doi.org/10.1017/S0140525X11000446)). This is Lesson 4's warning again: from "the amygdala is active" to "she is afraid" is a reverse inference.
+
+## 2. Learning from surprise
+
+### A share of the surprise {#c2-error}
+
+An animal sees a light, and then it gets juice. What does it learn from the juice? Take an invented example: the juice is worth 8 points, and it comes after the light each time.
+
+- The **value** of the light is the reward expected after it. Before anything is learned, it is 0.
+- The **surprise** is the reward minus the value: how much came, compared with what was expected. It is a number, over or under zero, and not the everyday feeling.
+- Each time, the value moves by a share of the surprise. That share is the **learning rate**. Here it is one half.
+
+The first juice brings a surprise of $8 - 0 = 8$, so the value moves up by 4. The second brings the same juice, but 4 was expected. The surprise is $8 - 4 = 4$, and the value moves up by 2.
+
+| Juice | Value before | Surprise | Value after |
+|---|---|---|---|
+| first | $0$ | $8$ | $4$ |
+| second | $4$ | $4$ | $6$ |
+| third | $6$ | $2$ | $7$ |
+| fourth | $7$ | $1$ | $7.5$ |
+
+The juice is the same four times, and each time it teaches half as much. What teaches is the difference between what came and what was expected.
+
+Now in symbols. The reward is $r$, the value $V$, and the surprise $\delta$ ("delta"). In the literature its name is **reward prediction error**. The learning rate is $\alpha$ ("alpha"), from 0 to 1:
+
+$$
+\delta = r - V, \qquad V_{\text{new}} = V + \alpha\,\delta
+$$
+
+You have seen this form in [Lesson 4's unit](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c2-unit), which learns by a step times an error.
+
+The fifth time the light comes, and the juice does not. The reward is 0:
+
+$$
+\begin{aligned}
+\delta &= 0 - 7.5 \\
+&= -7.5 \\[6pt]
+V_{\text{new}} &= 7.5 + 0.5 \cdot (-7.5) \\
+&= 3.75
+\end{aligned}
+$$
+
+Nothing came, and yet something was learned: the surprise is under zero, and the value falls.
+
+![The value before each trial, the reward, and the surprise between them, by the rule with a rate of one half.](assets/l14_value.svg){#fig-value width="100%" fig-alt="Points, from 0 to 10, against trial, from 1 to 8. The reward, black dots, is 8 in trials 1 to 4 and 0 in trials 5 to 8. The value before each trial, blue points joined by a line, climbs from 0 to 4, 6, 7 and 7.5 at trial 5, and then falls to 3.75, 1.88 and 0.94. An orange arrow goes from the value to the reward in each trial: up and shorter each time in trials 1 to 4, down in trials 5 to 8, long at first and then shorter."}
+
+In @fig-value each orange arrow is a surprise. It starts at the value and ends at the reward. The arrows point up while the juice comes, and down when it stops. In both halves they shrink, because the value moves half of the way each time.
+
+The rate says how fast. With a small rate, the value learns slowly and forgets slowly. With a rate of 1, it keeps the last reward only.
+
+**Run [Step 1 of the lab](l14_lab_emotion_motivation_reward.md#step-1-the-same-juice-less-and-less-to-learn) now; predict its (a) first.** It has the same juice with other rates.
+
+### The answer moves to the cue {#c2-dopamine}
+
+There are two moments in each trial, the light and the juice, and each can surprise. The surprise at a cue is the value that it announces minus the value expected just before it. Nothing announces the light, so its surprise is the value that it brings. At the juice, the surprise is the reward minus the value, as before. From the table above:
+
+| Case | At the light | At the juice |
+|---|---|---|
+| **First time:** the light has no value yet | $0$ | $8$ |
+| **Fourth time:** the value is 7 | $7$ | $1$ |
+| **Fully learned:** the value is 8 | $8$ | $0$ |
+| **Fully learned, and the juice does not come** | $8$ | $-8$ |
+
+![The surprise at the light and at the juice, in four cases.](assets/l14_moments.svg){#fig-moments width="100%" fig-alt="Four rows of two orange bars, one bar at the light and one at the juice, on a scale from minus 8 to 8. The title says: the rule, not a recording. First time: 0 at the light and 8 at the juice. Fourth time: 7 and 1. Fully learned: 8 and 0. Fully learned, with no juice: 8 at the light and minus 8 at the juice, the one bar under the zero line."}
+
+Read @fig-moments from the top down. The bar at the juice shrinks, and the bar at the light grows. In the last row the juice does not come, and the bar goes under zero.
+
+This is a rule on paper. Do neurons do anything like it? Most **dopamine neurons** of the midbrain do, in humans, monkeys and rodents. For more reward than predicted they fire more. For a predicted reward they go on as before. For less, they fire less [supported]{.evidence key="c05"} ([Dopamine reward prediction error coding](https://doi.org/10.31887/DCNS.2016.18.1/wschultz)). As the reward comes to be predicted, their response moves to the first cue that predicts it [supported]{.evidence key="c06"} ([same review](https://doi.org/10.31887/DCNS.2016.18.1/wschultz)).
+
+::: {.callout-important title="What a rise says"}
+A rise of these neurons says "better than predicted". It does not say "reward": a reward that was fully predicted brings no rise when it comes.
+:::
+
+The match has limits:
+
+- A neuron cannot fire less than not at all, so there is little room to show a large surprise under zero.
+- In one study the activity followed the size of the surprise only for outcomes better than expected [supported]{.evidence key="c08"} ([Midbrain dopamine neurons encode a quantitative reward prediction error signal](https://doi.org/10.1016/j.neuron.2005.05.020)).
+- The core finding has been replicated, and important deviations have been found too. How to revise or replace the idea is debated [contested]{.evidence key="c07"} ([A brief history of dopamine prediction errors](https://doi.org/10.3389/fncom.2026.1825622)).
+
+### Does the signal teach? {#c2-cause}
+
+The neurons fire with the surprise. Does their signal *cause* learning? Three kinds of evidence answer three different questions.
+
+**Recorded: seen together.** The recordings of the last part show that the activity goes with the surprise. This would also fit a signal that causes nothing, like the noise of an engine.
+
+**Added.** Here is a trap for a learner. A light already predicts all the juice, 8 points. Now a sound comes together with the light, and the juice is the same. When cues come together, the surprise is the reward minus the *sum* of their values:
+
+$$
+\begin{aligned}
+\delta &= 8 - (8 + 0) \\
+&= 0
+\end{aligned}
+$$
+
+The surprise is 0, so the sound learns nothing, though the juice came after it every time. We say that it is *blocked*. What if someone adds the signal by hand? In rats in such a trap, the dopamine neurons were activated at the moment of the reward. Then the new cue came to evoke the search for the reward [supported]{.evidence key="c09"} ([A causal link between prediction errors, dopamine neurons and learning](https://doi.org/10.1038/nn.3413)). By the rule, if the added signal acts as a surprise of 4, then at a rate of one half the sound gets a value:
+
+$$
+\begin{aligned}
+V_{\text{new}} &= 0 + 0.5 \cdot 4 \\
+&= 2
+\end{aligned}
+$$
+
+So the signal can teach.
+
+In people, a medicine can change the work of dopamine, less precisely than this. In one study, people given L-DOPA, which enhances the work of dopamine, chose the most rewarding option more often than people given haloperidol, which works against it [contested]{.evidence key="c10"} ([a study of 2006](https://doi.org/10.1038/nature05051)). A later study with 31 men found little evidence of this effect [contested]{.evidence key="c41"} ([a study of 2023](https://doi.org/10.1038/s41467-023-41130-y)).
+
+**Taken away.** Suppose that the learning is worse after a lesion. Then it depended, at least in part, on something there. [Exercise 1 of the lab](l14_lab_emotion_motivation_reward.md#exercise-1-eleven-monkeys-two-lesions) has such a study.
+
+| Evidence | What was done | What it shows |
+|---|---|---|
+| **Recording** | nothing was changed | the activity goes together with the surprise |
+| **Intervention** | the signal was added, and a cue was learned | the signal can teach |
+| **Lesion** | something was lost, and the learning is worse | the learning depended, at least in part, on something there |
+
+### Where the signal goes {#c2-brain}
+
+*Read later.*
+
+Look for a circuit here, not for a pleasure center. Its key structures are the anterior cingulate cortex, the orbital prefrontal cortex, the ventral striatum with the nucleus accumbens in it, the ventral pallidum, and the dopamine neurons of the midbrain. The amygdala is among the structures that regulate it. And cells in many regions respond to reward [established]{.evidence key="c28"} ([The reward circuit](https://doi.org/10.1038/npp.2009.129)).
+
+:::: {#brain-l14-reward .brain-explorer regions="orbitofrontal:network mesolimbic NAC:network SN:network amygdala:network" side=both view=left others=10 zoom=1.3}
+![Part of the reward circuit, seen from the left: the orbital gyri, the nucleus accumbens, the amygdala, the substantia nigra and a drawn mesolimbic pathway.](figures/l14_reward.png)
+
+The left side of the brain, with the front at the left of the picture. A drawn line, labelled *schematic*, is the mesolimbic pathway. It starts beside the substantia nigra, in the midbrain, and runs forward to the nucleus accumbens, low in the front of the striatum: the small wedge that the line touches. The orbital gyri are at the front, above the eyes. The amygdala is in the temporal lobe. The four places are marked as *part of the network*; the pathway is the orange line.
+::::
+
+The line begins in the ventral tegmental area, which this atlas does not name. The view leaves out other key structures, such as the anterior cingulate cortex and the ventral pallidum.
+
+## 3. Wanting, liking, learning
+
+### Three things in one reward {#c3-three}
+
+"Dopamine is the pleasure molecule." Before you judge that, ask what a reward does. It does three things, and each has its own measure:
+
+- **Wanting:** it moves one to act for it. Does the animal work for the food?
+- **Liking:** it is pleasant when it comes. What does its mouth do at the taste? Babies, apes and rats react to sweet in related ways.
+- **Learning:** it changes what is done later. Does the animal choose better next time?
+
+Now take dopamine away. Rats without nearly all of their brain dopamine no longer sought food or ate it. Their mouth reactions to sugar were normal. Then add some. Stimulation that raised dopamine, in rats too, gave four times the wanting, and no more liking [supported]{.evidence key="c11"} ([Liking, wanting, and the incentive-sensitization theory of addiction](https://doi.org/10.1037/amp0000059)). In the words of [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-resource), the first result is one dissociation: wanting lost, liking kept. **Wanting is not liking.**
+
+"Wanting" here is a pull, not a plan. A person can feel pulled to something that she has decided not to do.
+
+In people the picture is less clear:
+
+- With dopamine suppressed, people's ratings of the pleasure of drugs were reported not to fall, even when the desire for more did. Neither did their ratings of tasty food [contested]{.evidence key="c12"} ([same review](https://doi.org/10.1037/amp0000059)).
+- With music, a dopamine medicine raised both pleasure and motivation, and one against dopamine lowered both [contested]{.evidence key="c13"} ([Dopamine modulates the reward experiences elicited by music](https://doi.org/10.1073/pnas.1811878116)).
+
+So for people it is contested whether dopamine leaves liking alone. It is tied more firmly to wanting and learning.
+
+### The same cue, another day {#c3-state}
+
+The smell of bread has one past and two pulls: one when you are hungry, another when you are full. **Motivation** is what moves an animal to act for something. It joins what was learned with what is needed now.
+
+Here is the strong case. A lever always announced a disgusting saltiness, and rats learned to turn away from it. Then, for the first time, their bodies lacked sodium. They jumped on the lever at once, before tasting anything [supported]{.evidence key="c14"} ([Instant transformation of learned repulsion into motivational "wanting"](https://doi.org/10.1016/j.cub.2013.01.016)). Section 2's rule has no term for this. The learned value was under zero, and no new outcome had come to change it. What changed was the need.
+
+Does dopamine make the hunger? Dopamine of the nucleus accumbens, in the ventral striatum, is not needed for hunger itself. It takes part in the effort made for a reward and in approaching it [supported]{.evidence key="c15"} ([The mysterious motivational functions of mesolimbic dopamine](https://doi.org/10.1016/j.neuron.2012.10.021)).
+
+### Attachment {#c3-bond}
+
+For hunger, many foods will do. A child who misses her father does not want *a* father. **Attachment** is a lasting tie to one particular other, whose closeness is sought. It is not a tie to a kind of reward.
+
+Prairie voles, small rodents, keep one partner, so their **bond** can be studied:
+
+- **Dopamine takes part.** In males, activating one type of dopamine receptor in a part of the nucleus accumbens helped the bond to form. Activating the other type prevented it [supported]{.evidence key="c23"} ([Nucleus accumbens dopamine and pair bonds](https://doi.org/10.1038/nn1613)).
+- **Is oxytocin needed?** By many studies with drugs, its receptor is critical for the bond. Yet voles bred without that receptor bonded too [contested]{.evidence key="c24"} ([Oxytocin receptor is not required for social attachment in prairie voles](https://doi.org/10.1016/j.neuron.2022.12.011)).
+
+The two results on oxytocin need not contradict each other. A drug given to an adult and a lack from the start are two different interventions.
+
+And in people? In 17 people intensely in love, a photo of the loved one went with activity in the ventral tegmental area, in the midbrain, and in the caudate [supported]{.evidence key="c25"} ([a study of early-stage romantic love](https://doi.org/10.1152/jn.00838.2004)). With six kinds of love, for a partner, children, friends, strangers, pets or nature, the activity depended on whom or what the love was for [supported]{.evidence key="c26"} ([Six types of loves](https://doi.org/10.1093/cercor/bhae331)). Do not read it backward. These places are active with many rewards, so their activity does not say "love".
+
+## 4. When the balance changes
+
+### From values to choices {#c4-choice}
+
+A learner has two values. What does it choose? If it always took the higher one, it might never find out that the other had become better. So in the model a higher value makes an option *more likely*, and a number says how much a difference of value counts: the **sharpness**, $\beta$ ("beta"). Some texts call it *inverse temperature*. For options A and B:
+
+$$
+P(A) = \frac{1}{1 + e^{-\beta(V_A - V_B)}}, \qquad \beta \ge 0
+$$
+
+It is the curve of Lesson 4's unit. Take invented values, 6 for A and 4 for B. With a sharpness of 0.5, the exponent is $-0.5 \cdot (6 - 4) = -1$. With a calculator:
+
+$$
+\begin{aligned}
+P(A) &= \frac{1}{1 + e^{-1}} \\[6pt]
+&\approx 0.73
+\end{aligned}
+$$
+
+| Sharpness | Probability of A | What the learner does |
+|---|---|---|
+| $0$ | $0.50$ | chooses by chance, whatever the values |
+| $0.5$ | $0.73$ | chooses A more often |
+| $2$ | $0.98$ | chooses A nearly every time |
+
+With a sharpness over zero, the better option is chosen more often, not always.
+
+### A losing game worth playing {#c4-rates}
+
+Go back to your line from the start. Here is one possible answer, in an invented machine. A game gives 10 points one time in four, and takes 10 otherwise. Leaving the machine is worth 0. In four games there are, on average, one win and three losses:
+
+$$
+\begin{aligned}
+\text{mean of a game} &= \frac{10 - 10 - 10 - 10}{4} \\[6pt]
+&= -5
+\end{aligned}
+$$
+
+A learner that goes on playing, with a learning rate of a tenth, **settles at** $-5$, the truth. That does not mean that its value stops: each game still moves it a little. It means that the value comes to move around that number.
+
+Now change one thing. A surprise over zero is learned at a **gain rate** $\alpha_+$, and one under zero at a **loss rate** $\alpha_-$. Let the gain rate be 0.1 and the loss rate 0.02. For a surprise of the same size, a loss teaches a fifth as much as a gain. The machine is the same. Where does the value settle?
+
+Each outcome now has a weight: how often it comes, times its rate. In four games:
+
+- one win weighs $1 \cdot 0.1 = 0.1$;
+- three losses weigh $3 \cdot 0.02 = 0.06$.
+
+The value settles at the average of the outcomes with those weights:
+
+$$
+\begin{aligned}
+V^* &= \frac{0.1 \cdot 10 - 0.06 \cdot 10}{0.1 + 0.06} \\[6pt]
+&= \frac{0.4}{0.16} \\[6pt]
+&= 2.5
+\end{aligned}
+$$
+
+Why there? At $2.5$ the pushes cancel. The win is $10 - 2.5 = 7.5$ away, and it pushes the value up by $0.1 \cdot 7.5 = 0.75$. Each loss is $2.5 + 10 = 12.5$ away, and the three push it down by $3 \cdot 0.02 \cdot 12.5 = 0.75$.
+
+The game loses 5 points each time, on average, and its value is over zero.
+
+![The mean value of 2,000 learners who always play the losing machine.](assets/l14_machine.svg){#fig-machine width="100%" fig-alt="Mean value, from minus 10 to 10, against game, from 0 to 200. Both lines start at 0. The blue line, with equal rates of 0.1, falls within about 40 games to a dashed line at minus 5 and stays around it. The orange line, with a gain rate of 0.1 and a loss rate of 0.02, climbs more slowly to a dashed line at 2.5 and stays around it. A thin gray line marks zero."}
+
+In @fig-machine the 2,000 learners always play. The lab's learners may leave the machine. The two lines come from the same machine, and only the loss rate differs.
+
+In general, for a game that gives $G$ with probability $p$ and $L$ otherwise, with $G$ over $L$, played on with rates that are small and over zero, the value comes to move around
+
+$$
+V^* = \frac{p\,\alpha_+ G + (1 - p)\,\alpha_- L}{p\,\alpha_+ + (1 - p)\,\alpha_-}
+$$
+
+It is a weighted average, as [Lesson 2's target voltage](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c1-target) was: there the weights were conductances, and here each is a probability times a rate.
+
+Does the learner play? Playing has the value $V^*$ and leaving has 0. With a sharpness of 0.3:
+
+| Learner | Value of playing | Probability of playing |
+|---|---|---|
+| equal rates | $-5$ | $0.18$ |
+| losses teach less | $2.5$ | $0.68$ |
+
+So change how much losses teach, and a bad game can look good. This learner does not like losing. It takes less from it.
+
+Do dopamine medicines do this? In one study, people with Parkinson's disease off their medication learned better from bad outcomes than from good ones; on it, the reverse [contested]{.evidence key="c21"} ([By carrot or by stick](https://doi.org/10.1126/science.1102941)). A later study with 18 people did not find it again [contested]{.evidence key="c22"} ([Effects of dopamine on reinforcement learning and consolidation](https://doi.org/10.7554/eLife.26801)). The model shows how it could happen, not that it does. [Step 3 of the lab](l14_lab_emotion_motivation_reward.md#step-3-break-the-model-losses-that-teach-less) plays the machine.
+
+### Four levels for a changed desire {#c4-drug}
+
+Return to the people with Parkinson's disease, with the four levels of Lesson 1:
+
+| | Impulse control disorders in Parkinson's disease |
+|---|-------|
+| **Symptoms and signs** | Gambling, buying, eating or sex that the person cannot hold back. Of all 3,090 people, 13.6% had one of them, and 3.5% had compulsive sexual behavior [supported]{.evidence key="c02"} ([the study of 3,090](https://doi.org/10.1001/archneurol.2010.65)). |
+| **Syndrome** | Impulse control disorder. |
+| **Etiology** | Probably a dopamine agonist ([the same study](https://doi.org/10.1001/archneurol.2010.65)), together with the person's susceptibility and the disease itself [supported]{.evidence key="c33"} ([an update](https://doi.org/10.1016/S1474-4422(17)30004-2)). |
+| **Mechanism** | Open. Losses that teach less, a stronger wanting, or a weaker brake, which is what holds an act back. |
+
+In this lesson, **hypersexuality** is a sexual desire or behavior much stronger than the person's own before, that brings distress or harm.
+
+Is the medicine more than an association? A second study followed 411 people with Parkinson's disease for up to five years, 3.3 on average. The estimate for five years, among those with no such disorder at the start:
+
+- 51.5% get one, if they took an agonist at some time;
+- 12.4% get one, if they never did.
+
+It was more likely with a higher dose and with a longer time. And the disorders resolved, step by step, after the agonist was stopped [supported]{.evidence key="c03"} ([Longitudinal analysis of impulse control disorders in Parkinson disease](https://doi.org/10.1212/WNL.0000000000005816)). That is stronger than one look at one moment. Still, no lot decided who got the medicine, so the groups may differ in other ways. This is why the table says "probably".
+
+Treatments have been tried in a few small trials, and the evidence for them is uncertain [supported]{.evidence key="c42"} ([a Cochrane review of 2025](https://doi.org/10.1002/14651858.CD015046.pub2)).
+
+So the change is more likely with the medicine, not certain, and it is not the person's character.
+
+::: {.callout-warning title="A line for safety"}
+Nobody should stop or change a medicine without the doctor who prescribes it.
+:::
+
+### A stronger pull or a weaker brake {#c4-brake}
+
+*Read later.*
+
+Someone does today what he held back last year. What changed? Take an invented rule: a person acts when the pull is over the brake.
+
+| | Pull | Brake | Acts? |
+|---|---|---|---|
+| **Before** | $5$ | $6$ | no |
+| **A stronger pull** | $8$ | $6$ | yes |
+| **A weaker brake** | $5$ | $3$ | yes |
+
+The last two rows end in the same act. The act does not say which of the two moved.
+
+This matters after a brain injury or a stroke. Sexual problems are common then. Hypersexuality and **disinhibition**, acting without the usual brake, are less frequent. They are poorly counted, and they are not tied to one lesion. The advice is to establish what changed, and whether something reversible explains it [supported]{.evidence key="c27"} ([Sexual dysregulation after traumatic brain injury and stroke](https://doi.org/10.3390/brainsci16090995)). The brake itself is the subject of Lesson 15.
+
+## 5. Two episodes
+
+### Two episodes, five lines {#c5-screen}
+
+*Read later.*
+
+You do not need the episodes to follow this part. Two episodes of the television series *Perception*, *Lovesick* and *Obsession*, speak of love, desire and dopamine. One has a made-up disorder and, in the same hour, a good question about medicines. The verdicts are Lesson 3's:
+
+- **fits the evidence:** the sentence claims no more than the evidence shows;
+- **too strong:** a weaker version of the same claim fits it;
+- **not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+**A made-up disorder.** In *Lovesick* a psychiatrist diagnoses a "Transformation Dopamine Deficiency", his code for homosexuality, and gives his patients a pill [fictional]{.evidence key="c37"} ([transcript of Lovesick](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e06)). *Not supported.* He invents it, in the episode too. Sexual orientation is not a disorder [established]{.evidence key="c31"} ([a proposal for the World Health Organization's classification](https://doi.org/10.2471/BLT.14.135541)).
+
+**A pill for whom one desires.** Could such a pill change whom a person desires? *Not supported.* The episode gives no evidence that it could, and this page knows of none. A second point is the harm: efforts to change orientation go together with it [supported]{.evidence key="c32"} ([a systematic review](https://doi.org/10.1037/amp0001794)).
+
+**One nucleus for love.** "The feeling of being in love originates in the paraventricular nucleus of the hypothalamus" [fictional]{.evidence key="c38"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e06)). *Not supported.* The studies of [section 3](#c3-bond) found activity in several regions, and it depended on the kind of love.
+
+**A question about medicines.** A student has urges that make no sense to her. Pierce asks whether she takes a prescription to help her stop smoking, and says that hypersexuality is a side effect of some of those drugs [fictional]{.evidence key="c39"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e06)). Asking about medicines *fits the evidence* for dopamine agonists, by the second study of [section 4](#c4-drug). This page has not checked those other drugs.
+
+**Love as a drug.** In *Obsession* it is said that a man who stalks a woman "can't leave any more than a drug addict can quit cold turkey" [fictional]{.evidence key="c40"} ([transcript of Obsession](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e14)). *Not supported.* Nothing was measured. What he does is his act, and it shows no condition.
+
+## To read later {#to-read-later}
+
+**What may be learned from animals, and what it costs them.** The monkeys of [Exercise 1 of the lab](l14_lab_emotion_motivation_reward.md#exercise-1-eleven-monkeys-two-lesions) had lesions made for the study. A committee on animal care had approved it [supported]{.evidence key="c30"} ([Amygdala and ventral striatum make distinct contributions to reinforcement learning](https://doi.org/10.1016/j.neuron.2016.09.025)). Write one reason for such a study and one against it. Then open the box.
+
+::: {.callout-note collapse="true" title="One reason for, one against"}
+
+- **For:** the researchers choose the place of the lesion. In people, an injury falls where it falls.
+- **Against:** the study harms animals, and they cannot consent.
+:::
+
+**For your dossier.** Find one study of a medicine and a behavior. Note two things: whether it recorded, added or took away, and who was compared with whom.
+
+## Common errors {#common-errors}
+
+- **"A big reward teaches a lot."** In the rule, only if it was not expected. A fully expected one teaches nothing, however big it is.
+- **"Dopamine is the pleasure molecule."** Rats without nearly all of it still react to sugar as before. What they lose is the search for food.
+- **"She plays every day, so she enjoys it."** Playing shows wanting, and wanting is not liking. Ask her.
+- **"He gambles because of the medicine, for sure."** Of those who took no agonist, 6.9% had such a disorder too. The medicine probably makes it more likely, and that does not settle one person's case.
+
+## A frequent question {#a-frequent-question}
+
+**"Should I do a dopamine detox, a week with no phone?"** Nobody can fast from dopamine. It is no poison that a pause washes out: the brain makes it, and movement needs it. A week without the cues of a habit may still help you. We did not look for a study of it, so this page cannot tell you that it does.
+
+## Exercises
+
+- **Compute what a learner takes from rewards:** [Exercise 1 on the exercise page](l14_exercises_emotion_motivation_reward.qmd#exercise-1-basic), three deliveries; [Exercise 2 on the exercise page](l14_exercises_emotion_motivation_reward.qmd#exercise-2-intermediate), two cafes; and [Step 1 of the lab](l14_lab_emotion_motivation_reward.md#step-1-the-same-juice-less-and-less-to-learn) and [Step 2 of the lab](l14_lab_emotion_motivation_reward.md#step-2-a-learner-in-a-world-that-changes).
+- **Analyze what dopamine neurons tell:** [Exercise 3 on the exercise page](l14_exercises_emotion_motivation_reward.qmd#exercise-3-intermediate), rise, stay or fall; [Exercise 4 on the exercise page](l14_exercises_emotion_motivation_reward.qmd#exercise-4-intermediate), what each study shows; and [Exercise 1 of the lab](l14_lab_emotion_motivation_reward.md#exercise-1-eleven-monkeys-two-lesions), eleven monkeys.
+- **Take apart what one word joins:** [Exercise 5 on the exercise page](l14_exercises_emotion_motivation_reward.qmd#exercise-5-intermediate), body, action and feeling; and [Exercise 6 on the exercise page](l14_exercises_emotion_motivation_reward.qmd#exercise-6-intermediate), a reward that pulls and no longer pleases.
+- **Explain a change of behavior:** [Exercise 7 on the exercise page](l14_exercises_emotion_motivation_reward.qmd#exercise-7-intermediate), three learners and one machine; [Exercise 8 on the exercise page](l14_exercises_emotion_motivation_reward.qmd#exercise-8-intermediate), seventeen in a hundred; [Exercise 9 on the exercise page](l14_exercises_emotion_motivation_reward.qmd#exercise-9-advanced), the case file; and [Step 3 of the lab](l14_lab_emotion_motivation_reward.md#step-3-break-the-model-losses-that-teach-less).
+- **Evaluate a claim about love, desire or dopamine:** [Exercise 10 on the exercise page](l14_exercises_emotion_motivation_reward.qmd#exercise-10-advanced), a robot with a weak sensor; Exercises 4, 8 and 9 there; and both exercises of the lab, the second of them [Exercise 2 of the lab](l14_lab_emotion_motivation_reward.md#exercise-2-same-score-which-damage).
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Emotion** | someone "is afraid" | body, action, feeling: they often come together and can come apart; one measure does not stand for the emotion |
+| **Value** | a cue comes before a reward | $V$, the reward expected after it |
+| **Surprise** | the reward comes, or does not | $\delta=r-V$; cues together: the reward minus the sum of their values |
+| **Learning** | after each reward | $V_{\text{new}}=V+\alpha\,\delta$, with $\alpha$ from 0 to 1; no surprise, no learning |
+| **Dopamine neurons** | a cue, or a reward | most fire more for more than predicted, as before for the predicted, less for less; the response moves to the first cue |
+| **Recording, intervention, lesion** | a study speaks of a signal | goes together with; can teach; the learning depended, at least in part, on something there |
+| **Wanting, liking, learning** | something is called a reward | acts for it; finds it pleasant; does better next time: three measures |
+| **Motivation** | the same cue pulls today and not tomorrow | the learned value and the present need |
+| **Attachment, bond** | one particular other is sought | a lasting tie, not a kind of reward; dopamine takes part in the voles' bond |
+| **Choice** | two values | $P(A)=\frac{1}{1+e^{-\beta(V_A-V_B)}}$; at $\beta=0$, one half |
+| **Gain rate, loss rate** | gains and losses teach differently | $\alpha_+$ for a surprise over zero, $\alpha_-$ for one under zero; with both small and over zero, the value moves around<br>$V^*=\dfrac{p\,\alpha_+G+(1-p)\,\alpha_-L}{p\,\alpha_++(1-p)\,\alpha_-}$<br>($G$ with probability $p$, $L$ otherwise, $G$ over $L$): an average of the outcomes, each weighted by how often it comes times its rate |
+| **Impulse control disorder** | a person cannot hold back a behavior that does harm | a dopamine agonist probably raises its chance in Parkinson's disease; the mechanism is open |
+| **Hypersexuality** | a desire has changed | much stronger than the person's own before, with distress or harm |
+
+## Key points {#key-points}
+
+- In the learning rule, a value moves by a share of the surprise, the reward minus the value: a reward that was fully expected teaches nothing, and, with a learning rate over zero, one that was expected and does not come lowers the value.
+- Most dopamine neurons of the midbrain answer to the surprise and not to the reward itself: more than predicted raises their activity, less lowers it, and with learning the response moves to the first cue that predicts it. A recording shows what goes with the surprise; an added signal after which a cue is learned, that it can teach; a lesion after which the learning is worse, that it depended, at least in part, on something there.
+- An emotion has parts, in the body, in action and in feeling, that can come apart: a fast heart alone does not say what a person feels, and there is little evidence that each emotion has a place of its own in the brain.
+- Wanting, liking and learning can come apart: an animal can want more what it does not like more; in people this is contested. Dopamine is tied more firmly to wanting and learning than to pleasure.
+- With rates small and over zero, a value comes to move around a weighted average of the outcomes: a learner that takes more from gains than from losses can give a losing game a value over zero. Dopamine agonists probably raise the chance of impulse control disorders; whether in this way is not settled.
+- When a person's desires change, ask first what else changed and when, a medicine, an injury, a mood: neither "dopamine" nor "character" is an explanation by itself.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Dopamine and surprise:** [Dopamine reward prediction error coding](https://doi.org/10.31887/DCNS.2016.18.1/wschultz), a review of the recordings behind section 2.
+- **Wanting and liking:** [Liking, wanting, and the incentive-sensitization theory of addiction](https://doi.org/10.1037/amp0000059), the source of the first part of section 3.
+- **The brain and emotion:** [The brain basis of emotion: a meta-analytic review](https://doi.org/10.1017/S0140525X11000446), on whether each emotion has its place.
+- **The reward circuit:** [The reward circuit: linking primate anatomy and human imaging](https://doi.org/10.1038/npp.2009.129), its structures and what regulates them.
+- **Impulse control disorders:** [Impulse control disorders and levodopa-induced dyskinesias in Parkinson's disease: an update](https://doi.org/10.1016/S1474-4422(17)30004-2), on the medicines, the person and the disease.

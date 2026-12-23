@@ -1,0 +1,728 @@
+---
+title: "Emotion, Motivation, and Reward: exercises"
+unit: "IV"
+lesson: 14
+type: exercises
+tags: [emotion, reward, surprise, reward prediction error, learning rate, dopamine, wanting, liking, choice, impulse control disorder, Parkinson's disease]
+difficulty: introductory
+---
+
+# Emotion, Motivation, and Reward: exercises
+
+> **Concept page:** [Emotion, Motivation, and Reward: Learning from Surprise](l14_concept_emotion_motivation_reward.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, animals, machines and numbers are invented, except where a study is linked. The case of Exercise 9 is a published one.
+
+**Surprise** ([section 2 of the concept page](l14_concept_emotion_motivation_reward.qmd#c2-error)). The *value* $V$ of a cue is the reward expected after it. The *surprise*, or reward prediction error, is the reward $r$ minus the value:
+
+$$
+\delta = r - V
+$$
+
+When cues come together, the surprise is the reward minus the sum of their values.
+
+**Learning.** A share of the surprise is added to the value. The share is the *learning rate* $\alpha$, from 0 to 1:
+
+$$
+V_{\text{new}} = V + \alpha\,\delta
+$$
+
+**Choice** ([section 4 of the concept page](l14_concept_emotion_motivation_reward.qmd#c4-choice)). The probability of choosing A when the other option is B follows the curve of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c2-unit). The *sharpness* $\beta$ (also called inverse temperature) is 0 or more:
+
+$$
+P(A) = \frac{1}{1 + e^{-\beta(V_A - V_B)}}
+$$
+
+**Two rates** ([section 4 of the concept page](l14_concept_emotion_motivation_reward.qmd#c4-rates)). A learner can have a *gain rate* $\alpha_+$ for surprises over zero and a *loss rate* $\alpha_-$ for surprises under zero. Take a game that gives $G$ with probability $p$ and $L$ otherwise, with $G$ over $L$. If the learner plays on, with rates that are small and over zero, the value comes to move around
+
+$$
+V^* = \frac{p\,\alpha_+ G + (1 - p)\,\alpha_- L}{p\,\alpha_+ + (1 - p)\,\alpha_-}
+$$
+
+This is a weighted average, as the target voltage of [Lesson 2](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c1-target). Below, "the value settles at $V^*$" says this in short.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, or is no evidence for it, and no such weaker version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *contested* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Values and choices
+
+#### Exercise 1 (Basic)
+
+**Three deliveries.** A new bakery (invented) is worth 2 points to you. Your learning rate is one quarter. Three visits give you 6, 11 and 4 points, in this order.
+
+**(a)** Find the surprise and the new value at each visit.
+
+**(b)** Which fourth reward would leave the value as it is?
+
+**(c)** With a learning rate of 1, what is the value after the three visits? What is forgotten?
+
+**(d)** Judge: "The third visit gave 4 points, more than nothing, so the value went up."
+
+::: {.solucion}
+**Answer:** (a) surprises $4$, $8$ and $-1$, values $3$, $5$ and $4.75$; (b) a reward of $4.75$; (c) $4$, and the first two visits are forgotten; (d) not supported.
+
+**(a)** At each visit, take the surprise first and then add a quarter of it.
+
+First visit, value 2 and reward 6:
+
+$$
+\begin{aligned}
+6 - 2 &= 4 && \text{surprise} \\
+2 + \frac{1}{4} \cdot 4 &= 3 && \text{new value}
+\end{aligned}
+$$
+
+Second visit, value 3 and reward 11:
+
+$$
+\begin{aligned}
+11 - 3 &= 8 && \text{surprise} \\
+3 + \frac{1}{4} \cdot 8 &= 5 && \text{new value}
+\end{aligned}
+$$
+
+Third visit, value 5 and reward 4:
+
+$$
+\begin{aligned}
+4 - 5 &= -1 && \text{surprise} \\
+5 + \frac{1}{4} \cdot (-1) &= 4.75 && \text{new value}
+\end{aligned}
+$$
+
+**(b)** A reward equal to the last value, 4.75. Then the surprise is 0, and there is nothing to add.
+
+**(c)** With a rate of 1 the whole surprise is added, so each new value is the last reward:
+
+$$
+\begin{aligned}
+5 + 1 \cdot (4 - 5) &= 4 && \text{from a value of 5} \\
+11 + 1 \cdot (4 - 11) &= 4 && \text{from a value of 11}
+\end{aligned}
+$$
+
+The value is 4 whatever came before it. The first two visits leave no trace.
+
+**(d) Not supported.** The 4 points were less than the value before them, 5. The surprise was $-1$, and the value went down, to 4.75. The rule compares a reward with what was expected, not with nothing.
+
+[Step 1 of the lab](l14_lab_emotion_motivation_reward.md#step-1-the-same-juice-less-and-less-to-learn) does this with code.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**Two cafes.** For Marta (invented), one cafe has a value of 5 and another a value of 3.
+
+**(a)** With a sharpness of 1, what is the probability that she takes the first?
+
+**(b)** And with a sharpness of 0?
+
+**(c)** Keep the sharpness at 1. How large must the difference of value $d$ be for a probability of 0.9? This comes down to solving $e^{-d} = \frac{1}{9}$.
+
+**(d)** Both values rise by 10. What happens to the probability in (a)?
+
+::: {.solucion}
+**Answer:** (a) about $0.88$; (b) $0.50$; (c) $d = \ln 9 \approx 2.2$; (d) nothing.
+
+**(a)** The value of the option you ask about comes first in the difference:
+
+$$
+\begin{aligned}
+\frac{1}{1 + e^{-1 \cdot (5 - 3)}} &= \frac{1}{1 + e^{-2}} \\[6pt]
+&\approx 0.88
+\end{aligned}
+$$
+
+With the difference the wrong way round, $3 - 5$, the formula gives the probability of the second cafe.
+
+**(b)** The difference is multiplied by 0, so the values do not count:
+
+$$
+\frac{1}{1 + e^{0}} = 0.50
+$$
+
+**(c)** The probability is 0.9 when $1 + e^{-d}$ is $\frac{10}{9}$. So:
+
+$$
+\begin{aligned}
+e^{-d} &= \frac{1}{9} \\[6pt]
+-d &= -\ln 9 && \text{logarithm of both sides} \\
+d &= \ln 9 \\
+d &\approx 2.2
+\end{aligned}
+$$
+
+**(d)** The values are now 15 and 13, and $15 - 13$ is still 2. The formula uses only the difference, so the probability stays about 0.88.
+:::
+
+## Dopamine
+
+#### Exercise 3 (Intermediate)
+
+**Rise, stay, fall.** A monkey (invented) has learned fully that a light is followed by juice worth 6. By the rule, what is the surprise at each moment named, and do its dopamine neurons rise, stay or fall?
+
+**(a)** Juice, with no light before it.
+
+**(b)** Light, then juice.
+
+**(c)** Light, and no juice.
+
+**(d)** Light, then juice worth 10.
+
+**(e)** A tone now always comes before the light, and this is learned too: tone, light, juice.
+
+**(f)** Judge each sentence:
+
+- **(1)** "In (b) the neurons do not react to the juice, so the monkey no longer likes it."
+- **(2)** "In (c) no juice comes, so there is nothing for a neuron to answer to."
+
+::: {.solucion}
+**Answer:** (a) $+6$, rise; (b) $+6$ and $0$, rise and stay; (c) $+6$ and $-6$, rise and fall; (d) $+6$ and $+4$, rise and rise; (e) $+6$, $0$ and $0$, rise, stay and stay; (f) both not supported.
+
+At a reward, the surprise is the reward minus the value. At a cue, it is the value that the cue announces minus the value expected just before it ([section 2 of the concept page](l14_concept_emotion_motivation_reward.qmd#c2-dopamine)).
+
+| | Moment | Surprise | Neurons |
+|---|---|---|---|
+| **(a)** | juice | $6-0$, so $+6$ | rise |
+| **(b)** | light | $6-0$, so $+6$ | rise |
+| | juice | $6-6$, so $0$ | stay |
+| **(c)** | light | $6-0$, so $+6$ | rise |
+| | the juice does not come | $0-6$, so $-6$ | fall |
+| **(d)** | light | $6-0$, so $+6$ | rise |
+| | juice worth 10 | $10-6$, so $+4$ | rise |
+| **(e)** | tone | $6-0$, so $+6$ | rise |
+| | light | $6-6$, so $0$ | stay |
+| | juice | $6-6$, so $0$ | stay |
+
+In (e) the light tells nothing new: the tone has already announced the juice. The answer has moved to the first cue.
+
+**(f)** The two verdicts:
+
+- **(1) Not supported.** The juice was predicted, so its surprise is 0, and the neurons stay as they were. That says nothing about liking, which nobody measured.
+- **(2) Not supported.** The juice was predicted at that moment, and its absence is an event for the rule: a surprise of $-6$. Most dopamine neurons of the midbrain fire more for more reward than predicted, as before for a fully predicted one, and less for less [supported]{.evidence key="c05"} ([a review](https://doi.org/10.31887/DCNS.2016.18.1/wschultz)).
+:::
+
+#### Exercise 4 (Intermediate)
+
+**What does each study show?** Four studies:
+
+- **A.** Single dopamine neurons of animals. Their activity followed the difference between a reward and an average of the rewards before it, only when the outcome was better than expected [supported]{.evidence key="c08"} ([the study](https://doi.org/10.1016/j.neuron.2005.05.020)).
+- **B.** Rats. An earlier cue already predicted the reward, which otherwise blocks learning about a new cue. The dopamine neurons were activated at the moment of the reward, and later the new cue made the rats seek the reward more [supported]{.evidence key="c09"} ([the study](https://doi.org/10.1038/nn.3413)).
+- **C.** People given L-DOPA, which enhances the work of dopamine, or haloperidol, which reduces it. Those on L-DOPA chose the most rewarding action more often [contested]{.evidence key="c10"} ([the study](https://doi.org/10.1038/nature05051)).
+- **D.** Seventeen people intensely in love, in an fMRI scanner. A photograph of the loved person, compared with one of a familiar person, went with activity in the ventral tegmental area and the caudate nucleus [supported]{.evidence key="c25"} ([the study](https://doi.org/10.1152/jn.00838.2004)).
+
+**(a)** In each study, was the activity of the brain only recorded, or did the experimenters change the work of dopamine?
+
+**(b)** Which study can show that the dopamine signal is enough to teach? What would show that learning needs it?
+
+**(c)** In C, compare the two groups, which both took a medicine. Why is that better than a medicine against nothing? What would a third group, with neither medicine, add?
+
+**(d)** Judge each sentence:
+
+- **(1)** From A: "Dopamine neurons cause learning."
+- **(2)** From B: "The dopamine signal at the right moment can make a cue be learned."
+- **(3)** From C: "Every learning needs dopamine."
+- **(4)** From D: "The ventral tegmental area is active, so they are in love."
+
+::: {.solucion}
+**Answer:** (a) recorded in A and D, changed in B and C; (b) B; taking the signal away, and finding that the learning no longer comes; (c) both groups expect an effect; the third would show which medicine moved the choices; (d) too strong, fits the evidence, too strong, not supported.
+
+**(a)** In A and D the researchers chose what the animals or the people received or saw, and recorded the activity. In B they activated the dopamine neurons themselves, and in C they changed the work of dopamine with a medicine.
+
+**(b)** B. The earlier cue predicted the reward, so by the rule the surprise was 0, and there was nothing to learn from the reward. Only the added signal could teach. That is *enough*. *Needed* is another question: take the signal away when there is a surprise, and see whether the learning still comes. If it no longer comes, it needed the signal. If it is only worse, it depended on the signal in part.
+
+**(c)** People who take a medicine often expect an effect, and that alone can change a choice. Here both groups expect an effect, so the expectation does not separate them. But a difference between the two has more than one reading: L-DOPA may raise the good choices, haloperidol may lower them, or both. A group with neither medicine would show which of the two moved the choices.
+
+**(d)** The four verdicts:
+
+- **(1) Too strong.** "Their activity goes together with better outcomes than expected." A recording shows what goes together with the surprise, not what the activity does ([section 4 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-cause)).
+- **(2) Fits the evidence,** in rats. The signal was added, and the learning came.
+- **(3) Too strong.** "In one study people on L-DOPA chose the most rewarding action more often than people on haloperidol; a later study found little evidence of this effect" [contested]{.evidence key="c41"} ([the later study](https://doi.org/10.1038/s41467-023-41130-y)). One task says nothing about every learning.
+- **(4) Not supported.** This is a *reverse inference*, from the activity of a place to a feeling ([section 3 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c3-reverse)). We know of their love because they were chosen for it. The place answers to other rewards too, so its activity does not tell love from them.
+:::
+
+## One word, several parts
+
+#### Exercise 5 (Intermediate)
+
+**Body, action, feeling.** Four people (invented), each at one moment:
+
+| | Heart | What the person does | What the person says |
+|---|---|---|---|
+| Nina | fast | leaves the room | "I am terrified." |
+| Ivan | fast | stays and speaks on | "I am calm." |
+| Paula | slow | sits still | "I am very sad." |
+| Joel | fast | climbs the last stairs | "I feel fine." |
+
+**(a)** Make a table of the three parts of an emotion (body, action, feeling), present or not, for each person. The face and the voice count as action. In whom do the parts go together, and in whom do they come apart?
+
+**(b)** Can a fast heart tell Nina from Joel? What can?
+
+**(c)** An app says "you are afraid" when the heart is fast. For Rosa, 1 moment in 5 is one of fear. Her heart is fast in 90% of the moments with fear and in 45% of those without. How probable is fear after a fast heart?
+
+**(d)** SM, of [the concept page](l14_concept_emotion_motivation_reward.qmd#c1-parts), has damage to both amygdalae. She showed no fear of live snakes, and reported no more than minimal fear [supported]{.evidence key="c17"} ([a case study](https://doi.org/10.1016/j.cub.2010.11.042)). After a breath of a gas with 35% carbon dioxide she reported fear, and had a panic attack [supported]{.evidence key="c18"} ([a later study](https://doi.org/10.1038/nn.3323)). Judge: "With no working amygdala, she cannot feel fear."
+
+::: {.solucion}
+**Answer:** (a) together in Nina, apart in Ivan and Paula, and no emotion to take apart in Joel; (b) no, but what they do and say can; (c) about $0.33$; (d) not supported.
+
+**(a)** The quoted words are the report of the feeling. They are not the feeling itself, but they are what we have.
+
+| | Body | Action | Feeling |
+|---|---|---|---|
+| Nina | present | present: she leaves | present: terrified |
+| Ivan | present | no act of fear | no fear reported |
+| Paula | no fast heart | none that we can see | present: very sad |
+| Joel | a fast heart, from the climb | the climb | no emotion reported |
+
+In Nina the three go together. In Ivan the body reacts alone. In Paula there is a strong feeling, with no fast heart and no visible act. In Joel there is no emotion to take apart: the climb explains the heart.
+
+**(b)** No. Both hearts are fast, and a fast heart has many causes. What the two do and say tells them apart.
+
+**(c)** As in [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes), start with the odds before the evidence: 1 moment with fear to 4 without. Then multiply by the ratio of the two percentages.
+
+$$
+\begin{aligned}
+\frac{90}{45} &= 2 && \text{ratio} \\[6pt]
+\frac{1}{4} \cdot 2 &= 0.5 && \text{odds of fear after a fast heart} \\[6pt]
+\frac{0.5}{1 + 0.5} &= \frac{1}{3} && \text{probability} \\[6pt]
+&\approx 0.33
+\end{aligned}
+$$
+
+After a fast heart, fear is still the less probable of the two. The 90% is how often the heart is fast when there is fear, not how often there is fear when the heart is fast.
+
+**(d) Not supported.** With carbon dioxide she reported fear, and she panicked. What the damage took from her is not every feeling of fear.
+:::
+
+#### Exercise 6 (Intermediate)
+
+**It pulls, and it no longer pleases.** The $z$ scores of three groups of rats (invented), in three tests:
+
+| Group | Presses for food | Mouth reactions to sugar | Choice of the better side after training |
+|---|---|---|---|
+| A | $-3$ | $0$ | $-0.5$ |
+| B | $-0.5$ | $-2.6$ | $0$ |
+| C | $-2.4$ | $-2.1$ | $-2.8$ |
+
+**(a)** By the rule of [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms), a test is lost at $-2$ or under and preserved at $-1$ or over. Which of wanting, liking and learning is lost in each group?
+
+**(b)** Which two groups form a double dissociation, and of what? What does it show?
+
+**(c)** Hugo opens a game forty times a day, and says that it is no fun any more. What is high, and what is low? Is that a disorder?
+
+**(d)** A lever, worth 0 at first, has announced a salt taste worth $-8$ twice. The learning rate is one half. What is its value by the rule? What does the rule predict for the day the rat lacks salt, and what did real rats do? What does the rule lack?
+
+**(e)** Judge: "Dopamine is the pleasure molecule."
+
+::: {.solucion}
+**Answer:** (a) wanting in A, liking in B, all three in C; (b) A and B, of wanting and liking; (c) wanting is high and liking low, and nothing here says a disorder; (d) $-6$; that the rat turns away, and real rats jumped on the cue; the present need; (e) too strong.
+
+**(a)** Presses show wanting, mouth reactions show liking, and the choice after training shows learning. A lost wanting ($-3$) and kept the other two. B lost liking ($-2.6$) and kept the other two. C is under $-2$ in all three tests.
+
+**(b)** A lost wanting and kept liking; B lost liking and kept wanting. So the two need things that are at least partly separate. C forms no double dissociation with A or B, since it kept nothing.
+
+**(c)** Wanting is high: the game pulls him forty times a day. Liking is low: it is no fun. A count is not a disorder. Two questions would come first: is it hard for him to stop, and does it do harm?
+
+**(d)** Both surprises are under zero:
+
+$$
+\begin{aligned}
+0 + \frac{1}{2} \cdot (-8 - 0) &= -4 && \text{after the first taste} \\[6pt]
+-4 + \frac{1}{2} \cdot (-8 - (-4)) &= -6 && \text{after the second}
+\end{aligned}
+$$
+
+The rule predicts that the rat turns away on that day too, since no new taste has changed the value. Real rats did turn away from such a cue while they had enough sodium; when they lacked it for the first time, they jumped on the cue at once, though they had never liked that taste [supported]{.evidence key="c14"} ([the study](https://doi.org/10.1016/j.cub.2013.01.016)). The rule lacks the present need of the body.
+
+**(e) Too strong.** "Dopamine is tied to wanting and learning; its part in people's pleasure is contested."
+
+- **Wanting:** rats that had lost nearly all brain dopamine no longer sought or ate food, and their mouth reactions to sugar stayed normal [supported]{.evidence key="c11"} ([a review](https://doi.org/10.1037/amp0000059)).
+- **Learning:** study B of Exercise 4, in rats.
+- **People's pleasure:** suppressing dopamine was reported not to lower the pleasure of cocaine, amphetamine or tasty foods [contested]{.evidence key="c12"} ([the same review](https://doi.org/10.1037/amp0000059)). But with music, a medicine that enhances the work of dopamine raised the pleasure, and one that works against it lowered it [contested]{.evidence key="c13"} ([a study of 27 people](https://doi.org/10.1073/pnas.1811878116)).
+:::
+
+## When the balance changes
+
+#### Exercise 7 (Intermediate)
+
+**Three learners, one machine.** A machine (invented) gives 10 points one time in three and takes 10 otherwise. Leaving it is worth 0. Three learners have these rates:
+
+| | Gain rate | Loss rate |
+|---|---|---|
+| Rita | 0.2 | 0.2 |
+| Sam | 0.2 | 0.05 |
+| Tess | 0.05 | 0.25 |
+
+**(a)** What is the mean outcome of a game? Where does each value settle, if they go on playing?
+
+**(b)** With these values and a sharpness of 0.3, what is the probability that each one plays?
+
+**(c)** Whose value is the truth? How is each of the others wrong, and why?
+
+**(d)** The three play a good machine instead: 10 points won two times in three, 10 lost otherwise. Whose value settles under 0 there, so that leaving is the more likely choice?
+
+**(e)** Judge: "Sam keeps playing because he likes to lose."
+
+::: {.solucion}
+**Answer:** (a) the mean is about $-3.33$; the values settle at about $-3.33$, $3.33$ and $-8.18$; (b) about $0.27$, $0.73$ and $0.08$; (c) Rita's; (d) Tess; (e) not supported.
+
+**(a)** The mean outcome:
+
+$$
+\begin{aligned}
+\frac{1}{3} \cdot 10 + \frac{2}{3} \cdot (-10) &= -\frac{10}{3} \\[6pt]
+&\approx -3.33
+\end{aligned}
+$$
+
+A win has the weight $\frac{1}{3}\alpha_+$ and a loss the weight $\frac{2}{3}\alpha_-$. Multiplied by 3, above and below, the weights are $\alpha_+$ and $2\alpha_-$. Rita:
+
+$$
+\begin{aligned}
+\frac{0.2 \cdot 10 - 2 \cdot 0.2 \cdot 10}{0.2 + 2 \cdot 0.2} &= \frac{-2}{0.6} \\[6pt]
+&\approx -3.33
+\end{aligned}
+$$
+
+Sam:
+
+$$
+\begin{aligned}
+\frac{0.2 \cdot 10 - 2 \cdot 0.05 \cdot 10}{0.2 + 2 \cdot 0.05} &= \frac{1}{0.3} \\[6pt]
+&\approx 3.33
+\end{aligned}
+$$
+
+Tess:
+
+$$
+\begin{aligned}
+\frac{0.05 \cdot 10 - 2 \cdot 0.25 \cdot 10}{0.05 + 2 \cdot 0.25} &= \frac{-4.5}{0.55} \\[6pt]
+&\approx -8.18
+\end{aligned}
+$$
+
+**(b)** The other option, leaving, is worth 0. Rita, Sam and Tess, in this order:
+
+$$
+\begin{aligned}
+\frac{1}{1 + e^{-0.3 \cdot (-3.33 - 0)}} &= \frac{1}{1 + e^{0.999}} \\[6pt]
+&\approx 0.27 \\[6pt]
+\frac{1}{1 + e^{-0.3 \cdot (3.33 - 0)}} &= \frac{1}{1 + e^{-0.999}} \\[6pt]
+&\approx 0.73 \\[6pt]
+\frac{1}{1 + e^{-0.3 \cdot (-8.18 - 0)}} &= \frac{1}{1 + e^{2.454}} \\[6pt]
+&\approx 0.08
+\end{aligned}
+$$
+
+**(c)** Rita's: with equal rates the value settles at the mean outcome. Sam's value is too high, because losses teach him less than gains. Tess's is too low, because gains teach her less than losses.
+
+**(d)** Tess. By the same formula, now with two wins for each loss, her value settles under 0:
+
+$$
+\begin{aligned}
+\frac{2 \cdot 0.05 \cdot 10 - 0.25 \cdot 10}{2 \cdot 0.05 + 0.25} &= \frac{-1.5}{0.35} \\[6pt]
+&\approx -4.29
+\end{aligned}
+$$
+
+So she leaves a good machine more often than she plays it. The values of Rita and Sam settle over 0 there, at about $3.33$ and $7.78$.
+
+**(e) Not supported.** Every loss lowers his value. But for a surprise of the same size, a loss teaches him a quarter as much as a gain. No liking of losses is needed to explain why he plays.
+
+[Step 3 of the lab](l14_lab_emotion_motivation_reward.md#step-3-break-the-model-losses-that-teach-less) lets many such learners play.
+:::
+
+#### Exercise 8 (Intermediate)
+
+**Seventeen in a hundred.** An *impulse control disorder* is a behavior such as gambling, buying, eating or sex that a person cannot hold back though it does harm. A *dopamine agonist* is a medicine that acts on dopamine's receptors as dopamine does. In a study of 3,090 people with Parkinson's disease, 17.1% of those treated with a dopamine agonist had such a disorder, and 6.9% of those not taking one [supported]{.evidence key="c01"} ([the study](https://doi.org/10.1001/archneurol.2010.65)).
+
+**(a)** Take 1,000 people of each kind. How many have a disorder? How many more is that with the medicine, and how many times more often? Find the odds ratio too (the odds of a disorder with the medicine, divided by the odds without it), and compare it with the article's, 2.72.
+
+**(b)** This study asked everybody once. A second one followed 411 people for up to five years, 3.3 on average. Among those without a disorder at the start, an estimated 51.5% of those who had ever used an agonist develop one within five years, and 12.4% of those who never had. The dose and the length of the treatment were each associated with the disorders, which progressively resolved after the agonist was stopped [supported]{.evidence key="c03"} ([the second study](https://doi.org/10.1212/WNL.0000000000005816)). What does it add? What stays open, since nobody drew lots for who got the medicine?
+
+**(c)** Sergio (invented), 61, has been treated for Parkinson's disease for six years. Since the dose of his agonist was raised last spring he has had sexual urges, new to him, that he cannot hold back and that distress him and his wife. Fill in the four levels (symptom, syndrome, etiology, mechanism), and write "open" where it is. Then give two questions to ask before naming the cause.
+
+**(d)** Judge each sentence:
+
+- **(1)** "83 in 100 on the medicine have no such disorder, so it does nothing."
+- **(2)** "The medicine turns people into gamblers."
+- **(3)** Of Sergio: "That is his true character."
+
+**Safety:** nobody should stop or change a medicine without the doctor who prescribes it.
+
+::: {.solucion}
+**Answer:** (a) $171$ and $69$, $102$ more, about $2.5$ times as often, an odds ratio of about $2.8$; (b) order in time, dose and length, and an end after stopping; the two groups may differ in other things; (c) in the table; (d) not supported, too strong, not supported.
+
+**(a)** The people without a disorder are 829 and 931.
+
+$$
+\begin{aligned}
+171 - 69 &= 102 && \text{more, of each 1,000} \\
+\frac{171}{69} &= \frac{57}{23} && \text{times as often} \\[6pt]
+&\approx 2.5 \\
+\frac{171}{829} \div \frac{69}{931} &= \frac{171 \cdot 931}{829 \cdot 69} && \text{odds ratio} \\[6pt]
+&\approx 2.8
+\end{aligned}
+$$
+
+This is near the article's 2.72. Its abstract does not say how that one was computed.
+
+**(b)** The first study shows only that the medicine and the disorders go together at one moment. The second adds three things:
+
+- **Order in time:** these people had no disorder at the start, and developed it later.
+- **Dose and length:** both went with more disorders.
+- **An end:** the disorders progressively resolved after the agonist was stopped.
+
+It stays open whether the two groups were alike to begin with. People who get an agonist may differ from the others in age or in their disease, and part of the difference may come from that.
+
+**(c)** The [four levels](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words) of Lesson 1:
+
+| Level | Sergio |
+|---|-------|
+| **Symptoms and signs** | new sexual urges that he cannot hold back, with distress for him and his wife |
+| **Syndrome** | impulse control disorder: hypersexuality |
+| **Etiology** | probably the agonist, together with his own susceptibility and the disease |
+| **Mechanism** | open |
+
+What makes this a disorder is the change from how he was, the distress and the loss of control, not a count. Two questions, for example: What else changed last spring (another medicine, an injury, his mood)? Did he have such urges before?
+
+**(d)** The three verdicts:
+
+- **(1) Not supported.** A percentage says little without its comparison. Without the medicine about 93 in 100 have no such disorder, more than the 83 with it.
+- **(2) Too strong.** "People who take it have such a disorder more often, about 17 in 100 against 7; it probably raises the chance." In that study most of those who took it had none, and gambling is only one of these behaviors.
+- **(3) Not supported.** The urges are new to him, and they came after a change of dose.
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**Case file: a woman who could not stop playing.** This is a published case ([the published report](https://doi.org/10.1097/MD.0000000000024568); open it last, it gives the results away). A woman of 28 is brought to the hospital by her family. She is in low mood and does not sleep. She has been gambling online, cannot stop, and has debts [supported]{.evidence key="c34"} (the same report).
+
+**(1)** Commit to a hypothesis in writing, and say which result would change it. The gambling comes
+
+- **(i)** from the low mood
+- **(ii)** from a medicine
+- **(iii)** from her situation and the people around her
+
+Then open the three results one at a time. After each one, decide what it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: what came first"}
+The gambling began early in 2018, and the low mood in August of that year. She and her family deny any depression before the gambling (the same report).
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks against (i) as the first cause: the gambling came months before the low mood. It leaves (ii) and (iii) open.
+:::
+
+::: {.solucion title="Result 2: what she had not told"}
+Five years earlier she was diagnosed with Parkinson's disease. Since then she had taken piribedil, a dopamine agonist. At first she had not told the team [supported]{.evidence key="c35"} (the same report).
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks for (ii): such a medicine is a known risk (Exercise 8). It does not rule out (iii), since a risk is not yet the cause in one person.
+:::
+
+::: {.solucion title="Result 3: in the hospital, and after"}
+In the hospital piribedil was stopped. In the same weeks her antidepressant was changed, and two medicines for the movement were added. Three weeks later her mood was better and she was "no more obsessed in online gambling". Neither the depression nor the gambling came back in a year [supported]{.evidence key="c36"} (the same report).
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks for (ii), but several things changed at once. It speaks against (iii) only if her situation stayed the same, and that is not told.
+:::
+
+After the three results, answer the rest.
+
+**(2)** Which other explanations does result 3 leave?
+
+**(3)** She had taken piribedil for some years before the gambling began. Does this speak against (ii)? Use the second study of Exercise 8.
+
+**(4)** She was excited when she played, and upset each time she lost (the same report). Was her loss rate small?
+
+**(5)** Fill in the four levels: symptom, syndrome, etiology, mechanism. Write "open" where it is.
+
+**(6)** Judge each sentence:
+
+- **(a)** "Stopping piribedil cured her: the case proves it."
+- **(b)** "Whoever gambles on such a medicine should stop taking it at once."
+
+::: {.solucion}
+**Answer:** (1) open: what counts is that the results could change it; (2) the other medicines, the better mood, the care of the hospital; (3) not by itself; (4) this does not say; (5) in the table; (6) too strong, not supported.
+
+**(2)** The new antidepressant, the two medicines that were added, the better mood itself, and the care of the hospital. Each came in the same weeks as the end of piribedil, so the case alone cannot tell them apart.
+
+**(3)** Not by itself. In the second study of Exercise 8 a longer treatment went with more such disorders. A beginning after some years fits that.
+
+**(4)** This does not say. A feeling is not a learning rate. The loss rate says how much a loss lowers the value of playing. She could suffer at each loss and still learn little from it.
+
+**(5)** The four levels:
+
+| Level | The woman |
+|---|-------|
+| **Symptoms and signs** | gambling that she cannot stop, low mood, no sleep |
+| **Syndrome** | gambling as an impulse control disorder, and a depression |
+| **Etiology** | probably the agonist; it is not sure that it acted alone |
+| **Mechanism** | open |
+
+**(6)** The two verdicts:
+
+- **(a) Too strong.** "The gambling ended after piribedil was stopped, among other changes." This is one case with no comparison, and what comes after a change is not always caused by it.
+- **(b) Not supported.** The medicine has a purpose: when hers was stopped, her movement had to be treated again. Nobody should stop or change a medicine without the doctor who prescribes it: the doctor decides.
+:::
+
+## Judge a claim
+
+#### Exercise 10 (Advanced)
+
+**The robot with a weak sensor.** Two delivery robots (invented) learn the value of two streets by the rule with two rates. Street N gives 10 points three times in ten, when it is free, and $-10$ otherwise, when there is a jam. Street M always gives 1 point.
+
+| | Gain rate | Loss rate |
+|---|---|---|
+| First robot | 0.2 | 0.2 |
+| Second robot | 0.2 | 0.04 |
+
+The second robot's sensor of jams has been weak from the first day.
+
+**(a)** Where does the value of N settle in each robot, if it goes on taking N?
+
+**(b)** With these values and a sharpness of 1, what is the probability that each robot takes N rather than M? What does a trip on N cost on average, against one on M?
+
+**(c)** The weak sensor is repaired. Does that robot recover at once? What must happen first?
+
+**(d)** Which of wanting, liking, learning and feeling has a number in the robots?
+
+**(e)** Judge each sentence, about the second robot before the repair:
+
+- **(1)** "It is addicted to street N."
+- **(2)** "It shows what goes wrong in people who take dopamine agonists."
+
+::: {.solucion title="Hint"}
+The value of M settles at 1. For (c), ask what the repair changes: the rate, or the value already learned?
+:::
+
+::: {.solucion}
+**Answer:** (a) $-4$ and about $3.64$; (b) under $0.01$ and about $0.93$; a trip on N costs $5$ points; (c) no: it must first take N and meet jams; (d) learning, and wanting only as the probability of a choice; (e) both too strong.
+
+**(a)** The first robot has equal rates, so its value settles at the mean outcome:
+
+$$
+\begin{aligned}
+0.3 \cdot 10 + 0.7 \cdot (-10) &= -4
+\end{aligned}
+$$
+
+The second:
+
+$$
+\begin{aligned}
+\frac{0.3 \cdot 0.2 \cdot 10 - 0.7 \cdot 0.04 \cdot 10}{0.3 \cdot 0.2 + 0.7 \cdot 0.04} &= \frac{0.32}{0.088} \\[6pt]
+&\approx 3.64
+\end{aligned}
+$$
+
+**(b)** The value of M is 1. For the first robot the difference is $-4 - 1$, that is, $-5$, and the probability is under 0.01. For the second:
+
+$$
+\begin{aligned}
+\frac{1}{1 + e^{-(3.64 - 1)}} &\approx 0.93
+\end{aligned}
+$$
+
+On average a trip on N gives $-4$ and one on M gives 1, so N costs 5 points a trip. That is the same for both robots: the sensor changes what is learned, not what the street gives.
+
+**(c)** No. The repair changes the loss rate, not the value already learned, which is still high. The value falls only when the robot takes N and meets jams. That soon happens, since it takes N with a probability of about 0.93.
+
+**(d)** Learning has numbers: the value and the two rates. Wanting has one only if we read it as the probability of a choice. Liking and feeling have none.
+
+**(e)** The two verdicts:
+
+- **(1) Too strong.** "It values street N over M, and so tends to choose it, since jams teach it little." "Addicted" is a word for people. It adds nothing to this explanation, and suggests a craving, which nothing in the robot stands for.
+- **(2) Too strong.** "It shows one way in which such behavior could come about." In people this is contested. In one study, people with Parkinson's disease off their medication learned better from bad outcomes than from good ones; on it, the reverse [contested]{.evidence key="c21"} ([the study](https://doi.org/10.1126/science.1102941)). A later study with 18 people, and two more experiments, did not find this effect of the medication again [contested]{.evidence key="c22"} ([the later study](https://doi.org/10.7554/eLife.26801)). We gave the robot its cause; in a person the cause is what we do not know.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**A share of the reward, not of the surprise** (Exercise 1). "The first visit gave 6, so a quarter of 6 is added."
+
+$$
+\begin{aligned}
+2 + \frac{1}{4} \cdot (6 - 2) &= 2 + \frac{1}{4} \cdot 6 && \text{Incorrect: the 2 points expected are not taken away} \\[6pt]
+&= 3.5
+\end{aligned}
+$$
+
+Right: only the surprise, $6 - 2$, teaches.
+
+$$
+2 + \frac{1}{4} \cdot (6 - 2) = 3
+$$
+:::
+
+::: {.error-comun}
+**A share of the values** (Exercise 2). "The first cafe has 5 of the 8 points of value."
+
+$$
+\begin{aligned}
+P(A) &= \frac{5}{5 + 3} && \text{Incorrect: the rule uses the difference of the values, not their share} \\[6pt]
+&\approx 0.63
+\end{aligned}
+$$
+
+Right: the difference is 2, and with a sharpness of 1 the probability is about 0.88:
+
+$$
+\frac{1}{1 + e^{-(5 - 3)}} \approx 0.88
+$$
+:::
+
+::: {.error-comun}
+**No juice, so no surprise** (Exercise 3). "Nothing came, so nothing happened."
+
+$$
+\begin{aligned}
+\delta &= 0 && \text{Incorrect: a juice worth 6 was expected at that moment}
+\end{aligned}
+$$
+
+Right: the reward is 0 and the value is 6, so the surprise is under zero, and the neurons fall:
+
+$$
+0 - 6 = -6
+$$
+:::
+
+::: {.error-comun}
+**Pushes added and not divided by the weights** (Exercise 7). "Sam's gains push up and his losses push down, so his value is what is left."
+
+$$
+\begin{aligned}
+V^* &= \frac{1}{3} \cdot 0.2 \cdot 10 - \frac{2}{3} \cdot 0.05 \cdot 10 && \text{Incorrect: not divided by the weights} \\[6pt]
+&\approx 0.33
+\end{aligned}
+$$
+
+This is the mean push from a value of 0, not where the value settles.
+
+Right: divide by the sum of the weights.
+
+$$
+\frac{\frac{1}{3} \cdot 0.2 \cdot 10 - \frac{2}{3} \cdot 0.05 \cdot 10}{\frac{1}{3} \cdot 0.2 + \frac{2}{3} \cdot 0.05} \approx 3.33
+$$
+:::
+
+**Special case: a learning rate of 0.** Nothing is added, whatever the surprise, so the value never changes. For the same reward, the surprise stays the same each time. Such a learner never learns.
