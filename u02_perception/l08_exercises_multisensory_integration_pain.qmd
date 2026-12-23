@@ -1,0 +1,716 @@
+---
+title: "Multisensory Integration and Pain: exercises"
+unit: "II"
+lesson: 8
+type: exercises
+tags: [multisensory integration, reliability, synesthesia, pareidolia, nociception, pain, insensitivity to pain, evidence]
+difficulty: introductory
+---
+
+# Multisensory Integration and Pain: exercises
+
+> **Concept page:** [Multisensory Integration and Pain: When Senses Combine, and When Harm Is Not Felt](l08_concept_multisensory_integration_pain.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, measurements and counts of Exercises 1 to 7 are invented, except where
+a study is linked. The case of Exercise 8 is a published one, and Exercise 9 uses real numbers and one supposed one.
+
+**Two measurements, one estimate** ([section 1 of the concept page](l08_concept_multisensory_integration_pain.qmd#c1-combine)). The reliability of a measurement is one over its SD squared. Multiply each reliability by its
+measurement, add, and divide by the sum of the reliabilities. For measurements $m_1$ and $m_2$ with reliabilities $r_1$ and $r_2$:
+
+$$
+r_i = \frac{1}{\text{SD}_i^2},
+\qquad \text{estimate} = \frac{r_1 m_1 + r_2 m_2}{r_1 + r_2},
+\qquad \text{SD} = \frac{1}{\sqrt{r_1 + r_2}}
+$$
+
+The formula of the SD needs two independent errors, as in all this lesson. If the two measurements also have one source, the gap between them has mean 0 and
+
+$$
+\text{SD}_{\text{gap}} = \sqrt{\text{SD}_1^2 + \text{SD}_2^2}
+$$
+
+**Odds,** as in [section 1 of the concept page of L04](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes):
+
+$$
+\text{odds after} = \text{likelihood ratio} \times \text{odds before},
+\qquad \text{probability} = \frac{\text{odds}}{1 + \text{odds}}
+$$
+
+**The model of pain** ([section 3 of the concept page](l08_concept_multisensory_integration_pain.qmd#c3-relay)), in spikes a second. The relay sends on the nociceptors' spikes $N$, minus half of touch's $T$, minus the brake $B$:
+
+$$
+\text{relay} = N - \frac{T}{2} - B, \qquad \text{or } 0 \text{ if that is negative}
+$$
+
+**The difference between two colors** ([section 2 of the concept page](l08_concept_multisensory_integration_pain.qmd#c2-synesthesia)). A color is three lights (red, green, blue), each from 0 to 1. Take the difference of each light, without its sign, and add the three.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, or is no evidence for it, and no such weaker version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *established* or *supported* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of L01](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Two senses, one event
+
+#### Exercise 1 (Basic)
+
+**A book by eye and by hand.** The thickness of a book is seen as 52 mm, with an SD of 2, and felt as 57 mm, with an SD of 4 (invented numbers).
+
+**(a)** Find the two reliabilities, the weights and the combined estimate.
+
+**(b)** Find the SD of the estimate, and compare it with the other two.
+
+**(c)** With steamed glasses, the SD of the eye is 8. What are the estimate and its SD? Which sense dominates now?
+
+**(d)** At which SD of the eye do both senses count the same, and what is the estimate then?
+
+**(e)** Judge: "Sight always wins over touch."
+
+::: {.solucion}
+**Answer:** (a) reliabilities $\frac{1}{4}$ and $\frac{1}{16}$, weights 0.8 and 0.2, estimate 53 mm; (b) 1.79 mm, less than either; (c) 56 mm, SD 3.58 mm, and touch dominates; (d) at an SD of 4, and 54.5 mm; (e) too strong.
+
+**(a)** The reliability of the eye is $\frac{1}{2^2} = \frac{1}{4}$ and that of the hand is $\frac{1}{4^2} = \frac{1}{16}$. Their sum is
+
+$$
+\begin{aligned}
+\frac{1}{4} + \frac{1}{16} &= \frac{5}{16}
+\end{aligned}
+$$
+
+A weight is a reliability over that sum. For the eye, and then for the hand:
+
+$$
+\begin{aligned}
+\frac{1}{4} \div \frac{5}{16} &= 0.8
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{1}{16} \div \frac{5}{16} &= 0.2
+\end{aligned}
+$$
+
+Each weight multiplies its measurement:
+
+$$
+\begin{aligned}
+0.8 \cdot 52 + 0.2 \cdot 57 &= 41.6 + 11.4 \\
+&= 53
+\end{aligned}
+$$
+
+The estimate, 53 mm, is nearer to what the eye measured, because the eye has the smaller SD here.
+
+**(b)** The reliabilities add, and the SD is one over the root of the sum:
+
+$$
+\begin{aligned}
+\frac{1}{\sqrt{\frac{5}{16}}} &= \sqrt{3.2} \\
+&\approx 1.79
+\end{aligned}
+$$
+
+It is less than 2 and less than 4: the two together are more precise than either alone.
+
+**(c)** The reliability of the eye falls to $\frac{1}{8^2} = \frac{1}{64}$, and that of the hand is still $\frac{1}{16} = \frac{4}{64}$. The sum is $\frac{5}{64}$, so the weights are now 0.2 for the eye and 0.8 for the hand.
+
+$$
+\begin{aligned}
+0.2 \cdot 52 + 0.8 \cdot 57 &= 10.4 + 45.6 \\
+&= 56
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{1}{\sqrt{\frac{5}{64}}} &= \sqrt{12.8} \\
+&\approx 3.58
+\end{aligned}
+$$
+
+Touch dominates: it has the larger weight.
+
+**(d)** Both count the same when the reliabilities are equal, so when the SD of the eye is that of the hand, 4. Each weight is then 0.5:
+
+$$
+\begin{aligned}
+0.5 \cdot 52 + 0.5 \cdot 57 &= 54.5
+\end{aligned}
+$$
+
+**(e)** **Too strong.** In (c) touch counts more. A version that fits: "Sight wins over touch when it is the more reliable."
+:::
+
+#### Exercise 2 (Intermediate)
+
+**Is it that dog?** A bark is heard, with an SD of 8 degrees, and a dog is seen, with an SD of 6 (invented numbers). If the two have one source, the gap between them follows a bell curve, with these heights:
+
+| gap (degrees) | 0 | 10 | 20 | 30 |
+|---|---|---|---|---|
+| height, one source | 0.04 | 0.024 | 0.0054 | 0.00044 |
+
+If they have two sources, every gap up to 50 degrees on either side is equally likely, with a height of 0.01.
+
+**(a)** What is the SD of the gap with one source?
+
+**(b)** Before the signals come, one source and two are equally probable. Find the ratio and the probability of one source at a gap of 10 and at a gap of 20.
+
+**(c)** In a street with many dogs, the odds of one source before the signals are 1 to 3. What is the probability of one source at a gap of 10?
+
+**(d)** At which of the four gaps, in the setting of (b), is one source the more probable?
+
+**(e)** Judge: "The bark is 20 degrees from the dog, so it is another dog."
+
+::: {.solucion}
+**Answer:** (a) 10 degrees; (b) at gap 10, ratio 2.4 and 71%, and at gap 20, ratio 0.54 and 35%; (c) 44%; (d) at 0 and 10, not at 20 or 30; (e) too strong.
+
+**(a)** The squares of the SDs add, not the SDs:
+
+$$
+\begin{aligned}
+\sqrt{8^2 + 6^2} &= \sqrt{64 + 36} \\
+&= 10
+\end{aligned}
+$$
+
+**(b)** The likelihood ratio is the height with one source over the height with two. The odds before are 1, so the odds after are the ratio. At a gap of 10:
+
+$$
+\begin{aligned}
+\frac{0.024}{0.01} &= 2.4
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{2.4}{1 + 2.4} &\approx 0.71
+\end{aligned}
+$$
+
+At a gap of 20:
+
+$$
+\begin{aligned}
+\frac{0.0054}{0.01} &= 0.54
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{0.54}{1 + 0.54} &\approx 0.35
+\end{aligned}
+$$
+
+**(c)** The ratio at a gap of 10 is still 2.4, and the odds before are $\frac{1}{3}$:
+
+$$
+\begin{aligned}
+2.4 \cdot \frac{1}{3} &= 0.8
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{0.8}{1 + 0.8} &\approx 0.44
+\end{aligned}
+$$
+
+The same bark and the same dog, and one source is now the less probable of the two.
+
+**(d)** With equal odds before, one source is the more probable where its height is above 0.01: at 0 (0.04) and at 10 (0.024), not at 20 (0.0054) or 30 (0.00044).
+
+**(e)** **Too strong.** At a gap of 20, one source keeps a probability of 35%. A version that fits: "Another dog is more probable."
+:::
+
+## An experience without its stimulus
+
+#### Exercise 3 (Intermediate)
+
+**Three letters, two days.** Three invented people chose a color for the letters M, S and T, and chose again on another day. Each color is (red, green, blue), from 0 to 1.
+
+| person | day | M | S | T |
+|---|---|---|---|---|
+| Dora | 1 | (0.2, 0.7, 0.1) | (0.9, 0.6, 0.2) | (0.4, 0.2, 0.7) |
+| Dora | 2 | (0.3, 0.7, 0.2) | (0.7, 0.7, 0.2) | (0.4, 0.3, 0.7) |
+| Eli | 1 | (0.9, 0.1, 0.2) | (0.2, 0.8, 0.3) | (0.5, 0.5, 0.9) |
+| Eli | 2 | (0.1, 0.7, 0.8) | (0.8, 0.3, 0.2) | (0.6, 0.3, 0.1) |
+| Fay | 1 | (0.3, 0.8, 0.4) | (0.3, 0.8, 0.4) | (0.3, 0.8, 0.4) |
+| Fay | 2 | (0.3, 0.7, 0.4) | (0.3, 0.7, 0.4) | (0.3, 0.7, 0.4) |
+
+The color of each letter on day 1 was also compared with those of the other two letters on day 2. The mean of those differences is 1.03 for Dora and 0.77 for Eli.
+
+**(a)** For each person, find the difference of each letter with itself, from day 1 to day 2, and the mean of the three.
+
+**(b)** Without a new calculation, what is Fay's mean difference between a letter and the others?
+
+**(c)** Who has steady pairings, who has a habit, and who guesses?
+
+**(d)** Judge: "Dora's answers stay the same, so she sees the colors."
+
+::: {.solucion}
+**Answer:** (a) Dora 0.20, 0.30, 0.10, mean 0.20; Eli 2.00, 1.20, 1.10, mean 1.43; Fay 0.10 for every letter, mean 0.10; (b) 0.10, the same as with itself; (c) Dora has steady pairings, Fay a habit, and Eli guesses; (d) too strong.
+
+**(a)** Take the difference of each light without its sign, and add the three:
+
+| person, letter | red | green | blue | difference |
+|---|---|---|---|---|
+| Dora, M | 0.1 | 0 | 0.1 | 0.20 |
+| Dora, S | 0.2 | 0.1 | 0 | 0.30 |
+| Dora, T | 0 | 0.1 | 0 | 0.10 |
+| Eli, M | 0.8 | 0.6 | 0.6 | 2.00 |
+| Eli, S | 0.6 | 0.5 | 0.1 | 1.20 |
+| Eli, T | 0.1 | 0.2 | 0.8 | 1.10 |
+| Fay, each letter | 0 | 0.1 | 0 | 0.10 |
+
+The means of Dora and of Eli:
+
+$$
+\begin{aligned}
+\frac{0.20 + 0.30 + 0.10}{3} &= 0.20
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{2.00 + 1.20 + 1.10}{3} &\approx 1.43
+\end{aligned}
+$$
+
+If you keep the signs, differences cancel. Dora's S would give $-0.2 + 0.1 + 0 = -0.1$, as if the color had moved less than it did.
+
+**(b)** On each day all her letters have one color, so a letter against another letter is the same comparison as a letter against itself: 0.10.
+
+**(c)** Compare the two means of each person:
+
+| person | with itself | with the other letters |
+|---|---|---|
+| Dora | 0.20 | 1.03 |
+| Eli | 1.43 | 0.77 |
+| Fay | 0.10 | 0.10 |
+
+- **Dora: steady pairings.** Each letter stays near its own color and far from those of the others.
+- **Fay: a habit.** Her answers have the smallest difference of the three, but they do not depend on the letter.
+- **Eli: a guess.** His letters are no nearer to themselves than to the others.
+
+The smallest difference alone does not find the clearest case: it is Fay's.
+
+**(d)** **Too strong.** A list learned by heart would give the same answers. A version that fits: "Her pairings are steady on these two days."
+:::
+
+#### Exercise 4 (Intermediate)
+
+**Heard, combined, or evoked?** Five invented reports:
+
+- **P:** beside a running fan, he heard the telephone ring twice this week. The telephone's log shows no call.
+- **Q:** at a talk, she hears the voice come from the speaker's mouth. The one loudspeaker is at one side of the room.
+- **R:** since childhood, Tuesdays are green for him, always the same green, without trying.
+- **S:** since childhood, when she sees a cheek being stroked, she feels it on her own cheek.
+- **T:** asked for the color of each day of the week, he makes up a list. A week later, the list is another one.
+
+**(a)** For each report, say whether it is a false alarm, two real signals combined, synesthesia, or none of these, and name the stimulus that was there.
+
+**(b)** What one further observation would test your answer for P, and what one for R?
+
+**(c)** What would show that Q combines the two signals, and does not only suppose where the voice comes from?
+
+**(d)** Judge: "P heard a sound that was not there, so P is ill."
+
+::: {.solucion}
+**Answer:** (a) P a false alarm, Q two real signals combined, R and S synesthesia, T none of these; (b) for P, reports in noise and in quiet, and for R, the colors asked again, without notice; (c) with closed eyes the voice moves toward the loudspeaker; (d) not supported.
+
+**(a)**
+
+| report | what it is | the stimulus that was there |
+|--|-----|-----|
+| P | a false alarm | the noise of the fan |
+| Q | two real signals combined | the voice and the moving lips |
+| R | synesthesia | a day of the week |
+| S | synesthesia, of the kind called mirror-touch | a touch that is seen |
+| T | none of these | the question he was asked |
+
+T's colors were made up on request and are not steady, so they are no sign of synesthesia.
+
+**(b)** For P: does he report more rings in noise than in quiet, with no call in either? A false alarm drawn from the noise should come more often with the noise. For R: ask him the colors of the days again, without notice, after some months. Steady pairings should come back the same.
+
+**(c)** Ask her to close her eyes. If sight was moving the voice, it moves toward the loudspeaker when the lips are gone. If she only supposed that a speaker's voice comes from his mouth, closing her eyes would change nothing in what she hears.
+
+**(d)** **Not supported.** A false alarm is no diagnosis, and healthy people have them:
+
+- In one study, 14 of 44 undergraduate students who listened to noise pressed a button for a song that was not there [supported]{.evidence key="c08"} ([the study](https://doi.org/10.1016/s0005-7916(01)00029-5)).
+- In another, 145 of 704 young people reported hearing speech in noise, and this was not associated with mild psychotic experiences [supported]{.evidence key="c09"} ([the study](https://doi.org/10.1371/journal.pone.0183695)).
+:::
+
+## The relay
+
+#### Exercise 5 (Basic)
+
+**A burn, a rub, a brake.** Use the lesson's model, with invented numbers. After a small burn the nociceptors send 80 spikes a second. Rubbing the skin around it makes the touch fibers send 50. The brake is 25.
+
+**(a)** What does the relay send on with neither rubbing nor brake?
+
+**(b)** What does it send on with rubbing alone, and with rubbing and the brake?
+
+**(c)** While the skin is rubbed, how large must the brake be for the relay to send nothing?
+
+**(d)** The person expects relief, and the brake rises from 25 to 40 while the skin is rubbed. What does the relay send on now, and what do the nociceptors send?
+
+**(e)** Judge: "Rubbing keeps the skin from sending the signal."
+
+::: {.solucion}
+**Answer:** (a) 80 spikes a second; (b) 55 and 30; (c) 55, or more; (d) the relay 15, the nociceptors still 80; (e) not supported.
+
+**(a)** Nothing is taken away, so the relay sends on all 80.
+
+**(b)** Touch takes away half of its own spikes. With rubbing alone:
+
+$$
+\begin{aligned}
+80 - \frac{50}{2} &= 80 - 25 \\
+&= 55
+\end{aligned}
+$$
+
+With the brake as well:
+
+$$
+\begin{aligned}
+80 - \frac{50}{2} - 25 &= 55 - 25 \\
+&= 30
+\end{aligned}
+$$
+
+**(c)** While the skin is rubbed, 55 are left for the brake to take. A brake of 55 leaves 0. A larger one would give a negative number, and then the relay sends 0: there is no negative number of spikes.
+
+**(d)**
+
+$$
+\begin{aligned}
+80 - \frac{50}{2} - 40 &= 55 - 40 \\
+&= 15
+\end{aligned}
+$$
+
+The nociceptors still send 80. The brake acts on the relay, not on the skin.
+
+**(e)** **Not supported.** In the model the nociceptors send the same 80 with rubbing and without it. In people, touch during a painful heat pulse reduced the pain and also a reflex of the brainstem that comes before the signal reaches the cortex, so touch is likely to have acted below the cortex, on the signal's way up
+[supported]{.evidence key="c24"} ([the study](https://doi.org/10.1097/j.pain.0000000000000253)).
+:::
+
+#### Exercise 6 (Intermediate)
+
+**The amplifier and the brake.** Another nociceptor of the model has an amplifier that triples the push of the skin. Over 15 mV, each mV gives 4 spikes a second. There is no touch in this exercise.
+
+**(a)** How many spikes a second does it send at pushes of 4, 8 and 18 mV, with the amplifier and without it?
+
+**(b)** Without the amplifier, and with a brake of 20, what does the relay send on at the same three pushes? And when a drug blocks that brake?
+
+**(c)** What does the relay send on at a push of 30 mV, without the amplifier and with the brake?
+
+**(d)** A real finding: in one woman without the channel Nav1.7, naloxone, a drug that blocks opioid receptors, raised the share of painful heat pulses that she detected from 0 to 80% [supported]{.evidence key="c35"} ([the study](https://doi.org/10.1038/ncomms9967)). On which part of the model would the drug act?
+
+**(e)** Judge two sentences about her:
+
+1. "So her nociceptors sent nothing."
+2. "The lost amplifier and the brake explain why she feels no pain at all."
+
+::: {.solucion}
+**Answer:** (a) with the amplifier 0, 36, 156, and without it 0, 0, 12; (b) with the brake 0, 0, 0, and with the brake blocked 0, 0, 12; (c) 40; (d) on the brake; (e) 1 not supported, 2 too strong.
+
+**(a)** Multiply the push, take away the 15 mV of the threshold, and count 4 spikes for each mV that is left:
+
+| push (mV) | amplified (mV) | spikes, with it | spikes, without it |
+|---|---|---|---|
+| 4 | 12 | 0 | 0 |
+| 8 | 24 | 36 | 0 |
+| 18 | 54 | 156 | 12 |
+
+For example, at a push of 18 with the amplifier, and then without it:
+
+$$
+\begin{aligned}
+4(3 \cdot 18 - 15) &= 4 \cdot 39 \\
+&= 156
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+4(18 - 15) &= 12
+\end{aligned}
+$$
+
+**(b)** The brake is taken from the spikes, not from the push. At pushes of 4 and 8 there are no spikes to pass on. At 18, $12 - 20$ is negative, so the relay sends 0. With the brake blocked, the relay sends on what the nociceptor sends: 0, 0 and 12.
+
+**(c)**
+
+$$
+\begin{aligned}
+4(30 - 15) - 20 &= 60 - 20 \\
+&= 40
+\end{aligned}
+$$
+
+A strong push still gets through.
+
+**(d)** On the brake. The drug blocks the receptors of the body's own opioids, which the model has as a part of the brake.
+
+**(e)**
+
+1. **Not supported.** With the brake blocked, something got through, so something was being sent.
+2. **Too strong.** In the model a strong push still gets through, so these two parts alone do not give "no pain at all". She is also one person. Of two men without the channel tested later, one responded to naloxone as she did, and the other did not
+   [supported]{.evidence key="c57"} ([the study](https://doi.org/10.1016/j.neuron.2021.03.012)). And a study of three people without it found no C-fiber nociceptors in recordings from their nerves
+   [supported]{.evidence key="c36"} ([the study](https://doi.org/10.1016/j.neuron.2019.01.047)). A version that fits: "Both could take part."
+:::
+
+## Where does the pain stop?
+
+#### Exercise 7 (Intermediate)
+
+**Four people, four places.** All four are invented.
+
+| person | history | findings |
+|--|-----|-------|
+| A | never a pain in his life; does not sweat in the heat | feels cotton on the skin; a nerve biopsy shows few thin fibers |
+| B | never a pain in her life; sweats; cannot smell coffee | feels cotton on the skin; the biopsy shows all types of fiber |
+| C | a stroke at 60 | tells sharp from blunt everywhere; leaves the hand under the pin and shows no emotional reaction |
+| D | an injury of the spinal cord, in the middle of the back | below it, no pain on the right side and no fine touch on the left |
+
+**(a)** For each person, where between the skin and the response does it fail?
+
+- nociceptors that did not develop, or died early
+- nociceptors that do not answer to harm
+- the way up
+- what is done with the signal
+
+**(b)** Which tests separate A from B?
+
+**(c)** In whom is the pin still detected, and the usual reaction missing? Is this a case of pain without harm? If not, what on the concept page is?
+
+**(d)** On which side of the cord is D's injury? Use the crossings of Lesson 1.
+
+**(e)** Judge: "All four have congenital insensitivity to pain."
+
+::: {.solucion}
+**Answer:** (a) A nociceptors missing, B nociceptors that do not answer, C what is done with the signal, D the way up; (b) sweating and the biopsy; (c) in C, and it is not; the study with hypnosis is; (d) on the left; (e) too strong.
+
+**(a)**
+
+- **A:** nociceptors that did not develop, or died early. The biopsy shows few thin fibers.
+- **B:** nociceptors that do not answer to harm. Her nerve has its fibers. How many endings reach the skin was not looked at.
+- **C:** what is done with the signal. Sharp is told from blunt, so the signal arrives.
+- **D:** the way up. The injury cuts pathways in the cord.
+
+**(b)** Sweating and the nerve biopsy. Smell does not separate them, because A's was not tested. B's loss fits the kind caused by loss of the channel Nav1.7 (gene SCN9A), where the usual additional feature is an absent sense of smell
+[established]{.evidence key="c31"} ([the review](https://doi.org/10.1093/bmb/ldaa003)).
+
+**(c)** In C. No reaction is not the same as no detection: C tells sharp from blunt, and what is missing is the withdrawal and the emotional reaction. This can be so in pain asymbolia: in one report, six people with damage to one hemisphere, which included the insula in all of them, had no primary sensory deficit,
+yet did not withdraw from painful stimuli, and their emotional reactions were absent or inadequate [supported]{.evidence key="c37"} ([the report](https://doi.org/10.1002/ana.410240109)).
+
+It is not pain without harm. It separates detection from reaction. Pain without a harmful stimulus is in the study with hypnosis, where a suggestion was used to create an experience of pain with no such stimulus [supported]{.evidence key="c52"}
+([the study](https://doi.org/10.1016/j.neuroimage.2004.04.033); [section 3 of the concept page](l08_concept_multisensory_integration_pain.qmd#c3-pain)).
+
+**(d)** On the left. The pathway of pain crosses where it enters the cord, so an injury on the left takes pain from the right side of the body below it. The pathway of fine touch crosses only at the bottom of the medulla, so in the cord it is still on its own side, and the left injury takes touch from the left.
+
+**(e)** **Too strong.** C and D lost something later in life, and "congenital" means from birth. A version that fits: "Two of the four, A and B, fit it."
+:::
+
+## Case file
+
+#### Exercise 8 (Advanced)
+
+**Case file: painless at 66.** This is a published case ([the published report](https://doi.org/10.1016/j.bja.2019.02.019); open it last, it gives the results away). A woman of 66 needed no pain relief but paracetamol after a hand operation known to be painful [supported]{.evidence key="c38"} (the same report).
+
+**(1)** Write your hypothesis, and which result would change it:
+
+- **(i)** nociceptors are missing
+- **(ii)** nociceptors are there and do not answer
+- **(iii)** the signal is lowered on its way
+- **(iv)** the pain is felt, and there is no reaction to it
+
+Then open the four results one at a time. After each one, decide what it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: what she reports"}
+She reported painless burns and cuts, and often smelled her burning flesh before she noticed the injury. She also reported a painless fracture of the wrist, and said that she sweats normally in warm conditions (the same report).
+
+**What does it speak for, and against?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks against (iv): she does not report a pain that leaves her indifferent, she reports no pain. Two things in this result also speak against the two kinds of insensitivity to pain in the lesson's table; question (2) asks which. They do not speak against every form of (i) or (ii).
+:::
+
+::: {.solucion title="Result 2: the examination, at 67"}
+She had many scars on her arms and hands. Tests showed that she was less sensitive to painful heat in her hands and feet [supported]{.evidence key="c39"} (the same report).
+
+**What does it speak for, and against?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks against (iv) again: in a test, too, it is the detection of painful heat that is lowered, not only the reaction. It does not tell (ii) from (iii). Nociceptors that answer less, and a signal lowered on its way, would both give this result.
+:::
+
+::: {.solucion title="Result 3: her genes"}
+Reading her genes found four candidate changes, none of them considered likely to be the cause. A second method found a small deletion of DNA just after the gene FAAH. She also carries a common variant that lowers the activity of that gene's enzyme [supported]{.evidence key="c40"} (the same report).
+
+**What does it speak for, and against?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It is a new lead: neither of the two kinds in the lesson's table involves this gene. It does not yet say where between the skin and the response the signal is lost.
+:::
+
+::: {.solucion title="Result 4: her blood, and her family"}
+The enzyme of FAAH breaks down anandamide, a substance of the body that acts on cannabinoid receptors. In her blood, anandamide was 70% higher than in four other people. Her mother and her daughter, who are not affected, do not carry the deletion. Her son carries it, without the variant, and reports some insensitivity to pain
+[supported]{.evidence key="c41"} (the same report).
+
+**What does it speak for, and against?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 4"}
+It speaks for a signal that is lowered: in this family the deletion goes with less sensitivity to pain. But these are four people, and the result does not say what the receptors do to the signal, nor where. So it does not tell (ii) from (iii).
+:::
+
+Now answer the rest.
+
+**(2)** In the lesson's table ([section 4 of the concept page](l08_concept_multisensory_integration_pain.qmd#c4-cip)), the kind linked to the gene NTRK1 has no sweating and few thin fibers in a nerve biopsy. The kind linked to SCN9A usually has no sense of smell. Which report of hers speaks against each kind?
+
+**(3)** Judge: "Never feeling pain keeps her safe."
+
+**(4)** Judge: "This case proves that raising anandamide abolishes pain."
+
+**(5)** Fill in the lesson's four rows for her: symptoms and signs; syndrome; etiology; mechanism.
+
+::: {.solucion}
+**Answer:** (1) a lowered signal fits best at the end, and no result says where it is lowered; (2) the sweating speaks against NTRK1, and smelling the burn against SCN9A; (3) not supported; (4) too strong; (5) in the table below.
+
+**(1)** Your first hypothesis was open: an operation that needs little relief excludes none of the four. The results speak against (iv) and bring a lead that would lower the signal, at the nociceptors (ii) or on the way (iii). Nothing here excludes every form of (i): none of the four results looks at her nerve fibers. But the only lead points to a lowered signal, not to missing nociceptors. The four hypotheses are this lesson's, not the authors'.
+
+**(2)** She sweats normally, which speaks against the NTRK1 kind. She smells her burning flesh, which speaks against the SCN9A kind. The second is the weaker evidence, because the loss of smell is usual there, not certain.
+
+**(3)** **Not supported.** She had burns, cuts and a fracture, all painless, and noticed some of them late.
+
+**(4)** **Too strong.** She is one person, and nobody assigned her a level of anandamide, so something else that she carries could be the cause. Trials of drugs that block FAAH had also been unsuccessful when the case was published [supported]{.evidence key="c42"} (the same report). A version that fits: "In this woman a higher level goes with less pain." A case that agrees with an explanation does not prove it.
+
+**(5)**
+
+| question | in this case |
+|---|--------|
+| symptoms and signs | painless injuries (what she reports); less sensitive to painful heat (what the examination finds) |
+| syndrome | insensitivity to pain |
+| etiology | proposed, in one family: genetic, a deletion near FAAH together with a variant of it |
+| mechanism | proposed: less activity of the enzyme FAAH, so more anandamide |
+
+The syndrome is the same word as for NTRK1 and SCN9A, and the proposed cause is another: one syndrome can have several causes.
+:::
+
+## Judge a result
+
+#### Exercise 9 (Advanced)
+
+**Can a scan show pain?** A brain pattern that tracks nociceptive pain was tested over 20 studies. During painful stimulation it was positive in 575 of 603 healthy people [supported]{.evidence key="c44"} ([the analysis](https://doi.org/10.1001/jamaneurol.2018.2017)). Suppose, for this exercise only, that it is also positive in 20 of 100 scans without pain.
+
+**(a)** What is the likelihood ratio of a positive scan?
+
+**(b)** What is the probability of pain after a positive scan, if before it was 1 in 2? And if it was 1 in 10?
+
+**(c)** In the same studies, placebo treatments lowered the pain reported by 0.66 SD, and the pattern by 0.08 SD [supported]{.evidence key="c45"} (the same analysis). Give two explanations. What does the report measure, and what does the pattern measure?
+
+**(d)** Judge three sentences:
+
+1. "His scan is positive, so he is in pain, although he says that he is not."
+2. "The placebo hardly changed the pattern, so it did not change the pain."
+3. "In these studies, people given a placebo reported less pain, on average."
+
+::: {.solucion}
+**Answer:** (a) about 4.8; (b) 83% and 35%; (c) the placebo acts mostly on steps that the pattern does not follow, or people report less than they feel; (d) 1 too strong, 2 not supported, 3 fits the evidence.
+
+**(a)** The share of positive scans with pain, over the share without pain:
+
+$$
+\begin{aligned}
+\frac{575}{603} \div \frac{20}{100} &\approx 4.8
+\end{aligned}
+$$
+
+**(b)** A probability of 1 in 2 is odds of 1, so the odds after are 4.8:
+
+$$
+\begin{aligned}
+\frac{4.8}{1 + 4.8} &\approx 0.83
+\end{aligned}
+$$
+
+A probability of 1 in 10 is odds of 1 to 9:
+
+$$
+\begin{aligned}
+4.8 \cdot \frac{1}{9} &\approx 0.53
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{0.53}{1 + 0.53} &\approx 0.35
+\end{aligned}
+$$
+
+The same positive scan gives 83% or 35%, depending on what was known before.
+
+**(c)** Two explanations:
+
+- **The placebo acts mostly on steps that the pattern does not follow.** This is the authors' reading: placebo treatments affect pain largely independently of the processing of the signals from the body.
+- **People report less than they feel,** for example because they expect to be better. It is difficult to tell an effect of a placebo on what patients report from biased reporting [established]{.evidence key="c46"} ([the review](https://doi.org/10.1002/14651858.CD003974.pub3)).
+
+A later analysis of the same data looked at the whole brain and found small, widespread reductions of pain-related activity under placebo [supported]{.evidence key="c56"} ([the later analysis](https://doi.org/10.1038/s41467-021-21179-3)). So the brain's response did change a little.
+
+The report is what a person says of the experience. The pattern is a brain response that goes with nociception. Neither one is the pain itself.
+
+**(d)**
+
+1. **Too strong.** A version that fits: "A positive scan makes pain more probable." How probable depends on what was known before, as in (b), and his own report counts: a person's report of pain should be respected, and pain cannot be inferred solely from activity in sensory neurons
+   [established]{.evidence key="c22"} ([the definition of pain](https://doi.org/10.1097/j.pain.0000000000001939)). To say the same of a brain pattern is this lesson's own step, not the definition's.
+2. **Not supported.** The pain reported fell, and pain-related activity over the whole brain fell a little. A pattern that stays almost the same does not show that the pain did.
+3. **Fits the evidence.** It says what was reported, in these studies, and on average.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**Weights from the SD, not from its square** (Exercise 1). "The reliabilities are $\frac{1}{2}$ and $\frac{1}{4}$, so the book is 53.7 mm thick."
+
+Incorrect: those are $\frac{1}{\text{SD}}$. A reliability is $\frac{1}{\text{SD}^2}$.
+
+Right: $\frac{1}{4}$ and $\frac{1}{16}$, which give weights of 0.8 and 0.2, and 53 mm.
+:::
+
+::: {.error-comun}
+**The odds before, left out** (Exercise 2). "The gap is 10 degrees, so one source has a probability of 71%, in the street with many dogs too."
+
+Incorrect: 71% holds when one source and two are equally probable before. In that street the odds before are 1 to 3.
+
+Right: odds of $2.4 \cdot \frac{1}{3} = 0.8$, and a probability of 44%.
+:::
+
+::: {.error-comun}
+**Touch taken away whole** (Exercise 5). "With rubbing and the brake, the relay sends on $80 - 50 - 25 = 5$."
+
+Incorrect: in the model, touch takes away half of its spikes, not all of them.
+
+Right: $80 - 25 - 25 = 30$ spikes a second.
+:::
+
+::: {.error-comun}
+**The scan read backward** (Exercise 9). "The pattern is positive in 95% of the people in pain, so after a positive scan the probability of pain is 95%."
+
+Incorrect: 95% is the share of positive scans among people in pain. The question asks for the share of pain among positive scans, and that depends on how probable pain was before.
+
+Right: 35%, if pain had a probability of 1 in 10 before the scan.
+:::
+
+**Special case: two equal SDs.** Two measurements with the same SD have equal weights, so their combined estimate is their plain mean, as in part (d) of Exercise 1.

@@ -1,0 +1,512 @@
+---
+title: "Multisensory Integration and Pain: When Senses Combine, and When Harm Is Not Felt"
+unit: "II"
+lesson: 8
+type: concept
+tags: [hearing, multisensory integration, ventriloquism, common source, auditory pareidolia, synesthesia, nociception, pain, congenital insensitivity to pain]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Combine** two senses: (a) compute the combined estimate and its SD from two measurements; (b) compute how probable one common source is, and say when the two are better kept apart. *(Apply)*
+- **Analyze** an experience that no matching stimulus explains: (a) tell a false alarm, a combination of two real signals and synesthesia apart; (b) from choices made on two days, tell a steady pairing from a habit or a guess. *(Analyze)*
+- **Analyze** a loss of pain: (a) from tests and history, tell where between the skin and the response it arises; (b) keep nociception, pain, and what a person says or does apart. *(Analyze)*
+- **Use** a model of the first two steps of pain: (a) compute what the spinal relay sends on, given nociceptor, touch and brake; (b) damage one part, predict which stimuli still get through, and say what the model does not explain. *(Apply)*
+- **Evaluate** a claim about the senses or pain: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 7 asked what gets through, of all that reaches the senses. This lesson asks what is made of it: how signals that got through are put together, and what happens when one of them, the signal of harm, does not get through.
+
+> **Practice:** [Lab — Multisensory Integration and Pain](l08_lab_multisensory_integration_pain.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u02_perception/l08_lab_multisensory_integration_pain.ipynb) ·
+> [Exercises with solutions](l08_exercises_multisensory_integration_pain.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with Steps 1 and 2 of the lab where the page calls for them, and closes with the
+> **Key points**. The two parts marked *Read later*, section 5, the closing sections from **To read later** on, Steps 3 to 5, the lab's two exercises and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+Three ideas of Lessons 7, 5 and 1 come back here. Answer before you open the box.
+
+1. From Lesson 7: a watcher reports fewer signals than an hour ago. What else do you need, to tell whether the watcher separates them less well?
+2. From Lesson 5: an estimate averages a measurement and what is usual. What sets the weights?
+3. From Lesson 1: where do the pathways of touch and of pain cross?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. The false alarms.
+2. The reliability of each one, $\frac{1}{\text{SD}^2}$.
+3. Touch at the bottom of the medulla; pain in the cord, about where it enters.
+:::
+
+## Why this matters {#why-this-matters}
+
+In a film the voice comes from a speaker at the side of the room, and you hear it from the actor's mouth. In a kitchen, a woman smells something burning, looks down, and finds that it is her own hand. Both scenes are invented.
+
+Answer before you read on: where is the voice, and where is the pain?
+
+The voice is heard at a place where no sound is made. The hand is burned, and no pain is felt. The two scenes share one idea: a percept is worked out from signals, not read off them. Section 1 returns to the voice, and sections 3 and 4 to the hand.
+
+This page gives no medical advice.
+
+## 1. Two senses, one event
+
+### Where is a sound? {#c1-ear}
+
+Close your eyes, and let someone snap their fingers. You can point to the place. Did the ear tell you where it was?
+
+Not by itself. The **cochlea** is the coiled part of the inner ear where sound becomes a signal of nerve cells. Its **hair cells** bend with the movement of a membrane. Bending opens ion channels, the cell's voltage rises, as [open channels can make it do](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c1-target), and nerve impulses follow. Each place of the membrane moves with its own frequency [established]{.evidence key="c01"} ([OpenStax 14.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception)). So the cochlea reports *which* frequencies are in the sound. It does not report where the sound is.
+
+From there the signal climbs, from station to station [established]{.evidence key="c02"} ([OpenStax 14.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing)).
+
+```{mermaid}
+%%| label: fig-hearing
+%%| fig-cap: "The route of hearing, from the ear to the cortex."
+%%| fig-alt: "Five boxes from left to right, joined by arrows: cochlea, in the inner ear; cochlear nuclei, in the medulla; inferior colliculus, in the midbrain; medial geniculate, in the thalamus; auditory cortex, in the temporal lobe."
+%%{init: {"flowchart": {"nodeSpacing": 20, "rankSpacing": 25, "padding": 8}}}%%
+flowchart LR
+  A["cochlea<br>(inner ear)"] --> B["cochlear<br>nuclei<br>(medulla)"]
+  B --> C["inferior<br>colliculus<br>(midbrain)"]
+  C --> D["medial<br>geniculate<br>(thalamus)"]
+  D --> E["auditory<br>cortex<br>(temporal lobe)"]
+```
+
+@fig-hearing in words: the cochlea, then the cochlear nuclei in the medulla, the inferior colliculus in the midbrain, the medial geniculate, which is a nucleus of the thalamus, and the **auditory cortex** in the temporal lobe. Like the pathways of Lesson 1, it is an ordered chain of places.
+
+Where a sound is has to be worked out. How far to one side it is comes from comparing the two ears, in the brainstem: the sound reaches them at slightly different times and with different loudness [established]{.evidence key="c03"} ([OpenStax 14.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing)). How high it is comes from another cue: the outer ear changes the spectrum of the sound, the mix of its frequencies [established]{.evidence key="c55"} ([review of sound localization](https://doi.org/10.1146/annurev.ps.42.020191.001031)).
+
+How different are the times? Take a toy head: two ears $0.2$ m apart, nothing between them, and a far source at an angle $\theta$ to one side of straight ahead. Sound travels at $340$ m/s. It has a little farther to go to the far ear, so the near ear is ahead by
+
+$$
+\text{lead} = \frac{\text{distance between the ears} \times \sin\theta}{\text{speed of sound}}
+$$
+
+At $30$ degrees that is $\frac{0.2 \times 0.5}{340}$ of a second, or $0.29$ ms. At $90$ degrees, straight to the side, it is $\frac{0.2 \times 1}{340}$ of a second, or $0.59$ ms: less than a thousandth of a second.
+
+The toy also shows a limit. The sine of $150$ degrees is the sine of $30$, so a source in front and one behind can give the same lead. Front or back needs another cue.
+
+A difference this small is hard to measure exactly, so a sound's place comes with an error. For the next example, the lesson takes an SD of $4$ degrees.
+
+### Two measurements, one estimate {#c1-combine}
+
+Back to the film. The ears say one place, the eyes another. Which should you believe?
+
+Both, but not equally. Average the two, and let the more reliable one pull harder. This is the average of [Lesson 5](l05_concept_visual_pathways_perception.qmd#c3-guess), with a second sense where the usual value was. Putting signals of different senses together into one percept is **multisensory integration**, and the average is the **combined estimate**.
+
+An invented film, with places in degrees to the right of straight ahead. The voice is measured at $5$, with an SD of $4$. The lips are seen at $0$, with an SD of $3$. The reliabilities are $\frac{1}{4^2} = \frac{1}{16}$ for the voice and $\frac{1}{3^2} = \frac{1}{9}$ for the lips. Each weight is a reliability over the sum of the two:
+
+$$
+\begin{aligned}
+\text{sum} &= \frac{1}{16} + \frac{1}{9} = \frac{25}{144} \\[6pt]
+\text{weight of the voice} &= \frac{1}{16} \times \frac{144}{25} = 0.36 \\[6pt]
+\text{weight of the lips} &= \frac{1}{9} \times \frac{144}{25} = 0.64
+\end{aligned}
+$$
+
+The combined estimate is $0.36 \times 5 + 0.64 \times 0 = 1.8$ degrees. The voice has moved from $5$ to $1.8$, toward the lips. The two errors are independent, as in all this lesson, so the reliabilities add: the SD of the estimate is one over the square root of their sum. That is $\sqrt{\frac{144}{25}} = 2.4$ degrees, less than $3$ or $4$: together the two say more than either one.
+
+Now blur the lips, so that their SD is $12$. Nothing else changes.
+
+$$
+\begin{aligned}
+\text{sum} &= \frac{1}{16} + \frac{1}{144} = \frac{10}{144} \\[6pt]
+\text{weight of the voice} &= \frac{1}{16} \times \frac{144}{10} = 0.9 \\[6pt]
+\text{weight of the lips} &= \frac{1}{144} \times \frac{144}{10} = 0.1
+\end{aligned}
+$$
+
+The estimate is $0.9 \times 5 + 0.1 \times 0 = 4.5$ degrees, and its SD is $\sqrt{\frac{144}{10}} \approx 3.79$. Now the voice hardly moves.
+
+![Voice, lips and combined estimate, with sharp lips and with blurred lips.](assets/l08_combine.svg){#fig-combine width="100%" fig-alt="Two panels of bell curves over places from 20 degrees left to 20 degrees right. Sharp lips: the curve of the lips is centered at 0 and is narrower than the voice's, centered at 5; the combined curve, at 1.8, is the narrowest and tallest and lies nearer the lips. Blurred lips: the curve of the lips is very wide and low; the combined curve, at 4.5, almost covers the voice's."}
+
+In @fig-combine a narrow, tall curve is a reliable measurement. In the upper panel the combined curve stands nearer the lips. In the lower one it almost covers the voice's.
+
+In general, for two measurements $m_1$ and $m_2$ of one thing, take each reliability times its measurement, add, and divide by the sum of the reliabilities. If the two errors are independent, the same sum gives the SD:
+
+$$
+r_i = \frac{1}{\text{SD}_i^2} \qquad
+\text{estimate} = \frac{r_1 m_1 + r_2 m_2}{r_1 + r_2} \qquad
+\text{SD} = \frac{1}{\sqrt{r_1 + r_2}}
+$$
+
+::: {.callout-important title="Not 'sight wins'"}
+The more reliable sense pulls harder, whichever it is. Nothing in the rule names sight or hearing.
+:::
+
+Do people do this? A voice heard where the lips move is *ventriloquism*. In the laboratory, with a sharp image, sight captured the sound. With a severely blurred one, the sound captured sight. Places given by both were usually more precise than by either alone [supported]{.evidence key="c04"} ([ventriloquism study](https://doi.org/10.1016/j.cub.2004.01.029)). And people who judged a height by eye and by hand behaved much like this model [supported]{.evidence key="c05"} ([study of sight and touch](https://doi.org/10.1038/415429a)).
+
+**Now run [Step 1 of the lab](l08_lab_multisensory_integration_pain.md#step-1-combine-two-senses).**
+
+### One source, or two? {#c1-common}
+
+The voice at $5$ degrees and the lips at $0$ were taken as one event. What if someone else in the room is speaking?
+
+Then the lips say nothing about the voice, and in the model combining makes its place worse on average. Combine what probably belongs together. That needs the probability of one **common source**, a single thing that sent both signals. It depends on the gap, the distance between the two measured places, and on how probable one source was before.
+
+Keep the sharp lips, and compare two stories about the gap.
+
+**One source.** The true gap is $0$, and the measured one comes from the two errors. Its mean is $0$. It is one measurement minus the other, and the errors are independent, so their squared SDs add:
+
+$$
+\text{SD}_{\text{gap}} = \sqrt{\text{SD}_1^2 + \text{SD}_2^2} = \sqrt{4^2 + 3^2} = 5
+$$
+
+The height of its bell curve at a gap $g$ is
+
+$$
+\text{height} = \frac{1}{5\sqrt{2\pi}}\, e^{-\frac{g^2}{2 \times 5^2}}
+$$
+
+**Two sources.** The lesson assumes that they can be at any gap up to $50$ degrees on either side, all equally likely. That is a flat line over $100$ degrees, so its height is $0.01$ for each degree.
+
+The two heights say how well each story predicts this gap. Their ratio is the likelihood ratio of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes), and
+
+$$
+\text{odds after} = \text{likelihood ratio} \times \text{odds before} \qquad
+\text{probability} = \frac{\text{odds}}{1 + \text{odds}}
+$$
+
+Before the signals come, let one source and two be equally probable. The odds before are then $1$, and the odds after are the ratio itself. At a gap of $5$ degrees the height is $0.048$, the ratio is $\frac{0.048}{0.01} = 4.8$, and the probability of one source is $\frac{4.8}{1 + 4.8} \approx 0.83$.
+
+| Gap, in degrees | Height with one source | Ratio to $0.01$ | Probability of one source |
+|---:|---:|---:|---:|
+| 0 | 0.08 | 8 | 89% |
+| 5 | 0.048 | 4.8 | 83% |
+| 10 | 0.011 | 1.1 | 52% |
+| 15 | 0.00089 | 0.089 | 8% |
+
+The wider the gap, the less probable one source. Where is the voice heard, then? In the model, at a mean: the combined place counts with the probability of one source, and the voice's own measured place with the rest.
+
+- **Gap 5.** The combined place is $1.8$, so the voice is heard at $0.83 \times 1.8 + 0.17 \times 5 \approx 2.3$ degrees.
+- **Gap 15.** The voice is now measured at $15$. The combined place is $0.36 \times 15 = 5.4$, so the voice is heard at $0.08 \times 5.4 + 0.92 \times 15 \approx 14.2$ degrees. It stays almost where it was.
+
+How far the lips move the voice is their *pull*. As a share of the gap it is the weight of the lips, $0.64$, times the probability of one source: $0.64 \times 0.83 \approx 0.53$, or 53% of the gap, at $5$ degrees, and $0.64 \times 0.08 \approx 0.05$, or 5%, at $15$. The wider the gap, the smaller the share.
+
+![How far the lips move the voice, at each gap.](assets/l08_gap.svg){#fig-gap width="100%" fig-alt="The pull in degrees against the gap, from 0 to 30 degrees. A solid curve rises from 0, reaches its top at a gap between 5 and 10, falls, and is almost 0 from a gap of about 20 on. A dashed straight line, for always combining, lies a little above it at small gaps, keeps rising and leaves the picture at the top."}
+
+@fig-gap shows the pull in degrees, not as a share. The dashed line is the pull if the two were always combined. At small gaps the solid curve stays near it. Then it falls: a wider gap leaves more to pull, but one source becomes too improbable.
+
+In people too, the farther apart a sight and a sound are, the smaller the relative influence of the sight on where the sound is heard. A model that infers whether the two have one cause predicts this [supported]{.evidence key="c06"} ([study of causal inference](https://doi.org/10.1371/journal.pone.0000943)).
+
+So, where is the voice of the film? The sound is made at the speaker. The place you hear is an estimate, pulled to the mouth because one source seemed probable.
+
+**Now run [Step 2 of the lab](l08_lab_multisensory_integration_pain.md#step-2-one-source-or-two).**
+
+### Heard with the eyes {#c1-speech}
+
+*Read later.* Do the lips change only where a voice is heard, or also what it says?
+
+In the *McGurk effect* one syllable reaches the ears, another is seen on the lips, and what is perceived differs from both. Not by everyone: among 165 adults it was perceived from 0% to 100% of the time. For single stimuli, 77% of them almost never or almost always perceived it [supported]{.evidence key="c07"} ([study of variability in the McGurk effect](https://doi.org/10.3758/s13423-015-0817-4)).
+
+What would the mean of such a group say? Take a toy group of 10 invented people: 5 always perceive the effect, and 5 never do. The mean is 50%, and no one is near it. A mean can describe nobody: before you read "people perceive it half of the time", ask how the persons are spread.
+
+## 2. An experience without its stimulus
+
+### A song in the noise {#c2-noise}
+
+The voice at the lips was made from two real signals. Can something be heard when there is no signal for it at all?
+
+In a study, 44 undergraduate students listened to white noise. They were told to press a button when they believed they heard a known song, *White Christmas*. The song was not there. Still, 14 of them (32%) pressed at least once, and they scored higher than the others on fantasy proneness and on a hallucination scale [supported]{.evidence key="c08"} ([white-noise study](https://doi.org/10.1016/s0005-7916%2801%2900029-5)). Hearing words or music in noise is **auditory pareidolia**, the ear's version of [the faces in the noise of Lesson 5](l05_concept_visual_pathways_perception.qmd#c3-faces).
+
+It can be understood in the same way, as a false alarm: the evidence reaches the criterion by chance. The chance in one moment may be small, but there are many moments.
+
+A toy: ten separate, independent moments, each with a chance of 4% of a false alarm, a value chosen for this example. One moment passes without a false alarm with probability $0.96$, and all ten do with probability $0.96^{10}$. So
+
+$$
+P(\text{at least one}) = 1 - 0.96^{10} \approx 0.34
+$$
+
+That is 34%. In the toy, a third of a group presses at least once, with nothing unusual in any of them. This holds in the toy, and only there: it does not show why the 14 students pressed.
+
+Nor is such a report a diagnosis. Of 704 young people of the general population, 145 reported hearing speech in white noise at least once. It was not associated with mild psychotic experiences; in patients, an association had been reported [supported]{.evidence key="c09"} ([study of 704 young people](https://doi.org/10.1371/journal.pone.0183695)).
+
+### A letter with a color {#c2-synesthesia}
+
+For some people the letter A is red, every time. Is that an error, as in the noise? And how could anyone else check it?
+
+In **synesthesia** a stimulus of one sense, or a letter or a day, evokes a second, involuntary experience, such as a color. Tests have shown that it is real and automatic [established]{.evidence key="c10"} ([test battery for synesthesia](https://doi.org/10.1016/j.jneumeth.2006.07.012)). Unlike the song, the stimulus is there: the letter is on the page. In a study with objective tests, colored days were the most common kind, and about 1% of people had colored letters or numbers [supported]{.evidence key="c11"} ([study of its prevalence](https://doi.org/10.1068/p5469)).
+
+The experience cannot be seen from outside. What can be measured is how steady the pairings are, each letter with its color. Consistency over time is the key measure in the diagnosis [supported]{.evidence key="c12"} ([study of synesthesia and age](https://doi.org/10.1016/j.neuropsychologia.2017.09.013)). It is not a trait shown in every person with synesthesia.
+
+Here is such a test. A person chooses a color for each letter, and again on another day, without notice. A color is three lights (red, green, blue), each from 0 to 1. Two invented people:
+
+| | A | B | C |
+|---|---|---|---|
+| Ada, day 1 | $(0.9, 0.1, 0.1)$ | $(0.1, 0.2, 0.9)$ | $(0.9, 0.8, 0.1)$ |
+| Ada, day 2 | $(0.9, 0.2, 0.1)$ | $(0.2, 0.2, 0.8)$ | $(0.9, 0.9, 0.2)$ |
+| Bo, day 1 | $(0.9, 0.1, 0.1)$ | $(0.9, 0.1, 0.1)$ | $(0.9, 0.1, 0.1)$ |
+| Bo, day 2 | $(0.8, 0.1, 0.1)$ | $(0.8, 0.1, 0.1)$ | $(0.8, 0.1, 0.1)$ |
+
+The difference between two colors is the sum of the three lights' differences, without sign.
+
+**First, each letter with itself.** For Ada's A it is $0 + 0.1 + 0 = 0.10$; for her B, $0.1 + 0 + 0.1 = 0.20$; for her C, $0 + 0.1 + 0.1 = 0.20$. Their mean is $0.17$. For Bo each letter gives $0.10$. Bo is steadier than Ada. Is he the better candidate, then?
+
+**Second, each letter of day 1 with the other two letters of day 2.** For Ada:
+
+| Day 1 | Day 2 | Difference |
+|---|---|---:|
+| A | B | 1.50 |
+| A | C | 0.90 |
+| B | A | 1.60 |
+| B | C | 2.20 |
+| C | A | 0.60 |
+| C | B | 2.00 |
+
+The mean of these six, the "mixed" difference, is $1.47$. Ada's letters are much closer to themselves than to one another. For Bo the mixed difference is $0.10$, the same as before: his letters do not differ. He gives every letter the same red. That is a habit, not a pairing.
+
+::: {.callout-important title="Two things to ask"}
+Is each answer steady over time, and does it differ from letter to letter? Steadiness alone is not enough.
+:::
+
+Studies can compare in the same spirit. For days or numbers that have places in space, a person's consistency can be compared with that person's own choices, shuffled [supported]{.evidence key="c13"} ([preprint on measuring consistency](https://doi.org/10.31234/osf.io/5cnr7)).
+
+The test leaves something open. A person who has learned a list of colors by heart passes it too. Steady pairings do not show by themselves that the experience is there.
+
+Where do the pairings come from? In twins, colored sequences were shared more often by identical pairs than by the others, but not by all identical pairs: they are partly heritable, and not by genes alone [supported]{.evidence key="c14"} ([twin study](https://doi.org/10.1016/j.bbr.2015.02.024)). In eleven people with colored letters, the pairings could be traced to childhood toys with colored letters [supported]{.evidence key="c15"} ([study of learned pairings](https://doi.org/10.1177/0956797612452573)).
+
+**Later, [Step 3 of the lab](l08_lab_multisensory_integration_pain.md#step-3-steady-habit-or-guess)** puts this comparison into code.
+
+### Touch that is seen {#c2-mirror}
+
+*Read later.* Can seeing be enough to feel a touch?
+
+In *mirror-touch synesthesia* a person consciously feels touch on seeing someone else touched. Two explanations are discussed: too much activity in a system that mirrors touch, or trouble telling self from others. The causes remain largely unknown [contested]{.evidence key="c16"} ([review of the two explanations](https://doi.org/10.1080/17588928.2015.1042444)). Do these people have more empathy? That is disputed. One study found more emotional empathy and better reading of facial expressions, with other measures of empathy normal [contested]{.evidence key="c17"} ([study of empathy](https://doi.org/10.1080/02643294.2018.1457017)).
+
+Synesthesia can also be acquired. In one woman, some months after a small stroke of the right thalamus, sounds came to produce feelings of touch [supported]{.evidence key="c18"} ([case report](https://doi.org/10.1002/ana.21219)).
+
+Three experiences of this lesson, side by side:
+
+| Experience | Which signals are there? | What it is |
+|---|---|---|
+| a song heard in noise | none for the song | a false alarm |
+| the voice at the lips | two real ones, the sound and the sight | a combination |
+| a colored letter | a real one, the letter | synesthesia: a second experience, usually steady |
+
+## 3. From the skin to pain
+
+### Two kinds of fiber {#c3-skin}
+
+You stub a toe. You feel the bump, then a sharp pain, and after it a duller one, harder to place. Why not all at once?
+
+The skin has no single wire for "touch and pain". The senses of the body, or **somatosensation**, begin in different nerve fibers. A **nociceptor** is a fiber that normally answers to stimuli that injure or threaten to. The table compares the fibers [established]{.evidence key="c19"} ([review of the mechanisms of pain](https://doi.org/10.1016/j.cell.2009.09.028)).
+
+| Fiber | What it answers to | What follows |
+|---|---|---|
+| thick and fast | light touch | touch |
+| nociceptor with myelin, usually thinner than the touch fibers | stimuli that injure or threaten to | a fast, well-localized *first* pain |
+| nociceptor, thin and without myelin (a *C fiber*) | stimuli that injure or threaten to | a slow, poorly localized *second* pain |
+
+So the stubbed toe, the lesson's own example, is felt in three parts: touch, first pain, second pain. Not every C fiber is a nociceptor: some answer to cooling, others to gentle stroking.
+
+From there, touch and pain climb by [the two pathways of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c3-wires). Touch crosses at the bottom of the medulla, pain in the cord.
+
+### Harm detected, pain felt {#c3-pain}
+
+A nociceptor fires. Does it hurt?
+
+Not necessarily, and two words keep the questions apart. **Nociception** is the detection of harmful stimuli by nerve cells. **Pain** is defined as an unpleasant sensory and emotional experience associated with, or resembling that associated with, actual or potential tissue damage [established]{.evidence key="c21"} ([definition of pain, revised](https://doi.org/10.1097/j.pain.0000000000001939)). They are different phenomena: pain cannot be inferred solely from activity in sensory neurons, and a person's report of pain should be respected [established]{.evidence key="c22"} ([same paper](https://doi.org/10.1097/j.pain.0000000000001939)). In the kitchen there was harm, and no pain.
+
+**Detection without the usual reaction.** In one report, six people had damage on one side of the brain, always with the insula. They had no primary sensory deficit. Yet they did not withdraw from painful stimuli, and their emotional reactions were absent or inadequate. This is called *pain asymbolia* [supported]{.evidence key="c37"} ([report of six people](https://doi.org/10.1002/ana.410240109)). It separates detection from reaction. It is no case of pain without harm.
+
+**Pain without a harmful stimulus.** In another study, under hypnosis, a suggestion created an experience of pain with no harmful stimulus [supported]{.evidence key="c52"} ([hypnosis study](https://doi.org/10.1016/j.neuroimage.2004.04.033)). That does not say that no nociceptor was active.
+
+Could a scan decide? No single brain area is essential for pain. It results from a distributed group of structures. Some, such as the somatosensory cortex, are tied more to its place and strength; others, such as the anterior cingulate gyrus and the insula, more to its emotion [established]{.evidence key="c20"} ([review of the mechanisms of pain](https://doi.org/10.1016/j.cell.2009.09.028)).
+
+::: {#brain-l08-pain .brain-explorer regions="thalamus PoCG insula cingulate" side=right view=right others=20 zoom=1.2}
+![Four places that take part in pain, on the right side of the brain.](figures/l08_pain.png)
+
+The right side of the brain, with the front at the right of the picture. The postcentral gyrus, which holds the somatosensory cortex, runs down the surface. The insula lies under the lobes. The thalamus is deep, near the middle: in this view the insula hides most of it, and only its back edge shows. Turn the 3D model to see it whole. The cingulate gyrus arches along the inner side. The colors only tell the regions apart. Four places take part, and none is "the center of" pain.
+:::
+
+Nor is the activity special to pain. Brain responses to brief painful stimuli can be largely explained by two kinds of activity: one that touches, sounds and lights cause too, and one shared with touch [supported]{.evidence key="c43"} ([study of the "pain matrix"](https://doi.org/10.1016/j.neuroimage.2010.09.084)). So going back from such a response to "this person is in pain" is a weak [reverse inference, as in Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c3-reverse).
+
+Pain is not read off a nerve, nor off a scan.
+
+### A relay with a brake {#c3-relay}
+
+You bang your elbow, and you rub it. Why might that help? The harm is still there.
+
+One answer looks at the first stop. In the spinal cord the nociceptors' signal is passed on by other neurons, and what they pass on can be changed. This lesson's model has one such **relay**.
+
+```{mermaid}
+%%| label: fig-relay
+%%| fig-cap: "The lesson's model: one nociceptor, one relay in the cord, and two things that are subtracted there."
+%%| fig-alt: "Boxes joined by arrows. A chain of four from left to right: skin, a push; nociceptor; relay, in the cord; brain. Two more boxes have arrows into the relay: touch, minus half of its spikes; and brake, minus all of it."
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}}}%%
+flowchart LR
+  S["skin:<br>a push"] --> N["nociceptor"]
+  N --> R["relay<br>(in the cord)"]
+  T["touch:<br>minus half<br>of its spikes"] --> R
+  B["brake:<br>minus<br>all of it"] --> R
+  R --> U["brain"]
+```
+
+@fig-relay in words: the skin pushes the nociceptor, the nociceptor drives the relay, and the relay sends on to the brain. Touch and a brake enter the relay too, and both are subtracted. The brake stands for **descending control**, the influence that comes down from the brain.
+
+**The nociceptor.** The skin's push, in mV, is doubled by an amplifier. The first $15$ mV only bring the voltage from rest to [the threshold of Lesson 2](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c2-spike). Each mV beyond them gives $4$ spikes a second. The model's other numbers are invented.
+
+- Push $10$ mV: doubled, $20$; over the threshold, $20 - 15 = 5$; so $4 \times 5 = 20$ spikes a second.
+- Push $20$ mV: doubled, $40$; over the threshold, $40 - 15 = 25$; so $4 \times 25 = 100$ spikes a second.
+
+**The relay.** It sends on the nociceptor's spikes, minus half of touch's, minus the brake, and nothing below zero. With $N$ for the nociceptor's spikes, $T$ for touch's and $B$ for the brake, all in spikes a second:
+
+$$
+\text{relay} = N - \frac{T}{2} - B, \quad \text{or } 0 \text{ if that is negative}
+$$
+
+The same push of $20$ mV, four times:
+
+| Touch $T$ | Brake $B$ | Nociceptor $N$ | What the relay sends on |
+|---:|---:|---:|---:|
+| 0 | 0 | 100 | 100 |
+| 40 | 0 | 100 | ${100-20=80}$ |
+| 0 | 30 | 100 | ${100-30=70}$ |
+| 40 | 30 | 100 | ${100-20-30=50}$ |
+
+The nociceptor's count never changes: the same burn, a different signal on the way up. What the relay sends on is not "the pain". It is what the brain is given to work with.
+
+How much of this is known?
+
+- **The idea.** The *gate theory* of 1965 said that spinal neurons weigh the input of thin and thick fibers, under control from the brain. It is not correct in detail, and its general ideas changed the field [established]{.evidence key="c23"} ([review of the gate theory](https://doi.org/10.1016/j.pain.2013.12.010)).
+- **Touch.** Touch during a painful heat pulse lowered the pain, and also a reflex of the brainstem that comes before the signal reaches the cortex. So it is likely to act below the cortex [supported]{.evidence key="c24"} ([study of touch and pain](https://doi.org/10.1097/j.pain.0000000000000253)). Its place in the cord is the model's choice.
+- **The brake.** Descending controls act on the transmission in the spinal cord, up as well as down [established]{.evidence key="c25"} ([review of the mechanisms of pain](https://doi.org/10.1016/j.cell.2009.09.028)). The model has only the way down.
+- **A drug that acts on it.** Naloxone, which blocks opioid receptors, reduced a placebo's effect on pain, and the responses it caused in the brain's descending control system [supported]{.evidence key="c26"} ([placebo study](https://doi.org/10.1016/j.neuron.2009.07.014)).
+
+**Later, [Step 4 of the lab](l08_lab_multisensory_integration_pain.md#step-4-the-nociceptor-and-the-relay)** puts the nociceptor and the relay into code.
+
+## 4. A life without pain
+
+### Never a pain {#c4-cip}
+
+Would a life without pain be a better one?
+
+A loss of pain can begin on the way up, or in what the brain does with the signal, as in the asymbolia of [section 3](#c3-pain). In **congenital insensitivity to pain (CIP)** its causes are placed at the nociceptors. The four rows are [those of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words).
+
+| Question | Answer |
+|---|---|
+| Symptoms and signs | No pain of any type in a whole life; extremely rare [established]{.evidence key="c27"} ([review of CIP](https://doi.org/10.1093/bmb/ldaa003)). Lips, tongue and fingers often bitten; joint damage that is often overlooked; scratches of the cornea that, if not noticed, can lead to degrees of blindness [established]{.evidence key="c28"} ([same review](https://doi.org/10.1093/bmb/ldaa003)). |
+| Syndrome | Congenital insensitivity to pain (CIP) |
+| Etiology | Genetic, with two groups of causes [established]{.evidence key="c29"} ([same review](https://doi.org/10.1093/bmb/ldaa003)) |
+| Mechanism | Group 1: the nociceptors do not develop, or die early. Group 2: they are thought to be there, and not to answer to harm |
+
+The first row answers the question. Painlessness is not protection: an injury that does not hurt can go unnoticed. The hand in the kitchen is such an injury: the harm was there, and only the smell told of it.
+
+One kind from each group:
+
+| Gene | What else is found | What a nerve biopsy shows |
+|---|---|---|
+| *NTRK1* (group 1) | sweating absent | loss of thin fibers [established]{.evidence key="c30"} ([review of CIP](https://doi.org/10.1093/bmb/ldaa003)) |
+| *SCN9A* (group 2) | usually, smell absent [established]{.evidence key="c31"} ([review of CIP](https://doi.org/10.1093/bmb/ldaa003)) | in two people of the first families, a normal look [supported]{.evidence key="c53"} ([study of three families](https://doi.org/10.1038/nature05413)) |
+
+In that study, six people of three families had never felt any pain. They perceived touch, warm and cold, and sweated appropriately [supported]{.evidence key="c32"} ([study of three families](https://doi.org/10.1038/nature05413)). Their mutations in *SCN9A* make its sodium channel, called Nav1.7, lose its function [supported]{.evidence key="c33"} ([same study](https://doi.org/10.1038/nature05413)).
+
+Are these nociceptors all in place, then? A later study of three people without working Nav1.7 found few or no nerve endings in the outer layer of the skin of the leg [supported]{.evidence key="c54"} ([study of three people](https://doi.org/10.1016/j.neuron.2019.01.047)). The question is not settled.
+
+### Break the amplifier {#c4-silent}
+
+What does Nav1.7 do, so that losing it costs so much? One proposed role is to amplify voltage changes that are too small to reach the threshold [supported]{.evidence key="c34"} ([study of Nav1.7 in people](https://doi.org/10.1016/j.neuron.2019.01.047)).
+
+The model of [section 3](#c3-relay) has an amplifier. Break it: the push is no longer doubled, and the rest stays, with no touch and no brake. A push of $20$ mV is now only $20 - 15 = 5$ mV over the threshold, and gives $4 \times 5 = 20$ spikes a second. The table gives what the relay sends on, in spikes a second.
+
+| Push, in mV | With the amplifier | Without it |
+|---:|---:|---:|
+| 10 | 20 | 0 |
+| 20 | 100 | 20 |
+| 40 | 260 | 100 |
+
+The weak push is lost. But the model predicts that strong stimuli still get through, and the six people of the study had never felt any pain. Something is missing from the model.
+
+What could it be? Two findings point in different directions.
+
+- **As if a brake were also on.** In one woman without working Nav1.7, naloxone raised the share of painful heat pulses that she detected from 0 to 80% [supported]{.evidence key="c35"} ([study with naloxone](https://doi.org/10.1038/ncomms9967)). Of two men tested later, it strongly raised the pain of one, and had no apparent effect in the other [supported]{.evidence key="c57"} ([later study](https://doi.org/10.1016/j.neuron.2021.03.012)).
+- **Nociceptors that are not found.** In three people, recordings from their nerves found no C-fiber nociceptors. And in nociceptors grown without the channel, naloxone did not change how easily they fire [supported]{.evidence key="c36"} ([study of three people](https://doi.org/10.1016/j.neuron.2019.01.047)).
+
+Why no pain is felt is not settled. The model was useful all the same: where its prediction fails, there is something to look for. A model can be useful and still not enough.
+
+**Later, [Step 5 of the lab](l08_lab_multisensory_integration_pain.md#step-5-break-the-model)** breaks the model in code.
+
+## 5. Judge what the screen says
+
+### Three episodes, four lines {#c5-screen}
+
+*Read later.* You do not need the episodes to follow this part. In three episodes of the television series *Perception*, people talk about the senses and pain. They tend to be right about the phenomenon, and quick about what it means. The verdicts are Lesson 3's:
+
+- **fits the evidence:** the sentence claims no more than the evidence shows;
+- **too strong:** a weaker version of the same claim fits it;
+- **not supported:** the evidence goes against it, or is no evidence for it, and no such version is left.
+
+**Painless: injured a lot.** People with "congenital analgesia", the episode's name for CIP, are said to get injured a lot because they have no idea that they have been hurt [fictional]{.evidence key="c48"} ([transcript of Painless](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e02)). *Fits the evidence.* The bites, the overlooked joints and the unnoticed scratches are in [the table of section 4](#c4-cip).
+
+**Painless: rejection and hot coffee.** The same areas of the brain, it is said, are active in rejection and when hot coffee is spilled on an arm: in other words, emotional pain hurts the same as physical pain [fictional]{.evidence key="c49"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e02)). *Too strong.* Finer patterns of the activity tell the two apart [supported]{.evidence key="c47"} ([study of pain and rejection](https://doi.org/10.1038/ncomms6380)). And shared activity does not show the same experience: that would be the reverse inference of [section 3](#c3-pain). Rewritten: "Rejection and pain from heat share activity at the gross anatomical level."
+
+**Mirror: tiny expressions.** A synesthete, it is said, unconsciously picks up on expressions that most people cannot perceive [fictional]{.evidence key="c50"} ([transcript of Mirror](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e13)). *Too strong.* Rewritten: "In one study, people with mirror-touch synesthesia read facial expressions better." That is the [study of empathy](https://doi.org/10.1080/02643294.2018.1457017) of [section 2](#c2-mirror); whether they have more empathy is disputed.
+
+**Silence: what a sound is.** Sound is described as vibrations of air, turned into electric impulses in the cochlea and processed by the superior temporal gyrus [fictional]{.evidence key="c51"} ([transcript of Silence](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e09)). *Fits the evidence*, as a short version: the places between, which [section 1](#c1-ear) names, are left out.
+
+## To read later {#to-read-later}
+
+What the toys of this page leave out:
+
+- **Where the SDs come from.** The bell curves and their SDs are given to the model. A brain would have to learn them.
+- **A mean, or a choice.** The model hears the voice at a mean of two answers. It could also choose the more probable one.
+- **Time and experience.** The model of pain has two steps and one number at each. It has no time, no first and second pain, and no experience.
+- **Loudness.** The toy head used only the times. Loudness, too, tells how far to one side a sound is, as [section 1](#c1-ear) says.
+
+## Common errors {#common-errors}
+
+- **"Sight always wins."** The more reliable sense weighs more. With the blurred lips of section 1, that was hearing.
+- **"Two signals are always better than one."** Not if they have two sources. Ask first how probable one source is.
+- **"Steady answers show synesthesia."** Bo's answers are steady, and his letters do not differ. Even answers that are steady and different can come from a learned list.
+- **"The nociceptors fire, so it hurts."** Nociception is not pain: one is detection by nerve cells, the other an experience.
+- **"No pain, no problem."** An injury that does not hurt can be overlooked, and do harm.
+
+## A frequent question {#a-frequent-question}
+
+**"Sometimes I hear my name, or a tune, in the noise of the shower. Is something wrong?"** Nothing on this page can tell about one person. Hearing something in noise is no diagnosis: in the [study of section 2](#c2-noise), 145 of 704 young people of the general population reported hearing speech in noise at least once. Someone troubled by what they hear can ask a professional.
+
+## Exercises
+
+- **Combine two senses:** [Exercise 1 on the exercise page](l08_exercises_multisensory_integration_pain.qmd#exercise-1-basic), a book by eye and by hand; [Exercise 2 on the exercise page](l08_exercises_multisensory_integration_pain.qmd#exercise-2-intermediate), whether it is that dog; and [Exercise 1 of the lab](l08_lab_multisensory_integration_pain.md#exercise-1-combine-always-never-or-when-it-is-probable), combine always, never, or when it is probable.
+- **Analyze an experience that no matching stimulus explains:** [Exercise 3 on the exercise page](l08_exercises_multisensory_integration_pain.qmd#exercise-3-intermediate), three letters on two days; and [Exercise 4 on the exercise page](l08_exercises_multisensory_integration_pain.qmd#exercise-4-intermediate), heard, combined, or evoked.
+- **Analyze a loss of pain:** [Exercise 7 on the exercise page](l08_exercises_multisensory_integration_pain.qmd#exercise-7-intermediate), four people and four places; [Exercise 8 on the exercise page](l08_exercises_multisensory_integration_pain.qmd#exercise-8-advanced), a case file; and [Exercise 9 on the exercise page](l08_exercises_multisensory_integration_pain.qmd#exercise-9-advanced), whether a scan can show pain.
+- **Use a model of the first two steps of pain:** [Exercise 5 on the exercise page](l08_exercises_multisensory_integration_pain.qmd#exercise-5-basic), a burn, a rub and a brake; [Exercise 6 on the exercise page](l08_exercises_multisensory_integration_pain.qmd#exercise-6-intermediate), the amplifier and the brake; and [Exercise 2 of the lab](l08_lab_multisensory_integration_pain.md#exercise-2-find-the-damage), find the damage. [Step 4 of the lab](l08_lab_multisensory_integration_pain.md#step-4-the-nociceptor-and-the-relay) prepares them.
+- **Evaluate a claim about the senses or pain:** Exercises 8 and 9 on the exercise page, and the claims to judge in both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Cochlea, hair cell, auditory cortex** | to say what the ear reports | each place of the cochlea answers to its own frequency; how far to one side a sound is, is worked out by comparing the two ears |
+| **Multisensory integration, combined estimate** | two measurements of one thing | weight each by its reliability, $r=\frac{1}{\text{SD}^2}$: $\frac{r_1m_1+r_2m_2}{r_1+r_2}$; its SD, $\frac{1}{\sqrt{r_1+r_2}}$, is smaller than either one's |
+| **Common source** | before combining | odds after: likelihood ratio times odds before; $\text{probability}=\frac{\text{odds}}{1+\text{odds}}$; the wider the gap, the smaller the share of it that a sight moves a sound |
+| **Auditory pareidolia** | words or music are heard in noise | can be understood as a false alarm; a small chance in each moment adds up over many; no diagnosis |
+| **Synesthesia** | a stimulus evokes a second experience | compare each letter with itself and with the others, on another day: steady, and different from letter to letter; this alone does not show the experience |
+| **Somatosensation, nociceptor** | to follow a signal from the skin | thick, fast fibers for light touch; thin ones, many of them nociceptors, for what injures or threatens to; two pathways up |
+| **Nociception, pain** | to say what was measured | detection of harmful stimuli by nerve cells; an unpleasant sensory and emotional experience; pain is not read off a nerve or one place in the brain |
+| **Relay, descending control** | what the cord sends on, in the model | $N-\frac{T}{2}-B$, or 0 if that is negative |
+| **Congenital insensitivity to pain (CIP)** | pain is never felt | nociceptors that do not develop or die early, or that are thought to be there and not to answer to harm; injuries can go unnoticed |
+
+## Key points {#key-points}
+
+- Two measurements of one thing are combined by weighting each with its reliability, so the sense that dominates is the more reliable one at that moment, not always sight.
+- Two signals are worth combining only if they probably come from one source; the wider the gap between them, the less probable that is.
+- An experience in noise that no signal explains can be a false alarm, and two real signals can be combined into one percept; in synesthesia a real stimulus evokes a second experience, whose pairings usually stay steady and differ from one stimulus to another: one repeated color, or colors that change from day to day, do not show it.
+- Nociception is the detection of harm, and pain is an experience, which can come with no harmful stimulus; a loss of pain can begin at the nociceptors, on the way up, or in what the brain does with the signal.
+- In the lesson's model the spinal relay sends on the nociceptors' spikes minus half of touch's and minus the brake, and never less than zero, so what gets through can change while the nociceptors do not.
+- A brain response or a missing report does not settle whether someone is in pain; say what was measured, and claim no more.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **One source or two:** [Causal inference in multisensory perception](https://doi.org/10.1371/journal.pone.0000943), the study behind section 1's question.
+- **Hearing, step by step:** [Central Processing](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing), OpenStax 14.2, on the pathways of the senses.
+- **Synesthesia, tested:** [A standardized test battery for the study of synesthesia](https://doi.org/10.1016/j.jneumeth.2006.07.012), on how it can be tested.
+- **What pain is:** [The revised International Association for the Study of Pain definition of pain](https://doi.org/10.1097/j.pain.0000000000001939), on the definition of section 3.
+- **Lifelong painlessness:** [Understanding the genetic basis of congenital insensitivity to pain](https://doi.org/10.1093/bmb/ldaa003), on the kinds of CIP and their genes.
