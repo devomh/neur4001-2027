@@ -1,0 +1,460 @@
+---
+title: "Language, Aphasia and Dyslexia: What Was Lost, and What Is Hard to Learn"
+unit: "III"
+lesson: 11
+type: concept
+tags: [language, aphasia, types of aphasia, network, reading, alexia, developmental dyslexia, reading level, cutoff]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** a loss of language with a network of three places: (a) from a damage, work out which of four tasks fail; (b) from the results of the tasks, say which damages fit, and where the network is wrong about people. *(Analyze)*
+- **Analyze** an aphasia: (a) name its classical type from fluency, understanding and repetition; (b) say what the type leaves open: how severe the aphasia is, and where the lesion is. *(Analyze)*
+- **Use** a model of two routes to read aloud: (a) predict which words fail, and with which error, or tell from the errors which route failed; (b) compute the time that each letter adds, and say what it fits. *(Apply)*
+- **Analyze** a reading difficulty: (a) tell developmental dyslexia from an acquired alexia, level by level; (b) from three groups, say whether a weakness could be only a consequence of reading less; (c) say what a line on a continuum does to who is counted. *(Analyze)*
+- **Evaluate** a claim about language, aphasia or dyslexia: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 10 read a loss of memory against a date and against healthy people. This lesson reads a loss of language against what was there before, and asks what changes when nothing was lost and something is hard to learn.
+
+> **Practice:** [Lab — Language, Aphasia and Dyslexia](l11_lab_language_aphasia_dyslexia.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u03_memory_language/l11_lab_language_aphasia_dyslexia.ipynb) ·
+> [Exercises with solutions](l11_exercises_language_aphasia_dyslexia.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with Step 1 of the lab where the page calls for it, and closes with the
+> **Key points**. The parts marked *Read later* in sections 1 and 2, section 5, the closing sections from **To read later** on, Steps 2 and 3, the lab's two exercises and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: what a score is compared with, what a slope says, and what a cut link does. Answer before you open the box.
+
+1. From Lesson 10: a loss is smaller for older memories. What do you look at before you say that the old ones were kept better?
+2. From Lesson 7: a search takes 40 ms more for each item. What is this number called, and does it prove that the items are examined one by one?
+3. From Lesson 3: every place of a network is intact. Can a task be lost?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. The person's own scores: do they rise toward the old memories?
+2. The slope. No, it does not prove it.
+3. Yes, if a link that the task needs is cut.
+:::
+
+## Why this matters {#why-this-matters}
+
+Charles is a Deaf man who uses British Sign Language. After a stroke on the left side of his brain he has difficulty in finding his signs. His gestures are relatively intact, even when a gesture looks much like the sign [supported]{.evidence key="c01"} ([Aphasia in a user of British Sign Language](https://doi.org/10.1080/02643290342000249)). His hands can do it. What did he lose?
+
+Answer in one line before you read on. Is it movement, sight, or something else?
+
+A hand that can make the gesture, and cannot find a sign that looks much like it, has lost something that is not movement. Section 1 gives it a name.
+
+This page gives no medical advice. Losing a word now and then does not, by itself, show an aphasia.
+
+## 1. Language is a network
+
+### Not speech, not hearing, not thinking {#c1-what}
+
+**Language** links forms to meanings. The form can be heard, signed or written: the spoken word "cup", the sign for a cup, the three letters on a page. When language fails, ask which is lost: the form, the meaning, or the link between them. Suppose that someone uses a cup well, says "cup" when you say it first, and cannot find the word alone. The meaning is there and the form is there. What fails is the way from one to the other.
+
+Language is often confused with three other things.
+
+- **Speech.** Charles lost signs, not sounds, and what he lost is language. In a study of 23 signers with damage on one side of the brain, the left side was dominant for sign language, as it is for speech [supported]{.evidence key="c02"} ([The neurobiology of sign language](https://doi.org/10.1038/381699a0)).
+- **Hearing.** A sign is seen, not heard, and it can be lost too.
+- **Thinking.** People with global aphasia are almost without language. They can still add and subtract, solve logic problems and think about what another person thinks [supported]{.evidence key="c03"} ([Language and thought are not the same thing](https://doi.org/10.1111/nyas.13046)).
+
+**Aphasia** is an acquired impairment of language after brain damage: in producing it (speech or signs), in understanding it, or both. It can affect reading and writing too. A loss of reading alone has its own name, in section 3. Aphasia is not a loss of intelligence.
+
+About a third of the people who have a stroke have an aphasia [established]{.evidence key="c06"} ([Speech and language therapy for aphasia following stroke](https://doi.org/10.1002/14651858.CD000425.pub4)). Stroke is its leading cause, and not its only one: a head injury, a tumor, an infection or a dementia can cause it too [established]{.evidence key="c07"} ([Aphasia, NIDCD](https://www.nidcd.nih.gov/health/aphasia)).
+
+### Three places, four tasks {#c1-network}
+
+Hearing a word, knowing what it means and saying it are different jobs. Here is an invented network that does them, with one place for each job. As in Lesson 3, a task needs places and the links between them.
+
+```{mermaid}
+%%| label: fig-places
+%%| fig-cap: "An invented network of three places and three links. A picture reaches meaning by sight."
+%%| fig-alt: "Four boxes joined by arrows. Hear has an arrow to meaning and an arrow to say. Meaning has an arrow to say. A box with a dashed border, picture, has a dashed arrow to meaning."
+%%{init: {"flowchart": {"nodeSpacing": 40, "rankSpacing": 70, "padding": 10}}}%%
+flowchart LR
+  P["picture"] -.-> M["meaning"]
+  H["hear"] --> M
+  M --> S["say"]
+  H --> S
+  style P stroke-dasharray: 6 4
+```
+
+@fig-places in words: `hear` sends to `meaning` and to `say`, and `meaning` sends to `say`. A picture reaches `meaning` by sight, without `hear`. Each of four tasks has one way through the network, or two:
+
+| Task | Its ways |
+|---|-----|
+| **Understand a word** | `hear`, `meaning` |
+| **Name a picture** | `meaning`, `say` |
+| **Repeat a word** | `hear`, `say`; or `hear`, `meaning`, `say` |
+| **Repeat an invented word** | `hear`, `say` |
+
+An invented word, such as *jint*, has no meaning, so it cannot go round by `meaning`. A way includes its places and the links between them. A place or a link can be broken, and one rule says what follows:
+
+::: {.callout-important title="The rule of the network"}
+A task works if one of its ways has no broken part. It is lost if each of its ways has one.
+:::
+
+Break one part at a time, and go through the tasks by hand:
+
+| What is broken | Understand a word | Name a picture | Repeat a word | Repeat an invented word |
+|---|---|---|---|---|
+| **The link hear to say** | works | works | works | **lost** |
+| **The link hear to meaning** | **lost** | works | works | works |
+| **The place `say`** | works | **lost** | **lost** | **lost** |
+
+- **The link hear to say.** A known word goes round by `meaning` and is still repeated. The invented word has no other way.
+- **The link hear to meaning.** The person repeats a word that is not understood.
+- **The place `say`.** The three tasks that end in speech are lost, and understanding is left.
+
+Now go backwards. A person understands words, and fails the other three tasks. Is `say` broken? It could be. But cut the two links that reach `say`, and leave the place whole: the same three tasks are lost. **A pattern does not name one damage.** It says which damages fit.
+
+Run [Step 1 of the lab](l11_lab_language_aphasia_dyslexia.md#step-1-break-a-network-of-three-places), which repeats the cut from hear to say, breaks other parts too, and prints which tasks are lost.
+
+**Where the network is wrong.** In **conduction aphasia** speech is fluent, repetition is impaired, and naming is difficult [supported]{.evidence key="c09"} ([Conduction aphasia, sensory-motor integration, and phonological short-term memory](https://doi.org/10.1016/j.bandl.2010.12.001)). The damage that one thinks of first is a cut link from hear to say. In the table above, that cut spares known words and naming. It does not fit. In fact no damage of this network gives the whole picture. [Exercise 2 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-2-intermediate) asks why. The network is a tool to think with: it is too small to be a person.
+
+### The network in the brain {#c1-brain}
+
+*Read later.*
+
+The brain has no single "center of language". In the **dual-stream model** of speech, two streams leave from heard speech. A *ventral* stream takes it to its meaning, largely on both sides of the brain. A *dorsal* stream links it to the frontal networks that articulate, strongly on the left [supported]{.evidence key="c05"} ([The cortical organization of speech processing](https://doi.org/10.1038/nrn2113)). These are two streams of language, not the two streams of vision of Lesson 5, although the names are the same. The three places of our network do not match regions of the brain one to one.
+
+:::: {#brain-l11-language .brain-explorer regions="STG:network PLT:network MTG:network SMG:network ifg:network PrCG:network arcuate:network fusiform:debated" side=left view=left others=10}
+![Regions of the language network, seen from the left. One of them, on the underside, is marked as debated.](figures/l11_language.png)
+
+The left side of the brain, with the front at the left of the picture. The superior temporal gyrus runs along the top of the temporal lobe, with the planum temporale on its upper surface. Below it lies the middle temporal gyrus. Behind and above is the supramarginal gyrus, in the parietal lobe. The arcuate fasciculus, drawn by hand and schematic, arches from the temporal lobe to the frontal lobe. There lies the inferior frontal gyrus, which stands here for Broca's area, a name that the atlas does not have. Behind it is the precentral gyrus. On the underside is the fusiform gyrus, marked as *debated*. The other regions are marked as part of the network. From this side the planum temporale and the arcuate fasciculus are mostly hidden behind other gyri: open the model and turn it to see them.
+::::
+
+The atlas has one hemisphere and mirrors it, so the picture cannot show that language is mostly on the left. That comes from studies of people. Among 326 healthy people, language was mostly on the right in 4% of the strongly right-handed, and in 27% of the strongly left-handed [supported]{.evidence key="c04"} ([Handedness and hemispheric language dominance in healthy humans](https://doi.org/10.1093/brain/123.12.2512)). So the left side is the usual one, and not everyone's.
+
+**Reading is learned.** Learning to read changes the brain, also in adults: in readers, writing evokes a stronger response in the left fusiform gyrus [supported]{.evidence key="c40"} ([How learning to read changes the cortical networks for vision and language](https://doi.org/10.1126/science.1194140)). How specific to words that region is remains disputed [contested]{.evidence key="c41"} ([Demystifying visual word form area visual and nonvisual response properties](https://doi.org/10.1016/j.isci.2024.111481)).
+
+## 2. Aphasia
+
+### Three questions, eight names {#c2-types}
+
+Two people with aphasia can be very different. The classical types put them in order with three questions: is speech **fluent**, is speech **understood**, and is it **repeated** [established]{.evidence key="c08"} ([Diagnosis and differential diagnosis flow diagram of Chinese post-stroke aphasia types and treatment of post-stroke aphasia](https://doi.org/10.1002/agm2.12183), a review of aphasia in Chinese speakers whose table has the same classical types)? *Fluent* means that speech comes easily, in long phrases, even when it says little. A type is the name of a pattern of answers. Here "yes" means relatively kept, not perfect.
+
+| Type | Fluent | Understands | Repeats |
+|---|---|---|---|
+| **Broca** | no | yes | no |
+| **Wernicke** | yes | no | no |
+| **Conduction** | yes | yes | no |
+| **Global** | no | no | no |
+| **Transcortical motor** | no | yes | yes |
+| **Transcortical sensory** | yes | no | yes |
+| **Mixed transcortical** | no | no | yes |
+| **Anomic** | yes | yes | yes |
+
+In anomic aphasia the three answers are yes, and still words are hard to find.
+
+**By hand.** An invented person speaks in long, easy sentences, follows instructions, and cannot repeat a short sentence. In the order of the table the answers are yes, yes, no, and that row is *conduction*.
+
+**The names and the network.** Wernicke's aphasia is like `hear` broken: understanding and repetition fail. But that damage spares naming, and in Wernicke's aphasia naming is impaired too [supported]{.evidence key="c19"} ([An atypical presentation of motor aphasia](https://doi.org/10.7759/cureus.19495), a case report with a review of the literature). And no damage of the network gives the whole picture of conduction aphasia, as section 1 said.
+
+**Do the names cover everyone?** Three questions with two answers have $2^3 = 8$ combinations, and there is a name for each. Still, in one study 26.5% of the aphasic profiles fitted no type [supported]{.evidence key="c11"} ([The unbridged gap between clinical diagnosis and contemporary research on aphasia](https://doi.org/10.1016/j.bandl.2016.10.005)). The study's summary does not say why. In general, an answer can fall between yes and no, or the scores, naming included, can disagree with every pattern.
+
+### What the type leaves open {#c2-place}
+
+A type does not say how severe the aphasia is, and it does not give the lesion's place.
+
+**How severe.** The [Aphasia Recovery Cohort](https://doi.org/10.1038/s41597-024-03819-7) shares, for people studied after a stroke on the left side, a type and a score of overall severity from 0 to 100 [supported]{.evidence key="c16"}. Higher is milder: on that test, 93.8 or above counts as normal language [supported]{.evidence key="c17"} ([Clinical impression and Western Aphasia Battery classification](https://doi.org/10.4103/0976-3147.193531)). In the cohort's table, the scores of the people with Broca's aphasia go from 5.7 to 77.4, and those of the people with conduction aphasia from 39.8 to 89.2. Each range is wide, and the two overlap.
+
+**Where.** Lesson 3 compared the people whose lesion includes a place with the people whose lesion does not. That comparison can blame the wrong place. Here are 24 invented people, an area of the cortex, and the tract that runs beside it. Most of those with any damage have both damaged.
+
+| Damaged | People | Mean speech score |
+|---|--:|--:|
+| **Area and tract** | 10 | 20 |
+| **Area only** | 2 | 50 |
+| **Tract only** | 2 | 20 |
+| **Neither** | 10 | 50 |
+
+First look at the area alone. It is damaged in 12 people and spared in 12:
+
+$$
+\begin{aligned}
+\text{mean, area damaged} &= \frac{10 \cdot 20 + 2 \cdot 50}{12} = 25 \\[12pt]
+\text{mean, area spared} &= \frac{2 \cdot 20 + 10 \cdot 50}{12} = 45
+\end{aligned}
+$$
+
+The difference is $25 - 45 = -20$ points, and the area seems to matter. Now hold the tract fixed. Among the people with the tract damaged, the means are 20 with the area damaged and 20 with it spared. Among those with the tract spared, they are 50 and 50. Both differences are 0. The low scores went with the tract. The area looked guilty because it was mostly damaged together with the tract.
+
+Real strokes give similar surprises:
+
+- In 134 people with a stroke in the left frontal lobe, a lasting impairment of speech production went with damage to the white matter near the front part of the arcuate fasciculus, a tract that arches from the temporal to the frontal lobe, and not with the degree of damage to Broca's area [supported]{.evidence key="c13"} ([Damage to Broca's area does not contribute to long-term speech production outcome after stroke](https://doi.org/10.1093/brain/awaa460)).
+- An infarct limited to Broca's area and its immediate surroundings did not cause Broca's aphasia [supported]{.evidence key="c12"} ([Broca aphasia: pathologic and clinical](https://doi.org/10.1212/WNL.28.4.311)).
+- The brains of Broca's two historic patients were preserved. MRI shows lesions that reach well beyond the surface that he described [supported]{.evidence key="c14"} ([Paul Broca's historic cases](https://doi.org/10.1093/brain/awm042)).
+- In [the study of the profiles that fit no type](https://doi.org/10.1016/j.bandl.2016.10.005), the lesion was not where the type predicts for 63.5% of patients.
+- Whether repetition needs the arcuate fasciculus, and so what part it has in conduction aphasia, is disputed [contested]{.evidence key="c10"} ([The role of the arcuate fasciculus in conduction aphasia](https://doi.org/10.1093/brain/awp206)).
+
+### Does it get better? {#c2-help}
+
+*Read later.*
+
+**A type can change.** In Copenhagen, people with aphasia after a first stroke were followed for a year. Global aphasia was the most common type at first, and anomic aphasia a year later [supported]{.evidence key="c15"} ([Aphasia after stroke: type, severity and prognosis](https://doi.org/10.1159/000073896)). So the date belongs beside the type.
+
+**Therapy helps on average.** Speech and language therapy improves functional communication, compared with no therapy. In smaller numbers of people, the benefits were not evident at follow-up [established]{.evidence key="c18"} ([Speech and language therapy for aphasia following stroke](https://doi.org/10.1002/14651858.CD000425.pub4)). How long the gain lasts is therefore not settled. The result is a mean over trials, not a promise for one person.
+
+## 3. Reading, and its loss
+
+### Two ways to read a word {#c3-routes}
+
+Say *mint* aloud. Now say *pint*. The letters after the first one are the same, and the two words do not rhyme. *Mint* is **regular**: it follows the usual rules from letters to sounds. *Pint* and *have* are **irregular**: they do not. *Jint* is an **invented word**: nobody taught it to you, and still you can read it.
+
+In the model of two routes, a printed word can be read aloud in two ways: from a **store** of whole known words, or by **rules** from letters to sounds.
+
+```{mermaid}
+%%| label: fig-routes
+%%| fig-cap: "The model of two routes to read aloud."
+%%| fig-alt: "Four boxes joined by arrows, from left to right. Printed word has an arrow to store of known words and an arrow to rules, letters to sounds. Each of these two has an arrow to said aloud."
+%%{init: {"flowchart": {"nodeSpacing": 40, "rankSpacing": 60, "padding": 10}}}%%
+flowchart LR
+  W["printed word"] --> T["store of<br>known words"]
+  W --> R["rules, letters<br>to sounds"]
+  T --> A["said aloud"]
+  R --> A
+```
+
+@fig-routes in words: the store and the rules stand one above the other, and each one leads from the printed word to the word said aloud. Break one of them, and read the four words:
+
+| Word | Both routes | Store lost | Rules lost |
+|---|---|------|---|
+| ***mint***, regular | right | right | right |
+| ***pint***, irregular | right | wrong: it rhymes with *mint* | right |
+| ***have***, irregular | right | wrong: it rhymes with *save* | right |
+| ***jint***, invented | right | right | no answer |
+
+With the store lost, the rules read each word as if it were regular. With the rules lost, *jint* has no way at all, since an invented word is in no store. *Mint* is right in the three columns, so it does not tell which route was used. **Irregular words test the store, and invented words test the rules.**
+
+**The names.** **Alexia** is an acquired loss of reading. Many papers write "dyslexia" for it as well; this lesson keeps **dyslexia** for the difficulty in learning to read, in section 4. Two kinds of alexia look like the two damages:
+
+- In **surface alexia** irregular words are typically read by the rules, as if they were regular [supported]{.evidence key="c22"} ([Semantic dementia without surface dyslexia in Spanish](https://doi.org/10.3233/BEN-2012-119009)). It is seen in semantic dementia, a progressive loss of what words and things mean [supported]{.evidence key="c23"} ([What lies beneath: a comparison of reading aloud in pure alexia and semantic dementia](https://doi.org/10.1080/02643294.2014.882300)).
+- In **phonological alexia** invented words are read badly. Two people with Alzheimer's disease read familiar words well, irregular ones too, and were quite impaired with invented words [supported]{.evidence key="c25"} ([Phonological dyslexia: a test case for reading models](https://doi.org/10.1111/j.0956-7976.2004.00724.x)).
+
+One person who loses irregular words and keeps invented ones, and one with the opposite pattern, would make a double dissociation, as in Lesson 3.
+
+**Is the model right?** A program with two routes reads aloud like skilled readers in many respects [supported]{.evidence key="c20"} ([DRC: a dual route cascaded model](https://doi.org/10.1037/0033-295X.108.1.204)). But networks with no separate route of rules learned regular and irregular words, and could then read invented words too [contested]{.evidence key="c21"} ([Understanding normal and impaired word reading](https://doi.org/10.1037/0033-295X.103.1.56)). The model predicts errors well enough to be useful. That does not prove that the brain has two routes.
+
+[Step 2 of the lab](l11_lab_language_aphasia_dyslexia.md#step-2-two-routes-ten-words) runs the model on ten words, for later.
+
+### Letter by letter {#c3-length}
+
+In **pure alexia** a person who could read has lost it, or reads slowly, and the other functions of language, writing included, are intact. Many people with it can still read letter by letter [established]{.evidence key="c26"} ([Rehabilitation of pure alexia: a review](https://doi.org/10.1080/09602011.2013.809661)). A person with it may write a sentence and then be unable to read it. It is seen after damage to the underside of the left temporal and occipital lobes, or after damage that disconnects it [supported]{.evidence key="c27"} ([What lies beneath](https://doi.org/10.1080/02643294.2014.882300)).
+
+If a word is read letter by letter, a longer word should take longer. How much longer is a **slope**, as in Lesson 7. Here it is the time that each letter adds, in ms for each letter:
+
+$$
+\text{slope} = \frac{\text{time for the longer words} - \text{time for the shorter words}}{\text{difference in letters}}
+$$
+
+Two invented readers read words of 3, 5 and 7 letters:
+
+| Letters | 3 | 5 | 7 |
+|---|--:|--:|--:|
+| **Healthy reader, ms** | 600 | 620 | 640 |
+| **Person with pure alexia, ms** | 1500 | 2500 | 3500 |
+
+Take the longest and the shortest words, for the healthy reader first:
+
+$$
+\begin{aligned}
+\text{slope of the healthy reader} &= \frac{640 - 600}{7 - 3} = 10 \\[12pt]
+\text{slope with pure alexia} &= \frac{3500 - 1500}{7 - 3} = 500
+\end{aligned}
+$$
+
+Each letter costs the healthy reader 10 ms, and the person with pure alexia 500 ms.
+
+![Reading time and number of letters, for two invented readers.](assets/l11_length.svg){#fig-length width="100%" fig-alt="Reading time in ms, from 0 to 4000, against the number of letters, 3, 5 and 7. The healthy reader, in black, is almost flat: 600, 620 and 640 ms. The person with pure alexia, in orange, climbs in a straight line: 1500, 2500 and 3500 ms."}
+
+In @fig-length the healthy reader's line, in black, is almost flat. The line of the person with pure alexia, in orange, starts higher and climbs steeply.
+
+**What the slope fits.** In published studies the number of letters has a modest effect on healthy people and a larger one in pure alexia. Computer simulations suggest a line of 160 ms for each letter, to tell pure alexia from the slow reading that comes with a lost right field of vision [supported]{.evidence key="c28"} ([The word-length effect in reading: a review](https://doi.org/10.1080/02643294.2014.895314)). Our invented person is well over it.
+
+But the slope says how much each letter costs, not why. A slope above that of healthy readers also comes with a lost right field, and in developmental dyslexia [supported]{.evidence key="c29"} ([same review](https://doi.org/10.1080/02643294.2014.895314)). So a slope is not a diagnosis. What makes this a pure alexia is the rest of the story: this person could read, lost it, and still writes and speaks.
+
+## 4. Dyslexia: hard to learn
+
+### Lost, or hard to learn {#c4-four}
+
+**Developmental dyslexia** is a lasting difficulty in learning to read words accurately or fluently, and to spell, despite adequate teaching and senses [established]{.evidence key="c30"} ([Developmental dyslexia](https://doi.org/10.1016/S0140-6736(12)60198-6)). To tell it from an alexia, ask for the date: was reading there, and lost? In developmental dyslexia nothing that was there was lost.
+
+Here are Lesson 1's four levels for the three conditions of this lesson. In the first row a "sign" is what an examiner finds, not a word of a sign language.
+
+| | Aphasia | Pure alexia | Developmental dyslexia |
+|---|-----|-----|-----|
+| **Symptoms and signs** | trouble with speech or signs, with understanding, or both | reading lost or slow, writing kept | words read slowly or with errors, poor spelling |
+| **Syndrome** | a type, or none that fits | an acquired loss of reading, with the rest of language kept | a difficulty from the first years of reading, despite adequate teaching |
+| **Etiology** | most often a stroke ([NIDCD](https://www.nidcd.nih.gov/health/aphasia)) | an injury at the back of the left hemisphere, such as a stroke ([review](https://doi.org/10.1080/09602011.2013.809661)) | no injury; partly inherited |
+| **Mechanism** | a broken place or link | seen letters do not get to the word | a weak link from letters to sounds, probably not the whole explanation |
+
+The last column needs three comments.
+
+- **Partly inherited.** The heritability of dyslexia is estimated at 40 to 60%, and a large part of it is not explained by known genes [supported]{.evidence key="c39"} ([Genome-wide association study of developmental dyslexia](https://doi.org/10.1038/s41380-020-00898-x)). The number is about the differences between people. It is not a share of one child's dyslexia.
+- **The sounds of words.** Dyslexia is held to be a disorder based on language, not on sight, and weakness with the sounds of words (*phonological* skill) is common in it [supported]{.evidence key="c32"} ([Developmental dyslexia](https://doi.org/10.1016/S0140-6736(12)60198-6)). That one weakness is probably not enough, by itself, to explain dyslexia [contested]{.evidence key="c33"} ([same article](https://doi.org/10.1016/S0140-6736(12)60198-6)). No single cause is established.
+- **Intelligence.** This lesson's definition asks nothing of it. The article linked at that definition asks for adequate intelligence, and that part is disputed. The Rose Review held that dyslexia can occur across the range of measured intelligence [supported]{.evidence key="c34"} ([Defining and understanding dyslexia](https://doi.org/10.1080/03054985.2020.1765756)).
+
+### Cause, or consequence? {#c4-match}
+
+Children with dyslexia do worse than children of their age on some test. Is that weakness a cause of the dyslexia? It may be the reverse. A child for whom reading is hard may read less, and poor reading weakens the skill with sounds in its turn [supported]{.evidence key="c51"} ([Developmental dyslexia](https://doi.org/10.1016/S0140-6736(12)60198-6)).
+
+So one comparison is not enough. Add a third group: younger children who read at the same level. They have had fewer years to read, so they too have read little, and they have no dyslexia.
+
+An invented example: children with dyslexia, 10 years old; children of the same age; and children of 7 who read at the same level. They take two tests, one of the sounds of words and one of the motion of dots. In both tests the SD is 10.
+
+| Test, mean score | Dyslexia, 10 years | Same age, 10 years | Same reading, 7 years |
+|---|--:|--:|--:|
+| **Sounds of words** | 46 | 62 | 53 |
+| **Motion of dots** | 50 | 60 | 50 |
+
+The difference between two groups is counted in SDs, as in Lesson 7:
+
+$$
+d = \frac{\text{mean of the group} - \text{mean of the other group}}{\text{SD}}
+$$
+
+A negative $d$ says that the first group scores lower. Here the first group is always the children with dyslexia:
+
+$$
+\begin{aligned}
+\text{sounds, against the same age} &= \frac{46 - 62}{10} = -1.6 \\[12pt]
+\text{sounds, against the same reading} &= \frac{46 - 53}{10} = -0.7 \\[12pt]
+\text{motion, against the same age} &= \frac{50 - 60}{10} = -1.0 \\[12pt]
+\text{motion, against the same reading} &= \frac{50 - 50}{10} = 0.0
+\end{aligned}
+$$
+
+- **Motion, $-1.0$ and $0.0$.** The younger children, who read as little, do as badly. So the weakness could be only a consequence of having read less.
+- **Sounds, $-1.6$ and $-0.7$.** The children with dyslexia are behind the younger ones too. Having read less does not explain all of it.
+
+Published studies found the second pattern for the sounds of words: over many studies, $d = -1.37$ against children of the same age and $d = -0.57$ against younger children who read at the same level [supported]{.evidence key="c35"} ([Phonological skills and their role in learning to read](https://doi.org/10.1037/a0026744)).
+
+::: {.callout-important title="Still not a proof of a cause"}
+Being behind the younger children too rules out one explanation, "they have only read less". Something else may lower both the skill with sounds and reading.
+:::
+
+The next step is a trial. Train the skill, in groups made by a coin, and see whether reading rises. In a 2014 meta-analysis of such trials, with children and adolescents who have reading disabilities, teaching the links between letters and sounds had a confirmed effect on reading and spelling [supported]{.evidence key="c38"} ([Effectiveness of treatment approaches for children and adolescents with reading disabilities](https://doi.org/10.1371/journal.pone.0089900)).
+
+### A line through the children {#c4-line}
+
+Who is counted as having dyslexia? Reading ability seems to have no gap: from the slowest reader to the fastest, there is no empty stretch where a border would fall by itself. So someone must draw a line. A common one, 1.5 SD below the mean, takes 7% of the population [supported]{.evidence key="c31"} ([Developmental dyslexia](https://doi.org/10.1016/S0140-6736(12)60198-6)). Like the criterion of Lesson 5, the line is a choice.
+
+What does a line do to the children near it? Ten invented children take a reading test twice, a month apart, with no teaching between the two. The line is at 80.
+
+| Child | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| **First test** | 68 | 74 | 77 | 79 | 81 | 84 | 88 | 95 | 101 | 110 |
+| **Second test** | 71 | 82 | 76 | 84 | 78 | 86 | 90 | 93 | 95 | 102 |
+
+![Ten invented children, tested twice.](assets/l11_line.svg){#fig-line width="100%" fig-alt="Scores from 60 to 110, with the first test at the left and the second at the right. A segment joins the two scores of each child, and a dashed gray line marks 80. Four children, in orange, start under the line: two of them end over it, at 82 and 84, and two stay under it, at 71 and 76. The other six are black: one falls from 81 to 78, under the line, and five stay over it."}
+
+In @fig-line the children who were under the line in the first test are orange. Count them:
+
+- 4 children are under the line at first;
+- 2 of these are under it again, and the other 2 have crossed it;
+- 1 new child is under it the second time.
+
+Nothing was done, and the list of names changed. Children 4 and 5 had 79 and 81 points, almost the same, and the line put them on different sides.
+
+Now the means. The mean of the ten does not move: 85.7 in the first test, and 85.7 in the second. The mean of the four who were under the line does:
+
+$$
+\begin{aligned}
+\text{first test} &= \frac{68 + 74 + 77 + 79}{4} = 74.5 \\[12pt]
+\text{second test} &= \frac{71 + 82 + 76 + 84}{4} = 78.25
+\end{aligned}
+$$
+
+As a group they went up, with no teaching. Why? A score is part skill and part luck of the day. A group chosen for its low scores has, on average, had some bad luck, and bad luck need not come twice. So a rise in such a group does not, by itself, show that something helped. For that you need a similar group that waited.
+
+Real children change side too. Of 25 children counted as having dyslexia in grade 1, 7 were counted again in grade 3 [supported]{.evidence key="c37"} ([Evidence that dyslexia may represent the lower tail of a normal distribution of reading ability](https://doi.org/10.1056/NEJM199201163260301)). Two years had passed, so teaching and growth may have had a part. The difficulty is real, and its border is not.
+
+## 5. What a screen says
+
+*Read later.*
+
+### Two episodes, three lines {#c5-screen}
+
+You do not need the episodes to follow this part. Two episodes of the television series *Perception*, *Pilot* and *Cipher*, speak about aphasia and dyslexia. In one a finding is told as a gift, and in the other a difficulty is told as a trick of the eyes. The verdicts are Lesson 3's:
+
+- **fits the evidence:** the sentence claims no more than the evidence shows;
+- **too strong:** a weaker version of the same claim fits it;
+- **not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+**A lie detector.** In *Pilot* a man with aphasia is called "a human lie detector" [fictional]{.evidence key="c48"} ([transcript of Pilot](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e01)). *Too strong.* There is a study behind it [supported]{.evidence key="c47"} ([Lie detection and language comprehension](https://doi.org/10.1038/35012129)), and it is about a group and one kind of lie. Rewritten: "In one study people with aphasia did better, as a group, at detecting lies about emotion."
+
+**Letters that swim.** In *Cipher* it is said that, for a man with dyslexia, "words and letters swim around the page" [fictional]{.evidence key="c49"} ([transcript of Cipher](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e04)). *Not supported*, as an account of dyslexia. The difficulty is in reading words, and it is held to lie with language, not with sight, as in [section 4](#c4-four). One person may still describe it so.
+
+**As smart as you.** In the same episode, dyslexia is said to help explain why "a man as smart as you" did not get past eighth grade [fictional]{.evidence key="c50"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e04)). The claim to judge is this lesson's: "A person of high ability can have dyslexia." *Fits the evidence.* It agrees with what the [Rose Review](https://doi.org/10.1080/03054985.2020.1765756) held, and this lesson's definition, in section 4, asks nothing of intelligence.
+
+## To read later {#to-read-later}
+
+**A person who cannot find words can still decide.** A study needs the consent of a person with aphasia. Much of that person's thinking can be in place, as [section 1](#c1-what) says, while the form to sign is made of language. Take Lesson 4's three principles for research with people, and write one safeguard for each.
+
+**For your dossier.** Find one published case of an alexia. Note three things: whether the person could read before, what was tested besides reading, and against whom.
+
+## Common errors {#common-errors}
+
+- **"Aphasia is a problem of speech."** It is a problem of language. Charles has it in his signs.
+- **"Broca's aphasia means damage to Broca's area."** The type is a pattern of answers. It does not give the lesion's place.
+- **"She reads *mint*, so her rules work."** The store can read *mint* as well. Try an invented word, such as *jint*.
+- **"Dyslexia is seeing letters swim, or backwards."** Not supported. It is a difficulty in reading words, held to be one of language.
+- **"He was under the line and now he is over it, so he was cured."** Children near the line change side between two tests with nothing done.
+
+## A frequent question {#a-frequent-question}
+
+**"I read slowly, and I always have. Do I have dyslexia?"** This page cannot say. Slow reading is not a diagnosis, and it has many reasons: little practice, a second language, sight, dyslexia. An assessment compares accuracy, speed and spelling with those of people of the same age and schooling, and asks since when. A school or a clinic can do it. Teaching the links between letters and sounds helps [on average](https://doi.org/10.1371/journal.pone.0089900), and a line does not decide who may ask for help.
+
+## Exercises
+
+- **Analyze a loss of language with a network of three places:** [Exercise 1 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-1-basic), break it by hand; and [Exercise 2 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-2-intermediate), from the tests to the damage. [Step 1 of the lab](l11_lab_language_aphasia_dyslexia.md#step-1-break-a-network-of-three-places) prepares both.
+- **Analyze an aphasia:** [Exercise 3 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-3-basic), five people and three questions; [Exercise 4 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-4-intermediate), the area or the tract; and [Exercise 1 of the lab](l11_lab_language_aphasia_dyslexia.md#exercise-1-does-the-type-tell-how-severe), whether the type tells how severe.
+- **Use a model of two routes to read aloud:** [Exercise 5 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-5-basic), six words and three readers; [Exercise 6 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-6-intermediate), twenty real readers; [Exercise 7 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-7-intermediate), what a letter costs; and [Exercise 10 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-10-advanced), a case file. [Step 2 of the lab](l11_lab_language_aphasia_dyslexia.md#step-2-two-routes-ten-words) prepares the first.
+- **Analyze a reading difficulty:** [Exercise 8 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-8-basic), lost or hard to learn; [Exercise 9 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-9-intermediate), three groups and three tests; Exercise 10 there; [Exercise 11 on the exercise page](l11_exercises_language_aphasia_dyslexia.qmd#exercise-11-advanced), whether a reading app works; and [Exercise 2 of the lab](l11_lab_language_aphasia_dyslexia.md#exercise-2-two-worlds-with-the-same-gap), two worlds with the same gap. [Step 3 of the lab](l11_lab_language_aphasia_dyslexia.md#step-3-the-same-children-tested-twice) prepares Exercise 11.
+- **Evaluate a claim about language, aphasia or dyslexia:** Exercises 10 and 11 on the exercise page, and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Language** | a person speaks, signs or reads badly | it links forms, spoken, signed or written, to meanings; it is not speech, hearing or thinking; ask which is lost: the form, the meaning or the link |
+| **Network of three places** | to predict which tasks a damage takes, or to go back from the tasks | a task works if one of its ways has no broken part; different damages can give the same pattern |
+| **Two streams** | to place language in the brain | ventral: from heard speech to its meaning, largely on both sides; dorsal: from heard speech to the movements that say it, strongly on the left |
+| **Aphasia** | language was there, and brain damage impaired it | an acquired impairment in producing language, in understanding it, or both; most often after a stroke; not a loss of intelligence |
+| **Types of aphasia** | to name a pattern | fluent, understands, repeats: yes or no; the type does not give the lesion's place, and most types cover a wide range of severity |
+| **A place held fixed** | two places are often damaged together | compare people with and without damage to one, with the other the same in both |
+| **Two routes** | a person reads some words aloud and not others | irregular words test the store, invented words test the rules; a regular known word can use either |
+| **Alexia** | reading was there, and was lost | surface: irregular words read by the rules; phonological: invented words read badly; pure: reading lost or slow, writing and spoken language kept |
+| **Slope** | reading times are known for several lengths | time for the longer words minus time for the shorter, divided by the difference in letters; it says how much, not why |
+| **Developmental dyslexia** | reading was always hard to learn | a lasting difficulty in reading words and spelling, despite adequate teaching and senses; nothing was lost, and no single cause is established |
+| **Three groups, $d$** | a weakness could be a cause or a consequence | $d$: difference of the means, divided by the SD; behind the same age only: could be a consequence; behind the same reading too: reading less does not explain all of it, and it is still no proof |
+| **A line on a continuum** | someone must be counted | the line is a choice; children near it can change side, and a group chosen for low scores tends to rise with nothing done |
+
+## Key points {#key-points}
+
+- Language is a network: in the model of three places a damage to a place or to a link gives a pattern of tasks lost and kept, and more than one damage can give the same pattern.
+- A type of aphasia is a pattern of three answers, fluent, understands, repeats; it does not give the lesion's place, most types cover a wide range of severity, and many people fit no type.
+- In the model of two routes, an irregular word needs the store of known words and an invented word needs the rules; which words fail, and how, points to the route that failed.
+- In pure alexia a person who could read has lost it, or reads slowly with much time for each letter, and still writes and speaks; developmental dyslexia is a difficulty in learning to read, with nothing lost.
+- Being behind children of the same age can be a consequence of having read less; being behind younger children who read at the same level is not explained by that alone, and still proves no cause.
+- Dyslexia is counted by a line on a continuum: some children change side between two tests, and a group chosen for low scores tends to rise with no teaching, so a claim that something helped needs a group that waited.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Aphasia:** [Aphasia](https://www.nidcd.nih.gov/health/aphasia), a page of the National Institutes of Health for the public, on causes and treatment.
+- **Language and thought:** [Language and thought are not the same thing](https://doi.org/10.1111/nyas.13046), on what people with global aphasia can still do.
+- **Broca's two patients:** [Paul Broca's historic cases](https://doi.org/10.1093/brain/awm042), with the MRI of the two preserved brains.
+- **The cohort:** [The Aphasia Recovery Cohort, an open-source chronic stroke repository](https://doi.org/10.1038/s41597-024-03819-7), the data of the lab's first exercise.
+- **Pure alexia:** [Rehabilitation of pure alexia: a review](https://doi.org/10.1080/09602011.2013.809661), on what the condition is and what has been tried.
+- **Dyslexia:** [Developmental dyslexia](https://doi.org/10.1016/S0140-6736(12)60198-6), the source of much of section 4.

@@ -56,7 +56,7 @@ website:
         href: u02_perception/l08_exercises_multisensory_integration_pain.qmd
       - text: <span class="nav-lnum">L08 · </span>Lab
         href: u02_perception/l08_lab_multisensory_integration_pain.md
-    - section: Unit III — Memory, Language, and Neurodevelopment (L09–L10)
+    - section: Unit III — Memory, Language, and Neurodevelopment (L09–L11)
       contents:
       - text: L09 · Memory systems, implicit learning
         href: u03_memory_language/l09_concept_memory_systems_implicit_learning.qmd
@@ -70,3 +70,9 @@ website:
         href: u03_memory_language/l10_exercises_amnesia_confabulation.qmd
       - text: <span class="nav-lnum">L10 · </span>Lab
         href: u03_memory_language/l10_lab_amnesia_confabulation.md
+      - text: L11 · Language, aphasia and dyslexia
+        href: u03_memory_language/l11_concept_language_aphasia_dyslexia.qmd
+      - text: <span class="nav-lnum">L11 · </span>Exercises
+        href: u03_memory_language/l11_exercises_language_aphasia_dyslexia.qmd
+      - text: <span class="nav-lnum">L11 · </span>Lab
+        href: u03_memory_language/l11_lab_language_aphasia_dyslexia.md

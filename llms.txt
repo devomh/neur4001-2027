@@ -34,7 +34,7 @@
 - [L08 · Exercises](https://devomh.github.io/neur4001-2027/u02_perception/l08_exercises_multisensory_integration_pain.md)
 - [L08 · Lab](https://devomh.github.io/neur4001-2027/u02_perception/l08_lab_multisensory_integration_pain.md)
 
-## Unit III — Memory, Language, and Neurodevelopment (L09–L10)
+## Unit III — Memory, Language, and Neurodevelopment (L09–L11)
 
 - [L09 · Memory systems, implicit learning](https://devomh.github.io/neur4001-2027/u03_memory_language/l09_concept_memory_systems_implicit_learning.md)
 - [L09 · Exercises](https://devomh.github.io/neur4001-2027/u03_memory_language/l09_exercises_memory_systems_implicit_learning.md)
@@ -42,3 +42,6 @@
 - [L10 · Amnesia and confabulation](https://devomh.github.io/neur4001-2027/u03_memory_language/l10_concept_amnesia_confabulation.md)
 - [L10 · Exercises](https://devomh.github.io/neur4001-2027/u03_memory_language/l10_exercises_amnesia_confabulation.md)
 - [L10 · Lab](https://devomh.github.io/neur4001-2027/u03_memory_language/l10_lab_amnesia_confabulation.md)
+- [L11 · Language, aphasia and dyslexia](https://devomh.github.io/neur4001-2027/u03_memory_language/l11_concept_language_aphasia_dyslexia.md)
+- [L11 · Exercises](https://devomh.github.io/neur4001-2027/u03_memory_language/l11_exercises_language_aphasia_dyslexia.md)
+- [L11 · Lab](https://devomh.github.io/neur4001-2027/u03_memory_language/l11_lab_language_aphasia_dyslexia.md)

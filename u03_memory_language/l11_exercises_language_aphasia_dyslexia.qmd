@@ -1,0 +1,632 @@
+---
+title: "Language, Aphasia and Dyslexia: exercises"
+unit: "III"
+lesson: 11
+type: exercises
+tags: [language, aphasia, network, repetition, reading, two routes, alexia, pure alexia, word length, dyslexia, reading level]
+difficulty: introductory
+---
+
+# Language, Aphasia and Dyslexia: exercises
+
+> **Concept page:** [Language, Aphasia and Dyslexia: What Was Lost, and What Is Hard to Learn](l11_concept_language_aphasia_dyslexia.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, scores and times are invented, except where a study is linked: Exercise 6 uses real
+counts, and the case of Exercise 10 is a published one.
+
+**The network** ([section 1 of the concept page](l11_concept_language_aphasia_dyslexia.qmd#c1-network)) is invented. It has three places, `hear`, `meaning` and `say`, and three links: hear to meaning, meaning to say, and hear to say. A part, a place or a link, can be broken. Each task has one or two ways through the network:
+
+| Task | Its ways |
+|---|---|
+| **Understand a word** | `hear`, `meaning` |
+| **Name a picture** | `meaning`, `say` (the picture reaches `meaning` by sight) |
+| **Repeat a word** | `hear`, `say`; or `hear`, `meaning`, `say` |
+| **Repeat an invented word** | `hear`, `say` only, since it has no meaning |
+
+A task works if every place and every link of at least one of its ways works. If not, the task is lost.
+
+**Scores in $z$,** as in [section 2 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms): a higher $z$ is better. An ability is *lost* if $z \le -2$ and *preserved* if $z \ge -1$; between the two it is *undecided*.
+
+**Slope** ([section 3 of the concept page](l11_concept_language_aphasia_dyslexia.qmd#c3-length)), the time that each letter adds, in ms for each letter:
+
+$$
+\text{slope} = \frac{\text{time for the longer words} - \text{time for the shorter words}}{\text{difference in letters}}
+$$
+
+**Cost of an irregular spelling,** in points: the percent right of regular words, minus the percent right of irregular words.
+
+**Difference between two groups** ([section 4 of the concept page](l11_concept_language_aphasia_dyslexia.qmd#c4-match)), counted in SDs. If it is negative, the first group scores lower:
+
+$$
+d = \frac{\text{mean of the group} - \text{mean of the other group}}{\text{SD}}
+$$
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the same claim fits the evidence.
+- **Not supported:** the evidence goes against it, or is no evidence for it, and no such weaker version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *established* or *supported* says how firm the evidence for a claim is; the four labels are defined in
+[section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## A network of three places
+
+#### Exercise 1 (Basic)
+
+**Break it by hand.** Use the invented network and its four tasks.
+
+**(a)** The place `meaning` is broken. Which of the four tasks work?
+
+**(b)** Instead, the links hear to meaning and meaning to say are both cut, and every place is intact. Which of the four tasks work?
+
+**(c)** A fifth task shows three pictures and asks which two go together (a key and a lock). Its way is `meaning` alone. Does it tell the damage of (a) from the damage of (b)?
+
+**(d)** All four tasks are lost. Give two different damages that do this.
+
+::: {.solucion}
+**Answer:** (a) Repeating a word and repeating an invented word. (b) The same two. (c) Yes: it is lost in (a) and works in (b). (d) For example, `hear` and `meaning` broken; or `meaning` broken and the link hear to say cut.
+
+**(a)** Take the tasks one at a time, and look for a way that is whole.
+
+| Task | A whole way? | Result |
+|---|---|---|
+| **Understand a word** | none: it needs `meaning` | lost |
+| **Name a picture** | none: it needs `meaning` | lost |
+| **Repeat a word** | `hear`, `say` | works |
+| **Repeat an invented word** | `hear`, `say` | works |
+
+**(b)** Understanding needs the link hear to meaning, and naming needs the link meaning to say, so both are lost. Hear to say is whole, so both repetitions work. The four results are those of (a).
+
+**(c)** In (a) the place `meaning` is broken, and the new task needs it. In (b) that place is intact, and the task crosses no link. The four tasks could not tell a broken place from its cut links, because each of them that uses `meaning` also crosses one of its links.
+
+**(d)** Check the first example: without `hear`, understanding and both repetitions are lost, and without `meaning`, naming is lost too. In the second, understanding and naming need `meaning`, and with hear to say cut the only way left to repeat goes through `meaning`. Other damages do it too, all of them with two broken parts or more.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**From the tests to the damage.** Five invented people took the four tasks. The scores are in $z$.
+
+| | Understand a word | Name a picture | Repeat a word | Repeat an invented word |
+|---|---|---|---|---|
+| **A** | $-0.4$ | $-2.8$ | $-3.1$ | $-3.3$ |
+| **B** | $-2.9$ | $-0.7$ | $-0.6$ | $-0.9$ |
+| **C** | $-0.5$ | $-0.8$ | $-0.7$ | $-2.6$ |
+| **D** | $-0.4$ | $-0.5$ | $-0.6$ | not tested |
+| **E** | $-0.6$ | $-0.9$ | $-2.7$ | $-0.8$ |
+
+**(a)** For each person, which tasks are lost and which are preserved?
+
+**(b)** Which one place or one link, broken alone, fits A? Which fits B? Which fits C?
+
+**(c)** What fits D: no damage, or a damage? Which test would tell?
+
+**(d)** No damage of this network gives E's pattern. Why not? What do you conclude, about E or about the network?
+
+**(e)** In conduction aphasia understanding is relatively kept and repetition is impaired [established]{.evidence key="c08"} ([a review of Chinese post-stroke aphasia](https://doi.org/10.1002/agm2.12183)); naming is difficult too, and speech is fluent [supported]{.evidence key="c09"} ([a study of 14 people](https://doi.org/10.1016/j.bandl.2010.12.001)). On these four tasks, which of A to E is most like it? Speech is fluent: what does the network leave out?
+
+::: {.solucion}
+**Answer:** (a) A: all lost but understanding. B: only understanding lost. C: only the invented word lost. D: none lost, with one task not tested. E: only repeating a word lost. (b) A: the place `say`. B: the link hear to meaning. C: the link hear to say. (c) Both fit: no damage, and the link hear to say cut. The invented word would tell. (d) A person who repeats an invented word has a whole way to repeat a real one. The network is incomplete, or a score is unreliable. (e) A. The network has no task for fluent speech.
+
+**(a)** Every score in the table is at $-2$ or below, or at $-1$ or above, so none is undecided.
+
+**(b)** A understands, so `hear`, `meaning` and the link between them work. The three tasks that A lost all end in `say`. B names pictures and repeats both kinds of words, so the three places work, and what is left for understanding to fail is its link. C lost the one task that has hear to say as its only way; a real word can still go through `meaning`.
+
+**(c)** With hear to say cut, D would still repeat a real word through `meaning`. The three scores are the same with and without that damage.
+
+**(d)** If the invented word is repeated, then `hear`, `say` and the link between them work. That is also a way to repeat a real word, so the network says that E should repeat it. E did not. Do not correct E to fit the network: test again, and if the pattern stays, it is the network that has to change.
+
+**(e)** A keeps understanding and loses repetition and naming. But if the place `say` were broken, A would say nothing at all, and speech in conduction aphasia is fluent. The network fits the four scores and is wrong about the person.
+:::
+
+## Aphasia
+
+#### Exercise 3 (Basic)
+
+**Five people, three questions.** The people are invented. Use the table of types in [section 2 of the concept page](l11_concept_language_aphasia_dyslexia.qmd#c2-types).
+
+- **Ana** says single words, with effort. She follows instructions. She cannot repeat a sentence.
+- **Blas** speaks in long, easy sentences that say little. He points to the wrong picture when he hears a word. He cannot repeat.
+- **Carla** speaks easily, and stops to look for a word. She follows instructions. She repeats sentences exactly.
+- **Dino** says very few words. He does not follow instructions. He repeats long sentences exactly.
+- **Eva** speaks easily. She cannot repeat. Her understanding has a $z$ of $-1.5$.
+
+**(a)** For each person, answer the three questions (fluent? understands? repeats?) and give the type.
+
+**(b)** Judge: "Blas's aphasia is more severe than Ana's."
+
+::: {.solucion}
+**Answer:** (a) Ana: Broca. Blas: Wernicke. Carla: anomic. Dino: mixed transcortical. Eva: conduction or Wernicke. (b) Not supported.
+
+**(a)**
+
+| | Fluent? | Understands? | Repeats? | Type |
+|---|---|---|---|---|
+| **Ana** | no | yes | no | Broca |
+| **Blas** | yes | no | no | Wernicke |
+| **Carla** | yes | yes | yes | anomic |
+| **Dino** | no | no | yes | mixed transcortical |
+| **Eva** | yes | undecided | no | conduction or Wernicke |
+
+*Fluent* is about how easily speech comes, not about how much it says: Blas is fluent. Eva's $-1.5$ is between $-2$ and $-1$. If she understands, the type is conduction; if she does not, it is Wernicke. Leave both until a longer test of understanding decides.
+
+**(b)** The type says which abilities are lost, not how much is lost, and no severity score is given for either person.
+:::
+
+#### Exercise 4 (Intermediate)
+
+**The area or the tract?** Eight invented people were tested months after a stroke. B is an area of the brain, and T is a tract beside it; a 1 says that it is damaged. The last row is a speech score, and higher is better.
+
+| Person | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| **Area B** | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
+| **Tract T** | 1 | 1 | 1 | 0 | 1 | 0 | 0 | 0 |
+| **Speech score** | 20 | 24 | 22 | 50 | 22 | 49 | 51 | 50 |
+
+**(a)** For B, compute the mean score of the people with it damaged, minus the mean of those with it spared. Then do the same for T.
+
+**(b)** Hold T fixed: compute the difference for B among the people with T damaged, and then among those with T spared.
+
+**(c)** Hold B fixed: compute the difference for T among the people with B damaged, and then among those with B spared.
+
+**(d)** Judge each sentence:
+
+1. "B is damaged in people who speak badly, so B is where speech is made."
+2. "B does nothing for speech."
+
+::: {.solucion}
+**Answer:** (a) B: $-14$. T: $-28$. (b) $0$ and $0$. (c) $-28$ and $-28$. (d) (1) Not supported. (2) Too strong.
+
+**(a)** For B, people 1 to 4 against people 5 to 8:
+
+$$
+\begin{aligned}
+\frac{20 + 24 + 22 + 50}{4} - \frac{22 + 49 + 51 + 50}{4} &= 29 - 43 \\[6pt]
+&= -14
+\end{aligned}
+$$
+
+For T, people 1, 2, 3 and 5 against people 4, 6, 7 and 8:
+
+$$
+\begin{aligned}
+\frac{20 + 24 + 22 + 22}{4} - \frac{50 + 49 + 51 + 50}{4} &= 22 - 50 \\[6pt]
+&= -28
+\end{aligned}
+$$
+
+**(b)** With T damaged, people 1, 2 and 3 have B damaged and person 5 has it spared. With T spared, person 4 has B damaged and people 6, 7 and 8 have it spared:
+
+$$
+\begin{aligned}
+\frac{20 + 24 + 22}{3} - 22 &= 22 - 22 = 0 && \text{T damaged} \\[12pt]
+50 - \frac{49 + 51 + 50}{3} &= 50 - 50 = 0 && \text{T spared}
+\end{aligned}
+$$
+
+**(c)** The same four means, compared the other way:
+
+$$
+\begin{aligned}
+\frac{20 + 24 + 22}{3} - 50 &= 22 - 50 = -28 && \text{B damaged} \\[12pt]
+22 - \frac{49 + 51 + 50}{3} &= 22 - 50 = -28 && \text{B spared}
+\end{aligned}
+$$
+
+**(d)**
+
+1. **Not supported.** With T held fixed, damage to B costs nothing here. B looked guilty in (a) because of its neighbor: in three of the four people with T damaged, B is damaged too.
+2. **Too strong.** "In these people, months later, damage to B did not lower this score." Only one person has B damaged alone, and one score, months later, is not all of speech.
+
+A study of 134 people with a stroke in the left frontal lobe found the like for Broca's area: a lasting impairment of speech production went with damage to the white matter near the front part of the arcuate fasciculus, and not with the degree of damage to the area [supported]{.evidence key="c13"} ([the study](https://doi.org/10.1093/brain/awaa460)).
+:::
+
+## Reading
+
+The *store* holds whole known words, and the *rules* turn letters into sounds ([section 3 of the concept page](l11_concept_language_aphasia_dyslexia.qmd#c3-routes)). In this lesson **alexia** is acquired and **dyslexia** is developmental; many papers write "dyslexia" for both.
+
+#### Exercise 5 (Basic)
+
+**Six words, three readers.** By the rules, *-ork* sounds as in *fork* and *-arm* sounds as in *farm*. The six words are *cork*, *work*, *harm*, *warm*, and the invented *gork* and *tarm*.
+
+**(a)** In the model, what does a person say for each word who has lost the store and kept the rules? And a person who has lost the rules and kept the store?
+
+**(b)** Two invented people read the list. Mila reads *work* to rhyme with *fork* and *warm* to rhyme with *farm*, and the other four right. Noel reads the four real words right, and gives no answer to *gork* and *tarm*. Which route failed in each? Which alexia is each one like?
+
+**(c)** Olga, also invented, was given only *cork* and *harm*, and read both right. What do you know about her two routes?
+
+::: {.solucion}
+**Answer:** (a) Without the store, 4 of 6 right: *work* is said to rhyme with *fork*, and *warm* to rhyme with *farm*. Without the rules, 4 of 6 right: there is no answer to *gork* and *tarm*. (b) Mila: the store, as in surface alexia. Noel: the rules, as in phonological alexia. (c) At least one of them works, and you do not know which.
+
+**(a)** Read each word by the one route that is left:
+
+| Word | Kind | By the rules alone | By the store alone |
+|---|---|---|---|
+| *cork* | regular | right | right |
+| *work* | irregular | rhymes with *fork*: wrong | right |
+| *harm* | regular | right | right |
+| *warm* | irregular | rhymes with *farm*: wrong | right |
+| *gork* | invented | right | no answer |
+| *tarm* | invented | right | no answer |
+
+**(b)** Mila's answers are the column of the rules, so what failed is the store. Noel's are the column of the store, so what failed is the rules.
+
+**(c)** A regular word comes out right by either route: *cork* and *harm* are right in both columns. To test the store, give Olga an irregular word; to test the rules, an invented one.
+:::
+
+#### Exercise 6 (Intermediate)
+
+**Twenty real readers.** In a published study, ten people with pure alexia and ten with semantic dementia (a progressive loss of what words and things mean) read aloud 42 words of each kind [supported]{.evidence key="c24"} ([Woollams and others, 2014](https://doi.org/10.1080/02643294.2014.882300)). These are the *rare* words read right by one person of each group, and by each whole group:
+
+| Rare words read right | Regular | Irregular |
+|---|---|---|
+| **P**, pure alexia, of 42 | 37 | 33 |
+| **S**, semantic dementia, of 42 | 40 | 20 |
+| **Pure alexia, ten people**, of 420 | 316 | 287 |
+| **Semantic dementia, ten people**, of 420 | 324 | 205 |
+
+Of the *common* irregular words, the group with semantic dementia read 329 of 420 right.
+
+**(a)** For P and for S, how many more of the 42 regular words than of the 42 irregular ones were read right?
+
+**(b)** Compute the cost of an irregular spelling for each group, in points. Round each percentage to a whole number first.
+
+**(c)** Which group fits a store that fails? Which words does it lose first?
+
+**(d)** One person with semantic dementia read 25 of the regular and 26 of the irregular rare words right. What does this say about using the group's pattern for one person?
+
+**(e)** Can you say that the cost of the group with pure alexia is that of healthy people?
+
+::: {.solucion}
+**Answer:** (a) P: 4 words. S: 20 words. (b) Pure alexia: 7 points. Semantic dementia: 28 points. (c) Semantic dementia; the rare irregular words. (d) A group's pattern need not hold in each person. (e) No.
+
+**(a)** $37 - 33 = 4$ for P, and $40 - 20 = 20$ for S.
+
+**(b)** Pure alexia reads about 75% of the regular words and 68% of the irregular ones; semantic dementia, 77% and 49%:
+
+$$
+\begin{aligned}
+100 \cdot \frac{316}{420} &\approx 75.2 && \text{pure alexia, regular} \\[12pt]
+100 \cdot \frac{287}{420} &\approx 68.3 && \text{pure alexia, irregular} \\[12pt]
+75 - 68 &= 7 && \text{the cost, from whole percentages} \\[12pt]
+100 \cdot \frac{324}{420} &\approx 77.1 && \text{semantic dementia, regular} \\[12pt]
+100 \cdot \frac{205}{420} &\approx 48.8 && \text{semantic dementia, irregular} \\[12pt]
+77 - 49 &= 28 && \text{the cost, from whole percentages}
+\end{aligned}
+$$
+
+**(c)** Without the store, an irregular word is read by the rules, and comes out wrong. So a failing store shows as a large cost. Among the irregular words, this group reads 205 of the rare ones right against 329 of the common ones.
+
+The regular words alone hide this: P and S read 37 and 40 of them, which look alike. The irregular ones, 33 and 20, do not.
+
+**(d)** This person has no cost: one more irregular word than regular ones was read right. The group's cost is a mean over ten people.
+
+**(e)** The table has no healthy reader. To compare with healthy people you need their counts for the same words.
+:::
+
+#### Exercise 7 (Intermediate)
+
+**What does a letter cost?** Three invented people read words of 3, 5 and 7 letters. These are their mean times, in ms. H is healthy. R has lost the right half of the field of both eyes. L had a stroke.
+
+| | 3 letters | 5 letters | 7 letters |
+|---|---|---|---|
+| **H** | 520 | 544 | 568 |
+| **R** | 780 | 960 | 1140 |
+| **L** | 2100 | 3300 | 4500 |
+
+**(a)** Compute each person's slope, in ms for each letter.
+
+**(b)** If the slope holds, how long does L take to read a word of 9 letters?
+
+**(c)** Computer simulations suggest a line of 160 ms for each letter between the reading trouble of a lost right field and pure alexia [supported]{.evidence key="c28"} ([a review](https://doi.org/10.1080/02643294.2014.895314)). Place the three people beside it.
+
+**(d)** Before you say "pure alexia" of L, which three things do you ask?
+
+**(e)** A child of 7 who is learning to read has a slope of 190 ms for each letter. Is it pure alexia?
+
+::: {.solucion}
+**Answer:** (a) H: 12. R: 90. L: 600. (b) $5700$ ms. (c) H and R are under the line, and L is over it. (d) Could L read before? Does L still write? Is spoken language kept? (e) No.
+
+**(a)** From 3 letters to 7:
+
+$$
+\begin{aligned}
+\frac{568 - 520}{7 - 3} &= 12 && \text{H} \\[12pt]
+\frac{1140 - 780}{7 - 3} &= 90 && \text{R} \\[12pt]
+\frac{4500 - 2100}{7 - 3} &= 600 && \text{L}
+\end{aligned}
+$$
+
+In each person the step from 3 to 5 letters is as large as the step from 5 to 7, so the times lie on a line.
+
+**(b)** Two letters more than 7:
+
+$$
+\begin{aligned}
+4500 + 2 \cdot 600 &= 5700
+\end{aligned}
+$$
+
+**(c)** The line comes from simulations. It says what a slope fits, not what a person has. A large effect of word length is not a mark of pure alexia alone: it also comes with a lost right field, as in R, and in developmental dyslexia, and it decreases as reading develops [supported]{.evidence key="c29"} ([the same review](https://doi.org/10.1080/02643294.2014.895314)).
+
+**(d)** The three questions ask whether reading was lost, and whether reading alone was lost. The slope answers neither.
+
+**(e)** Nothing was lost: the child is still learning. By (c), long words cost beginners more, and the effect shrinks as reading develops.
+:::
+
+## Dyslexia
+
+#### Exercise 8 (Basic)
+
+**Lost, or hard to learn?** These five invented people read badly.
+
+1. **Rosa,** 58, read a newspaper every day. Since a stroke last month she reads letter by letter, and she writes as before.
+2. **Leo,** 9, has had two years of good teaching. He reads words slowly and with errors, and spells badly. He sees and hears well, and his mother had the same difficulty.
+3. **Tomas,** 70, never went to school.
+4. **Iris,** 12, read as well as others of her age. Since a head injury she does not.
+5. **Hugo,** 34, reads slowly. Nothing else is known.
+
+**(a)** For each person, is the difficulty acquired, does it fit developmental dyslexia, is it neither, or can you not tell?
+
+**(b)** For Rosa and for Leo, fill the four rows: symptoms and signs, syndrome, etiology, mechanism.
+
+**(c)** Judge: "Iris is a child, so it is dyslexia."
+
+::: {.solucion}
+**Answer:** (a) Rosa: acquired. Leo: fits developmental dyslexia. Tomas: neither. Iris: acquired. Hugo: cannot tell. (b) In the table below. (c) Not supported.
+
+**(a)** Ask first whether the person could read before.
+
+- **Rosa** and **Iris** could, and lost it: one after a stroke, the other after a head injury.
+- **Leo** reads words badly after good teaching, and with good sight and hearing. No loss is told. That fits; an assessment decides.
+- **Tomas** was not taught, so his reading does not show a difficulty in learning.
+- **Hugo:** two facts are missing. Since when does he read slowly, and with what schooling?
+
+**(b)**
+
+| | Rosa | Leo |
+|---|---|---|
+| **Symptoms and signs** | reads letter by letter; writing is kept | slow, inaccurate words; poor spelling |
+| **Syndrome** | pure alexia, if her spoken language is kept too | developmental dyslexia |
+| **Etiology** | a stroke | not known in him |
+| **Mechanism** | the letters she sees do not get to the word | a weak link from letters to sounds; not tested in him |
+
+Leo's mother does not settle his etiology. Dyslexia is partly inherited in general, with a heritability estimated at 40 to 60% [supported]{.evidence key="c39"} ([a study of the whole genome](https://doi.org/10.1038/s41380-020-00898-x)). That number is about the differences between people, not a share of Leo's difficulty.
+
+**(c)** Iris could read, and lost it. The date of the loss decides, not her age.
+:::
+
+#### Exercise 9 (Intermediate)
+
+**Three groups, three tests.** Three invented groups of children took three tests: children with dyslexia, 10 years old; children of the same age; and children of 7 who read at the same level as the first group. These are the means. The SD is 10 in every group and test.
+
+| Test | Dyslexia, 10 years old | Same age | Same reading, 7 years old |
+|---|---|---|---|
+| **U**, sounding out invented words | 38 | 56 | 47 |
+| **V**, words known from books | 44 | 55 | 43 |
+| **W**, repeating numbers | 57 | 58 | 45 |
+
+**(a)** For each test, compute $d$ for the group with dyslexia against the same age, and against the same reading.
+
+**(b)** Which weakness could be only a consequence of having read less? Which could not? Which test shows no weakness?
+
+**(c)** A real study measured how a brain area answers to visual motion in groups like these. In the children with dyslexia the answer was lower than in children of the same age, but not lower than in younger children with the same reading, and it rose when teaching improved their reading [supported]{.evidence key="c36"} ([the published study](https://doi.org/10.1016/j.neuron.2013.05.002); open it last, its title gives the answer away). Is this like U, V or W? What does it suggest?
+
+**(d)** Judge: "U is the cause of dyslexia."
+
+::: {.solucion}
+**Answer:** (a) U: $-1.8$ and $-0.9$. V: $-1.1$ and $0.1$. W: $-0.1$ and $1.2$. (b) V could; U could not; W shows no weakness. (c) Like V: that weakness may be a consequence of reading less, not its cause. (d) Too strong.
+
+**(a)** For each test, first against the same age and then against the same reading:
+
+$$
+\begin{aligned}
+\frac{38 - 56}{10} &= -1.8 && \text{U, same age} \\[12pt]
+\frac{38 - 47}{10} &= -0.9 && \text{U, same reading} \\[12pt]
+\frac{44 - 55}{10} &= -1.1 && \text{V, same age} \\[12pt]
+\frac{44 - 43}{10} &= 0.1 && \text{V, same reading} \\[12pt]
+\frac{57 - 58}{10} &= -0.1 && \text{W, same age} \\[12pt]
+\frac{57 - 45}{10} &= 1.2 && \text{W, same reading}
+\end{aligned}
+$$
+
+**(b)** In V the children with dyslexia are behind their age, and about level with younger children who read as well. Having read less is enough to explain that. In U they are behind those younger children too, so having read less does not explain all of it. In W they are about level with their age. The $1.2$ is not a special strength: they are three years older than the last group.
+
+**(c)** The pattern is the one of V: behind the same age, not behind the same reading. That the answer rose with better reading points the same way, from reading to the brain area.
+
+**(d)** "Having read less does not explain all of the weakness in U." That leaves U as a possible cause, and does not show that it is one. Training U in half of the children, chosen by a coin, and then testing the reading of all of them would say more.
+:::
+
+## Case file
+
+#### Exercise 10 (Advanced)
+
+**Case file: a man of 72 who can no longer read.** This is a published case ([the published report](https://doi.org/10.1007/s10072-021-05211-4); open it last, it gives the results away). LM, a man of 72 with 16 years of education, complained of deficits in his right visual field, and could no longer distinguish letters or read words. The right half of the field was completely lost in both eyes. Five days later it still was, but for the center, which was spared (*macular sparing*) [supported]{.evidence key="c42"} (the same report).
+
+**(1)** Commit to a hypothesis in writing, and say which result would change it:
+
+- **(i)** he does not see the letters well, because of the lost field
+- **(ii)** an aphasia
+- **(iii)** what he sees does not get to his knowledge of written words
+
+Then open the three results one at a time. After each one, decide what it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: digits and colors"}
+LM could move his eyes freely and had no time limit. He read digits aloud perfectly, and named colors well [supported]{.evidence key="c43"} (the same report).
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks against (i). Digits are small printed shapes too, and he sees them well enough to read them. It does not decide between (ii) and (iii).
+:::
+
+::: {.solucion title="Result 2: spoken language"}
+He repeated words, invented words and sentences perfectly. He understood spoken sentences perfectly, and single words with a very mild impairment [supported]{.evidence key="c44"} (the same report).
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks against (ii). His spoken language is almost whole, and what he complained of, reading, is a failure of another size.
+:::
+
+::: {.solucion title="Result 3: writing, reading and touch"}
+He wrote letters and sentences to dictation perfectly. When he read aloud [supported]{.evidence key="c45"} (the same report):
+
+| Read aloud | Right |
+|---|---|
+| **Words** | 1 of 10 |
+| **Invented words** | 0 of 5 |
+| **Sentences** | 0 of 2 |
+
+With 3D letters, by touch, he read correctly.
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks for (iii). He knows the letters, since he writes them and reads them by touch. What fails is the step from sight to the word.
+:::
+
+**(2)** Which route of [section 3 of the concept page](l11_concept_language_aphasia_dyslexia.qmd#c3-routes) failed?
+
+**(3)** On which side is the damage, and is it before or after the crossing ([section 2 of the concept page of Lesson 5](../u02_perception/l05_concept_visual_pathways_perception.qmd#c2-path))? Commit, and then open the scans.
+
+::: {.solucion title="The scans"}
+They showed a stroke of the left occipital and temporal lobes that reached the white matter, and an incomplete lesion of the splenium, the back end of the corpus callosum, the band of fibers that joins the two sides of the brain [supported]{.evidence key="c46"} (the same report).
+
+**Which place is damaged, and which link?** Decide before you open the solution.
+:::
+
+**(4)** Is the loss acquired or developmental? Name the syndrome.
+
+**(5)** Judge each sentence:
+
+- **(a)** "His knowledge of letters is gone."
+- **(b)** "The lost field explains why he cannot read."
+
+::: {.solucion}
+**Answer:** (1) Open: the replies say what each result does to your hypothesis. (2) Neither alone: both start from the letters, and these do not arrive. (3) On the left, after the crossing. The place is the left occipital and temporal lobes, and the link is the splenium. (4) Acquired: pure alexia. (5) (a) Not supported. (b) Too strong.
+
+**(2)** He read 1 of 10 real words and 0 of 5 invented ones. A lost store would spare invented words, and lost rules would spare real ones. Here both kinds fail, as when nothing reaches either route.
+
+**(3)** The right half is lost in both eyes, so the damage is after the crossing, and on the left.
+
+The splenium joins the two sides of the brain. That suggests an account: with the right half of the field lost, most of what he sees arrives at the right side of the brain, and it may not cross to the words on the left. It is an account of the case, not a test of it.
+
+**(4)** He had 16 years of education, and could read before. Reading was lost, with writing and spoken language kept. This is the pattern of pure alexia, an acquired loss of reading in a person who could read, with other language functions, writing included, intact [established]{.evidence key="c26"} ([a review](https://doi.org/10.1080/09602011.2013.809661)). His very mild impairment with single spoken words is a small departure from it.
+
+**(5)**
+
+- **(a) Not supported.** He writes letters, and reads them by touch. One failing test, reading by sight, is not the whole of his knowledge of letters.
+- **(b) Too strong.** "The lost field may slow his reading." A lost right field comes with a larger effect of word length ([Exercise 7](#exercise-7-intermediate)). But the center was spared five days later, and he read digits perfectly.
+:::
+
+## Judge a claim
+
+#### Exercise 11 (Advanced)
+
+**Does the reading app work?** In an invented school, all the children take a reading test, and twelve who score under the line of 80 are picked. A coin gives six of them an app for eight weeks. The other six wait. Then the twelve are tested again. The scores compare a child with others of the same age.
+
+The six children with the app:
+
+| App | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| **First test** | 70 | 74 | 76 | 78 | 72 | 74 |
+| **Second test** | 76 | 79 | 84 | 83 | 75 | 83 |
+
+The six who waited:
+
+| Waiting | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| **First test** | 71 | 75 | 77 | 73 | 76 | 72 |
+| **Second test** | 75 | 82 | 81 | 76 | 83 | 77 |
+
+**(a)** Compute the mean rise of each group, and the difference between the two rises.
+
+**(b)** In each group, how many children score 80 or more the second time?
+
+**(c)** Why could the waiting group rise? Look at how the twelve were picked.
+
+**(d)** Judge each sentence:
+
+1. "Our app raises reading by 6 points in eight weeks."
+2. "After eight weeks, half of our children no longer have dyslexia."
+3. "The app does not work."
+
+**(e)** Name two things that a better trial would have.
+
+::: {.solucion}
+**Answer:** (a) App: 6 points. Waiting: 5 points. The difference is 1 point. (b) 3 and 3. (c) They were picked for a low first score, which is in part bad luck. (d) (1) Too strong. (2) Not supported. (3) Too strong. (e) For example, more children, and an examiner who does not know the groups.
+
+**(a)** The mean of the second test minus the mean of the first, with the app:
+
+$$
+\begin{aligned}
+\frac{76 + 79 + 84 + 83 + 75 + 83}{6} - \frac{70 + 74 + 76 + 78 + 72 + 74}{6} &= 80 - 74 \\[6pt]
+&= 6
+\end{aligned}
+$$
+
+The same for the six who waited:
+
+$$
+\begin{aligned}
+\frac{75 + 82 + 81 + 76 + 83 + 77}{6} - \frac{71 + 75 + 77 + 73 + 76 + 72}{6} &= 79 - 74 \\[6pt]
+&= 5
+\end{aligned}
+$$
+
+The difference between the two rises is $6 - 5 = 1$ point.
+
+**(b)** With the app, 84, 83 and 83. Waiting, 82, 81 and 83.
+
+**(c)** A score has some luck in it. If you pick the children with low scores, you pick some who had a bad day, and a bad day need not come twice. Their mean can rise with no help at all, as in [Step 3 of the lab](l11_lab_language_aphasia_dyslexia.md#step-3-the-same-children-tested-twice).
+
+**(d)**
+
+1. **Too strong.** "Children with the app rose 6 points, and those who waited rose 5." The 6 points alone leave out the group that waited.
+2. **Not supported.** As many children crossed the line with no app. Besides, the side of a line that a score falls on is neither a diagnosis nor a cure ([section 4 of the concept page](l11_concept_language_aphasia_dyslexia.qmd#c4-line)).
+3. **Too strong.** "These twelve children do not show that it works." With so few children the power is low: a real effect could easily be missed. A small difference is not the same as none.
+
+**(e)** Any two of these: more children; an examiner who does not know who had the app; a test months later; a third group with a method already known to help. Such a method exists: in a 2014 meta-analysis of randomized trials with children and adolescents with reading disabilities, teaching the links between letters and sounds had a confirmed effect on reading and spelling [supported]{.evidence key="c38"} ([the meta-analysis](https://doi.org/10.1371/journal.pone.0089900)).
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**A test that was not given** (Exercise 2). "D's three scores are preserved, so D has no damage."
+
+Incorrect: the invented word was not tested, and with the link hear to say cut the three scores would be the same.
+
+Right: two accounts fit D, an intact network and that cut link. Test the invented word.
+:::
+
+::: {.error-comun}
+**A regular word taken as a test of the rules** (Exercise 5). "Olga reads *cork* right, so her rules work."
+
+Incorrect: the store alone also reads *cork* right.
+
+Right: at least one of her routes works. An invented word tests the rules.
+:::
+
+::: {.error-comun}
+**The time divided by the letters** (Exercise 7). "L reads 7 letters in 4500 ms, so each letter costs $\frac{4500}{7} \approx 643$ ms."
+
+Incorrect: this also counts the time that no letter adds, for example the time to start and to say the word.
+
+Right: compare two lengths, $\frac{4500 - 2100}{7 - 3} = 600$ ms for each letter.
+:::
+
+::: {.error-comun}
+**A gap against the same age read as a cause** (Exercise 9). "In V, $d = -1.1$ against the same age, so not knowing words from books causes dyslexia."
+
+Incorrect: children who read less also meet fewer words, so the weakness can be a consequence.
+
+Right: look at the same reading too. There $d = 0.1$: having read less is enough to explain V.
+:::
+
+**A special case: the age does not decide.** A child can have an acquired alexia, as Iris in Exercise 8, and an adult can have a developmental dyslexia. Ask for the date on which the difficulty began, not for the person's age.
