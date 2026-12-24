@@ -1,0 +1,688 @@
+---
+title: "Social Cognition, Empathy, and Creativity: exercises"
+unit: "IV"
+lesson: 16
+type: exercises
+tags: [social cognition, theory of mind, false belief, empathy, moral judgment, trust, creativity, bias]
+difficulty: introductory
+---
+
+# Social Cognition, Empathy, and Creativity: exercises
+
+> **Concept page:** [Social Cognition, Empathy, and Creativity: Whose Knowledge, Whose Feeling?](l16_concept_social_cognition_empathy_creativity.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, the firms and the numbers are invented, except where a study or a published case is linked.
+
+**Estimate from answers** ([section 2 of the concept page](l16_concept_social_cognition_empathy_creativity.qmd#c2-own)). The yes answers plus one, divided by all the answers plus two, as if one yes and one no had been heard before. With $k$ yes among $n$ other people, and your own answer $a$ (1 for yes, 0 for no) counted $w$ times:
+
+$$
+p = \frac{k + w a + 1}{n + w + 2}
+$$
+
+The fair count is $w = 1$: your answer weighs as much as any other. For a partner whom you may trust there is no answer of your own, so $p = \frac{k + 1}{n + 2}$, with $k$ kept among the $n$ meetings whose result you heard.
+
+**Break-even** ([section 5 of the concept page](l16_concept_social_cognition_empathy_creativity.qmd#c5-trust)). Trust that is kept brings a gain $g$; trust that is broken costs a loss $c$. Trust pays on average when the probability that it is kept is over
+
+$$
+p^* = \frac{c}{g + c}
+$$
+
+A person in these exercises trusts when the estimate is not under the break-even.
+
+**Blame** ([section 4 of the concept page](l16_concept_social_cognition_empathy_creativity.qmd#c4-blame)). The model starts from the blame $b$ of the case of no harm:
+
+$$
+B = b + w_{\text{belief}} + w_{\text{harm}}
+$$
+
+The first weight is added if the person believed that harm would come, the second if it came. Each weight is read against the case of no harm.
+
+**New ideas** ([section 6 of the concept page](l16_concept_social_cognition_empathy_creativity.qmd#c6-ideas)). An idea is *new* if nobody else in the group gave it. The number of new ideas is the number of ideas times the share of them that is new.
+
+Give estimates and shares with two decimals.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the claim itself fits the evidence.
+- **Not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *established* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Your answer among the others
+
+#### Exercise 1 (Basic)
+
+**Would you hand in the wallet?** You find a wallet with money (an invented story). Marta would hand it in; Nico would not. Each has asked the same 17 classmates, and 8 of them said yes, they would hand it in.
+
+**(a)** What share of people would hand it in? Compute Marta's estimate and Nico's, with the own answer counted once.
+
+**(b)** Compute both again, with the own answer counted 6 times.
+
+**(c)** What is the gap between the two estimates in (a), and in (b)?
+
+**(d)** How many classmates must each ask for the gap of (a) to fall to $0.01$?
+
+**(e)** Judge: "Marta and Nico do not agree on how many would hand it in, so one of them is biased."
+
+::: {.solucion}
+**Answer:** (a) Marta $0.50$, Nico $0.45$; (b) Marta $0.60$, Nico $0.36$; (c) $0.05$ and $0.24$; (d) 97 classmates; (e) not supported.
+
+**(a)** Write $p_{M}$ for Marta's estimate and $p_{N}$ for Nico's. Marta's own answer is a yes, so $a = 1$. It adds one to the yes answers and one to all the answers:
+
+$$
+\begin{aligned}
+p_{M} &= \frac{8 + 1 + 1}{17 + 1 + 2} \\[6pt]
+&= \frac{10}{20} \\[6pt]
+&= 0.50
+\end{aligned}
+$$
+
+Nico's is a no, so $a = 0$. It adds one to all the answers and nothing to the yes answers:
+
+$$
+\begin{aligned}
+p_{N} &= \frac{8 + 0 + 1}{17 + 1 + 2} \\[6pt]
+&= \frac{9}{20} \\[6pt]
+&= 0.45
+\end{aligned}
+$$
+
+**(b)** Now the own answer counts as six answers:
+
+$$
+\begin{aligned}
+p_{M} &= \frac{8 + 6 + 1}{17 + 6 + 2} \\[6pt]
+&= \frac{15}{25} \\[6pt]
+&= 0.60
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+p_{N} &= \frac{8 + 0 + 1}{17 + 6 + 2} \\[6pt]
+&= \frac{9}{25} \\[6pt]
+&= 0.36
+\end{aligned}
+$$
+
+**(c)** The gap is Marta's estimate minus Nico's:
+
+$$
+0.50 - 0.45 = 0.05
+$$
+
+$$
+0.60 - 0.36 = 0.24
+$$
+
+**(d)** They ask the same classmates, so their two fractions have the same denominator, and their numerators differ by 1. The gap is 1 over that denominator: all the answers, one's own included, plus two.
+
+$$
+\begin{aligned}
+\frac{1}{n + 1 + 2} &= 0.01 \\[6pt]
+n + 3 &= 100 \\
+n &= 97
+\end{aligned}
+$$
+
+**(e) Not supported.** With every answer counted once, they still differ by $0.05$, because each one counts one answer that the other does not: the own one. A difference is not yet a bias. A bias is a departure from a standard, and here the standard is the fair count. By this standard both are biased in (b): Marta gives $0.60$ in place of $0.50$, and Nico $0.36$ in place of $0.45$. Each one leans toward the own answer.
+:::
+
+## Reading beliefs and feelings
+
+#### Exercise 2 (Intermediate)
+
+**Three children, one question.** Pau leaves his ball in the basket and goes out. His sister moves it to the box (an invented story). Sara and Teo hear this story. Uma hears another version, in which Pau watches the move. Each one answers three questions:
+
+| Child | Where will Pau look? | Where is the ball? | Where was it at first? |
+|---|---|---|---|
+| Sara | box | box | basket |
+| Teo | box | box | box |
+| Uma | box | box | basket |
+
+**(a)** What does each child's set of answers show?
+
+**(b)** What would you do next with Teo, and with Uma?
+
+**(c)** A fourth child is still learning the language of the test, and says "box" to the first question. Name one more cause to rule out. How would you do it?
+
+**(d)** Judge each sentence:
+
+- **(1)** "Sara does not understand that other people have minds."
+- **(2)** "Uma understands false beliefs."
+
+::: {.solucion}
+**Answer:** (a) Sara answered with what she knows, Teo lost the story, and Uma was not asked about a false belief; (b) the story again for Teo, Sara's version for Uma; (c) the words of the test; (d) too strong, not supported.
+
+**(a)** The last two questions are the controls: they ask whether the child holds the story. Read them first.
+
+- **Sara** held the story: both controls are right. Pau did not see the move, so his account still says "basket". She answered with her own account.
+- **Teo** did not hold the first place. His first answer says little about beliefs: a child who thinks that the ball was always in the box will say that Pau looks in the box.
+- **Uma** gave three right answers. But in her version Pau saw the move, so what he believes is true. There is no false belief to read.
+
+**(b)** Tell Teo the story again, shorter or with pictures, and ask the controls again. Tell Uma the version that Sara heard.
+
+**(c)** The words. The child may not understand the question. In children under 7, language ability is related to the understanding of false beliefs [established]{.evidence key="c03"} ([a review of 104 studies](https://doi.org/10.1111/j.1467-8624.2007.01018.x)). Ask in the child's own language, or tell the story with pictures and let the child point.
+
+**(d)** The two verdicts:
+
+- **(1) Too strong.** "In this story she answered from her own knowledge."
+- **(2) Not supported.** What she was asked needs only one account: where the ball is and where Pau thinks it is are the same place.
+:::
+
+#### Exercise 3 (Intermediate)
+
+**Which part of empathy?** Irma and Joel (invented) took two tests, one of sharing a feeling and one of understanding what someone feels. These are their $z$ scores:
+
+| Person | Sharing | Understanding |
+|---|---|---|
+| Irma | $0.3$ | $-2.3$ |
+| Joel | $-2.4$ | $0.1$ |
+
+In a questionnaire, both say: "I understand people well."
+
+**(a)** Use the rule of [section 2 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms): a score is lost at $-2$ or under, and preserved at $-1$ or over. What is the pattern of the two together? What does it suggest?
+
+**(b)** How much weight has what Irma says of herself?
+
+**(c)** Joel brings food to a sick neighbor every day. Which part of empathy is this, and was it tested?
+
+**(d)** In a scanner, Irma's anterior insula is active as she sees a hurt hand. What may be said?
+
+**(e)** Judge each sentence:
+
+- **(1)** "Joel has no empathy."
+- **(2)** "Autistic people have no empathy."
+
+::: {.solucion}
+**Answer:** (a) a double dissociation; (b) little; (c) caring, and no; (d) that a place active in one's own pain is active here too; (e) too strong, too strong.
+
+**(a)** Irma: sharing preserved, understanding lost. Joel is the reverse: sharing lost, understanding preserved. Together they make a double dissociation. It suggests that what the two tests need is at least partly separate.
+
+**(b)** Little. Over 85 studies, what people say of their own ability to understand others accounts for about 1% of the differences in tasks that measure it [supported]{.evidence key="c13"} ([a review](https://doi.org/10.1037/pas0000732)). Her score in the task is the better guide to what she can do in such a task.
+
+**(c)** Caring: he does something for the other person. Neither test asked about it.
+
+**(d)** That a place active in one's own pain is active here too. The anterior insula is active both in pain of one's own and in empathy for pain [established]{.evidence key="c14"} ([a review of imaging studies](https://doi.org/10.1016/j.neuroimage.2010.10.014)). The scan does not say what she feels: to go from a place back to a feeling is a reverse inference ([section 3 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c3-reverse)).
+
+**(e)** Both sentences take one part for the whole:
+
+- **(1) Too strong.** "His score in sharing is low." His understanding is preserved, and he takes care of a neighbor.
+- **(2) Too strong.** "On average, autistic people score lower on measures of understanding; in sharing, the difference is small or none" [supported]{.evidence key="c17"} ([a review of 226 studies](https://doi.org/10.1016/j.cpr.2025.102623)). An average also says little about one person.
+:::
+
+## Moral judgment
+
+#### Exercise 4 (Intermediate)
+
+**Three judges.** A man closes a gate at the end of the day (an invented story). He may believe that a hiker is still inside, or not. The hiker spends the night there, or not. Three people give him blame from 0 to 10 in each of the four cases:
+
+| Judge | No harm | Accident | Failed attempt | Harm meant and done |
+|---|---|---|---|---|
+| Olga | 2 | 3 | 7 | 8 |
+| Raul | 1 | 6 | 3 | 8 |
+| Vera | 1 | 3 | 5 | 9 |
+
+**(a)** For each judge, compute the weight of the belief and the weight of the harm, both against the case of no harm.
+
+**(b)** What does the model give for each one's fourth case? For whom does it fail? Compute this person's weight of the belief again, now with the harm done.
+
+**(c)** Before you say that Raul gives little importance to beliefs, what must he be asked?
+
+**(d)** Judge: "Raul does not care what the man had in mind."
+
+::: {.solucion}
+**Answer:** (a) belief and harm: Olga 5 and 1, Raul 2 and 5, Vera 4 and 2; (b) 8, 8 and 7; it fails for Vera, whose belief weighs 6 with the harm done; (c) what the man believed; (d) too strong.
+
+**(a)** The failed attempt differs from the case of no harm only in the belief. The accident differs from it only in the harm. So each weight is one subtraction:
+
+| Judge | Weight of the belief | Weight of the harm |
+|---|---|---|
+| Olga | ${7 - 2 = 5}$ | ${3 - 2 = 1}$ |
+| Raul | ${3 - 1 = 2}$ | ${6 - 1 = 5}$ |
+| Vera | ${5 - 1 = 4}$ | ${3 - 1 = 2}$ |
+
+**(b)** Start from the case of no harm, and add both weights:
+
+| Judge | The model gives | The judge gave |
+|---|---|---|
+| Olga | ${2 + 5 + 1 = 8}$ | 8 |
+| Raul | ${1 + 2 + 5 = 8}$ | 8 |
+| Vera | ${1 + 4 + 2 = 7}$ | 9 |
+
+The model fails for Vera. With the harm done, read her weight of the belief from the fourth case and the accident:
+
+$$
+9 - 3 = 6
+$$
+
+It is 4 with no harm and 6 with the harm done. For her, one number is not enough: the belief weighs more when harm comes.
+
+**(c)** "What did the man believe?", in each story. If Raul misread the stories, his answers tell nothing about weights. It is the control question of Exercise 2, now for an adult.
+
+**(d) Too strong.** "For Raul, the belief weighs less than the harm." Its weight is 2, not zero.
+:::
+
+#### Exercise 5 (Intermediate)
+
+**What does each study show?** Here are four studies of moral judgment.
+
+- **(A)** Nine people with damage to the ventromedial prefrontal cortex on both sides, a group with damage elsewhere and a group with no damage judged stories. The nine judged failed attempts to harm more permissible than the two other groups did [supported]{.evidence key="c20"} ([study A](https://doi.org/10.1016/j.neuron.2010.03.003)). In the other three cases they did not differ from them, and they did tell failed attempts from acts without harm [supported]{.evidence key="c21"} ([the same study](https://doi.org/10.1016/j.neuron.2010.03.003)).
+- **(B)** People had magnetic stimulation of the right temporoparietal junction, or of a control place. With the first, what the person in the story believed counted less in their judgments [contested]{.evidence key="c22"} ([study B](https://doi.org/10.1073/pnas.0914826107)).
+- **(C)** In a later study, people had stimulation of the same place, or a sham one. With the real one, their judgments were more severe, of harm that was meant and also of accidents [contested]{.evidence key="c23"} ([study C](https://doi.org/10.1016/j.neuropsychologia.2021.107858)).
+- **(D)** People answered dilemmas on paper, and then had to act in one that they took for real, in which mice would get a shock. Their answers on paper did not predict what they did [supported]{.evidence key="c25"} ([study D](https://doi.org/10.1177/0956797617752640)).
+
+**(a)** What is compared in each study?
+
+**(b)** What can A show that a picture of brain activity cannot?
+
+**(c)** B and C do not fit together well: if beliefs count less, harm that was meant should be judged more mildly, and in C it was judged more severely. Give two possible reasons. What would you do?
+
+**(d)** Judge each sentence:
+
+- **(1)** From A: "The ventromedial prefrontal cortex is the moral center."
+- **(2)** From A: "People with this damage cannot tell a bad intention."
+- **(3)** From B alone: "Beliefs are read in the right temporoparietal junction."
+
+::: {.solucion}
+**Answer:** (a) below; (b) that these judgments depended, at least in part, on something there; (c) for example, other methods, or chance; a larger study; (d) too strong, not supported, too strong.
+
+**(a)** In each study:
+
+| Study | What is compared |
+|---|-----|
+| A | people with damage there, with damage elsewhere, and with none |
+| B | stimulation of two places |
+| C | real and sham stimulation of one place |
+| D | what people say on paper and what they do |
+
+**(b)** That these judgments depended, at least in part, on something there: with the place damaged, they changed. Activity shows only that a place is involved ([section 1 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c1-network)).
+
+**(c)** For example, the two studies may have used other stories or another way to stimulate. Or it is chance: small studies can disagree with no deeper reason. I would do a larger study, with its plan written before the data are seen.
+
+**(d)** The three verdicts:
+
+- **(1) Too strong.** "Judgments of failed attempts depended in part on something there." In the other three cases the nine did not differ from the two groups, so A does not show that every moral judgment depends on it.
+- **(2) Not supported.** They told failed attempts from acts without harm, so they did read the bad intention. The belief weighed less when no harm came.
+- **(3) Too strong.** "Disturbing this place made beliefs count less in this study." A place can matter for an ability and not be the one place where it is done.
+:::
+
+## Trust
+
+#### Exercise 6 (Intermediate)
+
+**The ladder.** Lina may lend her ladder to a new neighbor (invented). If he brings it back, the loan is worth 6 points to her. If he does not, it costs her 9.
+
+**(a)** Compute the break-even. By the rule, before she has heard of any loan, does she lend?
+
+**(b)** A friend lent him things 4 times, and 3 came back. What is Lina's estimate now? Does she lend?
+
+**(c)** After that, her first loan is not brought back. What is her estimate? What would it be if the ladder had been brought back?
+
+**(d)** In truth, he brings back 8 of 10. What does a loan bring on average? Name two ways to learn more about him at little risk.
+
+**(e)** Judge: "After that loan her estimate fell, so he is unreliable."
+
+::: {.solucion}
+**Answer:** (a) the break-even is $0.60$ and the estimate $0.50$: no; (b) $0.67$; yes; (c) $0.57$, and $0.71$; (d) $+3$ points; two ways below; (e) not supported.
+
+**(a)** The loss over the gain plus the loss:
+
+$$
+\begin{aligned}
+p^* &= \frac{9}{6 + 9} \\[6pt]
+&= 0.60
+\end{aligned}
+$$
+
+With nothing heard, $k = 0$ and $n = 0$:
+
+$$
+\begin{aligned}
+p &= \frac{0 + 1}{0 + 2} \\[6pt]
+&= 0.50
+\end{aligned}
+$$
+
+This is under the break-even, so she does not lend.
+
+**(b)** The friend's loans are results that she heard:
+
+$$
+\begin{aligned}
+p &= \frac{3 + 1}{4 + 2} \\[6pt]
+&\approx 0.67
+\end{aligned}
+$$
+
+This is over $0.60$: she lends.
+
+**(c)** Five loans now. If the last one is not brought back, 3 of 5 were:
+
+$$
+\begin{aligned}
+p &= \frac{3 + 1}{5 + 2} \\[6pt]
+&\approx 0.57
+\end{aligned}
+$$
+
+This is under the break-even: she stops. If it had been brought back, 4 of 5 were:
+
+$$
+\begin{aligned}
+p &= \frac{4 + 1}{5 + 2} \\[6pt]
+&\approx 0.71
+\end{aligned}
+$$
+
+**(d)** Eight times in ten she gains 6, and two times in ten she loses 9:
+
+$$
+0.8 \cdot 6 - 0.2 \cdot 9 = 3
+$$
+
+A loan brings $+3$ points on average, and she gives them up each time that she does not lend. To learn more at little risk, she can, for example, ask other neighbors what they saw, or lend him something cheap.
+
+**(e) Not supported.** The estimate of $0.57$ comes from five loans, and in truth he brings back 8 of 10. An estimate from few loans is not the truth about him. And if she stops lending and asks nobody, she hears nothing that could correct it.
+:::
+
+## Creativity
+
+#### Exercise 7 (Intermediate)
+
+**Two lists of ideas.** A group of 40 people (invented) writes uses for an old tire.
+
+- Carla writes 15 ideas. Nobody else in the group gave 5 of them, and 2 of these 5 are of use.
+- David writes 5 ideas. Nobody else in the group gave 3 of them, and all 3 are of use.
+
+**(a)** For each one, what is the number of new ideas, and what share of the ideas is new?
+
+**(b)** Who leads by the number of new ideas, by the share, and by what is both new and of use?
+
+**(c)** The same two lists are now compared with those of 400 people, the first 40 among them. What can happen to the two numbers of new ideas, and what cannot?
+
+**(d)** Propose a fairer comparison of Carla and David.
+
+**(e)** Judge: "The test says that Carla will be the more creative in life."
+
+::: {.solucion}
+**Answer:** (a) Carla 5 and $0.33$, David 3 and $0.60$; (b) Carla, David, David; (c) they can fall or stay, not rise; (d) below; (e) not supported.
+
+**(a)** Carla has 5 new ideas, and David 3. The shares:
+
+$$
+\frac{5}{15} \approx 0.33
+$$
+
+$$
+\frac{3}{5} = 0.60
+$$
+
+**(b)** By the number, Carla: 5 against 3. By the share, David: $0.60$ against $0.33$. By what is new and of use, David: 3 against 2. Who leads depends on what is counted.
+
+**(c)** They can fall or stay. They cannot rise: an idea that somebody in the first 40 also gave is still given by that person in the 400. So "new" always means new in this group.
+
+**(d)** For example, ask each one for the same number of ideas, and let judges say which are new and which are of use, without knowing whose they are.
+
+**(e) Not supported.** She leads in new ideas by giving more ideas, not a larger share of new ones. And the test is not a life: over 70 studies, such scores share about 3% of the differences in creative achievement [supported]{.evidence key="c34"} ([a review](https://doi.org/10.1037/aca0000507)).
+:::
+
+#### Exercise 8 (Intermediate)
+
+**Must a genius suffer?** Two studies used registers of Sweden.
+
+- **(A)** The study of [section 6 of the concept page](l16_concept_social_cognition_empathy_creativity.qmd#c6-illness). People in creative professions, scientific and artistic, had no more of the disorders studied than other people, except bipolar disorder. Authors, taken alone, had more of several of the disorders. Relatives of people with some disorders were more often in such professions [supported]{.evidence key="c37"} ([study A](https://doi.org/10.1016/j.jpsychires.2012.09.010)).
+- **(B)** People who had studied an artistic subject. Their odds of being admitted to hospital with schizophrenia later were $1.90$ times those of the general population [supported]{.evidence key="c38"} ([study B](https://doi.org/10.1192/bjp.2018.23)).
+
+**(a)** Who counts as creative in each study? Why can both be right?
+
+**(b)** Suppose that 1 in 100 other people has such an admission. By B, how many in 100 of those who studied art have one? How many have none?
+
+**(c)** Give two explanations of B that are not "illness makes people creative".
+
+**(d)** Judge each sentence:
+
+- **(1)** "Creative people are mentally ill."
+- **(2)** "Creativity lives in the right side of the brain."
+- **(3)** "A brain scan can tell who will be creative in life."
+
+::: {.solucion}
+**Answer:** (a) a profession in A, studies of art in B; (b) about $1.9$ in 100; about 98 have none; (c) below; (d) too strong, not supported, too strong.
+
+**(a)** In A, those who work in a creative profession, science included. In B, those who studied an artistic subject. These are two groups, so what holds for one need not hold for the other. Even within A the answer changes with who is counted: all the professions together, or authors alone.
+
+**(b)** "1 in 100" means odds of 1 to 99 ([section 1 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes)). Times $1.90$, the odds are $1.90$ to 99. To go back to a number in 100, divide by both parts together, and multiply by 100:
+
+$$
+100 \cdot \frac{1.90}{1.90 + 99} \approx 1.9
+$$
+
+So about $1.9$ in 100 have such an admission, and about 98 have none. The $1.90$ compares the odds of two groups. It is not the risk of one person.
+
+**(c)** For example:
+
+- Something that families share leads both to the illness in some and to the studies of art in others. In A, the relatives of people with some disorders were more often in creative professions.
+- The life of a person who studied art differs in other things, such as work and income, and these may matter.
+
+**(d)** The three verdicts:
+
+- **(1) Too strong.** "Some groups counted as creative have some disorders more often: in A, bipolar disorder in all the professions together and several disorders in authors; in B, schizophrenia." In (b), nearly all have no such admission.
+- **(2) Not supported.** A review of 72 experiments finds that creative thinking is not especially tied to the right side [supported]{.evidence key="c35"} ([the review](https://doi.org/10.1037/a0019749)).
+- **(3) Too strong.** "A pattern of connections predicted who gave more creative ideas in a task" [supported]{.evidence key="c36"} ([a study of 163 people](https://doi.org/10.1073/pnas.1713532115)). A task is not a life, as in Exercise 7.
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**Case file: a stroke in the middle.** This is a published case ([the published report](https://doi.org/10.1093/brain/awh108); open it last, it gives the results away). A stroke of both anterior cerebral arteries damaged much of the medial part of a woman's two frontal lobes. Imaging of healthy people had shown regions there active in theory of mind, and they had been called critical for it [supported]{.evidence key="c39"} (the same report).
+
+**(1)** What will she do in tasks of theory of mind? Commit to one hypothesis in writing, and say which result would change it:
+
+- **(i)** she fails them
+- **(ii)** she passes them
+- **(iii)** she fails only those that ask her to hold a long story
+
+Then open the three results one at a time. After each one, decide which hypotheses it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: planning and memory"}
+Her planning and her memory are impaired, and she tends to confabulate (the same report).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks for (iii), which it makes more likely: a long story asks for memory. It speaks against none.
+:::
+
+::: {.solucion title="Result 2: the tasks of theory of mind"}
+In the tasks of theory of mind she has no significant impairment [supported]{.evidence key="c40"} ([the same report](https://doi.org/10.1093/brain/awh108)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks for (ii), and against (i) and (iii).
+:::
+
+::: {.solucion title="Result 3: another person"}
+Another published case: a man of 76 showed impaired theory of mind after an operation on the brain, made to treat bipolar disorder [supported]{.evidence key="c41"} ([the report of his case](https://doi.org/10.1016/s0028-3932%2800%2900093-2)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+For none, and against none. The hypotheses are about her, and this is another person, after an operation and not a stroke.
+:::
+
+After the three results, answer the rest.
+
+**(2)** Imaging said "active", and she passes. Is one of them wrong?
+
+**(3)** Why does Result 2 need Result 1?
+
+**(4)** Fill in the four levels for the woman: symptoms and signs, syndrome, etiology, mechanism. Write "open" where it is.
+
+**(5)** Judge each sentence:
+
+- **(a)** "The medial frontal lobe is where we understand others."
+- **(b)** "She understands her family as well as before."
+
+::: {.solucion}
+**Answer:** (1) open: what counts is that a result could change it; (2) no; (3) a fail could have come from memory or planning; (4) in the table; (5) too strong, not supported.
+
+**(2)** No. Activity shows that a place is involved. A lesion can show whether it is needed ([section 1 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c1-network)). A place can be active in a task and not be needed for it. The authors of the report conclude this of the regions that she lost, and ask for caution with imaging as the only method.
+
+**(3)** The tasks also ask for memory and planning. Had she failed, the fail could have come from these, and it would say little about theory of mind. She passed although both were impaired, and this makes the pass stronger.
+
+**(4)** The four levels:
+
+| Level | The woman |
+|---|-------|
+| **Symptoms and signs** | trouble with planning and memory; false memories, told with no intent to deceive ([section 4 of the concept page of Lesson 10](../u03_memory_language/l10_concept_amnesia_confabulation.qmd#c4-what)) |
+| **Syndrome** | a syndrome of executive function |
+| **Etiology** | the stroke |
+| **Mechanism** | open: networks of control and memory that lost places there |
+
+**(5)** The two verdicts:
+
+- **(a) Too strong.** "Regions there are active in such tasks." She passed them without much of it.
+- **(b) Not supported.** Nothing reported here says so. Tests are not a life ([section 4 of the concept page of Lesson 15](l15_concept_executive_function_personality.qmd#c4-tests)).
+:::
+
+## Judge a claim
+
+#### Exercise 10 (Advanced)
+
+**The firm that never hears.** A firm (invented) hires graduates of two schools. For each school it keeps the rule of [section 2 of the concept page](l16_concept_social_cognition_empathy_creativity.qmd#c2-own): the hired who did well, plus one, over all the hired, plus two. It goes on hiring from a school while the estimate is not under $0.5$.
+
+- From school A it hired 6, and 5 did well.
+- From school B it hired 1, who did not.
+
+In truth, 7 in 10 graduates of each school do well.
+
+**(a)** Compute the two estimates. What does the firm do?
+
+**(b)** Ten years later, what do its records say of B? Why does more time not help?
+
+**(c)** There are 20 schools like B, and the firm starts with one hire from each. How many, on average, does it drop for good after that one?
+
+**(d)** Propose a rule that would find out the truth about B. Say what it costs, and who bears the cost.
+
+**(e)** Which of these words from the lesson carry over to the firm, and which do not: estimate, silence, betrayal, empathy?
+
+**(f)** Judge each sentence:
+
+- **(1)** "Our records show that B's graduates are worse."
+- **(2)** "Whoever wrote this rule is prejudiced against B."
+
+::: {.solucion}
+**Answer:** (a) A $0.75$, B $0.33$: it hires only from A; (b) still 1 hired, 0 did well; (c) 6 of 20; (d) below; (e) the first two; (f) not supported, not supported.
+
+**(a)** The two estimates:
+
+$$
+\begin{aligned}
+p_{A} &= \frac{5 + 1}{6 + 2} \\[6pt]
+&= 0.75
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+p_{B} &= \frac{0 + 1}{1 + 2} \\[6pt]
+&\approx 0.33
+\end{aligned}
+$$
+
+A is over $0.5$ and B is under it: from now on the firm hires only from A.
+
+**(b)** They still say: 1 hired, 0 did well. Nobody is hired from B, so nothing is heard of B, and the estimate stays where it was. Time helps only if it brings results.
+
+**(c)** The first hire does badly 3 times in 10, and then the estimate is $0.33$ and the school is dropped:
+
+$$
+0.3 \cdot 20 = 6
+$$
+
+About 6 of the 20 are dropped, and all 20 are as good as A.
+
+**(d)** For example, hire a few from every school each year, whatever the estimate, or ask other firms what they saw. The first costs some hires who do badly, and the firm bears it. Without such a rule there is a cost too, and B's good graduates pay it: they are not hired.
+
+**(e)** *Estimate* and *silence* carry over: the firm counts results, and it hears none from a school that it dropped. *Betrayal* does not: nobody broke a promise. *Empathy* does not: a rule feels nothing.
+
+**(f)** The two verdicts:
+
+- **(1) Not supported.** The records hold one person from B, and then a silence that the rule made. The rule decides what is recorded, so the record is not the truth about B.
+- **(2) Not supported** by the rule. The claim is about its author, who wrote one rule for every school. The rule's effect is still to judge a graduate by the school.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**Her own answer left out** (Exercise 1). "Marta asked 17 classmates, so she counts 17 answers."
+
+$$
+\begin{aligned}
+p &= \frac{8 + 1}{17 + 2} && \text{Incorrect: her own answer is an answer too} \\[6pt]
+&\approx 0.47
+\end{aligned}
+$$
+
+Right: 9 yes among 18 answers, and then the one and the two of the rule.
+
+$$
+\frac{8 + 1 + 1}{17 + 1 + 2} = 0.50
+$$
+:::
+
+::: {.error-comun}
+**Two differences in one subtraction** (Exercise 4). "In the fourth case Olga blames the belief, so I take the fourth case minus the first."
+
+$$
+\begin{aligned}
+w_{\text{belief}} &= 8 - 2 && \text{Incorrect: the two cases differ in the harm as well} \\
+&= 6
+\end{aligned}
+$$
+
+Right: take two cases that differ only in the belief, the failed attempt and the case of no harm.
+
+$$
+7 - 2 = 5
+$$
+:::
+
+::: {.error-comun}
+**The loss over the gain** (Exercise 6). "She risks 9 to gain 6, so the break-even is 9 over 6."
+
+$$
+\begin{aligned}
+p^* &= \frac{9}{6} && \text{Incorrect: no probability is over 1} \\[6pt]
+&= 1.50
+\end{aligned}
+$$
+
+Right: the loss over the gain and the loss together.
+
+$$
+\frac{9}{6 + 9} = 0.60
+$$
+:::
+
+::: {.error-comun}
+**More ideas read as newer ideas** (Exercise 7). "Carla has more new ideas, so her ideas are newer."
+
+Incorrect: she has more new ideas because she gave more ideas, 15 against 5.
+
+Right: to say how new the ideas of a list are, take the share. It is $0.33$ for Carla and $0.60$ for David.
+:::
+
+**Special cases of the formulas**
+
+- **Nobody asked, and no answer of one's own.** The estimate is one half: only the one yes and the one no of the rule are left.
+- **A loss of 0**, with a gain. The break-even is 0: there is nothing to lose.
+- **A gain of 0**, with a loss. The break-even is 1: there is nothing to win.

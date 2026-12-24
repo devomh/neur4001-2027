@@ -1,0 +1,445 @@
+---
+title: "Social Cognition, Empathy, and Creativity: Whose Knowledge, Whose Feeling?"
+unit: "IV"
+lesson: 16
+type: concept
+tags: [theory of mind, false belief, false consensus, cognitive bias, empathy, moral judgment, trust, creativity]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Compute** a judgment about other people: (a) estimate a share from a few answers, with your own counted once or more; (b) decide whether trust pays, and what a person who stops trusting can still learn. *(Apply)*
+- **Analyze** what a result shows of a person: (a) a wrong answer in a false-belief task, by its control questions; (b) a low score in empathy, by its parts and by how it was measured. *(Analyze)*
+- **Analyze** a moral judgment: (a) separate the weight of what was believed from the weight of the harm; (b) say what a lesion, a stimulation or a dilemma on paper shows of it. *(Analyze)*
+- **Analyze** a claim of creativity: (a) by what its score counts, new ideas, their share and their use; (b) by what studies of the brain and of illness compare. *(Analyze)*
+- **Evaluate** a claim about minds, morals, trust or creativity: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 15 asked how a person steers and stops their own acts. This lesson asks how we judge other people: what they know, what they feel, what they meant.
+
+> **Practice:** [Lab — Social Cognition, Empathy, and Creativity](l16_lab_social_cognition_empathy_creativity.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u04_emotion_behavior/l16_lab_social_cognition_empathy_creativity.ipynb) ·
+> [Exercises with solutions](l16_exercises_social_cognition_empathy_creativity.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 6, with Step 1 of the lab where the page calls for it, and closes with the
+> **Key points**. The parts marked *Read later*, the closing sections from **To read later** on, Steps 2 and 3, the lab's two exercises and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: rare losses, hidden profiles, and what an active place shows. Answer before you open the box.
+
+1. From [Lesson 15](l15_concept_executive_function_personality.qmd#c3-decks): an option wins on most tries and loses on average. How?
+2. From [Lesson 12](../u03_memory_language/l12_concept_neurodevelopment_intelligence.qmd#c2-total): two people have the same total score. Can they be good at different things?
+3. From [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c3-reverse): a place in the brain is active when a man is in pain, and when he sees someone in pain. Does he feel that pain?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. Its losses are rare and large.
+2. Yes. A total hides the profile.
+3. Not shown. That step is a reverse inference, and a place can be active for several reasons.
+:::
+
+## Why this matters {#why-this-matters}
+
+**Two cups of coffee.** Two women each stir a white powder into a friend's coffee. The first believes that it is sugar; it is poison, and the friend falls ill. The second believes that it is poison; it is sugar, and nothing happens.
+
+Who did the worse thing?
+
+A study used stories of this kind. Nine people with damage low in the front of both frontal lobes all found the failed attempt, like the second woman's, more permissible than the accident, like the first's [supported]{.evidence key="c20"} ([Damage to ventromedial prefrontal cortex impairs judgment of harmful intent](https://doi.org/10.1016/j.neuron.2010.03.003)). What did they weigh, and what do you?
+
+What she believed and what happened are two things. Commit first, in one line: **which act is worse, and what decided it?** Section 4 comes back to your line.
+
+This page is not medical advice.
+
+## 1. Whose knowledge?
+
+### Where will Rosa look? {#c1-belief}
+
+An invented scene. Rosa puts her keys in the drawer, as Luis sees. She leaves, and Luis moves them to the bag. She comes back. Where will she look?
+
+To answer, keep an **account** for each person. In this lesson's model, a person's account of a thing is the last place where that person saw it.
+
+| Move | The keys are in the | Rosa's account | Luis's account | Yours |
+|---|---|---|---|---|
+| Rosa puts them away, and Luis sees | drawer | drawer | drawer | drawer |
+| Rosa is out, and Luis moves them | bag | **drawer** | bag | bag |
+| Rosa comes back | bag | **drawer** | bag | bag |
+
+After the second move the keys are in the bag, and Rosa's account still says the drawer. So she will look in the drawer. You know better, and you keep her account apart from yours. This is **theory of mind**: the ability to predict and explain what people do by their beliefs and desires, which can differ from your own [established]{.evidence key="c01"} ([a published case](https://doi.org/10.1093/brain/awh108), the one of [Exercise 9 of the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-9-advanced): open the report after you do that exercise).
+
+Now change one thing: Rosa stays and sees the move. Her account says the bag, and so does yours. Someone who keeps only their own account is right here too, so passing this story alone does not show two accounts. The story is still useful, as a control: it catches whoever always names the first place.
+
+::: {.callout-important}
+Two accounts show only where hers and yours differ. That is why the test uses a **false belief**.
+:::
+
+Run [Step 1 of the lab](l16_lab_social_cognition_empathy_creativity.md#step-1-a-machine-that-keeps-two-accounts): a machine that keeps two accounts.
+
+### One wrong answer, several causes {#c1-score}
+
+Someone hears the first story, where Rosa does not see the move, and says that she will look in the bag. The answer is wrong. Before you name the cause, ask two **control questions**: where are the keys now, and where were they at first?
+
+| Who answers | Where will she look? | Where are they now? | Where were they at first? |
+|---|---|---|---|
+| keeps two accounts | drawer | bag | drawer |
+| has only their own account | **bag** | bag | drawer |
+| did not hold the story | **bag** | bag | **misses it** |
+
+The last two people give the same wrong answer to the first question, and here a control question tells them apart. Holding the story needs the working memory of [Lesson 7](../u02_perception/l07_concept_attention_bottlenecks.qmd#c3-held). The words of the question can be a third cause.
+
+What do the studies find?
+
+- **Children** go from below chance to above it in the preschool years [established]{.evidence key="c02"} ([a review of 178 studies](https://doi.org/10.1111/1467-8624.00304)).
+- **Language** goes with it: in children under seven, those who do better in language tend to do better in the task [established]{.evidence key="c03"} ([a review of 104 studies](https://doi.org/10.1111/j.1467-8624.2007.01018.x)).
+- **What the classic task measures** is debated. In one study, with no knowledge of their own to set aside, three-year-olds did as well as children of five and six [contested]{.evidence key="c04"} ([Are the classic false belief tasks cursed?](https://doi.org/10.1371/journal.pone.0244141)).
+- **Adults** are pulled by their own knowledge too, less than first reported [supported]{.evidence key="c05"} ([Do adults show a curse of knowledge in false-belief reasoning?](https://doi.org/10.1371/journal.pone.0092406)).
+
+And "autistic people have no theory of mind"? A review finds no support for saying that all of them, or only they, fail such tasks [supported]{.evidence key="c06"} ([Empirical Failures of the Claim That Autistic People Lack a Theory of Mind](https://doi.org/10.1037/arc0000067)). Averages are another question, to read later in [section 3](#c3-who).
+
+## 2. Your answer among the others
+
+### Would you lend your car? {#c2-own}
+
+An invented street. Would you lend your car to a neighbor? Of 7 neighbors asked, 2 say yes. Ana would lend hers; Bruno would not. Each of them now estimates what share of people would.
+
+Start with a rule for a few answers. Take the yes answers plus one, and divide by all the answers plus two, as if one yes and one no had been heard before. It is called the *rule of succession*. From $k$ yes among $n$ answers:
+
+$$p = \frac{k + 1}{n + 2}$$
+
+Your own answer is an answer too. Write $a = 1$ if it is yes and $a = 0$ if it is no, and count it $w$ times, beside those of $n$ other people:
+
+$$p = \frac{k + w a + 1}{n + w + 2}$$
+
+The fair count is $w = 1$: your answer is one answer. Ana adds a yes, and Bruno adds a no:
+
+$$
+\begin{aligned}
+\frac{2 + 1 + 1}{7 + 1 + 2} &= 0.40 && \text{Ana} \\[6pt]
+\frac{2 + 0 + 1}{7 + 1 + 2} &= 0.30 && \text{Bruno}
+\end{aligned}
+$$
+
+They disagree, and neither is wrong. Each heard one answer that the other did not: their own.
+
+Now suppose that each counts the own answer 6 times:
+
+$$
+\begin{aligned}
+\frac{2 + 6 + 1}{7 + 6 + 2} &= 0.60 && \text{Ana} \\[6pt]
+\frac{2 + 0 + 1}{7 + 6 + 2} &= 0.20 && \text{Bruno}
+\end{aligned}
+$$
+
+The **gap** between the two estimates was $0.40 - 0.30 = 0.10$. It is now $0.60 - 0.20 = 0.40$.
+
+![The estimates of Ana (orange) and Bruno (blue), from the same seven neighbors.](assets/l16_own.svg){#fig-own width="90%" fig-alt="Two rows on an axis from 0 to 1, the estimated share of people who would lend their car. Own answer counted once: Bruno at 0.30 and Ana at 0.40, joined by a short gray line. Own answer counted six times: Bruno at 0.20 and Ana at 0.60, joined by a long gray line. A thin vertical line at 0.29 marks 2 of 7 neighbors."}
+
+In @fig-own the thin vertical line is the share among the neighbors asked, $2/7 \approx 0.29$. Counted once, the own answer leaves Ana and Bruno close to each other. Counted six times, it pulls each of them toward what they would do themselves.
+
+### Is it an error? {#c2-fair}
+
+Such a gap is real. In a study of 7,827 people, those who would pay a traffic ticket estimated that 72% of their peers would pay. Those who would go to court estimated 49% [established]{.evidence key="c08"} ([Many Labs 2](https://doi.org/10.1177/2515245918810225)). People estimate more of what they would do themselves: this is **false consensus**.
+
+Is it an error? Ask what the rule allows. Someone who has only their own answer, and no other, estimates
+
+$$
+\begin{aligned}
+\frac{1 + 1}{1 + 2} &\approx 0.67 && \text{after a yes} \\[6pt]
+\frac{0 + 1}{1 + 2} &\approx 0.33 && \text{after a no}
+\end{aligned}
+$$
+
+That is a gap of 33 points, wider than the one between 72% and 49%. So the gap alone does not show a bias.
+
+What does show one? A study found two things [supported]{.evidence key="c09"} ([The truly false consensus effect](https://doi.org/10.1037//0022-3514.67.4.596)):
+
+- People's own answer moved their estimate more than another person's answer did.
+- The bias stayed when they had the answers of 20 others in hand, all alike. With 20 such answers, the rule allows two people who disagree a gap of $\frac{1}{20 + 1 + 2} \approx 0.04$, or 4 points.
+
+::: {.callout-note}
+A **cognitive bias** is a judgment that departs from a stated standard, usually to the same side. Without a standard there is no bias to speak of. Here the standard is: one's own answer counts as one answer.
+:::
+
+## 3. The parts of empathy
+
+### Share, understand, care {#c3-parts}
+
+An invented scene. A waiter burns his hand, and laughs. You wince. You see that he is more ashamed than hurt. You bring cold water and say nothing.
+
+One word, **empathy**, covers three abilities here:
+
+| Part | In the scene | When it alone is low |
+|---|---|---|
+| **Share** what he feels | you wince | you see the shame, bring the water, and do not wince |
+| **Understand** what he feels | you see that he is more ashamed than hurt | you wince, bring the water, and take the laugh for joy |
+| **Care** about him | you bring cold water and say nothing | you wince, see the shame, and do nothing |
+
+Sharing is not mixing up. In empathy one does not lose sight of whose feeling it is [supported]{.evidence key="c11"} ([The functional architecture of human empathy](https://doi.org/10.1177/1534582304267187)).
+
+Can one part be low while another is not? In one study, understanding was low after damage to the ventromedial prefrontal cortex, and sharing was low after damage to the inferior frontal gyrus [supported]{.evidence key="c12"} ([Two systems for empathy](https://doi.org/10.1093/brain/awn279)). That is a double dissociation, as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people): what the two parts need is at least partly separate.
+
+So ask of any score in empathy which part it measured, and how. What people say of their own understanding accounts for about 1% of the differences in tasks that measure it [supported]{.evidence key="c13"} ([a review of 85 studies](https://doi.org/10.1037/pas0000732)).
+
+### Your pain, my pain {#c3-brain}
+
+Seeing someone in pain makes the anterior insula and a part of the cingulate cortex active. One's own pain does too [established]{.evidence key="c14"} ([a meta-analysis of pain and empathy for pain](https://doi.org/10.1016/j.neuroimage.2010.10.014)).
+
+:::: {#brain-l16-empathy .brain-explorer regions="insula:network CgGr:network AnG:network SMG:network" side=right view=above others=10}
+![Places of this lesson in the right half of the brain, seen from above: the insula, the front part of the cingulate gyrus, the supramarginal gyrus and the angular gyrus.](figures/l16_empathy.png)
+
+The right half of the brain, seen from above, with the front at the top of the picture. Two places are seen through the model. The insula lies deep, between the midline and the outer side. The front part of the cingulate gyrus is a strip along the midline. Both are active for pain, one's own or seen. Behind them, lower in the picture, are the supramarginal gyrus and, right behind it, the angular gyrus. These two stand for the temporoparietal junction of section 4. All four are marked as *part of the network*.
+::::
+
+The atlas has no areas by function, so each gyrus only stands for a part of a network.
+
+Is it then true that "I feel your pain"? The step from the same place to the same feeling is the reverse inference of Lesson 4. The overlap alone does not show it.
+
+A better test changes one and watches the other. A **placebo** is a treatment with no active drug. In one study a placebo that lowered people's own pain also lowered their empathy for pain, and a drug that blocks opioids worked against both effects [supported]{.evidence key="c15"} ([Placebo analgesia and its opioidergic regulation](https://doi.org/10.1073/pnas.1511269112)). This suggests that something is shared.
+
+What is shared? In another study the placebo lowered pain in one hand only. Empathy for pain did not differ between the two hands [supported]{.evidence key="c16"} ([Another's pain in my brain](https://doi.org/10.1016/j.neuroimage.2020.117397)). That gives no evidence that *where it hurts* is shared.
+
+### Not the same for everyone {#c3-who}
+
+*Read later.*
+
+Of a claim about empathy, ask which part, for whom, and compared with whom.
+
+**Toward whom?** The suffering of people of another group evokes, in the studies reviewed, a weaker response than that of one's own group [supported]{.evidence key="c18"} ([Us and Them: Intergroup Failures of Empathy](https://doi.org/10.1177/0963721411408713)). **Prejudice** is a judgment or a feeling about a person because of their group. Such a response can be a sign of it; alone it does not show it.
+
+**By whom?** Over 226 studies, autistic people scored lower on average on measures of understanding, and little or not at all lower in sharing [supported]{.evidence key="c17"} ([a meta-analysis of empathy in autism](https://doi.org/10.1016/j.cpr.2025.102623)). So "autistic people have no empathy" fails twice: it takes one part for all of empathy, and an average for each person.
+
+## 4. What she believed, what happened
+
+### Two weights {#c4-blame}
+
+Go back to the two cups of coffee, and to your line. The two acts differ in two things at once, what each woman believed and what happened, so comparing them does not say how much each thing counts. Make all four cases, and let an invented judge give each one blame from 0 to 10:
+
+| | It was sugar: no harm came | It was poison: harm came |
+|---|---|---|
+| **She believed: sugar** | no harm, **1** | accident, **3** |
+| **She believed: poison** | failed attempt, **7** | harm meant and done, **9** |
+
+Start from "no harm", and change one thing. What that adds to the blame is the **weight** of that thing:
+
+$$
+\begin{aligned}
+w_{\text{belief}} &= 7 - 1 = 6 && \text{failed attempt minus no harm} \\
+w_{\text{harm}} &= 3 - 1 = 2 && \text{accident minus no harm}
+\end{aligned}
+$$
+
+In the lesson's model, blame is that of the "no harm" case, $b$, plus the weights that apply:
+
+$$B = b + w_{\text{belief}} + w_{\text{harm}}$$
+
+The first weight is added if she believed that harm would come, and the second if it came. Do the two add up to the fourth case? $1 + 6 + 2 = 9$: yes, for this judge. For another judge they need not.
+
+For this judge the belief weighs more than the harm. Which weighed more in your line?
+
+What people weigh also depends on the question. "How wrong was it?" rests mainly on what was in the person's mind; "how much blame, what punishment?" rests on that and on the harm [supported]{.evidence key="c19"} ([Crime and punishment](https://doi.org/10.1016/j.cognition.2008.03.006)).
+
+And the result leaks in. A decision was rated as better thought out when it turned out well, though those who were asked felt that this should not count [supported]{.evidence key="c26"} ([Outcome bias in decision evaluation](https://doi.org/10.1037//0022-3514.54.4.569)).
+
+### When the attempt weighs less {#c4-damage}
+
+The study of the opening compared three groups: nine people with damage to the ventromedial prefrontal cortex on both sides, a group with damage elsewhere, and a group with no damage. The nine judged failed attempts more permissible than the others did, and even more permissible than accidents. On the other three cases they did not differ from the others, and they did tell failed attempts from innocent acts [supported]{.evidence key="c21"} ([the same study](https://doi.org/10.1016/j.neuron.2010.03.003)).
+
+Did the nine miss the belief? Between a failed attempt and an innocent act, the belief is what differs, and they told the two apart. So they used it, and it weighed less for them when no harm came.
+
+::: {.callout-important}
+A low weight of belief need not be a missed belief: ask whether the person knows what she believed. And a weight in a judgment is not a character. It does not measure how good a person is.
+:::
+
+Three more studies, each with its limit:
+
+- **Stimulation, one study.** *Magnetic stimulation* is a pulse at the scalp that briefly disturbs a place. Over the right temporoparietal junction, it made beliefs count less [contested]{.evidence key="c22"} ([a study of 2010](https://doi.org/10.1073/pnas.0914826107)).
+- **Stimulation, a later study.** Over the same place, judgments became more severe, of harm that was meant and of accidents [contested]{.evidence key="c23"} ([a study of 2021](https://doi.org/10.1016/j.neuropsychologia.2021.107858)). Together, the two leave open what the place does.
+- **Paper and life.** Answers to a dilemma on paper did not predict what people did in one that they took for real, with mice [supported]{.evidence key="c25"} ([Of Mice, Men, and Trolleys](https://doi.org/10.1177/0956797617752640)).
+
+No seat of morality is shown.
+
+## 5. Trust
+
+### When does trust pay? {#c5-trust}
+
+An invented loan. You lend your bike to a neighbor. If he keeps his word, it brings you 15 points; if he breaks it, it costs you 10. If you do not lend, you get 0.
+
+Trust pays when it is kept often enough. How often is enough? Let $g$ be the gain when it is kept, $c$ the loss when it is broken, and $p$ the probability that it is kept. As with the decks of [Lesson 15](l15_concept_executive_function_personality.qmd#c3-decks), take the mean of a loan, $p\,g - (1 - p)\,c$. It is over 0 when $p\,(g + c)$ is over $c$. The **break-even** is where the two are equal, the loss divided by gain plus loss:
+
+$$p^* = \frac{c}{g + c}$$
+
+For the bike it is $\frac{10}{15 + 10} = 0.40$. Trust pays on average when $p > p^*$. A neighbor who keeps his word 8 times in 10 is well over it, and a loan to him brings on average
+
+$$0.8 \cdot 15 - 0.2 \cdot 10 = 12 - 2 = 10 \text{ points.}$$
+
+But you do not know his 8 in 10. You estimate it from your meetings with him, by the rule of section 2: $k$ is how many times he kept his word, among the $n$ meetings whose result you heard. Before the first meeting that gives $\frac{0 + 1}{0 + 2} = 0.50$, over the break-even, so you lend.
+
+In repeated games of trust, how often the partner gives back is what most shapes what people learn [supported]{.evidence key="c27"} ([a meta-analysis of 68 studies](https://doi.org/10.1111/bjop.70045)). Some judgments come before any meeting. Three people with damage to both amygdalae found unknown faces more trustworthy than others did, but not people described in words [supported]{.evidence key="c29"} ([The human amygdala in social judgment](https://doi.org/10.1038/30982)).
+
+### Distrust hears nothing {#c5-silence}
+
+The first loan is broken. With this good neighbor that happens 20% of the time. Your estimate falls to $\frac{0 + 1}{1 + 2} \approx 0.33$, under the break-even of 0.40, and you stop lending. If nobody tells you how his other loans go, nothing can move your estimate again.
+
+Someone else sees the same broken loan, and hears how his loans to other people go:
+
+| What this person has heard | Estimate | Against 0.40 |
+|---|---|---|
+| broken | $1/3\approx0.33$ | under: does not lend |
+| broken, kept | $2/4=0.50$ | over: lends again |
+| broken, kept, kept | $3/5=0.60$ | over: lends |
+
+![Two estimates of one partner, who breaks the first promise and keeps the next seven.](assets/l16_trust.svg){#fig-trust width="90%" fig-alt="Estimate that he keeps his word, from 0 to 1, against meetings, from 0 to 8. Both lines start at 0.50 and fall to 0.33 at meeting 1. The blue line, hears only after lending, stays flat at 0.33. The orange line, hears always, rises to 0.50 at meeting 2 and ends at 0.80 at meeting 8. A dashed gray line marks the break-even, 0.40."}
+
+In @fig-trust the partner is the same for both lines. The orange one, for the person who always hears, is over the break-even again from meeting 2 and ends at 0.80. The blue one, for the person who hears only after lending, stays at 0.33.
+
+::: {.callout-important}
+A wrong trust meets broken promises, and mostly ends. A wrong distrust that hears nothing from others meets silence, and does not correct itself.
+:::
+
+In one study people underestimated how trustworthy others were, less so when they heard every result, whether they had trusted or not [supported]{.evidence key="c28"} ([Why so cynical?](https://doi.org/10.1177/0956797609358586)).
+
+After class, run [Step 2 of the lab](l16_lab_social_cognition_empathy_creativity.md#step-2-who-stops-hearing): who stops hearing.
+
+### A spray for trust? {#c5-oxytocin}
+
+*Read later.*
+
+[Lesson 14](l14_concept_emotion_motivation_reward.qmd#c3-bond) met oxytocin in studies of attachment. In 2005 a study reported that oxytocin, given by the nose, raises trust [contested]{.evidence key="c30"} ([Oxytocin increases trust in humans](https://doi.org/10.1038/nature03701)).
+
+In 2020 a replication was published. Its plan was accepted before the data came in, and its power was over 95%. It found no effect in the condition like the first study's. An effect in people little disposed to trust, seen afterward in another condition, waits for confirmation [contested]{.evidence key="c31"} ([A registered replication study on oxytocin and trust](https://doi.org/10.1038/s41562-020-0878-x)).
+
+With such power, an effect of the size looked for would probably have been seen ([Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-repeat)). "Oxytocin, the trust hormone" is not supported today. One striking study is a beginning.
+
+## 6. New, and of use
+
+[]{#c6-ideas}Something **creative** is new and of use [established]{.evidence key="c32"} ([a paper on the standard definition of creativity](https://doi.org/10.32388/mqeouv)). A usual test, of *divergent thinking*, asks for many ideas: how many uses can you find for a brick? Here an idea is **new** if nobody else in the group gave it.
+
+Two invented people take it:
+
+| | Ideas | New | Share that is new |
+|---|---|---|---|
+| **Elsa** | 12 | 3 | $3/12=0.25$ |
+| **Hugo** | 4 | 2 | $2/4=0.50$ |
+
+Who is more creative? By the count of new ideas Elsa leads, 3 to 2. By the share Hugo does, 0.50 to 0.25. The count mixes how many ideas a person gives with how new they are:
+
+$$\text{new ideas} = \text{number of ideas} \times \text{share that nobody else gave}$$
+
+On average the count grows with the number of ideas alone [established]{.evidence key="c33"} ([a paper on the fluency effect in these tests](https://doi.org/10.1002/jocb.445)). What is new also depends on how many people were asked: with more people, somebody else may have had your idea. And neither number asks about use. One of Hugo's new ideas is "to eat it": new, and of no use.
+
+How much does such a test say of a life? Its scores and creative achievement share about 3% of their differences [supported]{.evidence key="c34"} ([a meta-analysis of 70 studies](https://doi.org/10.1037/aca0000507)).
+
+After class, run [Step 3 of the lab](l16_lab_social_cognition_empathy_creativity.md#step-3-more-ideas-more-new-ideas): more ideas, more new ideas.
+
+### Not the right side {#c6-brain}
+
+Is creativity in the right side of the brain? A review of 72 experiments finds no single place for it, and no special tie to the right side [supported]{.evidence key="c35"} ([A review of EEG, ERP, and neuroimaging studies of creativity and insight](https://doi.org/10.1037/a0019749)).
+
+Look at networks that work together. In 163 people, a pattern of connections among three large networks, one of them that of executive control ([Lesson 15](l15_concept_executive_function_personality.qmd#c4-tests)), went with more creative ideas. The same pattern predicted them in other people [supported]{.evidence key="c36"} ([Robust prediction of individual creative ability from brain functional connectivity](https://doi.org/10.1073/pnas.1713532115)). A prediction is a match, as in [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c2-brain): it does not say what these networks do.
+
+### Genius and illness {#c6-illness}
+
+*Read later.*
+
+Do genius and mental illness go together? Ask first who was counted as creative. One study used Sweden's registers, and compared each of these groups with other people [supported]{.evidence key="c37"} ([Mental illness, suicide and creativity](https://doi.org/10.1016/j.jpsychires.2012.09.010)):
+
+| Who is counted | What was found |
+|---|---|
+| All creative professions, scientific and artistic | no more of the disorders studied, except bipolar disorder |
+| Authors alone | more of several of the disorders |
+| Relatives of people with some of the disorders | more often in creative professions |
+
+The answer changes with who is counted.
+
+## 7. Two episodes
+
+### Two episodes, four lines {#c7-screen}
+
+*Read later.*
+
+No exercise needs the episodes. Two episodes of the television series *Perception*, *Brotherhood* and *Inconceivable*, speak of morals, faces, friends and mothers. The verdicts are Lesson 3's:
+
+- **fits the evidence:** the sentence claims no more than the evidence shows;
+- **too strong:** a weaker version of the claim itself fits it;
+- **not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+Watch for the "so": a true finding can carry a false one.
+
+**Born with a stronger character?** In *Brotherhood* Pierce says that our sense of morality is rooted in the circuitry of the brain. Then he asks whether some people are born with a stronger moral character than others [fictional]{.evidence key="c44"} ([transcript of Brotherhood](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e12)). The first *fits the evidence*, as far as damage changes judgments ([section 4](#c4-damage)). The second is a question, and no study on this page answers it.
+
+**Faces of another race.** He also says that people have a hard time telling apart the faces of a race other than their own [fictional]{.evidence key="c45"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e12)). *Fits the evidence*, which is about groups: over 159 articles, people identified faces of their own race better [established]{.evidence key="c10"} ([a meta-analysis of the other-race bias](https://doi.org/10.1002/acp.3997)). It does not say what one witness did. This one had looked at the shoelaces.
+
+**Size matters.** In the same episode, a larger orbital prefrontal cortex goes with having more friends, "which proves once and for all that size matters" [fictional]{.evidence key="c46"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e12)). *Too strong.* A weaker line fits: "In one study of 40 adults it went with a larger social network" [supported]{.evidence key="c47"} ([Orbital prefrontal cortex volume predicts social network size](https://doi.org/10.1098/rspb.2011.2574)). That is a correlation, and it proves no cause.
+
+**A mother's brain.** In *Inconceivable* Pierce says that "love grows a mother's brain" [fictional]{.evidence key="c48"} ([transcript of Inconceivable](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e06)). *Too strong.* A weaker line fits, in two parts. In the months after a birth some regions grew [supported]{.evidence key="c49"} ([The plasticity of human maternal brain](https://doi.org/10.1037/a0020884)). From before a first pregnancy to after it, regions of social cognition became smaller, for two years at least [supported]{.evidence key="c50"} ([Pregnancy leads to long-lasting changes in human brain structure](https://doi.org/10.1038/nn.4458)). Smaller does not by itself mean worse: these volumes do not say how well a mother understands others.
+
+## To read later {#to-read-later}
+
+1. **Capstone, week 8.** Beside your question and its two sources, write one result that would count against the answer you expect.
+2. **For your dossier.** Find a study of empathy. Note which part it measured, how, and compared with whom.
+
+## Common errors {#common-errors}
+
+- **"He said the bag, so he cannot read minds."** Ask the control questions first. If he misses where Rosa's keys were at first, he did not hold the story, and his answer does not say yet whether he reads beliefs.
+- **"Ana and Bruno disagree, so one of them is biased."** Each has one answer that the other lacks, their own. With it counted once, their estimates differ by 0.10, and neither is wrong.
+- **"She judges the failed attempt mildly, so she is a bad person."** With the coffee, a mild judgment shows a low weight of the belief when no harm came. That is a weight in a judgment, not a character.
+- **"I stopped lending my bike and nothing went wrong, so I was right."** Nothing was heard. Someone who stops lending, and hears nothing from others, misses the kept promises as well as the broken ones.
+
+## A frequent question {#a-frequent-question}
+
+**"Does a chatbot have a theory of mind?"** Passing the test is not yet having the ability. In one study a language model of 2023 solved 75% of the false-belief tasks, where it also had to solve their true-belief versions, as section 1 asks. The oldest models solved none [contested]{.evidence key="c42"} ([Evaluating large language models in theory of mind tasks](https://doi.org/10.1073/pnas.2405460121)).
+
+In another study a model had to persuade. It persuaded a bot very well when it was told what the bot knew and wanted, and no better than chance when it had to find that out. With people it did better than human persuaders, significantly so only when it was told what they knew and wanted [contested]{.evidence key="c43"} ([Large Language Models Persuade Without Planning Theory of Mind](https://doi.org/10.1111/cogs.70259)). So persuading may not need explicit reasoning about the other's mind.
+
+What the first study shows is a match in one kind of task, not a mechanism.
+
+## Exercises
+
+- **Compute a judgment about other people:** [Exercise 1 on the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-1-basic), would you hand in the wallet; [Exercise 6 on the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-6-intermediate), the ladder; [Exercise 10 on the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-10-advanced), the firm that never hears; and [Step 2 of the lab](l16_lab_social_cognition_empathy_creativity.md#step-2-who-stops-hearing) and [Exercise 1 of the lab](l16_lab_social_cognition_empathy_creativity.md#exercise-1-what-do-your-peers-do-7205-people), what 7,205 people think that their peers do.
+- **Analyze what a result shows of a person:** [Exercise 2 on the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-2-intermediate), three children and one question; [Exercise 3 on the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-3-intermediate), which part of empathy; [Exercise 9 on the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-9-advanced), the case file; and [Step 1 of the lab](l16_lab_social_cognition_empathy_creativity.md#step-1-a-machine-that-keeps-two-accounts).
+- **Analyze a moral judgment:** [Exercise 4 on the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-4-intermediate), three judges; [Exercise 5 on the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-5-intermediate), what each study shows; and [Exercise 2 of the lab](l16_lab_social_cognition_empathy_creativity.md#exercise-2-two-trains-the-same-deaths), two trains and the same deaths.
+- **Analyze a claim of creativity:** [Exercise 7 on the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-7-intermediate), two lists of ideas; [Exercise 8 on the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-8-intermediate), must a genius suffer; and [Step 3 of the lab](l16_lab_social_cognition_empathy_creativity.md#step-3-more-ideas-more-new-ideas).
+- **Evaluate a claim about minds, morals, trust or creativity:** [Exercise 10 on the exercise page](l16_exercises_social_cognition_empathy_creativity.qmd#exercise-10-advanced), the firm that never hears; Exercises 2, 3, 5, 8 and 9 there; and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Theory of mind, account** | you predict what a person will do | by their beliefs and desires; their account is the last place where they saw the thing |
+| **False-belief task** | what the person believes and what is true differ | ask the control questions too: a wrong answer can come from the story or the words |
+| **Estimate from answers** | $k$ yes among $n$ answers | $p=\frac{k+1}{n+2}$ |
+| **Own answer** | you gave an answer $a$ too, counted $w$ times | $p=\frac{k+wa+1}{n+w+2}$; the fair count is $w=1$ |
+| **Cognitive bias, standard** | a judgment departs from a stated standard | in false consensus, the own answer counts for more than another person's |
+| **Empathy** | a score or a claim says "empathy" | share, understand, care; ask which part, and how it was measured |
+| **Empathy for pain** | the same place is active for your pain and mine | the overlap alone does not show the same experience |
+| **Moral judgment** | belief and harm can differ | $B=b+w_{\text{belief}}+w_{\text{harm}}$; each weight is read against "no harm" |
+| **Low weight of belief** | a failed attempt is judged mildly | not known, or known and given little importance: ask |
+| **Trust, break-even** | a gain $g$ if kept, a loss $c$ if broken | $p^*=\frac{c}{g+c}$; trust pays on average when $p>p^*$ |
+| **Distrust hears nothing** | a person stops trusting, and hears nothing from others | a wrong distrust does not correct itself |
+| **Creativity** | an idea is called creative | new and of use; new ideas are the number of ideas times the share that nobody else gave |
+| **Creativity, networks and illness** | a place or an illness is said to explain it | no single place or side; for illness, ask who is counted as creative |
+
+## Key points {#key-points}
+
+- To predict what a person will do, ask what that person knows, not what you know. A false-belief task tests this only where the two differ, and a wrong answer needs control questions: it may come from a story not held, or from the words.
+- One's own answer is one piece of evidence about other people: two people who disagree can differ in their estimates without error. It becomes a bias when it counts for more than another person's answer.
+- Empathy has parts: sharing a feeling, understanding it, caring. One can be low while another is not; what a person says of their own understanding tells little about it, and an active place in the brain does not show what is felt.
+- A moral judgment weighs what was believed and what happened. In one study, nine people with damage to the ventromedial prefrontal cortex judged failed attempts to harm less severely: the belief weighed less for them when no harm came. This shows no seat of morality, and not how good a person is.
+- Trust pays on average when it is kept more often than the break-even, loss over gain plus loss. Who stops trusting, and hears nothing from others, stops learning: a wrong distrust does not correct itself.
+- Creative means new and of use. A count of new ideas grows, on average, with the number of ideas, and can fall as more people are asked; no single place, no side of the brain and no illness explains creativity.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Children and false beliefs:** [Meta-analysis of theory-of-mind development: the truth about false belief](https://doi.org/10.1111/1467-8624.00304), what changes in the preschool years, over 178 studies.
+- **False consensus:** [The truly false consensus effect: an ineradicable and egocentric bias in social perception](https://doi.org/10.1037//0022-3514.67.4.596), the experiments behind section 2.
+- **Pain, felt and seen:** [Meta-analytic evidence for common and distinct neural networks associated with directly experienced pain and empathy for pain](https://doi.org/10.1016/j.neuroimage.2010.10.014), what overlaps and what does not.
+- **Damage and moral judgment:** [Damage to ventromedial prefrontal cortex impairs judgment of harmful intent](https://doi.org/10.1016/j.neuron.2010.03.003), the study of the opening.
+- **Creativity in the brain:** [A review of EEG, ERP, and neuroimaging studies of creativity and insight](https://doi.org/10.1037/a0019749), 72 experiments and no single place.
