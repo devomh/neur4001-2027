@@ -1,0 +1,501 @@
+---
+title: "Psychosis, Hallucinations, and Belief: When Expectation Outweighs the Evidence"
+unit: "IV"
+lesson: 17
+type: concept
+tags: [hallucination, delusion, psychosis, schizophrenia, expectation, reality monitoring, aberrant salience, insight]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Compute** what a simulated observer perceives or believes: (a) a percept, as the reliability of the expectation and of the sense change; (b) the probability of a belief after evidence, as the trust in who gives it changes. *(Apply)*
+- **Analyze** a report of an unusual experience: (a) tell hallucination, illusion, pareidolia and delusion apart; (b) separate symptom, syndrome, etiology and mechanism; (c) describe insight by its parts. *(Analyze)*
+- **Analyze** an explanation of a voice or a belief: (a) a strong expectation against a poor sense; (b) one's own act taken for another's; (c) importance given to what has none. *(Analyze)*
+- **Evaluate** a claim about psychosis, hallucinations or belief: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 16 asked how we judge other people, and what happens when trust ends. This lesson asks how a person comes to hear a voice that nobody spoke, or to hold a belief that no proof moves. One idea runs through it: what we perceive and what we believe are estimates, made of what we expect, what arrives, and how much we trust each.
+
+> **Practice:** [Lab — Psychosis, Hallucinations, and Belief](l17_lab_psychosis_hallucinations_belief.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u04_emotion_behavior/l17_lab_psychosis_hallucinations_belief.ipynb) ·
+> [Exercises with solutions](l17_exercises_psychosis_hallucinations_belief.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4 and the first part of section 5, with the worked run and part (a) of Steps 1 to 3 of the lab where the page calls for them, and closes with the
+> **Key points**. The parts marked *Read later*, the closing sections from **To read later** on, the rest of the three steps, the lab's two exercises and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: distrust, surprise and criterion. Answer before you open the box.
+
+1. From [Lesson 16](l16_concept_social_cognition_empathy_creativity.qmd#c5-silence): someone stops trusting a neighbor, and hears no more of him. Can a wrong distrust correct itself?
+2. From [Lesson 14](l14_concept_emotion_motivation_reward.qmd#c2-error): a light has always come before juice, and the juice is fully expected. What does one more juice teach?
+3. From [Lesson 7](../u02_perception/l07_concept_attention_bottlenecks.qmd#c4-watch): a watcher begins to say "there" more easily, and nothing else changes. What happens to the hits and to the false alarms?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. No. Nothing arrives to move it.
+2. Nothing. The surprise is 0.
+3. Neither falls. Most often both rise.
+:::
+
+## Why this matters {#why-this-matters}
+
+**Your name in a crowded hall.** You wait in a crowded hall for your name to be called. You hear it, you stand up, and nobody has called.
+
+In surveys of 18 countries, 5.8% of 31,261 adults told of at least one psychotic experience in their life, such as a voice, a vision or a strange belief. About a third of these had it only once [established]{.evidence key="c05"} ([Psychotic Experiences in the General Population](https://doi.org/10.1001/jamapsychiatry.2015.0575)). For some people the voice comes every day, and frightens them.
+
+What makes a brain hear a voice that nobody spoke, and what does the voice tell of the person? The experience is one thing. Its cause is another.
+
+Commit first, in one line: **what could make you hear your name when nobody said it? Name two different causes.** Section 2 gives two.
+
+This page is not medical advice.
+
+## 1. Four words, four levels
+
+### Hallucination, illusion, pareidolia, delusion {#c1-words}
+
+A person tells you of a strange experience. Ask first what is there. Then ask what the person believes of it. The answers separate four words:
+
+| Word | What is there | Example |
+|---|---|---|
+| **Illusion** | something, perceived as other than it measures, in much the same way by most people | equal lines look unequal |
+| **Pareidolia** | something with no pattern, perceived with one | a face in the clouds |
+| **Hallucination** | nothing: the person sees, hears, smells, tastes or feels something that is not there [established]{.evidence key="c01"} ([National Institute of Mental Health](https://www.nimh.nih.gov/health/publications/schizophrenia)) | a voice in a silent room |
+| **Delusion** | not a percept but a belief: fixed, and held despite evidence to the contrary [established]{.evidence key="c02"} ([World Health Organization](https://www.who.int/news-room/fact-sheets/detail/schizophrenia)) | a man is sure that the newsreader speaks about him, and no proof moves him |
+
+The man of the last row hears the news as others do. What differs is what he believes of it.
+
+Two things are not delusions. One is an error that gives way when it is shown. The other, in the manual DSM-5, is a belief that is ordinary in the person's culture, such as one of a religion [established]{.evidence key="c58"} ([Recent Work on the Nature and Development of Delusions](https://doi.org/10.1111/phc3.12249)).
+
+These borders are not always sharp. The definition alone does not separate a delusion from a stubborn opinion, and one sentence of a person is not enough to call it a delusion. Percepts have blurred borders too: a voice heard in the noise of a hall is between pareidolia and hallucination, like the song in the noise of [Lesson 8](../u02_perception/l08_concept_multisensory_integration_pain.qmd#c2-noise).
+
+### A symptom is not a diagnosis {#c1-levels}
+
+**Psychosis** is the word for hallucinations, delusions or both when they take a person away from what others share as real. It occurs in many conditions, psychiatric, neurologic and medical [established]{.evidence key="c03"} ([Psychosis](https://doi.org/10.1212/01.CON.0000466662.89908.e7)). **Schizophrenia** is one of them.
+
+Compare two cases by the four levels of [Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words). As there, one row holds what the person notices, the symptoms, and what others find, the signs.
+
+| Level | After days without sleep | Schizophrenia |
+|---|---|---|
+| **Symptoms and signs** | visions, disordered thinking, delusions [established]{.evidence key="c08"} ([a review of studies of healthy people kept awake](https://doi.org/10.3389/fpsyt.2018.00303)) | psychotic and disorganized symptoms, and trouble with thinking abilities [established]{.evidence key="c04"} ([Schizophrenia](https://doi.org/10.1016/S0140-6736(21)01730-X)); *negative* ones, such as very little speech, feeling and interest [established]{.evidence key="c09"} ([World Health Organization](https://www.who.int/news-room/fact-sheets/detail/schizophrenia)) |
+| **Syndrome** | a state that resembles an acute psychosis | schizophrenia: a name for the set |
+| **Etiology** | the lack of sleep; in many cases, though not all, normal sleep ends it | no single cause [established]{.evidence key="c35"} ([a study of Danish twins](https://doi.org/10.1016/j.biopsych.2017.08.017)); section 5 has its numbers |
+| **Mechanism** | open | open; sections 2 to 4 are proposals for parts of it |
+
+Read the first row across. Delusions can appear in both columns, and the causes differ. The same symptom can have many causes.
+
+So a voice is a symptom, not a diagnosis. Voices are also heard by people with no psychiatric or neurological diagnosis [established]{.evidence key="c07"} ([Auditory verbal hallucinations in persons with and without a need for care](https://doi.org/10.1093/schbul/sbu005)).
+
+## 2. A voice in the hall
+
+### What you expect, what arrives {#c2-listener}
+
+Go back to the hall. You are waiting for your name, so you expect it. A noise arrives. What do you hear?
+
+[Lesson 5](../u02_perception/l05_concept_visual_pathways_perception.qmd#c3-guess) modeled a percept as an estimate, a mean of what is expected and what is measured, in which the more reliable of the two counts more. So the less reliable the sound, the more the expectation counts. ("Expectation" is the *prior* of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes).)
+
+Write $E$ for the expected level and $M$ for the measured one, $s_E$ and $s_M$ for their SDs. As in [Lesson 8](../u02_perception/l08_concept_multisensory_integration_pain.qmd#c1-combine), the reliability of each is 1 over its SD squared. The expectation's **share** $w$ is its reliability over the sum of both:
+
+$$
+w = \frac{1/s_E^2}{1/s_E^2 + 1/s_M^2}, \qquad \text{percept} = wE + (1 - w)M
+$$
+
+In Lesson 5, $w$ was the share of the measurement. Here it is the share of the expectation.
+
+A voice is reported when the percept is not under a **line**.
+
+Here is an invented listener, with invented levels: 0 is the usual noise of the hall, and 10 is a clear voice. You expect your name at $E = 8$, with an SD of $s_E = 4$. Your hearing measures with an SD of $s_M = 2$. You report a voice when the percept is 4 or more.
+
+Nobody calls, and the noise measures $M = 2$. The reliabilities are $\frac{1}{16}$ for the expectation and $\frac{1}{4}$ for the sense:
+
+$$
+\begin{aligned}
+w &= \frac{1/16}{1/16 + 1/4} \\[6pt]
+&= 0.2 \\
+\text{percept} &= 0.2 \times 8 + 0.8 \times 2 \\
+&= 3.2
+\end{aligned}
+$$
+
+The percept is under the line: no voice. Now change one thing at a time. The noise still measures 2.
+
+**You expect it more firmly.** Someone tells you "you are next", and the SD of the expectation falls to $s_E = 2$. Both reliabilities are now $\frac{1}{4}$:
+
+$$
+\begin{aligned}
+w &= \frac{1/4}{1/4 + 1/4} \\[6pt]
+&= 0.5 \\
+\text{percept} &= 0.5 \times 8 + 0.5 \times 2 \\
+&= 5.0
+\end{aligned}
+$$
+
+The percept is over the line: you hear your name.
+
+**The hall is louder.** The expectation is as at first, $s_E = 4$, but your hearing is less reliable: its SD rises to $s_M = 4$. Both reliabilities are now $\frac{1}{16}$:
+
+$$
+\begin{aligned}
+w &= \frac{1/16}{1/16 + 1/16} \\[6pt]
+&= 0.5 \\
+\text{percept} &= 0.5 \times 8 + 0.5 \times 2 \\
+&= 5.0
+\end{aligned}
+$$
+
+You hear your name again, and nobody has called.
+
+### Two causes, told apart {#c2-apart}
+
+The two changes gave the same percept, 5.0. That one moment cannot tell a firm expectation from poor hearing. Many moments can.
+
+Give each listener a long test, also invented. Half of the moments are silent: the level is 0 on average. Half have a soft voice, at a level of 4 on average. A report of a voice is a *hit* if the voice was there and a *false alarm* if not.
+
+From which measured level up does each one report a voice? As usual, a measured level of 3 brings the percept just to the line: $0.2 \times 8 + 0.8 \times 3 = 4.0$. After either change a level of 0 is enough: $0.5 \times 8 + 0.5 \times 0 = 4.0$.
+
+![Three listeners in the long test. The gray curve is the measured level in silence, the blue one with a soft voice, and the orange line is the level from which a voice is reported.](assets/l17_listeners.svg){#fig-l17-listeners width="100%" fig-alt="Three panels, one above the other, with the measured level from -10 to 14 on the horizontal axis. Each has a gray bell curve for silence, centered at 0, and a blue one for a soft voice, centered at 4. As usual: narrow curves, and an orange vertical line at 3. Firm expectation: the same narrow curves, and the line at 0. Poor hearing: curves twice as wide, which overlap more, and the line at 0."}
+
+To the right of the orange line, the part of the blue curve is the share of hits, and the part of the gray curve is the share of false alarms. The firm expectation leaves the curves as they were and moves the line to the left. The poor hearing makes the curves wider, so they overlap more, and the line moves too.
+
+[Lesson 7](../u02_perception/l07_concept_attention_bottlenecks.qmd#c4-watch) read two numbers from such shares: the **sensitivity**, how well signals are separated from the rest, and the **criterion**, how much it takes to say "there".
+
+$$
+d' = z_H - z_F, \qquad c = -\frac{z_H + z_F}{2}
+$$
+
+Its table gives the $z$ of each share:
+
+| Share | 0.023 | 0.067 | 0.159 | 0.309 | 0.500 | 0.691 | 0.841 | 0.933 | 0.977 |
+|---|---|---|---|---|---|---|---|---|---|
+| $z$ | $-2$ | $-1.5$ | $-1$ | $-0.5$ | $0$ | $0.5$ | $1$ | $1.5$ | $2$ |
+
+For the listener as usual, the model gives hits of 0.691 and false alarms of 0.067, so $z_H = 0.5$ and $z_F = -1.5$:
+
+$$
+\begin{aligned}
+d' &= 0.5 - (-1.5) \\
+&= 2.0 \\
+c &= -\frac{0.5 + (-1.5)}{2} \\[6pt]
+&= +0.5
+\end{aligned}
+$$
+
+The other two are worked in the same way:
+
+| Listener | Hits | False alarms | $z_H$ | $z_F$ | $d'$ | $c$ |
+|---|---|---|---|---|---|---|
+| As usual | 0.691 | 0.067 | $0.5$ | $-1.5$ | $2.0$ | $+0.5$ |
+| Firm expectation | 0.977 | 0.500 | $2$ | $0$ | $2.0$ | $-1.0$ |
+| Poor hearing | 0.841 | 0.500 | $1$ | $0$ | $1.0$ | $-0.5$ |
+
+The firm expectation moved only the criterion. The poor hearing halved the sensitivity, and moved the criterion too.
+
+::: {.callout-important title="False alarms alone do not say why"}
+The last two listeners have the same false alarms, 0.500. To tell them apart you need the hits too, and from both the sensitivity.
+:::
+
+Run [Step 1 of the lab](l17_lab_psychosis_hallucinations_belief.md#step-1-a-listener-in-the-hall), the worked run and part (a).
+
+### What studies found {#c2-evidence}
+
+The listener is a model. What of people?
+
+**The expectation.** In one study people met a light and a tone together, many times. Then the light came alone. There were four groups: people who hear voices every day and people who do not, each with a diagnosed psychotic illness or without one. All four groups reported the tone at times. The people who hear voices did so more often, with such an illness or without it [supported]{.evidence key="c10"} ([Pavlovian conditioning-induced hallucinations](https://doi.org/10.1126/science.aan3458)).
+
+They had a lower criterion, and a lower sensitivity too. And these two numbers do not say whether a person heard the tone or only decided to say yes [supported]{.evidence key="c11"} ([the same study](https://doi.org/10.1126/science.aan3458)). In the model, a firmer expectation alone lowers only the criterion. A poorer sense lowers both, alone or together with a firmer expectation. So a firmer expectation alone does not explain these two numbers.
+
+**The sense.** Of adults sent for a hearing test, 16.2% of those with hearing impairment had had auditory hallucinations in the past four weeks, against 5.8% of the others [supported]{.evidence key="c14"} ([Auditory hallucinations in adults with hearing impairment](https://doi.org/10.1017/S0033291718000594)). (That 5.8% is the opening's number only by chance: it counts another thing.) The two go together, and a third cause, behind both, is possible ([Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-cause)).
+
+**Too strong, or too weak?** A review argues that strong expectations can bring on hallucinations [contested]{.evidence key="c12"} ([Hallucinations and Strong Priors](https://doi.org/10.1016/j.tics.2018.12.001)). Studies of psychosis disagree: some find expectations too strong, others too weak [contested]{.evidence key="c13"} ([The Predictive Coding Account of Psychosis](https://doi.org/10.1016/j.biopsych.2018.05.015)). The question is open.
+
+## 3. Mine, or not mine?
+
+### Your own voice {#c3-mine}
+
+A voice that nobody else spoke can have another source: it is your own, and it does not seem yours.
+
+When you speak, you can predict what you will hear. In the lesson's second model, that prediction is subtracted from what arrives:
+
+$$
+\text{left over} = \text{what arrives} - \text{what was predicted}
+$$
+
+What your own act predicted seems yours. What is **left over** seems another's when it reaches a line. In this invented example your own voice arrives at level 10, and the line is at 5:
+
+| What happens | Arrives | You predicted | Left over | It seems |
+|---|---|---|---|---|
+| You speak | 10 | 8 | ${10-8=2}$ | under the line: yours |
+| Someone else speaks | 10 | nothing, 0 | ${10-0=10}$ | over the line: another's |
+| You speak, with a weaker prediction | 10 | 3 | ${10-3=7}$ | over the line: another's |
+
+In the last row your own voice seems another's. Nothing was added to the sound. Only the prediction was weaker.
+
+This prediction comes with one's own act. It is not any expectation: a friend's greeting, though expected, is not yours.
+
+Telling what comes from oneself, such as a thought or an act, from what comes from outside is called **reality monitoring**.
+
+### Can you tickle yourself? {#c3-tasks}
+
+Hardly. A touch of one's own is felt as weaker and less ticklish than the same touch from outside [established]{.evidence key="c19"} ([Central cancellation of self-produced tickle sensation](https://doi.org/10.1038/2870)). That is as in the model: the part that was predicted is taken away.
+
+And in schizophrenia? Two kinds of task have been tried.
+
+- **Acts.** In one study patients with schizophrenia weakened the feeling of their own acts less than healthy people did [supported]{.evidence key="c20"} ([Evidence for sensory prediction deficits in schizophrenia](https://doi.org/10.1176/appi.ajp.162.12.2384)).
+- **Words.** In a meta-analysis of studies up to 2012, patients who hallucinate, and other people prone to it, more often took their own words for those of an outside source when asked later. Its few studies of monitoring oneself in the act showed no significant effect [supported]{.evidence key="c18"} ([Externalizing biases and hallucinations](https://doi.org/10.1017/S0033291712002760)).
+
+So the idea has support in some tasks. But a task of touch or of words is not a voice. The step from a word misplaced in memory to a voice heard now is a hypothesis.
+
+### Voices in the scanner {#c3-brain}
+
+*Read later.*
+
+Is there a "voice center" in the brain? The maps show none, and two of them differ.
+
+In a meta-analysis of 2011 (10 studies), 68 people with schizophrenia or a related disorder heard voices while they were in a scanner. Areas that produce and perceive speech, areas of verbal memory and the insula were more active [supported]{.evidence key="c21"} ([Cortical activations during auditory verbal hallucinations in schizophrenia](https://doi.org/10.1176/appi.ajp.2010.09101522)). One of 2021 found the left insula too, but neither Broca's area, for producing speech, nor Heschl's gyrus, for hearing [supported]{.evidence key="c56"} ([a review of the inner speech model](https://doi.org/10.1038/s41398-021-01670-7)).
+
+The first map would fit a voice made within, by the person's own speech. That is a debated match, not a mechanism: an active place does not say what the person was doing ([Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c3-reverse)).
+
+There is a difference of form too. Among people with schizophrenia, a shorter fold beside the cingulate cortex went with having had hallucinations [supported]{.evidence key="c22"} ([Paracingulate sulcus morphology is associated with hallucinations](https://doi.org/10.1038/ncomms9956)). It is a difference between groups, and it does not tell who will hear a voice.
+
+:::: {#brain-l17-voices .brain-explorer regions="insula:network STG:debated IFGop:debated hippocampus:debated PaCG:debated striatum:network" side=left view=left others=10}
+![Places of this lesson on the left side of the brain: the insula, the superior temporal gyrus, the opercular part of the inferior frontal gyrus, the hippocampus, the paracingulate gyrus and the striatum.](figures/l17_voices.png)
+
+The left side of the brain, with the front at the left of the picture. Blue marks a *part of the network*, and orange a *debated* place. In orange are three places of the first map: the superior temporal gyrus, for hearing speech; the opercular part of the inferior frontal gyrus, a part of Broca's area, which the second map did not find; and the hippocampus, which lies deep, so that only a lower strip of it shows, under the superior temporal gyrus. The paracingulate gyrus, near the midline and beside the fold of the last study, is orange too. In blue is the insula, in both maps. It lies deep, behind the opercular part and the superior temporal gyrus, and shows between them. The striatum, for section 4, is deep and blue too: it is the arch above the insula.
+::::
+
+## 4. A belief that does not give way
+
+### Red cars that seem to mean something {#c4-salience}
+
+A voice is a percept. Now a belief: how could something ordinary come to seem full of meaning?
+
+[Lesson 14](l14_concept_emotion_motivation_reward.qmd#c2-error) gave each cue a **value**, the reward expected after it, and a rule: the value moves by a share of the surprise. Here a **stray signal**, which stands for nothing outside, is added to the surprise:
+
+$$
+\text{new value} = \text{value} + \text{rate} \times (\text{reward} + \text{stray signal} - \text{value})
+$$
+
+In this invented example red cars pass and bring nothing: the reward is 0. The rate is 0.5, and the value starts at 0. With no stray signal it stays there. Now a stray signal of 0.4 comes each time a red car passes:
+
+$$
+\begin{aligned}
+&\text{car 1:} & 0 + 0.5 \times (0 + 0.4 - 0) &= 0.20 \\
+&\text{car 2:} & 0.20 + 0.5 \times (0 + 0.4 - 0.20) &= 0.30 \\
+&\text{car 3:} & 0.30 + 0.5 \times (0 + 0.4 - 0.30) &= 0.35
+\end{aligned}
+$$
+
+It goes on toward 0.4. There the surprise, reward minus value, is $-0.4$, and the stray signal cancels it.
+
+Red cars now matter, and nothing about them says why. The person looks for a reason, and "they are watching me" would explain it.
+
+![The value of a red car that brings nothing. The stray signal comes at cars 1 to 6 (orange) and not after (gray).](assets/l17_salience.svg){#fig-l17-salience width="100%" fig-alt="A plot of the value against the cars, 0 to 12. The value starts at 0. At cars 1 to 6, orange points, with the stray signal, it rises, fast and then slowly, toward a dashed line at 0.4. At cars 7 to 12, gray points, without the signal, it falls by half at each car, and is close to 0 at the end."}
+
+The orange points rise toward the dashed line at 0.4. When the signal stops, the value falls by half at each car.
+
+This importance is called *salience*. When it comes with no reason, to what has none, it is **aberrant salience**.
+
+Run [Step 2 of the lab](l17_lab_psychosis_hallucinations_belief.md#step-2-importance-at-random), the worked run and part (a).
+
+### Dopamine, and what a medicine does {#c4-dopamine}
+
+In [Lesson 14](l14_concept_emotion_motivation_reward.qmd#c2-dopamine) most dopamine neurons follow the surprise. Could the stray signal be theirs?
+
+In 2003 Kapur proposed that in psychosis an excess of dopamine gives importance to what has none, and that delusions are the effort to explain it [contested]{.evidence key="c23"} ([Psychosis as a state of aberrant salience](https://doi.org/10.1176/appi.ajp.160.1.13)). The proposal joins a molecule and a belief.
+
+**For it.** In meta-analyses up to 2018, on average, more dopamine was made and released in the striatum of people with schizophrenia, more so in its dorsal part than where the reward pathway of Lesson 14 ends [supported]{.evidence key="c26"} ([Defining the Locus of Dopaminergic Dysfunction in Schizophrenia](https://doi.org/10.1093/schbul/sbx180)). A later one found more made only in people not taking antipsychotics [supported]{.evidence key="c57"} ([a meta-analysis of 2025](https://doi.org/10.1038/s41537-025-00684-0)).
+
+**The medicines.** *Antipsychotics* are medicines for these symptoms. Blocking a dopamine receptor in the striatum has a key part in the response to them, and in side effects [established]{.evidence key="c55"} ([Antipsychotics: Mechanisms underlying clinical response and side-effects](https://doi.org/10.1016/j.neuropharm.2019.107704)). In Kapur's proposal they dampen the importance and do not erase the idea [contested]{.evidence key="c24"} ([the same paper of 2003](https://doi.org/10.1176/appi.ajp.160.1.13)).
+
+The red cars show the difference. Without the signal the value fades. The reason that the person found, "they are watching me", is not in the model at all.
+
+### Why proof may not help {#c4-keeps}
+
+In this invented example a man believes that he is followed, with a probability of 0.80. That is odds of 4 to 1. A friend looks and says "nobody follows you". What she finds is right 9 times in 10, whether he is followed or not.
+
+By the rule of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes), evidence moves a belief by its **likelihood ratio**:
+
+$$
+\text{odds after} = \text{odds before} \times \text{ratio}
+$$
+
+The ratio is how often he would hear this if he is followed, over how often if he is not.
+
+**He trusts her** to say what she found. If he is followed, she says "nobody" 1 time in 10. If he is not, 9 times in 10. The ratio is $\frac{1}{10}$ over $\frac{9}{10}$, that is, $\frac{1}{9}$:
+
+$$
+\begin{aligned}
+\text{odds after} &= 4 \times \frac{1}{9} \\[6pt]
+&= \frac{4}{9} \\[6pt]
+\text{probability} &= \frac{4}{4 + 9} \\[6pt]
+&\approx 0.31
+\end{aligned}
+$$
+
+**He takes her for part of the plot.** He thinks that she would say "nobody" whatever is true: always if he is followed, always if he is not. The ratio is 1, the odds stay at 4 to 1, and he stays at 0.80.
+
+He heard the same words both times. The ratio depends on the trust in who speaks. He made no error of reasoning: he followed Bayes' rule in both. Another such denial has the same ratio, 1.
+
+**Between the two** there are other degrees of trust. Write $t$ for his trust: the probability, for him, that she says what she found. Otherwise she says "nobody" whatever is true. So he would hear "nobody" with a probability of
+
+$$
+\begin{aligned}
+\text{if he is followed:}\quad 0.1t + (1 - t) &= 1 - 0.9t \\
+\text{if he is not:}\quad 0.9t + (1 - t) &= 1 - 0.1t
+\end{aligned}
+$$
+
+The ratio is the first over the second:
+
+$$
+\text{ratio} = \frac{1 - 0.9t}{1 - 0.1t}
+$$
+
+With $t = 1$ it is $\frac{0.1}{0.9} = \frac{1}{9}$, and with $t = 0$ it is $1$: the two cases above. The less he trusts her, the closer the ratio is to 1, and the less her denial moves him.
+
+::: {.callout-important title="A denial that would come in any case"}
+If a person expects the same denial whether the belief is true or false, its ratio is 1, and it moves nothing.
+:::
+
+What do studies find? Groups with schizophrenia and current delusions took less account of evidence against an interpretation than groups with schizophrenia and no current delusions [supported]{.evidence key="c54"} ([a meta-analysis of biases in reasoning and delusions](https://doi.org/10.1093/schbul/sbw056)). Trust is one possible reason. The model does not show that it is the real one.
+
+Run [Step 3 of the lab](l17_lab_psychosis_hallucinations_belief.md#step-3-who-says-it), the worked run and part (a).
+
+## 5. The person and the illness
+
+### Insight has parts {#c5-insight}
+
+When someone says "she has no insight", ask which part. **Insight** has three, and they overlap [established]{.evidence key="c32"} ([Insight and psychosis](https://doi.org/10.1192/bjp.156.6.798)):
+
+- *I am ill.*
+- *I take part in the treatment.*
+- *This voice is part of the illness.*
+
+A person can have one without another. Someone may take part in the treatment, for instance, and still be sure that the voice is a neighbor's.
+
+Who answers matters too. A person's own answers and a clinician's often differ [supported]{.evidence key="c33"} ([Instruments for assessing insight in psychosis](https://doi.org/10.1017/S0033291725101918)).
+
+Is little insight a lack of thinking ability? Over 102 studies of different mental disorders, insight went only weakly with results in tests of basic thinking abilities, and moderately with "higher-order cognition", as the authors say [supported]{.evidence key="c34"} ([a meta-analysis of insight and cognition](https://doi.org/10.1097/NMD.0000000000001495)).
+
+Little insight is not a lie, and not stubbornness. The experience seems real, and sections 2 to 4 show how it could.
+
+### What goes with higher odds {#c5-causes}
+
+*Read later.*
+
+What goes with higher odds of schizophrenia, or of psychosis, does not decide who will have it.
+
+- **Genes.** When one identical twin has schizophrenia, the other does in 33% of cases, against 7% of fraternal twins ([the Danish study of section 1](https://doi.org/10.1016/j.biopsych.2017.08.017)). So genes count, and they do not decide alone ([Lesson 12](../u03_memory_language/l12_concept_neurodevelopment_intelligence.qmd#c4-share) read such comparisons of twins).
+- **Cannabis.** The heaviest users had higher odds of psychotic outcomes than nonusers. Whether it is the cause is not settled [established]{.evidence key="c36"} ([Meta-analysis of the Association Between the Level of Cannabis Use and Risk of Psychosis](https://doi.org/10.1093/schbul/sbw003)).
+- **Adverse experiences in childhood** go with higher odds of psychosis too [established]{.evidence key="c37"} ([Childhood adversities increase the risk of psychosis](https://doi.org/10.1093/schbul/sbs050)).
+
+Each of these compares groups. Of one person it tells neither the cause nor the future.
+
+### Treatment, and what comes later {#c5-course}
+
+*Read later.*
+
+**Medicines.** In trials of acute schizophrenia, at least a minimal response came in 51% of the people given an antipsychotic, and in 30% of those given a placebo [established]{.evidence key="c27"} ([Sixty Years of Placebo-Controlled Antipsychotic Drug Trials](https://doi.org/10.1176/appi.ajp.2017.16121358)).
+
+**Talking.** In a meta-analysis of 2014 a talking therapy, cognitive behavioural therapy, had a small effect on the symptoms. It was smaller still where the assessors did not know who had had it [supported]{.evidence key="c28"} ([Cognitive-behavioural therapy for the symptoms of schizophrenia](https://doi.org/10.1192/bjp.bp.112.116285)). In a later one, taking the risk of bias into account did not make the effect on hallucinations smaller [supported]{.evidence key="c59"} ([a meta-analysis of 2020](https://doi.org/10.1093/schbul/sbaa045)).
+
+**Early help.** In 10 randomized trials, special services early in a psychosis gave better results than usual care by the end of the treatment [established]{.evidence key="c40"} ([Comparison of Early Intervention Services vs Treatment as Usual](https://doi.org/10.1001/jamapsychiatry.2018.0623)).
+
+**And later?** Two numbers seem to disagree:
+
+- At least a third of people with schizophrenia reach complete remission of symptoms, says the World Health Organization [established]{.evidence key="c39"} ([its fact sheet](https://www.who.int/news-room/fact-sheets/detail/schizophrenia)).
+- In a meta-analysis of 50 studies a median of 13.5% recovered: better symptoms and a better social life, at least one of them for at least two years [supported]{.evidence key="c38"} ([A systematic review and meta-analysis of recovery in schizophrenia](https://doi.org/10.1093/schbul/sbs130)).
+
+Both can be right: they count different things. When you read "recovered", ask how it was defined.
+
+Nobody stops or changes a medicine without the doctor who prescribes it.
+
+## 6. Two episodes
+
+### Two episodes, three lines {#c6-screen}
+
+*Read later.*
+
+Daniel Pierce, of the series *Perception*, is a professor of neuroscience with schizophrenia. You do not need the episodes. Pierce is a character, and one character is not evidence.
+
+Judge each line as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people). It **fits the evidence** if it claims no more than the evidence shows. It is **too strong** if a weaker version of the claim itself fits. It is **not supported** if the evidence goes against it or there is none, and no such version is left.
+
+**1. A man who confessed** (*Nemesis*). Pierce says: "You tell a schizophrenic the same story enough times and he starts to believe it" [fictional]{.evidence key="c47"} ([transcript of Nemesis](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e07)). The words are the episode's; this course says "a person with schizophrenia".
+
+*Not supported* as told. In one study, people imagined an event of childhood and grew more confident that it had happened [supported]{.evidence key="c48"} ([Imagination inflation](https://doi.org/10.3758/BF03212420)). Nobody told them a story, and the study is not about schizophrenia.
+
+**2. Natalie** (*Light*). Pierce sees, hears and talks with Natalie, a hallucination. "No one else can see you", he tells a doctor whom he takes for her [fictional]{.evidence key="c51"} ([transcript of Light](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e10)).
+
+*Fits the evidence*, as far as the senses go. Over half of 750 people with schizophrenia or a related disorder had had hallucinations in more than one sense [supported]{.evidence key="c52"} ([Prevalence and classification of hallucinations in multiple sensory modalities](https://doi.org/10.1016/j.schres.2016.06.010)).
+
+**3. Help from a hallucination** (*Nemesis*). Pierce says that his hallucinations sometimes help him reach his unconscious mind [fictional]{.evidence key="c53"} ([the same transcript of Nemesis](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e07)).
+
+*Not supported.* No study on this page tests it.
+
+## To read later {#to-read-later}
+
+**For your dossier:** "Are expectations too strong or too weak in psychosis?" A contested question is a good question. Find one study for each side. For each, write down the task, who was compared, and what result would count against that side.
+
+## Common errors {#common-errors}
+
+- **"She heard her name, so she has schizophrenia."** In the hall of section 2, a firm expectation was enough to hear a name that nobody called. One symptom can have many causes, and it is no diagnosis.
+- **"He reports many voices in silence, so his hearing is bad."** In the long test of section 2, a firm expectation gives as many false alarms as poor hearing, 0.500. Look at the sensitivity: 2.0 against 1.0.
+- **"She proved it to him and he did not move, so he cannot reason."** In section 4 the man followed Bayes' rule and stayed at 0.80. A denial that he would expect in any case has a ratio of 1.
+
+## A frequent question {#a-frequent-question}
+
+**"I once heard a voice and nobody was there. Am I ill?"**
+
+That experience alone does not say so. In 25 samples, 9.6% of people told of hearing such things at some time in life: about 12 to 13% of children and adolescents, and 5.8% of adults [established]{.evidence key="c06"} ([Auditory hallucinations across the lifespan](https://doi.org/10.1017/S0033291717002367)). Surveys differ in whom they ask and how, and so do their figures. (The opening's figure is, by chance, the adults' number too, but for another question: any psychotic experience.)
+
+People who need care differ from people who do not in, among other things, how the voices feel and what they take them to be ([the review of section 1](https://doi.org/10.1093/schbul/sbu005)).
+
+If it comes back, frightens you or gets in the way of your life, talk to a health professional.
+
+## Exercises
+
+- **Compute what a simulated observer perceives or believes:** [Exercise 3 of the exercise page](l17_exercises_psychosis_hallucinations_belief.qmd#exercise-3-basic), a cry in the shower; [Exercise 7 of the exercise page](l17_exercises_psychosis_hallucinations_belief.qmd#exercise-7-intermediate), the phone that is not tapped; [Exercise 8 of the exercise page](l17_exercises_psychosis_hallucinations_belief.qmd#exercise-8-intermediate), two jars; and [Step 3 of the lab](l17_lab_psychosis_hallucinations_belief.md#step-3-who-says-it), who says it.
+- **Analyze a report of an unusual experience:** [Exercise 1 of the exercise page](l17_exercises_psychosis_hallucinations_belief.qmd#exercise-1-basic), five reports; [Exercise 2 of the exercise page](l17_exercises_psychosis_hallucinations_belief.qmd#exercise-2-intermediate), three people and one voice; and [Exercise 9 of the exercise page](l17_exercises_psychosis_hallucinations_belief.qmd#exercise-9-advanced), the case file: music that nobody plays.
+- **Analyze an explanation of a voice or a belief:** [Exercise 4 of the exercise page](l17_exercises_psychosis_hallucinations_belief.qmd#exercise-4-intermediate), three listeners; [Exercise 5 of the exercise page](l17_exercises_psychosis_hallucinations_belief.qmd#exercise-5-intermediate), mine, or not mine; [Exercise 6 of the exercise page](l17_exercises_psychosis_hallucinations_belief.qmd#exercise-6-intermediate), a number that keeps coming back; the case file too; and [Step 1 of the lab](l17_lab_psychosis_hallucinations_belief.md#step-1-a-listener-in-the-hall), [Step 2 of the lab](l17_lab_psychosis_hallucinations_belief.md#step-2-importance-at-random), [Exercise 1 of the lab](l17_lab_psychosis_hallucinations_belief.md#exercise-1-voices-in-noise-583-people), voices in noise, and [Exercise 2 of the lab](l17_lab_psychosis_hallucinations_belief.md#exercise-2-heard-or-only-imagined-1378-people), heard or only imagined.
+- **Evaluate a claim about psychosis, hallucinations or belief:** [Exercise 10 of the exercise page](l17_exercises_psychosis_hallucinations_belief.qmd#exercise-10-advanced), the program that hears thanks; Exercises 2, 8 and 9 there; and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Hallucination** | nothing is there, and something is perceived | in an illusion or a pareidolia something is there, perceived as other than it is |
+| **Delusion** | a fixed belief, held despite evidence to the contrary | not an error that gives way when shown, nor a belief ordinary in the person's culture |
+| **Psychosis, schizophrenia** | hallucinations, delusions or both | psychosis occurs in many conditions, and schizophrenia is one; one symptom is no diagnosis |
+| **Percept** | an expected level $E$ and a measured level $M$ | $wE+(1-w)M$; a voice is reported when it is not under the line |
+| **The expectation's share** | the SDs $s_E$ and $s_M$ are known | $w=\frac{1/s_E^2}{1/s_E^2+1/s_M^2}$ |
+| **Sensitivity, criterion** | hits and false alarms are both known | $d'=z_H-z_F$ and $c=-\frac{z_H+z_F}{2}$ |
+| **Strong expectation, poor sense** | false alarms are high | in the model the first moves only the criterion; the second lowers the sensitivity |
+| **Reality monitoring** | is it mine, or from outside? | left over: what arrives minus what was predicted; from the line up it seems another's |
+| **Aberrant salience** | a cue brings nothing and seems to matter | new value: $\text{value}+\text{rate}\times(\text{surprise}+\text{stray signal})$, where the surprise is $\text{reward}-\text{value}$ |
+| **Evidence and trust** | someone denies a belief | odds after: odds before times the ratio. With a trust $t$ in someone who is right 9 times in 10, the ratio of the denial is $\frac{1-0.9t}{1-0.1t}$; a denial expected in any case has a ratio of 1 |
+| **Insight** | "no insight" is said of a person | ask which part: being ill, taking part in the treatment, the experience as part of the illness |
+
+## Key points {#key-points}
+
+- In a hallucination nothing is there; in an illusion or a pareidolia something is, perceived as other than it is; a delusion is a fixed belief, not a percept. A hallucination and a delusion are symptoms, and psychosis occurs in many conditions: no single symptom makes a diagnosis.
+- In the model of the listener, a voice that nobody spoke can come from a strong expectation or from a poor sense. The first moves the criterion, the second lowers the sensitivity; false alarms alone do not tell them apart. How strong expectations are in psychosis is contested.
+- We tell what is ours partly by predicting it. In the model, a weaker prediction leaves more of one's own act unexplained, and it can seem another's. Such a lean in a task is not a voice.
+- Aberrant salience: in the model, a stray signal gives a value to a cue that brings nothing, and the value fades when the signal stops. That this is how delusions begin is a proposal, and the model has no place for the explanation that the person found.
+- Evidence moves a belief by its ratio, and the less the giver of a denial is trusted, the less the denial moves it. A denial that the person would expect in any case has a ratio of 1 and moves nothing, though the reasoning follows Bayes' rule.
+- Insight has parts, and a person can have one without another. Little insight is not a lie or stubbornness, and it goes only weakly with the results of tests of basic thinking abilities.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Surveys:** [Psychotic Experiences in the General Population: A Cross-National Analysis Based on 31,261 Respondents From 18 Countries](https://doi.org/10.1001/jamapsychiatry.2015.0575), the numbers of the opening.
+- **Voices:** [Auditory verbal hallucinations in persons with and without a need for care](https://doi.org/10.1093/schbul/sbu005), what differs between people who need care and people who do not.
+- **Expectations:** [Hallucinations and Strong Priors](https://doi.org/10.1016/j.tics.2018.12.001), the case for one side of a contested question.
+- **Salience:** [Psychosis as a state of aberrant salience: a framework linking biology, phenomenology, and pharmacology in schizophrenia](https://doi.org/10.1176/appi.ajp.160.1.13), the proposal of section 4.
+- **Schizophrenia:** [Schizophrenia](https://doi.org/10.1016/S0140-6736(21)01730-X), a review of the whole condition.

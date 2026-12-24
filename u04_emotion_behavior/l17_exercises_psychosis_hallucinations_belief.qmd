@@ -1,0 +1,746 @@
+---
+title: "Psychosis, Hallucinations, and Belief: exercises"
+unit: "IV"
+lesson: 17
+type: exercises
+tags: [psychosis, hallucination, delusion, insight, expectation, reality monitoring, salience, belief]
+difficulty: introductory
+---
+
+# Psychosis, Hallucinations, and Belief: exercises
+
+> **Concept page:** [Psychosis, Hallucinations, and Belief: When Expectation Outweighs the Evidence](l17_concept_psychosis_hallucinations_belief.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, the programs and the numbers are invented, except where a study or a published case is linked.
+
+**Percept** ([section 2 of the concept page](l17_concept_psychosis_hallucinations_belief.qmd#c2-listener)). With $E$ the expected level, $M$ the measured one, and $s_E$ and $s_M$ their SDs, the expectation's share $w$ is its reliability over the sum of both:
+
+$$
+w = \frac{1/s_E^2}{1/s_E^2 + 1/s_M^2}
+$$
+
+$$
+\text{percept} = wE + (1 - w)M
+$$
+
+A voice is reported when the percept is not under the line.
+
+**Sensitivity and criterion** ([section 2 of the concept page](l17_concept_psychosis_hallucinations_belief.qmd#c2-apart)). With $z_H$ the $z$ of the hits and $z_F$ that of the false alarms:
+
+$$
+d' = z_H - z_F
+$$
+
+$$
+c = -\frac{z_H + z_F}{2}
+$$
+
+| share | 0.023 | 0.067 | 0.159 | 0.309 | 0.500 | 0.691 | 0.841 | 0.933 | 0.977 |
+|---|---|---|---|---|---|---|---|---|---|
+| $z$ | $-2$ | $-1.5$ | $-1$ | $-0.5$ | $0$ | $0.5$ | $1$ | $1.5$ | $2$ |
+
+**Left over** ([section 3 of the concept page](l17_concept_psychosis_hallucinations_belief.qmd#c3-mine)). What is left over is what arrives minus what was predicted.
+
+**Value** ([section 4 of the concept page](l17_concept_psychosis_hallucinations_belief.qmd#c4-salience)). After each meeting with a cue:
+
+$$
+\text{new value} = \text{value} + \text{rate} \cdot (\text{reward} + \text{stray signal} - \text{value})
+$$
+
+**Belief** ([section 4 of the concept page](l17_concept_psychosis_hallucinations_belief.qmd#c4-keeps)). A probability $p$ is the same as odds of $\frac{p}{1 - p}$, and odds $o$ are the same as a probability of $\frac{o}{1 + o}$. Evidence multiplies the odds:
+
+$$
+\text{odds after} = \text{odds before} \cdot \text{ratio}
+$$
+
+The ratio is how often one would hear this if the belief were true, over how often if it were not. The trust $t$ is the probability that the giver says what he or she found; otherwise he or she says "nobody", whatever is true. When what the giver finds is right 9 times in 10, the ratio of "nobody" is
+
+$$
+r = \frac{1 - 0.9t}{1 - 0.1t}
+$$
+
+Give percepts and $d'$ with one decimal, and $c$, values, ratios and probabilities with two.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the claim itself fits the evidence.
+- **Not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *established* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Words and persons
+
+#### Exercise 1 (Basic)
+
+**Five reports.** All five are invented.
+
+- **(A)** Ana smells smoke at home. Nobody else does, and a smoke detector finds none.
+- **(B)** To Iris the moon looks bigger near the horizon than high up. Her photos show one size.
+- **(C)** In the hum of a fan, Leo hears a tune.
+- **(D)** Raul is sure that his neighbor's window lights are signals for him. He sees the lights as others do. The neighbor shows him the timer that turns them on, and nothing changes.
+- **(E)** Eva thinks that the shop closes at six. The sign says eight, and she corrects herself.
+
+**(a)** For each report: is something there? Is it perceived as it is? Which word fits: hallucination, illusion, pareidolia, delusion, or none of them?
+
+**(b)** Which reports could lie near a border between two words, and what would you ask?
+
+**(c)** What is missing before one may write a syndrome or an etiology beside A or D?
+
+**(d)** Judge each sentence: **(1)** "Raul has schizophrenia." **(2)** "Ana has a delusion."
+
+::: {.solucion}
+**Answer:** (a) A hallucination, B illusion, C pareidolia, D delusion, E none; (b) for example C and A; (c) the rest of the history and the examination; (d) both not supported.
+
+**(a)** Ask the two questions in order. The first three reports are about a percept, the last two about a belief.
+
+| Report | Is something there? | Perceived as it is? | Word |
+|---|---|---|---|
+| **A** | no | there is nothing to perceive | hallucination |
+| **B** | yes, the moon | no, as bigger than it is | illusion |
+| **C** | yes, a hum with no tune in it | no, as a tune | pareidolia |
+| **D** | yes, the lights | yes | delusion: the belief stays after the timer |
+| **E** | yes, the sign | yes | none: an error, and the belief gives way |
+
+A typical error is to call D a hallucination. Raul's eyes tell him what everyone else's do; what is unusual is what he believes the lights mean.
+
+**(b)** Two examples:
+
+- **C:** does Leo hear the tune with the fan off too? Then no hum is there to be heard as a tune, and the word would be hallucination.
+- **A:** could there be smoke that the detector misses? Then something is there, and Ana smells it.
+
+**(c)** The other symptoms, since when they have been there, sleep, illnesses, medicines and substances. To collect and weigh them is a professional's work. Psychosis occurs in many psychiatric, neurodevelopmental, neurologic and medical conditions [established]{.evidence key="c03"} ([a review](https://doi.org/10.1212/01.CON.0000466662.89908.e7)), so one symptom does not name its cause.
+
+**(d)** The two verdicts:
+
+- **(1) Not supported.** The report gives one symptom, and a symptom is not a diagnosis.
+- **(2) Not supported.** She reports a smell, which is a percept. What she believes about it is not told.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**Three people, one voice.** Invented: each of three people hears a voice every day.
+
+- **Alma:** "It is my illness; I take my treatment."
+- **Boris:** "It is the man upstairs. I am not ill. But I cannot go on, and I go to the clinic every week."
+- **Celia:** "Others do not hear it, I know. It keeps me company, and I need no help."
+
+**(a)** Insight has three parts: seeing that one is ill, taking part in the treatment, and seeing the unusual experience as part of the illness. For each person, write *yes*, *no* or *not told* for each part.
+
+**(b)** Boris's doctor writes "no insight". Boris says that he knows he needs help. Who is right?
+
+**(c)** Judge each sentence:
+
+- **(1)** "Boris does not see the voice as part of an illness."
+- **(2)** "Boris will take part in a treatment only when he sees that he is ill."
+- **(3)** "Celia hears a voice, so she is ill."
+
+::: {.solucion}
+**Answer:** (a) in the table; (b) each names another part; (c) fits the evidence, not supported, not supported.
+
+**(a)** Read only what each person says:
+
+| Person | Sees that he or she is ill | Takes part in the treatment | Sees the voice as part of the illness |
+|---|---|---|---|
+| **Alma** | yes | yes | yes |
+| **Boris** | no | yes | no |
+| **Celia** | not told | not told | not told |
+
+Celia's words leave all three open. Nothing in them tells of an illness, and a *no* in the first part would say that there is an illness which she does not see. "I need no help" does not say that a treatment was offered or refused. "Others do not hear it" says that the voice is hers alone, and not what she takes it to be.
+
+**(b)** Both, each about another part. The doctor names the first or the third, and Boris the second. Self-report and clinicians often disagree about how much insight a person has [supported]{.evidence key="c33"} ([a review](https://doi.org/10.1017/S0033291725101918)). One *yes* or *no* for the whole of insight hides this: write the three parts ([section 5 of the concept page](l17_concept_psychosis_hallucinations_belief.qmd#c5-insight)).
+
+**(c)** The three verdicts:
+
+- **(1) Fits the evidence.** It names one part, and his own words say it: "It is the man upstairs."
+- **(2) Not supported.** He goes to the clinic every week already.
+- **(3) Not supported.** People with no psychiatric or neurological diagnosis hear voices too [established]{.evidence key="c07"} ([a review](https://doi.org/10.1093/schbul/sbu005)).
+:::
+
+## The listener
+
+#### Exercise 3 (Basic)
+
+**A cry in the shower.** Invented: a father showers while his baby sleeps. If she cried he would hear it at level $6$. That expectation has an SD of $6$, and his hearing under the water has an SD of $3$. He hears a cry when the percept is $3$ or more. The water alone measures $1$.
+
+**(a)** Compute the expectation's share and the percept. Does he hear a cry?
+
+**(b)** He turns the water up. His hearing now has an SD of $6$, and the water still measures $1$. Compute the same two numbers. Does he hear a cry?
+
+**(c)** In (a), what is the least measured level that makes him hear a cry?
+
+**(d)** Judge: "He heard a cry and there was none, so something is wrong with him."
+
+::: {.solucion}
+**Answer:** (a) a share of $0.2$ and a percept of $2.0$: no; (b) a share of $0.5$ and a percept of $3.5$: yes; (c) $2.25$; (d) not supported.
+
+**(a)** The reliability of each side is one over its squared SD, $\frac{1}{36}$ for the expectation and $\frac{1}{9}$ for the hearing:
+
+$$
+\begin{aligned}
+w &= \frac{1/36}{1/36 + 1/9} \\[6pt]
+&= 0.2
+\end{aligned}
+$$
+
+The hearing has the rest, $1 - 0.2 = 0.8$:
+
+$$
+\begin{aligned}
+0.2 \cdot 6 + 0.8 \cdot 1 &= 1.2 + 0.8 \\
+&= 2.0
+\end{aligned}
+$$
+
+The percept is under the line of $3$, so he hears no cry. The larger SD has the smaller share. A share of 0.8 for the expectation gives the weight to the wrong side.
+
+**(b)** Now both SDs are $6$:
+
+$$
+\begin{aligned}
+w &= \frac{1/36}{1/36 + 1/36} \\[6pt]
+&= 0.5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+0.5 \cdot 6 + 0.5 \cdot 1 &= 3 + 0.5 \\
+&= 3.5
+\end{aligned}
+$$
+
+This is over the line: he hears a cry. What he expects and what the water measures are the same as in (a). His hearing got poorer, and the expectation fills in.
+
+**(c)** With the share of (a), put the percept exactly on the line and solve for the measured level $M$:
+
+$$
+\begin{aligned}
+0.2 \cdot 6 + 0.8M &= 3 \\
+0.8M &= 1.8 \\
+M &= 2.25
+\end{aligned}
+$$
+
+**(d) Not supported.** The same rule, in louder water, gives the cry. Such reports are also not rare: over 25 samples of the general population, 5.8% of adults, about 6 in 100, tell of auditory hallucinations at some time in life, and the rates of the studies differ [established]{.evidence key="c06"} ([a review](https://doi.org/10.1017/S0033291717002367)).
+
+[Step 1 of the lab](l17_lab_psychosis_hallucinations_belief.md#step-1-a-listener-in-the-hall) works with the same formula.
+:::
+
+#### Exercise 4 (Intermediate)
+
+**Three listeners.** Invented: three people listen for a voice in noise, and say after each sound whether there was one.
+
+| Person | Hits | False alarms |
+|---|---|---|
+| **Ada** | 0.841 | 0.067 |
+| **Beto** | 0.977 | 0.309 |
+| **Cora** | 0.691 | 0.309 |
+
+**(a)** Compute $d'$ and $c$ for each person, with the table of $z$ at the top of the page.
+
+**(b)** Beto and Cora have the same false alarms. Against Ada, what changed in each of them, and which story of [section 2 of the concept page](l17_concept_psychosis_hallucinations_belief.qmd#c2-apart) fits?
+
+**(c)** Judge each sentence: **(1)** "Beto hears voices in the noise." **(2)** "Cora tells voice from noise less well than Beto."
+
+::: {.solucion}
+**Answer:** (a) Ada $2.5$ and $+0.25$, Beto $2.5$ and $-0.75$, Cora $1.0$ and $0.00$; (b) Beto's criterion, Cora's sensitivity; (c) too strong, fits the evidence.
+
+**(a)** Read the two $z$ in the table, subtract them for $d'$, and take minus half their sum for $c$. Ada has $z_H = 1$ and $z_F = -1.5$:
+
+$$
+\begin{aligned}
+d' &= 1 - (-1.5) \\
+&= 2.5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+c &= -\frac{1 + (-1.5)}{2} \\[6pt]
+&= 0.25
+\end{aligned}
+$$
+
+Beto has $z_H = 2$ and $z_F = -0.5$:
+
+$$
+\begin{aligned}
+d' &= 2 - (-0.5) \\
+&= 2.5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+c &= -\frac{2 + (-0.5)}{2} \\[6pt]
+&= -0.75
+\end{aligned}
+$$
+
+Cora has $z_H = 0.5$ and $z_F = -0.5$:
+
+$$
+\begin{aligned}
+d' &= 0.5 - (-0.5) \\
+&= 1.0
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+c &= -\frac{0.5 + (-0.5)}{2} \\[6pt]
+&= 0.00
+\end{aligned}
+$$
+
+**(b)** The same false alarms, 0.309, come from two different changes:
+
+- **Beto:** only the criterion changed, and it is lower. This fits a firm expectation. It also fits a person who says yes more easily.
+- **Cora:** the sensitivity is much lower, which fits a poorer sense. Her criterion is a little lower too.
+
+To read equal false alarms as one cause is the typical error. The hits tell the two people apart.
+
+**(c)** The two verdicts:
+
+- **(1) Too strong.** "He reports a voice in about 3 of 10 silences." The test counts what he says, and he may only say yes more easily.
+- **(2) Fits the evidence.** Her $d'$ is 1.0 and his is 2.5. The sentence does not say why, and neither does the test.
+:::
+
+## Mine, or not mine
+
+#### Exercise 5 (Intermediate)
+
+**Mine, or not mine?** Two invented tests.
+
+*Touch.* A machine presses your finger with a force of $2$. You must then press it yourself until it feels the same. In the model, one's own press feels weaker by the share of it that was predicted. Nina predicts $0.5$ of her press, and Ben $0.2$ of his.
+
+**(a)** With what force does each one press? Whose answer is nearer to the machine's?
+
+*Words.* Each of two people heard 24 words and imagined 24 others. Later they say, for each word, whether it was heard or imagined.
+
+| Person | Imagined words called heard | Heard words called imagined |
+|---|---|---|
+| **Pia** | 9 | 3 |
+| **Bruno** | 8 | 8 |
+
+**(b)** Whose errors fit the idea that one's own is taken for another's? What do the other person's errors show?
+
+**(c)** Judge each sentence:
+
+- **(1)** "Ben's sense of touch is damaged."
+- **(2)** "Pia hears voices."
+- **(3)** "People with schizophrenia cannot predict what they do."
+
+::: {.solucion}
+**Answer:** (a) Nina 4.0 and Ben 2.5, and Ben's is nearer; (b) Pia's, and Bruno's show a poorer memory for where words came from; (c) not supported, not supported, too strong.
+
+**(a)** What is felt is the force $x$ times the share that was not predicted, and it has to equal the machine's $2$. For Nina:
+
+$$
+\begin{aligned}
+x(1 - 0.5) &= 2 \\
+x &= 4.0
+\end{aligned}
+$$
+
+For Ben:
+
+$$
+\begin{aligned}
+x(1 - 0.2) &= 2 \\
+x &= 2.5
+\end{aligned}
+$$
+
+Ben's answer is nearer to $2$, and his is the weaker prediction.
+
+**(b)** Pia's. She calls 9 imagined words heard and only 3 heard words imagined, so her errors lean to the outside: what was hers is placed there. Bruno makes 8 errors of each kind. His 16 errors, against her 12, show a poorer memory for where words came from, with no lean.
+
+**(c)** The three verdicts:
+
+- **(1) Not supported.** His answer is the more exact one. A difference from the usual is not always a worse answer.
+- **(2) Not supported.** A lean in a memory test is not a voice heard.
+- **(3) Too strong.** "In one study, they weakened the feeling of what they did themselves less than healthy people did" [supported]{.evidence key="c20"} ([the study](https://doi.org/10.1176/appi.ajp.162.12.2384)). Less is not none.
+
+[Exercise 2 of the lab](l17_lab_psychosis_hallucinations_belief.md#exercise-2-heard-or-only-imagined-1378-people) has real answers about words heard and words imagined.
+:::
+
+## Beliefs
+
+#### Exercise 6 (Intermediate)
+
+**A number that keeps coming back.** Invented: Ivan begins to notice the number 8, on doors, plates and tickets. It brings nothing. At each 8 comes a stray signal of $0.8$. The rate is $0.5$.
+
+**(a)** Compute the value of the 8, from $0$, after one, two and three meetings. Where does it settle?
+
+**(b)** Then the signal stops. What is the value after two more meetings?
+
+**(c)** Another cue brings a reward of $1$ and gets the same stray signal. Where does its value settle? Can Ivan still tell the useful cue from the empty one, by value?
+
+**(d)** In a study, 20 medicated patients with schizophrenia and 17 other people played a game whose cues had a color and a shape: one told of the reward, and the other meant nothing. The two groups did not differ in the importance they gave to the empty one. Among the patients, those with delusions gave it more than those without [contested]{.evidence key="c25"} ([the study](https://doi.org/10.1017/S0033291708003863)). What speaks for the proposal of aberrant salience, and what does not?
+
+**(e)** Judge: "Schizophrenia is aberrant salience."
+
+::: {.solucion}
+**Answer:** (a) $0.40$, $0.60$ and $0.70$, and it settles at $0.8$; (b) $0.18$; (c) at $1.8$, and yes; (d) for: the patients with delusions against those without; not for: the two groups; (e) too strong.
+
+**(a)** There is no reward, so the surprise is $0$ minus the value, and the stray signal is added to it: each step is half of the difference between $0.8$ and the value reached. After one meeting:
+
+$$
+0 + 0.5 \cdot (0.8 - 0) = 0.40
+$$
+
+After two:
+
+$$
+0.40 + 0.5 \cdot (0.8 - 0.40) = 0.60
+$$
+
+After three:
+
+$$
+0.60 + 0.5 \cdot (0.8 - 0.60) = 0.70
+$$
+
+It settles at $0.8$: there the surprise is $-0.8$, and the stray signal cancels it.
+
+**(b)** With no reward and no signal, each meeting takes away half of the value:
+
+$$
+0.70 + 0.5 \cdot (0 - 0.70) = 0.35
+$$
+
+$$
+\begin{aligned}
+0.35 + 0.5 \cdot (0 - 0.35) &= 0.175 \\
+&\approx 0.18
+\end{aligned}
+$$
+
+**(c)** The value settles where the stray signal cancels the surprise, that is, where the value equals the reward plus the stray signal:
+
+$$
+1 + 0.8 = 1.8
+$$
+
+Yes. The difference between the two cues is still the reward, $1.8 - 0.8 = 1$.
+
+**(d)** For the proposal: the patients with delusions gave the empty feature more importance than the patients without. Not for it: patients and other people did not differ. The people are few, and all the patients were on medicines.
+
+**(e) Too strong.** "In one study, patients with delusions gave more importance to an empty feature than patients without." A value is also not a belief: the model says how much the 8 matters to Ivan, and not what he takes it to mean.
+
+[Step 2 of the lab](l17_lab_psychosis_hallucinations_belief.md#step-2-importance-at-random) takes up this model.
+:::
+
+#### Exercise 7 (Intermediate)
+
+**The phone that is not tapped.** Invented: Nora believes with a probability of $0.90$ that her phone is tapped. A technician, whose findings are right 9 times in 10 whether it is tapped or not, says "nothing".
+
+**(a)** She trusts him fully. What is the probability now?
+
+**(b)** She is sure that he works for those who listen, and would say "nothing" in any case. What is it now?
+
+**(c)** She gives him a trust of one half. Compute the ratio, by the formula at the top of the page ("nothing" takes the place of "nobody"), and the probability.
+
+**(d)** With full trust, how many technicians, each checking on their own and saying "nothing", bring her under $0.05$?
+
+**(e)** Five technicians come from one company, and copy the report of the first one. How much do the other four add?
+
+::: {.solucion}
+**Answer:** (a) $0.50$; (b) $0.90$; (c) a ratio of $0.58$ and a probability of $0.84$; (d) three technicians; (e) nothing.
+
+**(a)** Her odds before are $\frac{0.90}{0.10} = 9$. With full trust, $t = 1$ and the ratio is $\frac{0.1}{0.9} = \frac{1}{9}$:
+
+$$
+9 \cdot \frac{1}{9} = 1
+$$
+
+Odds of 1 to 1 are a probability of 0.50:
+
+$$
+\frac{1}{1 + 1} = 0.50
+$$
+
+**(b)** With $t = 0$ the ratio is $1$: she would hear "nothing" as often if the phone were tapped as if it were not. The odds stay at $9$, and the probability at 0.90.
+
+**(c)** With $t = 0.5$:
+
+$$
+\begin{aligned}
+r &= \frac{1 - 0.9 \cdot 0.5}{1 - 0.1 \cdot 0.5} \\[6pt]
+&= \frac{0.55}{0.95} \\[6pt]
+&\approx 0.58
+\end{aligned}
+$$
+
+The odds after are $9 \cdot \frac{0.55}{0.95} \approx 5.21$, and the probability is
+
+$$
+\frac{5.21}{1 + 5.21} \approx 0.84
+$$
+
+Half of the trust does not give half of the change. Full trust took her from 0.90 to 0.50; one half takes her only to 0.84.
+
+**(d)** Each technician multiplies the odds by $\frac{1}{9}$. After two, they are $\frac{9}{81} = \frac{1}{9}$, a probability of 0.10, which is not yet under 0.05. After 3:
+
+$$
+\frac{9}{729} = \frac{1}{81}
+$$
+
+This is a probability of about 0.01.
+
+**(e)** Nothing. The ratios multiply when the findings are independent, and a copy is not: it says what the first report says, whatever is true ([section 1 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-copies)).
+
+[Step 3 of the lab](l17_lab_psychosis_hallucinations_belief.md#step-3-who-says-it) takes up trust.
+:::
+
+#### Exercise 8 (Intermediate)
+
+**Two jars.** A classic task. One jar has 85 red beads and 15 blue ones, and the other the reverse. One of the two is chosen with a coin. Beads are drawn from it one at a time, and each is put back.
+
+**(a)** The first bead is red. What is the probability that this is the red jar? And after two reds? And after red, red, blue?
+
+**(b)** Someone decides after one bead. Is it an error? By what standard?
+
+**(c)** A meta-analysis found that people with psychosis ask for fewer beads than healthy people before they decide [contested]{.evidence key="c29"} ([the first review](https://doi.org/10.1093/schbul/sbv150)). A later one found that deciding early did not go with how many delusion-like ideas people have, though a group with current delusions did decide earlier than the general population [contested]{.evidence key="c30"} ([the second review](https://doi.org/10.1016/j.cpr.2025.102618)). What does each one compare? Can both be right?
+
+**(d)** Judge each sentence: **(1)** "Delusions come from deciding too fast." **(2)** "Whoever decides after one bead is at risk."
+
+::: {.solucion}
+**Answer:** (a) $0.85$, $0.97$ and $0.85$; (b) not by itself; (c) groups, and groups together with people who have more or fewer such ideas, and yes; (d) too strong, not supported.
+
+**(a)** The coin gives odds of 1 to 1. A red bead multiplies them by $\frac{85}{15} = \frac{17}{3}$, and a blue one by $\frac{3}{17}$. After one red:
+
+$$
+\frac{17}{17 + 3} = 0.85
+$$
+
+After two reds the odds are $\frac{17 \cdot 17}{3 \cdot 3} = \frac{289}{9}$:
+
+$$
+\frac{289}{289 + 9} \approx 0.97
+$$
+
+After red, red, blue, the blue bead cancels one red, and the probability is 0.85 again.
+
+**(b)** Not by itself. Whoever names the jar of the first bead's color is right 85 times in 100. Whether that is enough depends on what an error costs and on what a wait costs, and nobody said. A fast answer is not the same as a wrong one: a bias needs a stated standard ([section 2 of the concept page of Lesson 16](l16_concept_social_cognition_empathy_creativity.qmd#c2-fair)).
+
+**(c)** The first compares two groups, people with psychosis and healthy people. The second compares groups too, and also asks whether people with more delusion-like ideas decide earlier. Both can be right: two groups can differ on average while the number of such ideas does not matter.
+
+**(d)** The two verdicts:
+
+- **(1) Too strong.** "Groups with current delusions decide earlier, on average." That does not show what comes from what.
+- **(2) Not supported.** The results are about groups again, and not about one person. By (b), to decide after one bead can be a fair choice.
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**Case file: music that nobody plays.** This is a published case. A woman of 66, a teacher and a keen amateur musician, hears piano melodies most of the time, and nobody is playing [supported]{.evidence key="c41"} ([the published report](https://doi.org/10.1016/j.cortex.2013.12.002); open it last, it gives the results away).
+
+**(1)** What lies behind the melodies? Commit to one hypothesis in writing, and say which result would change it:
+
+- **(i)** a psychotic illness
+- **(ii)** a poor sense with strong musical expectations
+- **(iii)** a brain lesion
+
+Then open the three results one at a time. After each one, decide which hypotheses it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: voices and history"}
+She hears no voices, and she has no history of neurological or psychiatric disorder (the same report).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks against (i) and (iii), without ruling them out: an illness or a lesion can be there before anyone has found it.
+:::
+
+::: {.solucion title="Result 2: her hearing"}
+She has had some hearing loss for 20 years. Three years before the study she lost more of her hearing, suddenly [supported]{.evidence key="c42"} ([the same report](https://doi.org/10.1016/j.cortex.2013.12.002)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks for (ii). The most common cause of musical hallucinations is hearing loss with no other disease [supported]{.evidence key="c45"} ([the same report](https://doi.org/10.1016/j.cortex.2013.12.002)).
+:::
+
+::: {.solucion title="Result 3: real music"}
+Real music that she chose, played for 30 seconds, quiets the melodies. They are lowest right after it, and come back gradually [supported]{.evidence key="c43"} ([the same report](https://doi.org/10.1016/j.cortex.2013.12.002)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks for (ii): the melodies give way when a clear sound arrives.
+:::
+
+After the three results, answer the rest.
+
+**(2)** Which term of the listener's formula does the real music change? What in Result 3 does this not explain?
+
+**(3)** Fill in the four levels for the woman: symptoms and signs, syndrome, etiology, mechanism. Write "open" where it is.
+
+**(4)** What can you say of her insight?
+
+**(5)** Judge each sentence:
+
+- **(a)** "She hears what is not there, so she has a psychotic illness."
+- **(b)** "Hearing loss makes people hear music."
+
+::: {.solucion}
+**Answer:** (1) open: what counts is that a result could change it; (2) the SD of the sense, and not why the quiet lasts; (3) in the table; (4) nothing here tells; (5) not supported, too strong.
+
+**(2)** The SD of the sense, $s_M$. Real music arrives clearly, so this SD is now small, the expectation's share $w$ falls, and the percept follows what arrives. This does not explain why the quiet lasts after the music ends. In the formula, the old SD brings back the old share at once; her melodies come back gradually.
+
+**(3)** The four levels:
+
+| Level | The woman |
+|---|-------|
+| **Symptoms and signs** | melodies with no source |
+| **Syndrome** | musical hallucinations |
+| **Etiology** | probably the hearing loss |
+| **Mechanism** | open: the authors propose that the brain gives poor sound less weight, and that its own predictions then rule [contested]{.evidence key="c44"} ([the same report](https://doi.org/10.1016/j.cortex.2013.12.002)) |
+
+**(4)** Nothing here tells. Ask her what she takes the melodies to be ([section 5 of the concept page](l17_concept_psychosis_hallucinations_belief.qmd#c5-insight)).
+
+**(5)** The two verdicts:
+
+- **(a) Not supported.** It goes from one symptom to a diagnosis. Result 1 speaks against it, and Results 2 and 3 speak for another cause.
+- **(b) Too strong.** "Hearing loss is the most common cause of musical hallucinations." Most people with hearing loss never have them (the same report).
+:::
+
+## Judge a claim
+
+#### Exercise 10 (Advanced)
+
+**The program that hears thanks.** A program writes down speech. It guesses from the sound, and from which words usually follow. Invented: when a speaker pauses, it expects "thank you" with odds of 1 to 4. It writes the words when their probability is $0.10$ or more.
+
+**(a)** In a noisy pause the sound fits silence and "thank you" equally well, a ratio of $1$. In a clean pause the ratio is $\frac{1}{10}$. Compute the probability of "thank you" in each. What does the program write?
+
+**(b)** Which story of [section 2 of the concept page](l17_concept_psychosis_hallucinations_belief.qmd#c2-apart) is this?
+
+**(c)** In a study, about 1% of one program's transcriptions had whole phrases that nobody had said, more often for speakers with long stretches without voice, which are common in aphasia [supported]{.evidence key="c46"} ([the study](https://doi.org/10.1145/3630106.3658996)). Why, by (a)? Who bears the errors?
+
+**(d)** Which of these words carry over from a person to the program, and which do not: expectation, reliability, hallucination, insight?
+
+**(e)** Judge each sentence:
+
+- **(1)** "One in a hundred is so rare that it does no harm."
+- **(2)** "The program does what a person with psychosis does."
+
+::: {.solucion}
+**Answer:** (a) $0.20$, written, and $0.02$, not written; (b) both at once; (c) more pauses in which the sound does not decide; people with long pauses; (d) the first two, with care; (e) both not supported.
+
+**(a)** The odds before are $\frac{1}{4}$. In the noisy pause the ratio of $1$ leaves them there:
+
+$$
+\frac{1/4}{1 + 1/4} = 0.20
+$$
+
+This is over $0.10$, so the program writes "thank you", and nobody said it. In the clean pause the odds are $\frac{1}{4} \cdot \frac{1}{10} = \frac{1}{40}$:
+
+$$
+\frac{1/40}{1 + 1/40} \approx 0.02
+$$
+
+This is under $0.10$, and it does not write the words.
+
+**(b)** Both at once: an expectation that is always there, and a poor sense in the noise. In the clean pause the same expectation is not enough.
+
+**(c)** Speakers with long stretches without voice give the program more pauses, and so more noisy ones. In those the sound does not decide, and the expectation does. The errors fall on people with long pauses, as in aphasia.
+
+**(d)** One by one:
+
+- **Expectation** and **reliability** carry over, with care: they are terms of the model, for a program as for a listener.
+- **Hallucination** is a borrowed name. Nothing is heard or felt.
+- **Insight** does not carry over. Nobody is there to have it.
+
+**(e)** The two verdicts:
+
+- **(1) Not supported.** One in 100 is about 10 in every 1,000 transcriptions, and more for some speakers. The harm depends on what was invented and on what the text is used for.
+- **(2) Not supported.** The two are alike in one model, which is itself contested for people. That is not the same experience.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**The SDs used as weights** (Exercise 3). "The expectation has an SD of 6 and the hearing one of 3, so the expectation weighs more."
+
+$$
+\begin{aligned}
+w &= \frac{6}{6 + 3} && \text{Incorrect: a larger SD is less reliable} \\[6pt]
+&\approx 0.67
+\end{aligned}
+$$
+
+Right: the weights are one over the squared SDs, and the larger SD has the smaller share.
+
+$$
+\frac{1/36}{1/36 + 1/9} = 0.2
+$$
+:::
+
+::: {.error-comun}
+**The two $z$ added** (Exercise 4). For Ada:
+
+$$
+\begin{aligned}
+d' &= 1 + (-1.5) && \text{Incorrect: the distance between two points is a difference} \\
+&= -0.5
+\end{aligned}
+$$
+
+Right: subtract the $z$ of the false alarms.
+
+$$
+1 - (-1.5) = 2.5
+$$
+:::
+
+::: {.error-comun}
+**The first step repeated** (Exercise 6). "One meeting brings 0.40, so three bring three times that."
+
+$$
+\begin{aligned}
+V &= 3 \cdot 0.40 && \text{Incorrect: only the first step starts from 0} \\
+&= 1.2
+\end{aligned}
+$$
+
+Right: each step starts from the value reached, so the steps are 0.40, 0.20 and 0.10.
+
+$$
+0.40 + 0.20 + 0.10 = 0.70
+$$
+:::
+
+::: {.error-comun}
+**The ratio times the probability** (Exercise 7). With full trust:
+
+$$
+\begin{aligned}
+p &= 0.90 \cdot \frac{1}{9} && \text{Incorrect: the ratio multiplies the odds, not the probability} \\[6pt]
+&= 0.10
+\end{aligned}
+$$
+
+Right: go to the odds, multiply, and come back.
+
+$$
+\frac{0.90}{0.10} \cdot \frac{1}{9} = 1
+$$
+
+Odds of 1 to 1 are a probability of 0.50.
+:::
+
+Three special cases:
+
+- **Equal SDs.** The expectation's share is one half, and the percept lies midway between the expected and the measured level, as in Exercise 3 (b).
+- **No reward and no stray signal.** A value that starts at 0 stays at 0: there is no surprise.
+- **A trust of 0.** The ratio is 1, and the probability stays where it was, as in Exercise 7 (b).

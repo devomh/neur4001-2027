@@ -82,7 +82,7 @@ website:
         href: u03_memory_language/l12_exercises_neurodevelopment_intelligence.qmd
       - text: <span class="nav-lnum">L12 · </span>Lab
         href: u03_memory_language/l12_lab_neurodevelopment_intelligence.md
-    - section: Unit IV — Emotion, Behavior, and Neuropsychiatry (L14–L16)
+    - section: Unit IV — Emotion, Behavior, and Neuropsychiatry (L14–L17)
       contents:
       - text: L14 · Emotion, motivation, and reward
         href: u04_emotion_behavior/l14_concept_emotion_motivation_reward.qmd
@@ -102,3 +102,9 @@ website:
         href: u04_emotion_behavior/l16_exercises_social_cognition_empathy_creativity.qmd
       - text: <span class="nav-lnum">L16 · </span>Lab
         href: u04_emotion_behavior/l16_lab_social_cognition_empathy_creativity.md
+      - text: L17 · Psychosis and belief
+        href: u04_emotion_behavior/l17_concept_psychosis_hallucinations_belief.qmd
+      - text: <span class="nav-lnum">L17 · </span>Exercises
+        href: u04_emotion_behavior/l17_exercises_psychosis_hallucinations_belief.qmd
+      - text: <span class="nav-lnum">L17 · </span>Lab
+        href: u04_emotion_behavior/l17_lab_psychosis_hallucinations_belief.md
