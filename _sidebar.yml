@@ -82,7 +82,7 @@ website:
         href: u03_memory_language/l12_exercises_neurodevelopment_intelligence.qmd
       - text: <span class="nav-lnum">L12 · </span>Lab
         href: u03_memory_language/l12_lab_neurodevelopment_intelligence.md
-    - section: Unit IV — Emotion, Behavior, and Neuropsychiatry (L14–L18)
+    - section: Unit IV — Emotion, Behavior, and Neuropsychiatry (L14–L19)
       contents:
       - text: L14 · Emotion, motivation, and reward
         href: u04_emotion_behavior/l14_concept_emotion_motivation_reward.qmd
@@ -114,3 +114,9 @@ website:
         href: u04_emotion_behavior/l18_exercises_obsessions_compulsions_habits.qmd
       - text: <span class="nav-lnum">L18 · </span>Lab
         href: u04_emotion_behavior/l18_lab_obsessions_compulsions_habits.md
+      - text: L19 · Stress, anxiety, and trauma
+        href: u04_emotion_behavior/l19_concept_stress_anxiety_trauma_dissociation.qmd
+      - text: <span class="nav-lnum">L19 · </span>Exercises
+        href: u04_emotion_behavior/l19_exercises_stress_anxiety_trauma_dissociation.qmd
+      - text: <span class="nav-lnum">L19 · </span>Lab
+        href: u04_emotion_behavior/l19_lab_stress_anxiety_trauma_dissociation.md

@@ -1,0 +1,516 @@
+---
+title: "Stress, Anxiety, Trauma, and Dissociation: Answers That Outlast Their Cause"
+unit: "IV"
+lesson: 19
+type: concept
+tags: [stress, anxiety, post-traumatic stress disorder, tolerance, addiction, functional neurological disorder, dissociation]
+difficulty: introductory
+duration: "75 mins"
+---
+
+This page speaks of trauma and addiction, without details. If you are in distress now, talk to someone near you or to a health professional, or call the emergency number.
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** a report of distress: (a) tell apart ordinary stress and anxiety, PTSD, social anxiety disorder, dissociation, dependence, addiction and a functional symptom; (b) separate symptom, syndrome, etiology and mechanism. *(Analyze)*
+- **Compute** with the models: (a) the line of an alarm; (b) the fear left in each place after safe visits; (c) the effect of a dose on a body that has adapted to it. *(Apply)*
+- **Analyze** what a finding shows: (a) whether a difference came after an event or was there before it; (b) what a sign says of a functional weakness. *(Analyze)*
+- **Read** a heart rate: (a) compute its rise over the person's own rest; (b) find what else raises it. *(Apply)*
+- **Evaluate** a claim about stress, trauma, addiction or functional symptoms: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 18 asked how an act can go on though it gains nothing. This lesson asks how an answer of the body or the mind can go on after what caused it is gone. It can, because it was learned in one place, or because the body has adapted. It can also be there with no cause that one can point to, when the control of a movement has changed. What one sees does not tell which.
+
+> **Practice:** [Lab — Stress, Anxiety, Trauma, and Dissociation](l19_lab_stress_anxiety_trauma_dissociation.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u04_emotion_behavior/l19_lab_stress_anxiety_trauma_dissociation.ipynb) ·
+> [Exercises with solutions](l19_exercises_stress_anxiety_trauma_dissociation.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 5, with the worked run and part (a) of Steps 1 and 2 of the lab where the page calls for them, and closes with the
+> **Key points**. The parts marked *Read later*, the closing sections from **To read later** on, the rest of the lab and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: what a fear learns, a cost against a gain, and a comparison. Answer before you open the box.
+
+1. From [Lesson 18](l18_concept_obsessions_compulsions_habits.qmd#c2-keeps): each evening a man looks at the stove and says "nothing burned because I looked". What does his fear learn?
+2. From [Lesson 16](l16_concept_social_cognition_empathy_creativity.qmd#c5-trust): lending gains 1 if the trust is kept and costs 3 if it is broken. From which probability does it pay on average?
+3. From [Lesson 9](../u03_memory_language/l09_concept_memory_systems_implicit_learning.qmd#c2-sequence): in a task of keys, people got faster over the blocks. Did they learn the repeated order?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. Nothing. The act has all the credit.
+2. When the trust is kept with a probability over $\frac{3}{4}$.
+3. One cannot say before a block with another order. Practice alone can make people faster.
+:::
+
+## Before anything has happened {#why-this-matters}
+
+Twenty healthy people were at rest. Then someone read them a task: to count backward by sevens, aloud. Nothing had happened yet, and in 19 of the 20 the heart beat faster. Later they saw a clip of a horror film. The heart beat faster in only 9.
+
+These are real recordings, from [a public dataset](https://doi.org/10.13026/C26Q2Z), and you count them yourself in [Exercise 1 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#exercise-1-before-anything-happens-20-hearts). An alarm can answer what may come, before it comes.
+
+What rings this alarm, and why does it sometimes go on ringing when the danger is over?
+
+Commit first, in one line: **an alarm goes on after the danger is over. Is it broken?** Section 1 comes back to your answer.
+
+This page is not medical advice.
+
+## 1. The alarm that works
+
+### Stress, fear, anxiety {#c1-stress}
+
+Three words are often mixed. Ask what each one answers.
+
+- **Stress** is the answer of body and mind to something outside.
+- **Fear** answers a danger felt as here now.
+- **Anxiety** answers a danger that may come. It can occur with no current threat [established]{.evidence key="c01"} ([I'm So Stressed Out! Fact Sheet](https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet)).
+
+The body answers stress by two routes. The fast one runs through nerves and **adrenaline**, and the heart beats faster. The slow one is a chain: the hypothalamus, the pituitary and the adrenal glands, and then **cortisol** rises [established]{.evidence key="c02"} ([Psychology 2e](https://openstax.org/books/psychology-2e/pages/14-1-what-is-stress)).
+
+The slow route has a brake. Cortisol acts back on the brain and lowers the drive of its own chain [established]{.evidence key="c03"} ([Regulation of the Hypothalamic-Pituitary-Adrenocortical Stress Response](https://doi.org/10.1002/cphy.c150015)).
+
+```{mermaid}
+%%| label: fig-l19-stress
+%%| fig-cap: "Two routes from a threat, and the brake of the slow one."
+%%| fig-alt: "Boxes joined by arrows. A threat leads to the hypothalamus. From there one route goes to nerves, to adrenaline and to the heart. Another goes to the pituitary, to the adrenal glands and to cortisol. An arrow with the word brakes goes from cortisol back to the hypothalamus."
+%%{init: {"flowchart": {"nodeSpacing": 55, "rankSpacing": 50, "padding": 10}}}%%
+flowchart LR
+  T["threat"] --> H["hypothalamus"]
+  H --> N["nerves"]
+  N --> A["adrenaline"]
+  A --> B["heart"]
+  H --> P["pituitary"]
+  P --> G["adrenal glands"]
+  G --> C["cortisol"]
+  C -->|"<span style='padding:0 6px'>brakes</span>"| H
+```
+
+In @fig-l19-stress, follow the arrows from the threat. The route through nerves and adrenaline ends at the heart. The route through the pituitary reaches cortisol, and one arrow goes back: the brake.
+
+Does everything unpleasant raise cortisol? No. In laboratory studies it rose with a task that one could not control or could be judged badly for, not with every stressor [established]{.evidence key="c04"} ([Acute stressors and cortisol responses](https://doi.org/10.1037/0033-2909.130.3.355)).
+
+Anxiety is a normal part of life. In an **anxiety disorder** it does not go away, is felt in many situations and can get worse [established]{.evidence key="c07"} ([Anxiety Disorders](https://www.nimh.nih.gov/health/topics/anxiety-disorders)). In some of these disorders it is felt in one feared kind of situation: section 5 has an example. And it gets in the way of daily life.
+
+### What a pulse can tell {#c1-heart}
+
+Is a heart rate of 82 high? You cannot say before you know the person at rest. So compare a person with the same person:
+
+$$
+\text{rise} = \text{heart rate} - \text{the person's own rate at rest}
+$$
+
+An invented example. Ada's heart beats 64 times a minute at rest. On the stairs it beats 98 times, and while she waits for an exam to start, 82 times.
+
+$$
+\begin{aligned}
+&\text{on the stairs:} & 98 - 64 &= +34 \\
+&\text{before the exam:} & 82 - 64 &= +18
+\end{aligned}
+$$
+
+A watch that rings from a rise of +15 on rings both times. It cannot tell the stairs from the exam.
+
+Her brother's rate at rest is 80. That is no alarm. It is his rest.
+
+To go from a fast heart to a feeling is a *reverse inference*, as from an active place in the brain to a feeling in [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c3-reverse). A clear rise tells that something raised the rate, not what.
+
+### A good alarm rings for nothing {#c1-alarm}
+
+You wake up at night: a noise. It may be a danger, and it is probably nothing. Should your alarm ring?
+
+Count two costs. In this invented example a ring costs 1, some lost sleep, with a danger or without. A missed danger costs 40, and a ring prevents the whole harm. Then ringing always costs 1. Staying silent costs, on average, 40 times the probability of a danger. The two are equal at the **line** of the alarm:
+
+$$
+\begin{aligned}
+\text{line} &= \frac{\text{cost of a ring}}{\text{cost of the harm}} \\[6pt]
+&= \frac{1}{40} \\[6pt]
+&= 0.025
+\end{aligned}
+$$
+
+Ring when the danger is more probable than that.
+
+Now take 100 noises, each a danger with a probability of 0.05. That is over the line. These are the numbers to expect:
+
+| The alarm | Rings for nothing | Missed dangers | Cost |
+|---|---|---|---|
+| always rings | 95 | 0 | ${100 \times 1 = 100}$ |
+| never rings | 0 | 5 | ${5 \times 40 = 200}$ |
+
+So the alarm that is wrong 95 times in 100 is the better one. This is the **smoke detector principle**: when a miss costs much more than a ring, most rings can be false and still be worth it [supported]{.evidence key="c06"} ([The smoke detector principle](https://doi.org/10.1093/emph/eoy034)).
+
+::: {.callout-important title="Count what a miss costs"}
+The number of false alarms alone does not tell whether an alarm works well. Compare the probability of the danger with the line.
+:::
+
+Look back at your answer to the opening question. Is an alarm that goes on broken? Not for that alone. Its line may come from a past in which harm was great, and a great harm makes a low line.
+
+*For later:* [Step 3 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#step-3-where-to-set-an-alarm) moves the line, over 1,000 noises.
+
+### No center of fear {#c1-brain}
+
+Is there one place in the brain that is "the alarm"? The amygdala is often called so. Remember [Lesson 14](l14_concept_emotion_motivation_reward.qmd#c1-parts): three people whose amygdala is damaged on both sides had panic attacks when they breathed air with much carbon dioxide [supported]{.evidence key="c05"} ([Fear and panic in humans with bilateral amygdala damage](https://doi.org/10.1038/nn.3323)). So not all fear depends on it, though fear of a threat outside may.
+
+Several places take part. The hypothalamus starts the slow chain, and the hippocampus takes part in its brake.
+
+:::: {#brain-l19-alarm .brain-explorer regions="hypothalamus:network amygdala:debated hippocampus:network" side=both view=left others=10 zoom=1}
+![Places of this lesson, seen from the left: in blue the hypothalamus and the hippocampus, and in orange the amygdala.](figures/l19_alarm.png)
+
+The brain seen from the left, with the front at the left of the picture. Blue marks a *part of the network*, and orange a *debated* place. Low and near the middle of the brain is the hypothalamus, in blue. Farther to the outside, in the temporal lobe, is the amygdala, in orange. Behind it, in the same lobe, is the hippocampus, in blue. The amygdala is debated because fear can come without it, as above.
+::::
+
+## 2. Fear that stays
+
+### After a trauma {#c2-ptsd}
+
+In this course **trauma** is the event, such as an accident or an attack, and never the state of the person after it.
+
+In surveys of 24 countries, 70.4% of people had lived through at least one traumatic event. Post-traumatic stress disorder (PTSD) followed an event 4% of the time on average, and it depended on the kind of event [established]{.evidence key="c10"} ([Trauma and PTSD in the WHO World Mental Health Surveys](https://doi.org/10.1080/20008198.2017.1353383)). Reactions in the first weeks are natural, and most people recover from them [established]{.evidence key="c08"} ([Post-Traumatic Stress Disorder](https://www.nimh.nih.gov/health/publications/post-traumatic-stress-disorder-ptsd)).
+
+An invented case. Four months ago a woman was robbed on a street. The robbery comes back at night. She avoids that street, starts at steps behind her, and thinks that it was her fault. She has given up her evening course.
+
+[Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words) asked four questions about a patient. Here they are for PTSD:
+
+| Level | Post-traumatic stress disorder |
+|---|------|
+| **Symptoms and signs** | four kinds: the event comes back, as in a flashback; its reminders are avoided; the body stays on guard, easily startled; thoughts and mood change [established]{.evidence key="c09"} ([the same page of the National Institute of Mental Health](https://www.nimh.nih.gov/health/publications/post-traumatic-stress-disorder-ptsd)) |
+| **Syndrome** | post-traumatic stress disorder (PTSD), if they last longer than a month and get in the way of daily life |
+| **Etiology** | an event is part of it, and not enough: most people who live through one do not get PTSD |
+| **Mechanism** | open; the next part is a proposal for a piece of it |
+
+Find the four kinds in her story: the nights, the street, the steps, the fault. Four months is longer than a month, and the course she gave up is trouble in daily life. The diagnosis itself belongs to a professional who talks with her.
+
+### Safe here is not safe there {#c2-place}
+
+She fears three places: the clinic's yard, the street and the bus. In the clinic's yard nothing bad happens, visit after visit. Does the fear of the street go away too?
+
+In [Lesson 18](l18_concept_obsessions_compulsions_habits.qmd#c2-keeps) a fear fell by half when nothing bad happened and no act took the credit. The model of this lesson adds one thing, the place. Fear goes from 0 to 10.
+
+- In the place that is visited, a safe visit takes away half of the fear. What it takes away is the **drop**.
+- In every other place the fear falls by a share of that drop, the **carry**, from 0 to 1, and never under 0.
+
+$$
+\begin{aligned}
+&\text{here:} & \text{new fear} &= \text{fear} - \text{drop} \\
+&\text{elsewhere:} & \text{new fear} &= \text{fear} - \text{carry} \times \text{drop}
+\end{aligned}
+$$
+
+Each of her three fears starts at 8, and the carry is 0.2: a fifth of each drop reaches the other places. She makes three safe visits to the clinic's yard, then one to the street. The bus is not in the table: its fear goes as the street's does until she visits one of the two.
+
+| Safe visit | Drop there | Fear at the clinic | Fear in the street |
+|---|---|---|---|
+| none yet | | 8 | 8 |
+| 1, clinic | 4.0 | 4.0 | ${8 - 0.2 \times 4.0 = 7.2}$ |
+| 2, clinic | 2.0 | 2.0 | ${7.2 - 0.2 \times 2.0 = 6.8}$ |
+| 3, clinic | 1.0 | 1.0 | ${6.8 - 0.2 \times 1.0 = 6.6}$ |
+| 4, street | 3.3 | ${1.0 - 0.2 \times 3.3 \approx 0.3}$ | 3.3 |
+
+![The fear in two places over four safe visits: the clinic (blue circles) and the street (orange squares). The first three visits are to the clinic, the fourth to the street.](assets/l19_places.svg){#fig-l19-places width="100%" fig-alt="A plot with safe visits 0 to 4 on the horizontal axis and the fear, from 0 to 9, on the vertical axis. Both lines start at 8. The clinic's falls to 4, 2 and 1 over three visits to the clinic, and to 0.3 at the fourth visit, to the street. The street's falls only to 7.2, 6.8 and 6.6 over the visits to the clinic, and to 3.3 at the visit to the street."}
+
+In @fig-l19-places the blue line falls fast while she visits the clinic, and the orange one hardly moves. It falls at the fourth visit, the one to the street. That one visit did more for the fear of the street than the three visits to the clinic.
+
+Does this happen outside the model?
+
+- **In rats.** A signal meant a shock in one place, and no longer did in another. Back in the first place, the rats feared the signal again [established]{.evidence key="c11"} ([Behavioral and neurobiological mechanisms of Pavlovian and instrumental extinction learning](https://doi.org/10.1152/physrev.00016.2020)). The fear had not been erased. Safety had been added, in one place.
+- **In people.** A study compared 16 people with PTSD and 15 who had lived through a trauma and had no PTSD. They showed no significant difference while they learned that a signal had become safe. A day later the first group remembered it less well [supported]{.evidence key="c12"} ([Neurobiological basis of failure to recall extinction memory in posttraumatic stress disorder](https://doi.org/10.1016/j.biopsych.2009.06.026)).
+
+The finding in people is about time, not about place, and the model leaves time out. So the model covers at most one part of PTSD. "What helps after a trauma", below, has a test of it.
+
+**Run [Step 1 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#step-1-safe-visits).** You follow her safe visits there.
+
+### After, or before? {#c2-twins}
+
+In some studies people with PTSD have, on average, a smaller hippocampus than others. Did the trauma shrink it?
+
+A difference found after an event may have been there before it. One would need the same person without the event. An identical twin comes close. One study measured veterans who had been in combat and their identical twins, who had not. These are its mean volumes of the hippocampus, in milliliters, from its Table 1 [supported]{.evidence key="c15"} ([Smaller hippocampal volume predicts pathologic vulnerability to psychological trauma](https://doi.org/10.1038/nn958)):
+
+| Pairs | The veteran, in combat | His twin, no combat |
+|---|---|---|
+| the veteran has severe PTSD | 6.66 | 6.75 |
+| the veteran has no PTSD | 7.41 | 7.25 |
+
+Work it out in three steps:
+
+$$
+\begin{aligned}
+&\text{between the veterans:} & 7.41 - 6.66 &= 0.75 \\
+&\text{between their twins:} & 7.25 - 6.75 &= 0.50 \\
+&\text{within the first pairs:} & 6.75 - 6.66 &= 0.09
+\end{aligned}
+$$
+
+The veterans with PTSD had 0.75 less. Did the war do it? Their twins had 0.50 less than the other twins, with no combat. And within the first pairs the difference was only 0.09. So most of it seems to have been there before [contested]{.evidence key="c14"} ([the same study](https://doi.org/10.1038/nn958)).
+
+Another study of twins, in which most pairs were not identical, points the other way. Those with PTSD from combat had a right hippocampus 11% smaller on average than that of their own brothers [contested]{.evidence key="c16"} ([The environment contributes more than genetics to smaller hippocampal volume in PTSD](https://doi.org/10.1016/j.jpsychires.2020.10.042)).
+
+The question is open, and so is why the two studies disagree. And both results are differences between groups, not a test for one person.
+
+### What helps after a trauma {#c2-care}
+
+*Read later.*
+
+Time helps most people. If the symptoms last, a treatment can help. Therapies that work on the memory of the event lowered the symptoms of lasting PTSD more than waiting or usual care did [established]{.evidence key="c17"} ([Psychological therapies for chronic post-traumatic stress disorder in adults](https://doi.org/10.1002/14651858.CD003388.pub4)). A trained professional leads them.
+
+What about talking it through at once, in a single session soon after the event? It did not prevent PTSD [established]{.evidence key="c18"} ([Psychological debriefing for preventing post traumatic stress disorder](https://doi.org/10.1002/14651858.CD000560)). Without a comparison it looks like a success, since most people recover anyway.
+
+And the model's idea, safe visits in several places? It was tested in 58 people with a fear of spiders. Several virtual places in place of one lowered the return of fear at first, and not at a later test [supported]{.evidence key="c13"} ([Effect of combined multiple contexts and multiple stimuli exposure in spider phobia](https://doi.org/10.1016/j.brat.2015.05.014)).
+
+## 3. A body that adapts
+
+### Dependence is not addiction {#c3-words}
+
+Two words are often used as one. To separate them, ask first about the body, and then about the control.
+
+**Dependence**, in its physical meaning, is the body's adaptation to a medicine or a drug. A rebound follows a sudden stop, and it can come with a medicine taken as prescribed [established]{.evidence key="c20"} ([Addiction and dependence in DSM-V](https://doi.org/10.1111/j.1360-0443.2010.03144.x)). **Addiction** is compulsive seeking and use of a drug despite harm [established]{.evidence key="c19"} ([Drugs, Brains, and Behavior: The Science of Addiction](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drug-misuse-addiction)). One can be there without the other.
+
+The four levels for addiction:
+
+| Level | Addiction |
+|---|------|
+| **Symptoms and signs** | compulsive use despite harm; dependence can come with it; after stopping, a person can feel restless and sleep badly [established]{.evidence key="c22"} ([Treatment and Recovery](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/treatment-recovery)) |
+| **Syndrome** | substance use disorder; "addiction" is its severe form |
+| **Etiology** | no single factor decides; genes, a person's life and what is at hand all count [established]{.evidence key="c54"} ([Drug Misuse and Addiction](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drug-misuse-addiction)) |
+| **Mechanism** | the next part has a model of the body's share; wanting ([Lesson 14](l14_concept_emotion_motivation_reward.qmd#c3-three)) and habit ([Lesson 18](l18_concept_obsessions_compulsions_habits.qmd#c3-habit)) may take part |
+
+Whether to call addiction a brain disease is debated [contested]{.evidence key="c27"} ([Addiction as a brain disease revised](https://doi.org/10.1038/s41386-020-00950-y)). Many people reach a lasting remission, often without formal treatment, says the same paper.
+
+### The body pushes back {#c3-push}
+
+Why does the same dose do less and less, and why does stopping feel like the opposite of the drug? One model answers both. The body builds a **push** against a drug that comes again and again. What one feels is what the push leaves of the dose:
+
+$$
+\begin{aligned}
+\text{effect} &= \text{dose} - \text{push} \\
+\text{new push} &= \text{push} + \text{rate} \times (\text{dose} - \text{push})
+\end{aligned}
+$$
+
+The push starts at 0. On a day without the drug the dose is 0, so the effect is $0 - \text{push}$.
+
+An invented drug, in invented units: a dose of 8 every day for four days, then none. The rate is one half, so after each day the push moves half of the way to that day's dose.
+
+| Day | Dose | Push | Effect | New push |
+|---|---|---|---|---|
+| 1 | 8 | 0 | 8 | ${0 + 0.5 \times 8 = 4}$ |
+| 2 | 8 | 4 | 4 | ${4 + 0.5 \times 4 = 6}$ |
+| 3 | 8 | 6 | 2 | ${6 + 0.5 \times 2 = 7}$ |
+| 4 | 8 | 7 | 1 | ${7 + 0.5 \times 1 = 7.5}$ |
+| 5 | 0 | 7.5 | $-7.5$ | ${7.5 - 0.5 \times 7.5 = 3.75}$ |
+| 6 | 0 | 3.75 | $-3.8$ | and so on, toward 0 |
+
+- **Tolerance:** with the same dose the effect is 8, 4, 2, 1, less each time.
+- **Withdrawal:** on the first day without, the effect is $-7.5$, the opposite of the drug's. On the next it is $-3.8$, and it fades. What is left when the drug goes is the push.
+
+![The dose (gray bars), the push drawn downward (red, thick) and the effect (blue, thin), day by day. From day 5 on there is no dose, and the blue line lies on the red one.](assets/l19_push.svg){#fig-l19-push width="100%" fig-alt="A plot with days 1 to 10 on the horizontal axis, a vertical axis from -9 to 9 and a line at 0. Gray bars show a dose of 8 on days 1 to 4. The push, drawn downward in red, goes from 0 to -4, -6, -7 and, on day 5, -7.5, then back toward 0. The effect, in blue, falls from 8 to 4, 2 and 1 on days 1 to 4, drops to -7.5 on day 5 and climbs back toward 0 together with the red line."}
+
+In @fig-l19-push the effect on days 1 to 4 is the height of the gray bar less the depth of the red point. On day 5 the bar is gone, and only the red is left.
+
+After a long break the push is near 0. Then the old dose has nearly its full effect, 8, on a body that no longer pushes back. That is nearly eight times its effect on day 4. The longer the break, the nearer the effect comes to 8.
+
+::: {.callout-important title="The usual dose after a break can kill"}
+A person who quits, and later takes as much as before, can easily overdose, because the body is no longer adapted to the drug [established]{.evidence key="c21"} ([Treatment and Recovery](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/treatment-recovery)). And nobody stops or changes a medicine without the doctor who prescribes it.
+:::
+
+One finding fits. The risk of a drug-related death was three to eight times higher in the first two weeks after prison than in the next ten [established]{.evidence key="c24"} ([Meta-analysis of drug-related deaths soon after release from prison](https://doi.org/10.1111/j.1360-0443.2010.02990.x)). A lost tolerance would explain it. This is no proof: a release changes more than the tolerance.
+
+**Run [Step 2 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#step-2-the-usual-dose-after-a-break).** There the usual dose comes back after a break.
+
+### The place takes part {#c3-place}
+
+*Read later.*
+
+Of US soldiers in Vietnam, 20% had symptoms of dependence on heroin. Of these, about 5% were addicted in the first year at home [supported]{.evidence key="c23"} ([Lee Robins' studies of heroin use among US Vietnam veterans](https://doi.org/10.1111/add.13584)).
+
+What did it? Back home the place, the price, the supply, the friends and the danger were all different. The study shows that a return to the drug is not a fate. It does not show which of these counts.
+
+Two findings point to the place and its cues. In animals, a drug's usual setting adds to the tolerance to it [supported]{.evidence key="c25"} ([Heroin "overdose" death: contribution of drug-associated environmental cues](https://doi.org/10.1126/science.7200260)). And people, places and moods linked to the use are among the most common triggers of a return, says the page on treatment and recovery cited above.
+
+### When a lesion ends an addiction {#c3-brain}
+
+*Read later.*
+
+Some smokers were no longer addicted after brain damage. Was it always the same place? No. Their lesions lay in many different places, joined by one pattern of connections [supported]{.evidence key="c26"} ([Brain lesions disrupting addiction map to a common human brain circuit](https://doi.org/10.1038/s41591-022-01834-y)). The smoking seems to depend on a network, not on one single place.
+
+And with a treatment? People with a dependence on opioids died about half as often during a treatment with methadone or buprenorphine as out of it [established]{.evidence key="c28"} ([Association of Opioid Agonist Treatment With All-Cause Mortality](https://doi.org/10.1001/jamapsychiatry.2021.0976)). Most of these studies only follow people, so a third cause can take part: those who stay in a treatment may differ from those who leave it.
+
+## 4. A leg that does not answer
+
+### A real symptom, and no damage that explains it {#c4-fnd}
+
+A person cannot lift a leg, and the examination finds no damage in the nervous system that explains it. In **functional neurological disorder (FND)** such a symptom is genuinely felt. It is not made up. That no damage explains it does not make the diagnosis: positive signs on examination do [established]{.evidence key="c55"} ([Functional neurological disorder: new subtypes and shared mechanisms](https://doi.org/10.1016/S1474-4422(21)00422-1)).
+
+| Level | Functional neurological disorder |
+|---|------|
+| **Symptoms and signs** | a weak leg, a tremor, a seizure: genuinely felt, and they vary with the task [established]{.evidence key="c29"} ([the same review](https://doi.org/10.1016/S1474-4422(21)00422-1)) |
+| **Syndrome** | functional neurological disorder (FND); "conversion disorder" is an older name |
+| **Etiology** | several risk factors; stress is common among them, and often absent, so it cannot be required |
+| **Mechanism** | a changed control of the movement; "What may have changed", below, has a proposal |
+
+It is common. About 1 in 6 people sent to a neurologist for the first time have functional or psychological symptoms [established]{.evidence key="c32"} ([Who is referred to neurology clinics?](https://doi.org/10.1016/j.clineuro.2010.05.011)).
+
+A strength that varies is no evidence of pretending [established]{.evidence key="c33"} ([the review in the table](https://doi.org/10.1016/S1474-4422(21)00422-1)). Seen in passing, it does not settle the diagnosis. What counts is the same movement compared in two ways on examination: the next part.
+
+Like any diagnosis, this one can be wrong. In studies since 1970, about 4 in 100 people who got it turned out to have a disease that explained their first symptoms [established]{.evidence key="c31"} ([a systematic review in the BMJ](https://doi.org/10.1136/bmj.38628.466898.55)).
+
+### On request, and by itself {#c4-leg}
+
+An empty scan does not show FND. What does? A sign that one can find.
+
+Try it, sitting or lying down. Press one heel down because someone asks you: that is *on request*. Now lift the other leg against a hand. The first heel presses down *by itself*. In this part, "by itself" means just that: while the other leg is lifted.
+
+Here are invented pushes of one heel, in kilograms:
+
+| Person | On request | By itself |
+|---|---|---|
+| healthy | 20 | 20 |
+| a stroke of the motor pathway | 5 | 5 |
+| a functional weakness | 5 | 18 |
+
+In the last row the same movement is weak on request and strong by itself. Found on examination, this is **Hoover's sign** [supported]{.evidence key="c30"} ([Hoover's sign for the diagnosis of functional weakness](https://doi.org/10.1016/j.jpsychores.2011.09.003)). The two ways come apart, as two tests did in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people). A push of 18 shows that the pathway works. (That "dissociation" of two tests is not the condition of section 5.)
+
+How much does the sign tell? Invented numbers again: 60 in 100 people with a functional weakness have it, and 2 in 100 with another weakness.
+
+$$
+\begin{aligned}
+\text{ratio} &= \frac{\text{share with the sign, functional}}{\text{share with the sign, others}} \\[6pt]
+&= \frac{60}{2} \\[6pt]
+&= 30
+\end{aligned}
+$$
+
+As in [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes), the odds after are the odds before times the ratio. If 1 in 10 weak legs is functional, the odds before are 1 to 9. With the sign they are 30 to 9, a probability of
+
+$$
+\frac{30}{30 + 9} \approx 0.77
+$$
+
+And without the sign? Use the shares without it, 40 and 98 in 100:
+
+$$
+\begin{aligned}
+\text{ratio} &= \frac{40}{98} \\[6pt]
+&\approx 0.41
+\end{aligned}
+$$
+
+The odds are now 0.41 to 9, a probability of about 0.04. That is less than the 1 in 10 of the start, and a functional weakness is still possible: 40 in 100 people who have one lack the sign.
+
+::: {.callout-important title="Look for a sign, not for an empty scan"}
+FND is told by positive signs on examination, not by tests that find nothing. With numbers like these, finding the sign says much, and not finding it rules little out.
+:::
+
+### What may have changed {#c4-why}
+
+*Read later.*
+
+The sense of "I did it" is made too. Eight people with a functional tremor imitated it on purpose. During the real one, a part of the right temporoparietal junction was less active than during the imitation. The authors propose a missing prediction of one's own movement [supported]{.evidence key="c34"} ([an imaging study of functional tremor](https://doi.org/10.1212/WNL.0b013e3181ca00e9)). [Lesson 17](l17_concept_psychosis_hallucinations_belief.qmd#c3-mine) had this idea for a voice: without the prediction, what is one's own can seem to come from outside.
+
+Does a treatment help? In a trial with 355 adults, a specialist physiotherapy did not improve physical functioning more than the usual one. More of the people in it judged themselves improved [supported]{.evidence key="c35"} ([Outcomes of specialist physiotherapy for functional motor disorder](https://doi.org/10.3310/MKAC9495)).
+
+## 5. Others, side by side
+
+### Five more, side by side {#c5-table}
+
+For each of these, ask three things: what is feared, what is lost, and for how long.
+
+| Name | What the person tells | What to know |
+|---|------|--------|
+| **Social anxiety disorder** | a strong fear of being judged by others | it lasts 6 months or more and gets in the way of daily life [established]{.evidence key="c36"} ([Social Anxiety Disorder](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness)); 4% of people have it at some time in life [established]{.evidence key="c37"} ([The cross-national epidemiology of social anxiety disorder](https://doi.org/10.1186/s12916-017-0889-2)) |
+| **Panic attack** | a sudden wave of fear, with a racing heart | a single one is no disorder [established]{.evidence key="c39"} ([Panic Disorder](https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms)) |
+| **Dissociation** | "I am detached from myself", "the world seems unreal", or important events of one's own life cannot be recalled | the first two, as a lasting disorder: about 1 in 100 people [established]{.evidence key="c41"} ([The Prevalence of Depersonalization-Derealization Disorder](https://doi.org/10.1080/15299732.2022.2079796)); the third, *dissociative amnesia*: usually after great stress, and no damage or ordinary forgetting explains it [established]{.evidence key="c40"} ([Psychology 2e](https://openstax.org/books/psychology-2e/pages/15-9-dissociative-disorders)); it is mostly for the past, and a contested diagnosis [contested]{.evidence key="c42"} ([Dissociative amnesia](https://doi.org/10.1016/S2215-0366(14)70279-2)) |
+| ***Ataque de nervios*** | an intense upset under overwhelming stress | described among Puerto Ricans; it can come alone or with a disorder [supported]{.evidence key="c43"} ([Ataque de nervios](https://doi.org/10.3389/fpsyt.2023.1013314)) |
+| **Paris syndrome** | falling ill on a trip to Paris | told in the press [contested]{.evidence key="c44"} (['Paris Syndrome' strikes Japanese](http://news.bbc.co.uk/2/hi/6197921.stm)); section 6 says how strong that is |
+
+Who feels unreal, and knows that it is only a feeling, has no delusion ([Lesson 17](l17_concept_psychosis_hallucinations_belief.qmd#c1-words)).
+
+*Ataque de nervios* is a **cultural concept of distress**: a way in which a group lives and tells of suffering. And a name for a place, such as Paris syndrome, does not show that the place is the cause.
+
+## 6. Three episodes
+
+### Three episodes, three lines {#c6-screen}
+
+*Read later.*
+
+You do not need the episodes of *Perception*. A character's line is not evidence. A story gives a cause; ask for the comparison.
+
+Judge each line as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people). It **fits the evidence** if it claims no more than the evidence shows. It is **too strong** if a weaker version of the claim itself fits. It is **not supported** if the evidence goes against it or there is none, and no such version is left.
+
+**1. The city that disappoints** (*Paris*). A lecture says that some tourists have a "pathological reaction" when their ideal "collides with the real thing" [fictional]{.evidence key="c45"} ([transcript of Paris](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e01)).
+
+*Too strong.* A version that fits: "Some travelers fall ill in Paris." The press told of a dozen Japanese tourists a year, of about a million ([the report of section 5](http://news.bbc.co.uk/2/hi/6197921.stm)). That says nothing of how many would have fallen ill at home, or were ill before.
+
+**2. In love** (*Bolero*, the last scene). Daniel Pierce, a professor of neuroscience, says that in love "it's not as if you're an addict. You are an addict" [fictional]{.evidence key="c46"} ([transcript of Bolero](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e07)).
+
+*Not supported.* Addiction is compulsive use despite harm, and being in love is not that. That the two may share something, such as wanting ([Lesson 14](l14_concept_emotion_motivation_reward.qmd#c3-three)), is another claim.
+
+**3. The young man at home** (*Caleidoscope*). He has not left the house for years. The explanation: "take a kid with social anxiety disorder, add an abusive father" [fictional]{.evidence key="c47"} ([transcript of Caleidoscope](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e05)).
+
+*Too strong.* A version that fits: "Both may have a part in it." The story shows two things that came before. It shows nobody who had both and does leave the house.
+
+## To read later {#to-read-later}
+
+**For your dossier:** "does trauma shrink the hippocampus?" Two studies that disagree are a good question. Take the two studies of twins of section 2, [the first](https://doi.org/10.1038/nn958) and [the second](https://doi.org/10.1016/j.jpsychires.2020.10.042). Write down who was compared with whom in each, and what would settle it.
+
+## Common errors {#common-errors}
+
+- **"She is calm at the clinic, so she is cured."** This is the woman of section 2. Ask about the street. Safety learned in one place can stay in that place.
+- **"He needs the medicine to feel well, so he is addicted."** The body has adapted: that is dependence. Ask whether there is compulsive use despite harm.
+- **"The scan is normal, so there is nothing."** A scan shows tissue, not how a movement is controlled. The symptom is real. Look for the sign.
+
+## A frequent question {#a-frequent-question}
+
+**"My heart races before every exam. Is something wrong with me?"**
+
+That alone does not say so. In the lab's data the heart beat faster in most of 20 healthy people before a mere sum.
+
+If the anxiety does not go away, or keeps you from things you want to do, talk to a health professional. It is common, and there is help. For social anxiety disorder, for example, a psychotherapy helps [established]{.evidence key="c38"} ([Psychological and pharmacological interventions for social anxiety disorder in adults](https://doi.org/10.1016/S2215-0366(14)70329-3)).
+
+## Exercises
+
+- **Analyze a report of distress:** [Exercise 1 of the exercise page](l19_exercises_stress_anxiety_trauma_dissociation.qmd#exercise-1-basic), six reports; [Exercise 2 of the exercise page](l19_exercises_stress_anxiety_trauma_dissociation.qmd#exercise-2-intermediate), three who go on; and [Exercise 9 of the exercise page](l19_exercises_stress_anxiety_trauma_dissociation.qmd#exercise-9-advanced), the case file: the name that came first.
+- **Compute with the models:** [Exercise 3 of the exercise page](l19_exercises_stress_anxiety_trauma_dissociation.qmd#exercise-3-basic), when should the deer run; [Exercise 4 of the exercise page](l19_exercises_stress_anxiety_trauma_dissociation.qmd#exercise-4-intermediate), back to the wheel; [Exercise 5 of the exercise page](l19_exercises_stress_anxiety_trauma_dissociation.qmd#exercise-5-intermediate), a dose on another body; [Exercise 10 of the exercise page](l19_exercises_stress_anxiety_trauma_dissociation.qmd#exercise-10-advanced), the ward where nobody listens; and [Step 1 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#step-1-safe-visits), [Step 2 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#step-2-the-usual-dose-after-a-break) and [Step 3 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#step-3-where-to-set-an-alarm).
+- **Analyze what a finding shows:** [Exercise 6 of the exercise page](l19_exercises_stress_anxiety_trauma_dissociation.qmd#exercise-6-intermediate), the brothers who do not drink; [Exercise 7 of the exercise page](l19_exercises_stress_anxiety_trauma_dissociation.qmd#exercise-7-intermediate), one hundred and twenty-four weak legs; and the case file too.
+- **Read a heart rate:** [Exercise 8 of the exercise page](l19_exercises_stress_anxiety_trauma_dissociation.qmd#exercise-8-intermediate), rings of a week; [Exercise 1 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#exercise-1-before-anything-happens-20-hearts), 20 hearts before anything happens; and [Exercise 2 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#exercise-2-the-watch-that-knows-how-you-feel), the watch that knows how you feel.
+- **Evaluate a claim about stress, trauma, addiction or functional symptoms:** Exercises 2, 6, 8, 9 and 10 of the exercise page, and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Stress response, cortisol** | body and mind answer something outside | a fast route through adrenaline to the heart; a slow chain to cortisol, which brakes its own chain |
+| **Fear, anxiety, anxiety disorder** | a danger is here now, or may come | both are normal; in a disorder the anxiety does not go away and gets in the way of daily life |
+| **Line of an alarm** | to ring or not | ring over $\frac{\text{cost of a ring}}{\text{cost of the harm}}$; most rings can be for nothing in an alarm that works well |
+| **Rise over one's own rest** | a heart rate is read | heart rate less the person's own rate at rest; it does not tell the cause |
+| **Trauma, PTSD** | after a traumatic event | four kinds of symptoms, for more than a month, with trouble in daily life; most people do not get it |
+| **Safety learned in a place** | a safe visit, in the model | there: half of the fear goes, the drop; elsewhere: the carry times the drop |
+| **Before or after** | a difference is found after an event | look for the person without the event, such as an identical twin |
+| **Counter-push, tolerance, withdrawal** | a drug is taken again and again, in the model | effect: dose less push; new push: $\text{push}+\text{rate}\times(\text{dose}-\text{push})$ |
+| **Dependence, addiction** | someone "needs" a drug or medicine | dependence is the body's adaptation; addiction is compulsive use despite harm |
+| **Functional neurological disorder (FND)** | a weakness, tremor or seizure that no damage explains | genuinely felt, not made up; stress is a common risk factor, and often absent |
+| **Positive sign** | a functional weakness is suspected | weak on request, strong by itself; FND is told by such a sign, not by a test that finds nothing; odds after: odds before times the ratio of the two shares |
+| **Dissociation** | detached from oneself, an unreal world, or lost events of one's life | who knows that it is only a feeling has no delusion; the lost events, dissociative amnesia: usually after great stress, and a contested diagnosis |
+| **Cultural concept of distress** | a group has its own name for suffering | it can come alone or with a disorder; a place in a name is not shown to be the cause |
+
+## Key points {#key-points}
+
+- Fear answers a danger felt as here now, anxiety one that may come; both are normal. PTSD is a name for symptoms of four kinds after a traumatic event (it comes back, reminders are avoided, the body stays on guard, thoughts and mood change) that last more than a month and get in the way of life; most people who live through such an event do not get it. The name does not tell the mechanism.
+- An alarm that prevents the harm pays when the danger is more probable than the cost of a ring divided by the cost of the harm. If a ring is cheap and the harm great, most rings can be for nothing in an alarm that works well.
+- In the model safety is learned place by place: with a small carry, visits to one place leave most of the fear in others feared as much. In rats too the fear came back in the place where nothing safe was learned.
+- A body that adapts to a drug answers less to the same dose, and has the opposite when the drug is gone. This is dependence. It is not addiction, which is compulsive use despite harm. The longer the break, the nearer the old dose comes to its full effect: a danger.
+- A difference found after an event may have been there before. A functional symptom is real, and is told by a positive sign, such as the same movement weak on request and strong by itself, not by a test that finds nothing.
+- Read a heart rate against the person's own rest. A clear rise tells that something raised it, not what: walking raises it as worry can.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Alarms that ring for nothing:** [The smoke detector principle](https://doi.org/10.1093/emph/eoy034), with the rule of section 1.
+- **PTSD:** [Post-Traumatic Stress Disorder](https://www.nimh.nih.gov/health/publications/post-traumatic-stress-disorder-ptsd), a short text for every reader.
+- **Trauma in 24 countries:** [Trauma and PTSD in the WHO World Mental Health Surveys](https://doi.org/10.1080/20008198.2017.1353383), the numbers of section 2.
+- **Addiction:** [Drugs, Brains, and Behavior: The Science of Addiction](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drug-misuse-addiction), a text for every reader; and [Addiction as a brain disease revised](https://doi.org/10.1038/s41386-020-00950-y), a paper of the debate.
+- **Functional symptoms:** [Functional neurological disorder: new subtypes and shared mechanisms](https://doi.org/10.1016/S1474-4422(21)00422-1), a review.

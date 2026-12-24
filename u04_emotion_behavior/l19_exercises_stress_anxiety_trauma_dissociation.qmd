@@ -1,0 +1,784 @@
+---
+title: "Stress, Anxiety, Trauma, and Dissociation: exercises"
+unit: "IV"
+lesson: 19
+type: exercises
+tags: [stress, anxiety, PTSD, trauma, dependence, addiction, functional neurological disorder, dissociation]
+difficulty: introductory
+---
+
+# Stress, Anxiety, Trauma, and Dissociation: exercises
+
+> **Concept page:** [Stress, Anxiety, Trauma, and Dissociation: Answers That Outlast Their Cause](l19_concept_stress_anxiety_trauma_dissociation.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, the deer, the ward and the numbers are invented, except where a study or a published case is linked. The models are toys: their units and their costs measure no real drug, fear or danger.
+
+**Rise of a heart rate** ([section 1 of the concept page](l19_concept_stress_anxiety_trauma_dissociation.qmd#c1-heart)), in beats a minute:
+
+$$
+\text{rise} = \text{heart rate} - \text{the person's own rate at rest}
+$$
+
+**Line of an alarm** ([section 1 of the concept page](l19_concept_stress_anxiety_trauma_dissociation.qmd#c1-alarm)). Ring when the probability of the danger is over the line:
+
+$$
+\text{line} = \frac{\text{cost of a ring}}{\text{cost of the harm}}
+$$
+
+Here a ring costs the same with a danger or without one, and it prevents the whole harm.
+
+**Fear in a place** ([section 2 of the concept page](l19_concept_stress_anxiety_trauma_dissociation.qmd#c2-place)), from 0 to 10. Each safe visit takes away half of the fear in that place: this is the **drop**. In every other place the fear falls by the **carry**, a share from 0 to 1, times the drop, and never under 0.
+
+**Effect of a dose** ([section 3 of the concept page](l19_concept_stress_anxiety_trauma_dissociation.qmd#c3-push)). The **push** is what the body has built against the drug. It starts at 0, and it changes after each day:
+
+$$
+\text{effect} = \text{dose} - \text{push}
+$$
+
+$$
+\text{new push} = \text{push} + \text{rate} \cdot (\text{dose} - \text{push})
+$$
+
+On a day without the drug the dose is 0, so the effect is $0 - \text{push}$.
+
+**What a sign says** ([section 4 of the concept page](l19_concept_stress_anxiety_trauma_dissociation.qmd#c4-leg), and [section 1 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes)):
+
+$$
+\text{odds after} = \text{odds before} \cdot \frac{\text{share with the sign among those with the condition}}{\text{share with it among the others}}
+$$
+
+For a person without the sign, use the shares without it. Odds of $o$ to 1 are the same as a probability of $\frac{o}{1 + o}$.
+
+Give fears and effects with one decimal and probabilities with two, unless a value needs more.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the claim itself fits the evidence.
+- **Not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *established* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Words and persons
+
+#### Exercise 1 (Basic)
+
+**Six reports.** All six are invented.
+
+- **A.** Three months ago Mara was in a fire at work. She sees it again at night, enters no kitchen, jumps at each bell, trusts nobody now, and has missed weeks of work.
+- **B.** Leo has an exam tomorrow. He cannot sleep, and his heart races.
+- **C.** For a year Nuria has not spoken in class or eaten with others, for fear of what they will think. She has dropped two courses.
+- **D.** For hours Ivan feels that he watches himself from outside, as in a film. He knows that it is only a feeling.
+- **E.** After months on a sleeping medicine, Sol stopped from one day to the next. She is restless and sleeps worse than ever.
+- **F.** A doctor asks Tom to lift his leg, and it does not lift. A moment later it lifts well by itself, as he shifts in the chair.
+
+**(a)** For each report, which word fits: ordinary anxiety, PTSD, social anxiety disorder, dissociation, withdrawal, or functional weakness? By what in the report?
+
+**(b)** Give Mara's four levels, as far as they are told: symptoms, syndrome, etiology, mechanism.
+
+**(c)** Judge each sentence:
+
+- **(1)** "Tom is pretending."
+- **(2)** "Leo has an anxiety disorder."
+
+::: {.solucion}
+**Answer:** (a) A: PTSD; B: ordinary anxiety; C: social anxiety disorder; D: dissociation; E: withdrawal; F: functional weakness; (b) in the table; (c) both are not supported.
+
+**(a)** The word, and what in the report speaks for it:
+
+| Report | Word | By what |
+|--|---|------|
+| **A** | PTSD | the four kinds of symptoms: the fire comes back at night, she avoids kitchens, she jumps at each bell, and she trusts nobody now; they have lasted over a month, and she has missed work |
+| **B** | ordinary anxiety | an exam that is still to come, and one night |
+| **C** | social anxiety disorder | the fear is of being judged; it has lasted a year, and two courses are lost |
+| **D** | dissociation | he feels detached from himself, and knows that it is a feeling |
+| **E** | withdrawal | after a sudden stop comes the opposite of what the medicine did |
+| **F** | functional weakness | the same movement is weak on request and strong by itself |
+
+These words fit what is told. A professional decides, with much more than a report.
+
+**(b)** Mara's four levels:
+
+| Level | Mara |
+|---|------|
+| **Symptoms** | the fire that comes back at night, the kitchens avoided, the starts at each bell, the lost trust |
+| **Syndrome** | PTSD fits |
+| **Etiology** | the fire is a part of it, and not enough alone: most people who live through a traumatic event do not get PTSD ([section 2 of the concept page](l19_concept_stress_anxiety_trauma_dissociation.qmd#c2-ptsd)) |
+| **Mechanism** | not told |
+
+**(c)** The two verdicts:
+
+- **(1) Not supported.** The same movement, weak on request and strong by itself, is what a doctor looks for on examination: it is the sign of a functional weakness. A strength that varies from one task to another is no evidence of pretending [established]{.evidence key="c33"} ([a review of functional neurological disorder](https://doi.org/10.1016/S1474-4422(21)00422-1)).
+- **(2) Not supported.** This is one night before an exam. It is an ordinary alarm, and nothing in the report speaks of a disorder.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**Three who go on.** All three are invented.
+
+- **Carmen** has taken a painkiller for two months after an operation, as prescribed. It calms less than at first, and on a day when she forgot it she was restless. She is glad to stop soon.
+- **Dario** drinks each evening. He has lost his job because of it, has tried to stop three times, and hides the bottles from his family.
+- **Elsa** takes a calming drug. It does less than at first, and she shakes without it. She has lost her shop because of it, and cannot hold back.
+
+**(a)** For each one: has the body adapted? Is there use despite harm that the person cannot hold back? What is not told?
+
+**(b)** Which name fits each one?
+
+**(c)** Judge each sentence:
+
+- **(1)** "Carmen is addicted, since she has withdrawal."
+- **(2)** "Carmen is not addicted, so she can safely stop from one day to the next."
+
+::: {.solucion}
+**Answer:** (a) Carmen: yes, and no; Dario: not told, and yes; Elsa: yes, and yes; (b) Carmen: dependence; Dario: an addiction to alcohol; Elsa: both dependence and addiction; (c) both are not supported.
+
+**(a)** The two questions, one person at a time:
+
+| Person | Has the body adapted? | Use despite harm, not held back? |
+|--|----|----|
+| **Carmen** | yes: it calms less, and she was restless without it | no: she takes it as prescribed, and is glad to stop |
+| **Dario** | not told: the report says nothing of a weaker effect or of a day without | yes: the job is lost, and three times he could not stop |
+| **Elsa** | yes: it does less, and she shakes without it | yes: the shop is lost, and she cannot hold back |
+
+**(b)** Carmen has a dependence, in its physical meaning. Dario has an addiction to alcohol. Elsa has both: the two are different things, and one person can have them together ([section 3 of the concept page](l19_concept_stress_anxiety_trauma_dissociation.qmd#c3-words)).
+
+**(c)** The two verdicts:
+
+- **(1) Not supported.** Addiction is a disorder of compulsive seeking and use of a drug despite harmful consequences [established]{.evidence key="c19"} ([National Institute on Drug Abuse](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drug-misuse-addiction)). Nothing of that is told of Carmen. What she has is dependence.
+- **(2) Not supported.** That she is not addicted does not say how her body takes a sudden stop, and the report speaks against it: on the day without the medicine she was restless. Dependence can come with a medicine taken as prescribed, and a sudden stop can then bring a rebound, even without an addiction [established]{.evidence key="c20"} ([an article on the two words](https://doi.org/10.1111/j.1360-0443.2010.03144.x)). To stop step by step with her doctor is another claim, not a weaker version of this one: nobody stops or changes a medicine without the doctor who prescribes it.
+:::
+
+## Three models
+
+#### Exercise 3 (Basic)
+
+**When should the deer run?** For an invented deer each flight costs $2$, and being caught costs $50$. A flight always saves it. The wind in the leaves is a hunter with a probability of $0.01$, a broken twig with $0.03$, and steps with $0.10$.
+
+**(a)** Find the line. From which sounds should the deer run?
+
+**(b)** It hears steps $50$ times, and runs each time. On average, how many of these flights are for nothing? Compare the cost of running each time with the cost of never running.
+
+**(c)** After a hard winter the deer is weak, and a flight costs $6$. Find the new line. From which sounds does it run now?
+
+**(d)** A friend says: "Wrong 9 times in 10: a bad alarm." Answer him.
+
+::: {.solucion}
+**Answer:** (a) $0.04$: from steps only; (b) $45$ for nothing; a cost of $100$ against $250$; (c) $0.12$: from none of the three; (d) an alarm is judged by its total cost, not by how often it is right.
+
+**(a)** The cost of a flight goes over the cost of being caught:
+
+$$
+\begin{aligned}
+\text{line} &= \frac{2}{50} \\[6pt]
+&= 0.04
+\end{aligned}
+$$
+
+The wind ($0.01$) and the twig ($0.03$) are under the line. Steps ($0.10$) are over it.
+
+**(b)** The hunters among the $50$ steps, on average:
+
+$$
+\begin{aligned}
+50 \cdot 0.10 &= 5
+\end{aligned}
+$$
+
+The other flights are for nothing:
+
+$$
+\begin{aligned}
+50 - 5 &= 45
+\end{aligned}
+$$
+
+Running each time costs $50$ flights:
+
+$$
+\begin{aligned}
+50 \cdot 2 &= 100
+\end{aligned}
+$$
+
+Never running costs being caught $5$ times:
+
+$$
+\begin{aligned}
+5 \cdot 50 &= 250
+\end{aligned}
+$$
+
+**(c)** Only the cost of the flight has changed:
+
+$$
+\begin{aligned}
+\text{line} &= \frac{6}{50} \\[6pt]
+&= 0.12
+\end{aligned}
+$$
+
+All three probabilities are under $0.12$. The sounds are the same, and the best answer to steps is another.
+
+**(d)** He counts well: 9 of 10 flights from steps are for nothing. But a flight costs little and being caught costs much, so by (b) running costs less than staying. An alarm is judged by its total cost, not by how often it is right.
+:::
+
+[Step 3 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#step-3-where-to-set-an-alarm) sets such a line on many noises.
+
+#### Exercise 4 (Intermediate)
+
+**Back to the wheel.** Since a crash, Ana (invented) fears to drive. Her fear is $10$ on the parking lot, $10$ on the avenue and $10$ on the highway. The carry is $0.4$.
+
+**(a)** She makes two safe drives on the parking lot. Find the fear in each place after them.
+
+**(b)** Then she makes one safe drive on the avenue. Find the fear in each place.
+
+**(c)** From there, how many safe drives on the highway bring its fear under $2$?
+
+**(d)** After the two drives of (a), her brother says: "You drive well on the parking lot, so you are over it." What does the model say?
+
+::: {.solucion}
+**Answer:** (a) parking lot $2.5$, avenue $7.0$, highway $7.0$; (b) parking lot $1.1$, avenue $3.5$, highway $5.6$; (c) $2$ drives; (d) most of the fear is left in the other two places.
+
+**(a)** On the parking lot each drive takes away half. The drops are $5$ and $2.5$:
+
+$$
+\begin{aligned}
+10 - 5 &= 5 \\
+5 - 2.5 &= 2.5
+\end{aligned}
+$$
+
+On the avenue, and in the same way on the highway, the carry's part of each drop is taken away:
+
+$$
+\begin{aligned}
+10 - 0.4 \cdot 5 &= 8 \\
+8 - 0.4 \cdot 2.5 &= 7.0
+\end{aligned}
+$$
+
+**(b)** The avenue is now the place of the visit, and its drop is half of $7$, which is $3.5$:
+
+$$
+\begin{aligned}
+7 - 3.5 &= 3.5 && \text{avenue} \\
+2.5 - 0.4 \cdot 3.5 &= 1.1 && \text{parking lot} \\
+7 - 0.4 \cdot 3.5 &= 5.6 && \text{highway}
+\end{aligned}
+$$
+
+**(c)** Each drive on the highway halves its fear:
+
+$$
+\begin{aligned}
+\frac{5.6}{2} &= 2.8 && \text{one drive: not yet under 2} \\[6pt]
+\frac{2.8}{2} &= 1.4 && \text{two drives}
+\end{aligned}
+$$
+
+**(d)** On the parking lot a quarter of the fear is left. On the avenue and on the highway it is still $7.0$ of $10$, most of it. What she learned in one place went with her to the others in part.
+:::
+
+[Step 1 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#step-1-safe-visits) runs this model.
+
+#### Exercise 5 (Intermediate)
+
+**A dose on another body.** In invented units, a person takes a dose of $12$ each day. The rate is one half.
+
+**(a)** Find the effect on days 1, 2 and 3, and the push after day 3.
+
+**(b)** Days 4 and 5 are without the drug. What is felt?
+
+**(c)** On day 6 the person takes the usual dose again. Find the effect, and compare it with day 3.
+
+**(d)** Which dose would have been needed on day 4 to feel what day 1 gave? If that dose is taken on day 6 instead, after the two days without, what is the effect?
+
+::: {.solucion}
+**Answer:** (a) $12$, $6$, $3$; a push of $10.5$; (b) $-10.5$, then $-5.25$; (c) $9.4$, about three times the effect of day 3; (d) $22.5$; on day 6, $19.9$.
+
+**(a)** The push after each day, from the push before it:
+
+$$
+\begin{aligned}
+0 + 0.5 \cdot (12 - 0) &= 6 && \text{after day 1} \\
+6 + 0.5 \cdot (12 - 6) &= 9 && \text{after day 2} \\
+9 + 0.5 \cdot (12 - 9) &= 10.5 && \text{after day 3}
+\end{aligned}
+$$
+
+The effect is the dose minus the push that the day starts with:
+
+$$
+\begin{aligned}
+12 - 0 &= 12 && \text{day 1} \\
+12 - 6 &= 6 && \text{day 2} \\
+12 - 9 &= 3 && \text{day 3}
+\end{aligned}
+$$
+
+**(b)** Without the drug the push is felt alone, and it halves each day:
+
+$$
+\begin{aligned}
+0 - 10.5 &= -10.5 && \text{day 4} \\
+10.5 + 0.5 \cdot (0 - 10.5) &= 5.25 && \text{the push after day 4} \\
+0 - 5.25 &= -5.25 && \text{day 5}
+\end{aligned}
+$$
+
+What is felt is the opposite of the drug's effect, and it fades.
+
+**(c)** After day 5 the push is half of $5.25$, which is $2.625$:
+
+$$
+\begin{aligned}
+12 - 2.625 &\approx 9.4
+\end{aligned}
+$$
+
+That is about three times the $3$ of day 3. The dose is the same, and the body that takes it is another: in two days most of its push has gone.
+
+**(d)** On day 4 the push of $10.5$ has to be made up for:
+
+$$
+\begin{aligned}
+12 + 10.5 &= 22.5
+\end{aligned}
+$$
+
+On day 6 the push is down to $2.625$:
+
+$$
+\begin{aligned}
+22.5 - 2.625 &\approx 19.9
+\end{aligned}
+$$
+
+This is more than the first day ever gave, which was $12$. Tolerance does not stay: after a break, a dose that would have made up for it acts almost in full.
+:::
+
+[Step 2 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#step-2-the-usual-dose-after-a-break) runs this model.
+
+## Before, after, and a sign
+
+#### Exercise 6 (Intermediate)
+
+**The brothers who do not drink.** An invented study uses a test of holding back an act, with more points for a better brake. It tests $30$ men with an addiction to alcohol, $30$ other men, and the brothers of both groups. No brother in either group drinks. The mean points are:
+
+| | The men | Their brothers |
+|----|---|---|
+| **Men with an addiction to alcohol** | $41$ | $48$ |
+| **Other men** | $60$ | $58$ |
+
+**(a)** What is the difference between the two groups of men? How much of it is there between their brothers?
+
+**(b)** What would you expect of the brothers if only the alcohol had done it?
+
+**(c)** What do brothers share, and what does this leave open? Would identical twins be better?
+
+**(d)** Judge each sentence:
+
+- **(1)** "Alcohol destroyed their brake."
+- **(2)** "Part of the difference was found in brothers who do not drink."
+
+::: {.solucion}
+**Answer:** (a) $19$ points, and $10$ of them between the brothers; (b) no difference between the two groups of brothers; (c) genes in part, and a home; what the drinkers alone lived is open; yes, identical twins would be better; (d) too strong; fits the evidence.
+
+**(a)** The two differences:
+
+$$
+\begin{aligned}
+60 - 41 &= 19 && \text{the men} \\
+58 - 48 &= 10 && \text{their brothers}
+\end{aligned}
+$$
+
+**(b)** The brothers do not drink. If only the alcohol had done it, the two groups of brothers would have the same mean, but for chance.
+
+**(c)** Brothers share a part of their genes, and a home. So the $10$ points between the brothers can come from genes or from the home, and the study does not tell which. What the drinkers alone lived, the alcohol and all the rest, is open too. Identical twins would be better, since they share all their genes. If one drinks and the other does not, their genes cannot be what sets them apart ([section 2 of the concept page](l19_concept_stress_anxiety_trauma_dissociation.qmd#c2-twins)).
+
+**(d)** The points that the brothers do not show are:
+
+$$
+\begin{aligned}
+19 - 10 &= 9
+\end{aligned}
+$$
+
+- **(1) Too strong.** "The alcohol may have added a part, $9$ points." The word is "may", since something else that the drinkers alone lived could have added them.
+- **(2) Fits the evidence.** It says what was measured, and names no cause.
+
+A difference found after an event is not yet its effect: ask whether it was there before.
+:::
+
+#### Exercise 7 (Intermediate)
+
+**One hundred and twenty-four weak legs.** In a study of people with a suspected stroke, $124$ had a weak leg, and in $8$ of them the weakness was functional. Hoover's sign, a push that is weak on request and normal while the other leg is lifted, was found in $5$ of these $8$ and in none of the other $116$ [supported]{.evidence key="c30"} ([the study](https://doi.org/10.1016/j.jpsychores.2011.09.003)).
+
+**(a)** Why not write "with the sign it is certain"? Estimate the share with the sign in each of the two groups with the rule of Lesson 16, $\frac{k + 1}{n + 2}$ ([section 2 of the concept page of Lesson 16](l16_concept_social_cognition_empathy_creativity.qmd#c2-own)).
+
+**(b)** Find the ratio of the two shares. With the odds of these people, what is the probability of a functional weakness for one with the sign?
+
+**(c)** And for one without the sign? Does its absence rule a functional weakness out?
+
+**(d)** A doctor finds no sign, and the scan of the brain is normal. She writes "functional". What is missing?
+
+::: {.solucion}
+**Answer:** (a) none in $116$ is not "never"; the shares are about $0.60$ and $0.0085$; (b) a ratio of about $71$, and a probability of about $0.83$; (c) about $0.03$: lower, not zero; (d) a positive sign.
+
+**(a)** None in $116$ is not "never": the next person could be the first. The rule leaves room for that. Among those with a functional weakness:
+
+$$
+\begin{aligned}
+\frac{5 + 1}{8 + 2} &= 0.60
+\end{aligned}
+$$
+
+Among the others:
+
+$$
+\begin{aligned}
+\frac{0 + 1}{116 + 2} &\approx 0.0085
+\end{aligned}
+$$
+
+**(b)** The ratio of the two shares:
+
+$$
+\begin{aligned}
+\frac{0.60}{0.0085} &\approx 71
+\end{aligned}
+$$
+
+The odds before are $8$ to $116$, so the odds after the sign, to 1, are:
+
+$$
+\begin{aligned}
+\frac{8}{116} \cdot 71 &\approx 4.9
+\end{aligned}
+$$
+
+As a probability:
+
+$$
+\begin{aligned}
+\frac{4.9}{1 + 4.9} &\approx 0.83
+\end{aligned}
+$$
+
+The sign says much, and it does not make the diagnosis certain.
+
+**(c)** Now take the shares without the sign, $1 - 0.60$ and $1 - 0.0085$. Their ratio:
+
+$$
+\begin{aligned}
+\frac{1 - 0.60}{1 - 0.0085} &\approx 0.40
+\end{aligned}
+$$
+
+The odds after, and the probability:
+
+$$
+\begin{aligned}
+\frac{8}{116} \cdot 0.40 &\approx 0.028
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{0.028}{1 + 0.028} &\approx 0.03
+\end{aligned}
+$$
+
+Before the test it was:
+
+$$
+\begin{aligned}
+\frac{8}{124} &\approx 0.06
+\end{aligned}
+$$
+
+The probability is lower than before, and not zero. The absence does not rule it out: in $3$ of the $8$ the sign was not found.
+
+**(d)** A positive sign is missing. A normal scan does not name a cause, and a disease of the nerves is not seen on a scan of the brain. A normal test says what was not found. A sign says what was.
+:::
+
+## A heart
+
+#### Exercise 8 (Intermediate)
+
+**Rings of a week.** Lena (invented) has a heart rate of $60$ at rest. Today it was $104$ on the stairs, $87$ before a talk, $61$ reading, and $83$ during a match on television.
+
+**(a)** Find the four rises. Her watch rings from a rise of $+20$ on. When does it ring?
+
+**(b)** In a week it rang $50$ times, and she wrote down what she was doing. $32$ times she was moving, $8$ times something pleased her, and the other times she was worried. What is the probability of a worry at a ring?
+
+**(c)** She noted $25$ worries in the week, and no two rings came at the same one. How many did the watch find? What share is that?
+
+**(d)** Omar's rate at rest is $78$, and before the same talk it was $95$. What is his rise?
+
+**(e)** Judge each sentence:
+
+- **(1)** "The watch knows when Lena is worried."
+- **(2)** "Omar was less anxious than Lena."
+
+::: {.solucion}
+**Answer:** (a) $+44$, $+27$, $+1$, $+23$: on the stairs, before the talk and at the match; (b) $0.20$; (c) $10$ of $25$, a share of $0.40$; (d) $+17$; (e) too strong; not supported.
+
+**(a)** Take her own rest from each rate:
+
+$$
+\begin{aligned}
+104 - 60 &= 44 && \text{stairs: a ring} \\
+87 - 60 &= 27 && \text{talk: a ring} \\
+61 - 60 &= 1 && \text{reading: no ring} \\
+83 - 60 &= 23 && \text{match: a ring}
+\end{aligned}
+$$
+
+**(b)** The rings with a worry, and their share of the rings:
+
+$$
+\begin{aligned}
+50 - 32 - 8 &= 10 \\
+\frac{10}{50} &= 0.20
+\end{aligned}
+$$
+
+**(c)** Each of these $10$ rings came at a different worry, so the watch found $10$ of the $25$:
+
+$$
+\begin{aligned}
+\frac{10}{25} &= 0.40
+\end{aligned}
+$$
+
+**(d)** Take his own rest, not hers:
+
+$$
+\begin{aligned}
+95 - 78 &= 17
+\end{aligned}
+$$
+
+This is under $+20$: no ring. His rate was higher than Lena's $87$, and his rise was smaller.
+
+**(e)** The two verdicts:
+
+- **(1) Too strong.** "It rings at some of her worries." It missed $15$ of the $25$, and at $40$ of its $50$ rings there was no worry.
+- **(2) Not supported.** A smaller rise of the heart is not a smaller feeling: the answer of the body is one part of an emotion, and what is felt is another ([section 1 of the concept page of Lesson 14](l14_concept_emotion_motivation_reward.qmd#c1-parts)).
+:::
+
+[Exercise 2 of the lab](l19_lab_stress_anxiety_trauma_dissociation.md#exercise-2-the-watch-that-knows-how-you-feel) asks the same of recorded hearts.
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**Case file: the name that came first.** This is a published case, its facts retold here in our words, from [Roldan and others, 2026](https://doi.org/10.3390/jcm15093501), under the license [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+A woman of 22 has psychiatric diagnoses. Her legs become weak, and she falls several times. In the hospital she is seen standing alone, and would then lower herself to the floor and say that she cannot stand. The weakness is called functional. In the next two months she gets worse [supported]{.evidence key="c48"} ([the report](https://doi.org/10.3390/jcm15093501)).
+
+**(1)** What is behind her weakness? Commit to one hypothesis in writing, and say which result would change it:
+
+- **(i)** a functional weakness
+- **(ii)** damage to the brain or the spinal cord
+- **(iii)** a disease of the nerves outside them
+
+Then open the three results one at a time. After each one, decide which hypotheses it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: an examination"}
+She has tingling in her hands and feet. Both knees and both ankles are weak, her wrists hang, and nearly all her reflexes are gone [supported]{.evidence key="c49"} ([the same report](https://doi.org/10.3390/jcm15093501)).
+
+A rule helps to weigh this. After damage to the brain, or to its tract in the spinal cord, reflexes are mostly strong. After damage to the nerve they are weak or lost [established]{.evidence key="c53"} ([Anatomy and Physiology 2e, 16.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/16-4-the-sensory-and-motor-exams)).
+
+**For which hypotheses does the examination speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks against (i) alone: in functional weakness voluntary movement is disturbed, and reflexes are preserved [established]{.evidence key="c58"} ([a review of functional neurological disorder](https://doi.org/10.1016/S1474-4422(21)00422-1)).
+
+It speaks against (ii), by the rule in Result 1: nearly all her reflexes are gone, and not strong.
+
+It speaks for (iii), and so does the tingling.
+:::
+
+::: {.solucion title="Result 2: a stimulation"}
+An electrical stimulation of her legs, which should make the muscles move, brings no response [supported]{.evidence key="c50"} ([the same report](https://doi.org/10.3390/jcm15093501)).
+
+A rule helps here too. After damage to the brain, or to its tract in the spinal cord, a current on the nerve can still move the muscle [established]{.evidence key="c57"} ([Electrical Stimulation of Denervated Muscle](https://doi.org/10.1111/aor.70076)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks against (i) alone: the current asks for no voluntary movement.
+
+It speaks against (ii) too, by the rule in Result 2: the current moved nothing.
+
+It speaks for (iii).
+:::
+
+::: {.solucion title="Result 3: tests of the nerves"}
+The tests show severe damage of axons, both for feeling and for moving. A disease of the nerves is diagnosed beside the functional disorder: presumed acute motor and sensory axonal neuropathy. Some of her symptoms stay unexplained by it [supported]{.evidence key="c51"} ([the same report](https://doi.org/10.3390/jcm15093501)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks for (iii). It gives (ii) no support, and (i) can stand beside (iii).
+
+This page leaves out a part of her history. One finding left out could also speak for the spinal cord.
+:::
+
+After the three results, open the other questions and answer them.
+
+::: {.solucion title="Questions 2 to 5: open them after result 3"}
+**(2)** She was seen standing, and then said that she could not. Was that a positive sign? What would be one?
+
+**(3)** Fill in the four levels as they are now: symptoms and signs, syndrome, etiology, mechanism. Write "not told" where it is so.
+
+**(4)** Where did the reasoning go wrong? Which question would have helped?
+
+**(5)** Judge each sentence:
+
+- **(a)** "FND is a name for what doctors cannot explain."
+- **(b)** "Her psychiatric diagnoses show that her nerves were healthy."
+- **(c)** "Part of the picture may still be functional."
+:::
+
+::: {.solucion}
+**Answer:** (1) open: what counts is that a result could change it; (2) not by itself; (3) in the table; (4) the name that came first drew the later symptoms to itself; (5) not supported, not supported, fits the evidence.
+
+**(2)** Not by itself. She was seen at two moments, and, as told, nobody compared the same movement in two ways. And what was seen is no evidence of pretending, as in [Exercise 1](#exercise-1-basic). A positive sign would be the same movement, weak on request and strong by itself, found on examination ([section 4 of the concept page](l19_concept_stress_anxiety_trauma_dissociation.qmd#c4-leg)).
+
+**(3)** The four levels:
+
+| Level | The woman |
+|---|------|
+| **Symptoms and signs** | weakness and tingling, which she notices; lost reflexes, which an examiner finds |
+| **Syndrome** | a neuropathy, beside FND |
+| **Etiology** | not told |
+| **Mechanism** | axons are damaged, so few spikes reach the muscles |
+
+**(4)** A name that came first drew the later symptoms to itself. The authors call this a bias: new symptoms of an illness of the body were put down to an earlier psychiatric diagnosis [supported]{.evidence key="c52"} ([the same report](https://doi.org/10.3390/jcm15093501)). The standard it departs from is the examination. A question that helps: "What would I think of these legs without her history?"
+
+**(5)** The three verdicts:
+
+- **(a) Not supported.** The diagnosis rests on positive signs on examination, not on tests that find nothing [established]{.evidence key="c55"} ([a review of functional neurological disorder](https://doi.org/10.1016/S1474-4422(21)00422-1)). It can be wrong. In studies since 1970, about $4$ in $100$ of the people given a diagnosis of this kind turned out to have a disease that explained their first symptoms [established]{.evidence key="c31"} ([a review of these studies](https://doi.org/10.1136/bmj.38628.466898.55)). Among patients in a hospital, as she was, it is wrong in about $11$ in $100$, says the report [supported]{.evidence key="c56"} ([the same report](https://doi.org/10.3390/jcm15093501)).
+- **(b) Not supported.** Results 1 to 3 say the opposite: her reflexes, the stimulation and the tests of her nerves point to damaged nerves.
+- **(c) Fits the evidence.** Both diagnoses stand, and the disease of the nerves leaves some of her symptoms unexplained (Result 3).
+:::
+
+## Judge a rule
+
+#### Exercise 10 (Advanced)
+
+**The ward where nobody listens.** In one night the invented monitors of a ward meet $5$ real dangers. A ring costs the nurses $1$, answered or not. A danger that nobody answers costs $60$. The monitors have two settings:
+
+- **Setting 1:** $20$ rings, $4$ of them for a danger. One danger is missed.
+- **Setting 2,** more sensitive: $70$ rings, with all $5$ dangers among them.
+
+**(a)** If every ring is answered, what does each setting cost? Which is better?
+
+**(b)** With so many rings, the nurses of setting 2 answer $40$ in $100$, whatever the ring is for. In setting 1 they answer all. In setting 2, how many dangers are answered, on average? What does the setting cost now?
+
+**(c)** Which assumption of the formula of the line has failed?
+
+**(d)** Judge: "A more sensitive alarm is always safer."
+
+::: {.solucion}
+**Answer:** (a) $80$ and $70$: setting 2 is better; (b) $2$ dangers answered, and a cost of $250$: now setting 1 is better; (c) that a ring prevents the harm, however often it rings; (d) too strong.
+
+**(a)** The rings, plus the dangers that nobody answers:
+
+$$
+\begin{aligned}
+20 \cdot 1 + 1 \cdot 60 &= 80 && \text{setting 1} \\
+70 \cdot 1 + 0 \cdot 60 &= 70 && \text{setting 2}
+\end{aligned}
+$$
+
+**(b)** The dangers answered in setting 2, those not answered, and the cost:
+
+$$
+\begin{aligned}
+5 \cdot 0.40 &= 2 \\
+5 - 2 &= 3 \\
+70 \cdot 1 + 3 \cdot 60 &= 250
+\end{aligned}
+$$
+
+Setting 1 still costs $80$, since all its rings are answered.
+
+**(c)** The formula takes it that a ring prevents the whole harm, however often it rings. Here a ring that nobody answers prevents nothing, and in the setting with more rings a smaller share of them is answered.
+
+**(d) Too strong.** "It is safer if each ring is answered." In (a) the more sensitive setting has all $5$ dangers answered, and the other $4$. In (b) it has $2$ on average, and the other still $4$.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**The line turned over.** The line of the deer in Exercise 3:
+
+$$
+\begin{aligned}
+\text{line} &= \frac{50}{2} && \text{Incorrect: a probability is never over 1} \\[6pt]
+&= 25
+\end{aligned}
+$$
+
+The cost of the ring goes over the cost of the harm:
+
+$$
+\begin{aligned}
+\frac{2}{50} &= 0.04
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**The drop of one place taken for all.** The avenue in Exercise 4, after two drives on the parking lot:
+
+$$
+\begin{aligned}
+\text{fear} &= 10 - 5 - 2.5 && \text{Incorrect: that is the parking lot's fear} \\
+&= 2.5
+\end{aligned}
+$$
+
+Elsewhere only the carry's part of each drop is taken away:
+
+$$
+\begin{aligned}
+10 - 0.4 \cdot 5 - 0.4 \cdot 2.5 &= 7.0
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**The push forgotten.** The first day without the drug in Exercise 5:
+
+$$
+\begin{aligned}
+\text{effect} &= 0 - 0 && \text{Incorrect: the drug is gone, and the push is not} \\
+&= 0
+\end{aligned}
+$$
+
+The push that three days have built is felt alone:
+
+$$
+\begin{aligned}
+0 - 10.5 &= -10.5
+\end{aligned}
+$$
+:::
+
+**Special cases** of the three models:
+
+- **A ring that costs as much as the harm.** The line is $1$, and no probability is over $1$: it is never worth it to ring.
+- **A carry of $1$.** From equal fears, all places stay equal: the drop in one place is the drop in each of the others.
+- **A rate of $0$.** The push stays at $0$. There is no tolerance, and no withdrawal.
