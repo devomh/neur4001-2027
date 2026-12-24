@@ -82,7 +82,7 @@ website:
         href: u03_memory_language/l12_exercises_neurodevelopment_intelligence.qmd
       - text: <span class="nav-lnum">L12 · </span>Lab
         href: u03_memory_language/l12_lab_neurodevelopment_intelligence.md
-    - section: Unit IV — Emotion, Behavior, and Neuropsychiatry (L14)
+    - section: Unit IV — Emotion, Behavior, and Neuropsychiatry (L14–L15)
       contents:
       - text: L14 · Emotion, motivation, and reward
         href: u04_emotion_behavior/l14_concept_emotion_motivation_reward.qmd
@@ -90,3 +90,9 @@ website:
         href: u04_emotion_behavior/l14_exercises_emotion_motivation_reward.qmd
       - text: <span class="nav-lnum">L14 · </span>Lab
         href: u04_emotion_behavior/l14_lab_emotion_motivation_reward.md
+      - text: L15 · Executive function and personality
+        href: u04_emotion_behavior/l15_concept_executive_function_personality.qmd
+      - text: <span class="nav-lnum">L15 · </span>Exercises
+        href: u04_emotion_behavior/l15_exercises_executive_function_personality.qmd
+      - text: <span class="nav-lnum">L15 · </span>Lab
+        href: u04_emotion_behavior/l15_lab_executive_function_personality.md

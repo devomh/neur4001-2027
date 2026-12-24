@@ -1,0 +1,470 @@
+---
+title: "Executive Function and Personality: Holding, Stopping, Choosing"
+unit: "IV"
+lesson: 15
+type: concept
+tags: [executive function, stop signal, prefrontal cortex, card game, personality change, informant, Klüver-Bucy syndrome]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Compute** what control does: (a) the probability that a held rule wins against a habit; (b) how long stopping takes, from the presses, the delay and the share of failed stops. *(Apply)*
+- **Analyze** a choice whose losses are rare: (a) compare the mean of each option with what its first tries show; (b) say what a bad score in a card game may come from. *(Analyze)*
+- **Tell apart** (a) executive function, the frontal lobes and intelligence; (b) what a test measures and what a person does in daily life. *(Analyze)*
+- **Explain** a change of personality: (a) against the person's own before, and by who tells it; (b) by the four levels, for frontal damage and for Klüver-Bucy syndrome, saying what stays open. *(Analyze)*
+- **Evaluate** a claim about control, character or brain damage: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 14 asked what moves a person to act. This lesson asks what steers and stops an act, and what it means to say that a person has changed.
+
+> **Practice:** [Lab — Executive Function and Personality](l15_lab_executive_function_personality.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u04_emotion_behavior/l15_lab_executive_function_personality.ipynb) ·
+> [Exercises with solutions](l15_exercises_executive_function_personality.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 5, with Step 1 of the lab where the page calls for it, and closes with the
+> **Key points**. The parts marked *Read later*, the closing sections from **To read later** on, Steps 2 and 3, the lab's two exercises and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: how losses teach, what a pattern of answers tells, and seeing without recognizing. Answer before you open the box.
+
+1. From [Lesson 14](l14_concept_emotion_motivation_reward.qmd#c4-rates): a machine loses on average, and a learner gives it a value over zero. How?
+2. From [Lesson 11](../u03_memory_language/l11_concept_language_aphasia_dyslexia.qmd#c2-place): a person has one type of aphasia. Does the type tell where the damage is?
+3. From [Lesson 6](../u02_perception/l06_concept_recognition_prosopagnosia_capgras.qmd#c2-agnosia): a man copies a drawing of a key and cannot say by sight what it is. In his hand he knows it. What is this called?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. Its losses teach the learner less than its gains.
+2. No. A type describes the answers, not the place.
+3. Visual agnosia.
+:::
+
+## Why this matters {#why-this-matters}
+
+A man had an operation that removed tissue low in the front of both frontal lobes. His measured intelligence was superior, and the rest of the examination found nothing. For eight years he could not meet his duties at work and at home, and he was taken for someone who pretends [supported]{.evidence key="c01"} ([Severe disturbance of higher cognition after bilateral frontal lobe ablation](https://doi.org/10.1212/wnl.35.12.1731)).
+
+How can a person know what to do, and not do it? One answer comes quickly: he does not want to. It is not always the right one.
+
+Commit first, in one line: **what could his tests have missed?** Section 4 comes back to your line.
+
+This page is not medical advice.
+
+## 1. A rule against a habit
+
+### Three jobs {#c1-three}
+
+One invented morning, you cook. You keep the recipe in mind while your hands do something else. The phone rings while the oil is hot, and you do not answer it. Then there is no rice, and you change the plan. Those are three jobs: **hold, stop, switch**.
+
+| Job | In the kitchen | A test |
+|---|---|---|
+| **Hold** what the goal needs, and update it | the recipe | repeat a list backwards |
+| **Stop** an act that does not serve the goal | the phone | do not press when a signal sounds |
+| **Switch** when the rule changes | no rice, another plan | sort cards by color, then by shape |
+
+Together they are the core of **executive function**: a set of abilities that steer the others toward a goal [established]{.evidence key="c02"} ([Executive functions](https://doi.org/10.1146/annurev-psych-113011-143750)). The first job needs the working memory of [Lesson 7](../u02_perception/l07_concept_attention_bottlenecks.qmd#c3-held).
+
+Is it one ability or three? In adults the three go together in part and, in many studies, can be told apart. They are not the same as general intelligence [supported]{.evidence key="c03"} ([Unity and diversity of executive functions](https://doi.org/10.1016/j.cortex.2016.04.023)). How far they can be told apart is debated: one study found a single common factor [contested]{.evidence key="c45"} ([a study of 148 people](https://doi.org/10.1007/s00426-023-01924-7)).
+
+### The color of the word {#c1-rule}
+
+The word RED is printed in blue ink. Say the color of the ink. The rule is short and you know it, and still "red" comes to your lips.
+
+Here is a small model with invented numbers. Three things act on the answer:
+
+- the **skill** of naming ink, which is weak: 2;
+- the **habit** of reading, which is strong: 5;
+- the **help** that the rule gives while you hold it in mind.
+
+The skill and the help push toward the ink. The habit pushes toward the word. The **margin** is what is left for the answer that the rule asks for: the skill plus the help minus the habit. With $s$ for the skill, $r$ for the help of the rule and $q$ for the habit,
+
+$$
+m = s + r - q
+$$
+
+The margin becomes a probability by the curve of [Lesson 14](l14_concept_emotion_motivation_reward.qmd#c4-choice), with a sharpness of 1:
+
+$$
+P = \frac{1}{1 + e^{-m}}
+$$
+
+A margin of 0 gives one half. Hold the rule firmly, with a help of 6:
+
+$$
+\begin{aligned}
+m &= 2 + 6 - 5 \\
+&= 3 \\[6pt]
+P &= \frac{1}{1 + e^{-3}} \\
+&\approx 0.95
+\end{aligned}
+$$
+
+Now you are tired, and the rule gives a help of only 1:
+
+$$
+\begin{aligned}
+m &= 2 + 1 - 5 \\
+&= -2 \\[6pt]
+P &= \frac{1}{1 + e^{2}} \\
+&\approx 0.12
+\end{aligned}
+$$
+
+The habit wins most of the time. Yet ask this person for the rule, and the answer is still "the ink". **Knowing the rule is not the same as the rule being at work now.**
+
+Which tests would show it? Print the word RED in red ink. Habit and rule now ask for the same answer, so the habit helps, and its sign changes:
+
+$$
+\begin{aligned}
+m &= s + r + q \\
+&= 2 + 1 + 5 \\
+&= 8
+\end{aligned}
+$$
+
+With a margin of 8 nearly all the answers are right, though the rule is as weak as before. A test without a conflict misses the weak rule.
+
+When word and ink disagree, two things can make the rule win again. One is more help, such as a note in sight. The other is more skill, which comes with practice. The numbers and the sum are ours. The idea comes from a network model of this task, in which a way from the word or the ink to the answer grows stronger with training, and attention changes what comes out [supported]{.evidence key="c04"} ([On the control of automatic processes](https://doi.org/10.1037/0033-295x.97.3.332)).
+
+**Run [Step 1 of the lab](l15_lab_executive_function_personality.md#step-1-a-rule-that-helps-a-rule-that-does-not).** You change the help, the skill and the habit there.
+
+## 2. Stopping
+
+### A race you cannot see {#c2-race}
+
+The task is simple. Press a key when an arrow comes. On some trials a sound comes a little after the arrow, and it says: do not press. Sometimes you hold back, and sometimes the press escapes.
+
+You can time a press. You cannot time a stop, because when it works nothing happens. The way out is a model with two runners, the press and the stop. The press starts at the arrow, the stop starts at the sound, and the first to finish decides [established]{.evidence key="c05"} ([A consensus guide to the stop-signal task](https://doi.org/10.7554/eLife.46323)). In the model, the signal does not change how fast the press runs.
+
+Take ten invented presses, from trials with no sound, in order of speed:
+
+$$
+340, \; 370, \; 390, \; 410, \; 430, \; 450, \; 480, \; 510, \; 550, \; 600 \text{ ms}
+$$
+
+On other trials the stop signal comes 200 ms after the arrow. This time between the arrow and the signal is the **delay**. On those trials 4 in 10 presses escape. Work out the stop:
+
+1. In the model, the presses that escape are the ones that have finished by the time the stop ends: the fastest. Here they are the four fastest.
+2. The fourth ends at 410 ms and the fifth at 430 ms. The stop ends between them, and we take the fourth: 410 ms.
+3. The stop did not start at the arrow. It started at the signal, 200 ms later.
+
+$$
+\begin{aligned}
+T &= 410 - 200 \\
+&= 210 \text{ ms}
+\end{aligned}
+$$
+
+This is the **stopping time**: how long the brake takes. Nobody saw it. It was worked out from the presses, the delay and the share that escaped. In general, with $D$ for the delay and $t_k$ for the $k$-th fastest press,
+
+$$
+T = t_k - D
+$$
+
+where $k$ is the share of failed stops times the number of presses, here $0.4 \cdot 10 = 4$. In articles its name is *stop-signal reaction time*, SSRT.
+
+The calculation has two conditions.
+
+**Some stops fail and some do not.** If none fails, there is no $k$-th press to take. If all fail, the stop ended no earlier than the slowest press, and nothing says how much later.
+
+**The presses that escape are fast ones.** The model predicts their mean, the mean of the four fastest:
+
+$$
+\begin{aligned}
+\frac{340 + 370 + 390 + 410}{4} &= 377.5 \\
+&\approx 378 \text{ ms}
+\end{aligned}
+$$
+
+That is under 453 ms, the mean of all ten presses with no signal. In an experiment the escaped presses are measured, on the trials with a signal. If their mean is over the mean with no signal, the presses are not as the model says. Then the stopping time should not be computed [established]{.evidence key="c06"} ([same guide](https://doi.org/10.7554/eLife.46323)).
+
+![Ten invented presses, the stop signal and the moment when the stop ends, in three cases.](assets/l15_race.svg){#fig-race width="100%" fig-alt="Three rows of ten dots on a scale of time after the arrow, from 0 to 700 ms. In each row a short black tick marks the stop signal at 200 ms and a longer black line marks where the stop ends. Dots up to the line are orange, escaped; the others are blue, held back. Top row, the ten presses, from 340 to 600 ms: the stop ends at 410 ms and 4 escape. Middle row, every press 40 ms earlier: the stop ends at 410 ms and 6 escape. Bottom row, the first presses with a brake 40 ms slower: the stop ends at 450 ms and 6 escape."}
+
+In the top row of @fig-race, the distance from the tick to the line is the stopping time. The orange dots are the presses that had finished when the stop ended. The other two rows belong to the next part.
+
+### Six in ten, twice {#c2-two-ways}
+
+Two people take the same test, and each fails 6 stops in 10. Is it the same trouble? Change one thing at a time in the example.
+
+**A faster act.** Every press comes 40 ms earlier:
+
+$$
+300, \; 330, \; 350, \; 370, \; 390, \; 410, \; 440, \; 470, \; 510, \; 560 \text{ ms}
+$$
+
+The brake is the same, so the stop still ends at 410 ms. Now 6 in 10 escape. Compute with the sixth press: $410 - 200 = 210$ ms, as before.
+
+**A slower brake.** The presses are the first ones, and the stopping time is 250 ms. The stop ends at $200 + 250 = 450$ ms. Again 6 in 10 escape. Compute with the sixth press: $450 - 200 = 250$ ms.
+
+| | Presses that escape | Stopping time |
+|---|---|---|
+| **The ten presses** | 4 in 10 | 210 ms |
+| **A faster act** | 6 in 10 | 210 ms |
+| **A slower brake** | 6 in 10 | 250 ms |
+
+The last two rows have the same share and two causes. The share alone does not tell them apart, and the computed time does. So in this task you can separate what [Lesson 14](l14_concept_emotion_motivation_reward.qmd#c4-brake) left together, a stronger pull or a weaker brake.
+
+The act can move the other way too. A person who waits and presses later can fail fewer stops, with the same brake.
+
+::: {.callout-warning title="One number from one task"}
+A stopping time is one number from one task. By itself it does not say how a person controls themselves in daily life. Across 27 studies, laboratory tasks of impulsiveness and what people say of their own hardly went together: a correlation of 0.097 [supported]{.evidence key="c09"} ([a meta-analysis of self-report and tasks](https://doi.org/10.1016/j.cpr.2011.06.001)).
+:::
+
+### Is there a place for the brake? {#c2-brake}
+
+*Read later.*
+
+That stopping goes with activity or damage in one part of the brain has two readings.
+
+- **A brake with a place.** A part of the right inferior frontal cortex, with networks that join the frontal cortex and the basal ganglia, works as a brake [contested]{.evidence key="c07"} ([Inhibition and the right inferior frontal cortex: one decade on](https://doi.org/10.1016/j.tics.2013.12.003)).
+- **One job of many.** Stopping is one example of what the frontoparietal networks do for many tasks, with no region of its own [contested]{.evidence key="c08"} ([Contrasting network and modular perspectives on inhibitory control](https://doi.org/10.1016/j.tics.2015.06.006)).
+
+What would help to decide? Suppose that damage to that part costs a person stopping and nothing else. That speaks for the first reading. Suppose that it costs other hard tasks too. That speaks for the second.
+
+## 3. Choosing when losses are rare
+
+### Eight good cards and a bad deck {#c3-decks}
+
+A game made for a study of decisions has four decks of cards ([Insensitivity to future consequences following damage to human prefrontal cortex](https://doi.org/10.1016/0010-0277(94)90018-3)). Every card wins points, and some cards also lose points. In ten cards of each deck [established]{.evidence key="c11"} ([an article with the payoffs](https://doi.org/10.3389/fpsyg.2013.00898)):
+
+| Deck | Wins, each card | Losses in ten cards | Loses in all |
+|---|---|---|---|
+| **A** | 100 | 5 | 1,250 |
+| **B** | 100 | 1 | 1,250 |
+| **C** | 50 | 5 | 250 |
+| **D** | 50 | 1 | 250 |
+
+What is a card worth on average? Its win minus its share of the losses. For A and B:
+
+$$
+\begin{aligned}
+100 - \frac{1250}{10} &= 100 - 125 \\
+&= -25
+\end{aligned}
+$$
+
+For C and D:
+
+$$
+\begin{aligned}
+50 - \frac{250}{10} &= 50 - 25 \\
+&= 25
+\end{aligned}
+$$
+
+A and B are the **losing decks**, at $-25$ a card, and C and D are the **good decks**, at $+25$. In general, take an option that wins $w$ on every try and also loses $c$ with probability $p$. Its mean is
+
+$$
+w - p\,c
+$$
+
+For B, that is $100 - 0.1 \cdot 1250 = -25$.
+
+Now play instead, as if you had not seen the table. Suppose that the one loss of B is its ninth card, and that the one loss of D is its ninth too.
+
+![The points in all from deck B and from deck D, card by card, each with its one loss at the ninth card.](assets/l15_decks.svg){#fig-decks width="100%" fig-alt="Points in all, from minus 400 to 1,000, against cards taken, from 0 to 10. A thin gray line marks zero. Deck B, orange, climbs in a straight line to 800 at the eighth card, falls to minus 350 at the ninth and ends at minus 250. Deck D, blue, climbs half as fast to 400 at the eighth card, falls to 200 at the ninth and ends at 250."}
+
+After eight cards B has given 800 points and D has given 400. B looks twice as good. After ten cards, B stands at $-250$ and D at $+250$. **What usually happens need not be what happens on average.**
+
+Eight cards without the loss are not strange luck. If each card had one chance in ten of the loss, the probability of eight with none would be
+
+$$
+0.9^8 \approx 0.43
+$$
+
+Think of what such a start teaches. By the rule of [Lesson 14](l14_concept_emotion_motivation_reward.qmd#c2-error), with a small learning rate, each win raises the value of B. To leave B, a learner must take back what it learned first.
+
+### Who takes the losing decks? {#c3-damage}
+
+In this game, people with damage to the **ventromedial prefrontal cortex** did not play like the comparison group. The name says where: the prefrontal cortex is the front part of the frontal lobe, and ventromedial means low and near the midline. They went on as if only the immediate prospect counted [supported]{.evidence key="c10"} ([the study that made the game](https://doi.org/10.1016/0010-0277(94)90018-3)).
+
+It is tempting to turn this around: he takes the losing decks, so his ventromedial prefrontal cortex is damaged. Put three more findings beside it:
+
+- Damage elsewhere in the frontal lobe lowered the score too, in a small group [supported]{.evidence key="c14"} ([Iowa Gambling task impairment is not specific to ventromedial prefrontal lesions](https://doi.org/10.1080/13854040802396586)).
+- So did damage to both amygdalae [supported]{.evidence key="c15"} ([a study of the amygdala and the ventromedial prefrontal cortex](https://doi.org/10.1523/JNEUROSCI.19-13-05473.1999)).
+- Healthy people often prefer the decks with rare losses [supported]{.evidence key="c12"} ([Performance of healthy participants on the Iowa Gambling Task](https://doi.org/10.1037/a0029929)). One of those is B, a losing deck.
+
+So a low score has several possible sources, and one of them is no damage at all. How much it says about one person depends also on how probable such damage was before the game, as in [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes). **A group's result is not a test of one person.**
+
+And why do people with this damage do badly? There is more than one answer:
+
+- They may not weigh what comes later. This is how the first study read it.
+- Their difficulty may be largely one of learning anew, after a first impression turns out wrong [supported]{.evidence key="c13"} ([a later study](https://doi.org/10.1093/cercor/bhh108)). In this game the first impression of B is good.
+- Signals of the body may guide such choices. This idea needs more support [contested]{.evidence key="c16"} ([The somatic marker hypothesis: a critical evaluation](https://doi.org/10.1016/j.neubiorev.2005.07.001)).
+
+## 4. Not one lobe
+
+### Good tests, hard days {#c4-tests}
+
+"Frontal" is a place. "Executive" is a job. People use one word for the other, and that hides two arrows, one each way. Both fail.
+
+**From the test to the place.** A person does badly on an executive test. Is the frontal lobe damaged? A review of three well-known tests does not support a one-to-one tie between executive function and the frontal lobes [supported]{.evidence key="c17"} ([Executive function and the frontal lobes](https://doi.org/10.1007/s11065-006-9002-x)). Several networks of the prefrontal cortex take part in control [supported]{.evidence key="c18"} ([The role of PFC networks in cognitive control](https://doi.org/10.1038/s41386-021-01152-w)). And damage to the deep structures joined to it can look like frontal damage [supported]{.evidence key="c20"} ([Frontal-subcortical circuits and human behavior](https://doi.org/10.1001/archneur.1993.00540080076020)).
+
+**From the place to the test.** The frontal lobe is damaged. Will the tests show it? Three people had injuries that involved the prefrontal cortex. They did well on tests of perception, language and intelligence. They had severe difficulties with several simple, open-ended tasks that they had to organize on their own [supported]{.evidence key="c19"} ([Deficits in strategy application following frontal lobe damage in man](https://doi.org/10.1093/brain/114.2.727)).
+
+Look back at your line about the man of the opening. Perhaps it was so with him. A test gives the task, the rule and the start. A day does not.
+
+:::: {#brain-l15-control .brain-explorer regions="IFGop:debated MFG:network SPL:network striatum:network ReG:network MOrG:network" side=right view=right others=10 zoom=0.8}
+![Some places of the networks of control, on the right side of the brain: the opercular part of the inferior frontal gyrus, the middle frontal gyrus, the superior parietal lobule, the striatum, and the straight and medial orbital gyri.](figures/l15_control.png)
+
+The right side of the brain, with the front at the right of the picture. The opercular part of the inferior frontal gyrus, low on the side of the frontal lobe, is marked as *debated*. It stands for the part of the right inferior frontal cortex that works as a brake in one proposal. The others are marked as *part of the network*. The middle frontal gyrus, above it, and the superior parietal lobule, high and toward the back, stand for the frontoparietal networks. The striatum lies deep inside. The straight gyrus and the medial orbital gyrus, low and near the midline, stand for the ventromedial prefrontal cortex. These two lie side by side, and they overlap in this view.
+::::
+
+Some of these places are far apart, and two are not in the frontal lobe. The atlas has no areas by function, so each gyrus only stands for a part of a network.
+
+## 5. When a person changes
+
+### What is known of Phineas Gage {#c5-gage}
+
+*Read later.*
+
+An iron bar went through the head of Phineas Gage, and he lived. A study that modeled its path finds the damage in the left frontal lobe, with an effect on connections far beyond it [supported]{.evidence key="c24"} ([Mapping connectivity damage in the case of Phineas Gage](https://doi.org/10.1371/journal.pone.0037454)).
+
+Read all that his doctor wrote, not one sentence of it.
+
+- **Before and after.** He had been a capable foreman, "energetic and persistent". He became "fitful", "impatient of restraint", making plans and leaving them. His friends said that he was "no longer Gage" [supported]{.evidence key="c21"} ([Harlow's report of 1868](https://en.wikisource.org/wiki/Recovery_from_the_passage_of_an_iron_bar_through_the_head)).
+- **Years later.** He cared for horses in Chile and often drove a six-horse coach, for nearly eight years [supported]{.evidence key="c22"} ([same report](https://en.wikisource.org/wiki/Recovery_from_the_passage_of_an_iron_bar_through_the_head)).
+
+A review of old and new sources strongly implies that in the end he adapted surprisingly well. The fixed order of his work helped, it argues [supported]{.evidence key="c23"} ([Rehabilitating Phineas Gage](https://doi.org/10.1080/09602011003760527)). That fits section 4: a day that gives the task, the rule and the start is more like a test.
+
+### Compared with whom? {#c5-before}
+
+**Personality** is how a person usually feels, thinks and acts. It is described by **traits**, such as being talkative or being careful, and in adults they are fairly stable. One meta-analysis asked how well the order of people in a trait is kept, when they are measured twice about seven years apart. The correlation was 0.31 in childhood and 0.74 between ages 50 and 70 [supported]{.evidence key="c25"} ([The rank-order consistency of personality traits](https://doi.org/10.1037/0033-2909.126.1.3)). A newer one finds that stability stops growing in young adulthood [supported]{.evidence key="c46"} ([Personality stability and change](https://doi.org/10.1037/bul0000365)). So a clear change within months asks for a reason.
+
+A change from what? Take two invented men who now speak equally little. One was always quiet: he has not changed. The other was talkative and fell silent: he has. Today they look the same, and only the past tells them apart. **The comparison is the person's own past**, not other people.
+
+How common is it after an injury? For traumatic brain injury a meta-analysis estimates that 68.1% of people had some change of personality. It adds a warning: studies define the change in many ways, and the number is unstable [supported]{.evidence key="c26"} ([Personality change after traumatic brain injury](https://doi.org/10.1007/s00415-026-14028-0)). The changes told include irritability, low mood, anger, withdrawal and impulsivity. Which damage gives which change is unclear [supported]{.evidence key="c27"} ([same meta-analysis](https://doi.org/10.1007/s00415-026-14028-0)). Pain, mood, medicines and a changed life can add to it.
+
+It also matters who tells it. An **informant** is someone who knows the person well. One study looked for what goes together with a reported change. The list was only partly the same when the person reported it and when an informant did [supported]{.evidence key="c28"} ([Comparing participant and informant perspectives](https://doi.org/10.1080/02699052.2018.1429657)). So ask both.
+
+::: {.callout-important title="A line for safety"}
+A change of personality within weeks or months is a reason to see a doctor. This page diagnoses nobody.
+:::
+
+### Four levels for a changed person {#c5-levels}
+
+"He is another man since the accident" is told as an explanation. It is only a sign, and its cause is another row of the table.
+
+| | A changed personality after frontal damage |
+|---|------|
+| **Symptoms and signs** | Against the person's own before: less feeling shown, apathy, irritability, poor judgment, little planning and persistence, little awareness of the change. By informants' ratings, these were more frequent in seven people with damage to both ventromedial sides than in people with damage outside the prefrontal cortex [supported]{.evidence key="c29"} ([Acquired personality disturbances](https://doi.org/10.1207/S1532694205Barrash)). |
+| **Syndrome** | An acquired change of personality. The name does not give the cause. |
+| **Etiology** | An injury, a stroke, a tumor, an infection: to be looked for. |
+| **Mechanism** | Open. |
+
+Open does not mean empty. This page has given several candidates: the lost brake, the rule that does not help, the first impression that is not unlearned. What the injury does to a life is one more.
+
+Do not expect one picture either. Apathy, doing little, and disinhibition, acting without the usual brake, look opposite. Both can follow frontal damage ([the review of circuits in section 4](https://doi.org/10.1001/archneur.1993.00540080076020)).
+
+### Klüver-Bucy syndrome {#c5-kluver}
+
+In 1937 Klüver and Bucy described monkeys after the removal of both temporal lobes. The monkeys put things in the mouth and touched what they saw. They showed little fear or anger. They ate and mated differently, and they did not recognize things by sight: the visual agnosia of Lesson 6 [established]{.evidence key="c30"} ([The Klüver-Bucy Syndrome](https://doi.org/10.1159/000475721)).
+
+The same signs in people carry the name **Klüver-Bucy syndrome**. By the four levels:
+
+| | Klüver-Bucy syndrome in people |
+|---|------|
+| **Symptoms and signs** | Some of these signs, rarely all, and as a rule with a loss of memory or language ([same review](https://doi.org/10.1159/000475721)). |
+| **Syndrome** | Klüver-Bucy syndrome: a name for the set. |
+| **Etiology** | Several, with damage usually on both sides. In twelve people: a head injury, dementias, encephalitis by the herpes virus [supported]{.evidence key="c31"} ([The human Klüver-Bucy syndrome](https://doi.org/10.1212/wnl.33.9.1141)). |
+| **Mechanism** | Open: disturbed networks of the temporal lobes are held responsible ([the review](https://doi.org/10.1159/000475721)); which damage gives which sign is not settled here. |
+
+It is a set of signs. It is not a place, and it is not a character.
+
+And the amygdala? Removing a piece of brain also cuts the fibers that only pass through. In monkeys, some lesions destroyed the amygdala's cells and spared those fibers. They too gave less fear, and more exploring with hands and mouth. But some changes were milder than when the fibers were cut too [supported]{.evidence key="c32"} ([Effects of aspiration versus neurotoxic lesions of the amygdala](https://doi.org/10.1046/j.1460-9568.1999.00854.x)). So part of what was put down to the amygdala probably came from cut fibers.
+
+:::: {#brain-l15-temporal .brain-explorer regions="amygdala:damaged TP:damaged hippocampus:damaged FuGt:damaged" side=both view=below others=10 zoom=0.7}
+![The brain from below, with four places marked on both sides: the temporal pole, the amygdala, the hippocampus and the temporal part of the fusiform gyrus.](figures/l15_temporal.png)
+
+The brain from below, with the front at the top of the picture. Four places are marked as *damaged*, on both sides. The temporal pole is the front tip of the temporal lobe. Behind it is a long red shape: the amygdala is the small rounded part at its front, and the hippocampus is the rest of it. The temporal part of the fusiform gyrus runs along the underside of the lobe, where recognition by sight is at stake.
+::::
+
+This is a sketch of where such damage lies, not one person's lesion.
+
+## 6. Two episodes
+
+### Two episodes, four lines {#c6-screen}
+
+*Read later.*
+
+The second episode tells of a rape. No exercise needs it, and you can skip this part. Two episodes of the television series *Perception*, *Ch-Ch-Changes* and *Wounded*, speak of a person who changed. The verdicts are Lesson 3's:
+
+- **fits the evidence:** the sentence claims no more than the evidence shows;
+- **too strong:** a weaker version of the same claim fits it;
+- **not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+One question runs through all four lines: who saw the person before?
+
+**A different person.** In *Ch-Ch-Changes* a man shot himself by accident, through the prefrontal cortex. Pierce says that he was violent, is docile now, and is "a completely different person" [fictional]{.evidence key="c38"} ([transcript of Ch-Ch-Changes](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e01)). *Too strong.* A weaker line fits: "By what is told of him, he is calmer than before."
+
+**He never changed.** After the trial Pierce hears him say "You were all so gullible", in what seems to be a hallucination. He concludes that the man never changed [fictional]{.evidence key="c39"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e01)). *Not supported.* A line that perhaps nobody said shows nothing. Better evidence for either claim would be informants with nothing to gain, who saw him in many situations and told it before anybody knew of a trial.
+
+**A name for a soldier's signs.** In *Wounded* a soldier keeps her thumb in her mouth and shows no fear. By her husband's account, she began to go with other men after she came back from the war. She is said to have Klüver-Bucy syndrome, from encephalitis by herpes virus type 2 [fictional]{.evidence key="c40"} ([transcript of Wounded](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e09)). Such signs after such an encephalitis *fit the evidence* of [section 5](#c5-kluver). The type is the unusual part: in adults over 90% of herpes simplex encephalitis is type 1 [established]{.evidence key="c37"} ([a review of herpes simplex encephalitis](https://doi.org/10.3390/biology15181648)).
+
+**The syndrome as an argument.** In court a lawyer names her syndrome to discredit her [fictional]{.evidence key="c41"} ([same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e09)). *Not supported.* A syndrome does not say whether what a person tells is true.
+
+## To read later {#to-read-later}
+
+**Capstone, week 8.** Write one question with its first two sources. For example: "Does a stopping time predict what people do in daily life?" One of the sources of section 2 is a place to start.
+
+**For your dossier.** Find one study of a person or a group after frontal damage. Note three things: who told of the change, what was known of the time before, and what the comparison was.
+
+## Common errors {#common-errors}
+
+- **"He knows the rule, so he does it wrong on purpose."** In the model a rule can be known and give little help. Then the habit wins, and the person can still say the rule.
+- **"She failed more stops, so her brake is slower."** Or her acts are faster. Compute the stopping time before you speak of the brake.
+- **"He took the losing decks, so his frontal lobe is damaged."** Many healthy people take them too.
+- **"His tests are normal, so nothing is wrong."** The man of the opening had superior measured intelligence, and for eight years he could not meet his duties.
+
+## A frequent question {#a-frequent-question}
+
+**"Is it not just a lack of willpower?"** Willpower is a word for the result, not for a cause. It says that an act was not held back. It does not say why: perhaps a weak rule, a slow brake, a strong pull, or an early win that was not unlearned. The man of the opening was taken for someone who pretends, and tissue was missing low in both his frontal lobes. What helps differs too: a note in sight, a pause, a habit practised.
+
+## Exercises
+
+- **Compute what control does:** [Exercise 1 on the exercise page](l15_exercises_executive_function_personality.qmd#exercise-1-basic), by way of the pharmacy; [Exercise 2 on the exercise page](l15_exercises_executive_function_personality.qmd#exercise-2-intermediate), ten presses; [Exercise 3 on the exercise page](l15_exercises_executive_function_personality.qmd#exercise-3-intermediate), three people in one task; and [Step 1 of the lab](l15_lab_executive_function_personality.md#step-1-a-rule-that-helps-a-rule-that-does-not), [Step 2 of the lab](l15_lab_executive_function_personality.md#step-2-measure-a-brake-that-nobody-sees) and [Step 3 of the lab](l15_lab_executive_function_personality.md#step-3-break-the-brake).
+- **Analyze a choice whose losses are rare:** [Exercise 4 on the exercise page](l15_exercises_executive_function_personality.qmd#exercise-4-intermediate), a week with no fine; [Exercise 5 on the exercise page](l15_exercises_executive_function_personality.qmd#exercise-5-intermediate), what each study shows; and [Exercise 1 of the lab](l15_lab_executive_function_personality.md#exercise-1-what-617-healthy-people-take) and [Exercise 2 of the lab](l15_lab_executive_function_personality.md#exercise-2-a-line-that-calls-people-impaired).
+- **Tell apart executive function, the frontal lobes and intelligence, a test and a day:** [Exercise 6 on the exercise page](l15_exercises_executive_function_personality.qmd#exercise-6-intermediate), good tests, six errands; and Exercises 3 and 5 there.
+- **Explain a change of personality:** [Exercise 7 on the exercise page](l15_exercises_executive_function_personality.qmd#exercise-7-intermediate), compared with whom; [Exercise 8 on the exercise page](l15_exercises_executive_function_personality.qmd#exercise-8-intermediate), a mouth, a dog, a name; and [Exercise 9 on the exercise page](l15_exercises_executive_function_personality.qmd#exercise-9-advanced), the case file.
+- **Evaluate a claim about control, character or brain damage:** [Exercise 10 on the exercise page](l15_exercises_executive_function_personality.qmd#exercise-10-advanced), the shop that cancels late; Exercises 3, 5, 6 and 9 there; and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Executive function** | a goal needs steering | hold, stop, switch: related abilities, not the same as intelligence |
+| **Margin** | a rule against a habit | $m=s+r-q$; when both ask for the same answer, $m=s+r+q$ |
+| **Probability of the rule's answer** | the margin is known | $P=\frac{1}{1+e^{-m}}$; a margin under 0 gives less than one half |
+| **Stopping time** | some stops fail and some do not | $T=t_k-D$, with $k$ the share of failed stops times the number of presses |
+| **Share of failed stops** | someone fails more stops | a slower brake or a faster act; waiting lowers it with the same brake |
+| **Mean of an option** | wins every time, loses now and then | $w-p\,c$; the first tries often do not show a rare loss |
+| **Losing decks** | a bad score in the card game | damage to the ventromedial prefrontal cortex, other damage, or none; one score does not say which |
+| **Prefrontal networks** | "frontal" is used for "executive" | a place and a job; good tests can go with hard days |
+| **Personality, trait** | someone "has changed" | how a person usually feels, thinks and acts; compared with the same person before |
+| **Informant** | a change is told | someone who knows the person well; ask the person too |
+| **Personality change after brain injury** | after an injury | common; which damage gives which change is not settled |
+| **Klüver-Bucy syndrome** | damage to the temporal lobes, usually on both sides | a set of signs, rarely complete in people, with several causes |
+
+## Key points {#key-points}
+
+- Executive function is a set of related abilities, holding a rule, stopping, switching, that steer the others toward a goal. In the lesson's model a held rule helps its answer against a habit that asks for another: when the help is smaller than what the habit has over the skill, the habit usually wins, though the person can still say the rule.
+- In the race model an act is held back if stopping finishes first. When some stops fail and some do not, the stopping time is estimated from the presses, the delay and the share of failed stops; that share alone does not say whether the brake was slow or the act fast.
+- An option that wins on most tries can lose on average, when its rare losses are large. As a group, people with damage to the ventromedial prefrontal cortex take more from the losing decks; many healthy people like decks with rare losses too, so one person's bad score does not show such damage.
+- Executive function is not the same as the frontal lobes, nor as intelligence: it depends on networks, and a person can do well on the tests and still have great difficulty in daily life.
+- A change of personality is measured against the same person before, and it matters who tells it. After a brain injury it is common, and which damage gives which change is not settled; Klüver-Bucy syndrome is a set of signs seen after damage to the temporal lobes, usually on both sides, and it can have several causes.
+- When someone acts unlike before, ask what changed, when, who says so and what else changed: neither "the frontal lobe" nor "weak character" is an explanation by itself.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Executive functions:** [Executive functions](https://doi.org/10.1146/annurev-psych-113011-143750), a review of the three jobs of section 1.
+- **The stop signal:** [A consensus guide to capturing the ability to inhibit actions and impulsive behaviors in the stop-signal task](https://doi.org/10.7554/eLife.46323), the race and its conditions.
+- **Prefrontal networks:** [The role of PFC networks in cognitive control and executive function](https://doi.org/10.1038/s41386-021-01152-w), the networks behind section 4.
+- **Personality change after brain injury:** [Personality change after traumatic brain injury: a systematic review and meta-analysis](https://doi.org/10.1007/s00415-026-14028-0), how common it is and how it is defined.
+- **Klüver-Bucy syndrome:** [The Klüver-Bucy Syndrome](https://doi.org/10.1159/000475721), its signs in monkeys and in people.

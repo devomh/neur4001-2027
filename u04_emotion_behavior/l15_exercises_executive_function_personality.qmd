@@ -1,0 +1,706 @@
+---
+title: "Executive Function and Personality: exercises"
+unit: "IV"
+lesson: 15
+type: exercises
+tags: [executive function, stop signal, stopping time, prefrontal cortex, decision-making, personality change, Klüver-Bucy syndrome, meningioma]
+difficulty: introductory
+---
+
+# Executive Function and Personality: exercises
+
+> **Concept page:** [Executive Function and Personality: Holding, Stopping, Choosing](l15_concept_executive_function_personality.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, the shops and the numbers are invented, except where a study or a published case is linked.
+
+**Margin** ([section 1 of the concept page](l15_concept_executive_function_personality.qmd#c1-rule)). The *margin* $m$ is the skill $s$, plus the help of the rule $r$, minus the pull of the habit $q$. The probability $P$ of the answer that the rule asks for follows Lesson 14's curve, with a sharpness of 1:
+
+$$
+m = s + r - q, \qquad P = \frac{1}{1 + e^{-m}}
+$$
+
+When habit and rule ask for the same answer, the habit helps: $m = s + r + q$.
+
+**Stopping time** ([section 2 of the concept page](l15_concept_executive_function_personality.qmd#c2-race)). The stop signal comes with a *delay* $D$ after the arrow. Let $k$ be the share of failed stops times the number of presses, and $t_k$ the $k$-th fastest press. Then
+
+$$
+T = t_k - D
+$$
+
+This needs some stops that fail and some that do not. The $k$-th fastest press is the last one that escaped: the stop ends between it and the next, and we take it.
+
+**Mean of an option** ([section 3 of the concept page](l15_concept_executive_function_personality.qmd#c3-decks)). An option wins $w$ on every try, and also loses $c$ with probability $p$. Its mean is
+
+$$
+w - p\,c
+$$
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the claim itself fits the evidence.
+- **Not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *established* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Rule and habit
+
+#### Exercise 1 (Basic)
+
+**By way of the pharmacy.** Lena (invented) drives home by habit, and the habit has a strength of 6. Today she must turn off at the pharmacy. Her skill for this turn is 3, and the errand, kept in mind, adds 5.
+
+**(a)** What is the margin at the crossing? What is the probability that she turns off?
+
+**(b)** Now a phone call comes before the crossing, and the errand adds only 2. Find the margin and the probability again.
+
+**(c)** How much must the errand add for a probability of one half?
+
+**(d)** After the call, a note on the wheel adds 2 more. What is the probability now?
+
+**(e)** Another day the pharmacy lies on her way home. Why does nobody notice a weak rule then?
+
+**(f)** Judge: "She drove past it: she had forgotten that she needed the medicine."
+
+::: {.solucion}
+**Answer:** (a) $m = +2$, about $0.88$; (b) $m = -1$, about $0.27$; (c) $3$; (d) about $0.73$; (e) habit and errand ask for the same turn; (f) not supported.
+
+**(a)** The skill and the errand push toward the pharmacy, and the habit pulls the other way:
+
+$$
+\begin{aligned}
+m &= 3 + 5 - 6 \\
+&= 2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+P &= \frac{1}{1 + e^{-2}} \\[6pt]
+&\approx 0.88
+\end{aligned}
+$$
+
+**(b)** Only the help of the errand has changed, from 5 to 2:
+
+$$
+\begin{aligned}
+m &= 3 + 2 - 6 \\
+&= -1
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+P &= \frac{1}{1 + e^{1}} \\[6pt]
+&\approx 0.27
+\end{aligned}
+$$
+
+**(c)** The probability is one half when the margin is 0, since $e^{0} = 1$. So
+
+$$
+\begin{aligned}
+3 + r - 6 &= 0 \\
+r &= 3
+\end{aligned}
+$$
+
+**(d)** The help is now $2 + 2 = 4$:
+
+$$
+\begin{aligned}
+m &= 3 + 4 - 6 \\
+&= 1
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+P &= \frac{1}{1 + e^{-1}} \\[6pt]
+&\approx 0.73
+\end{aligned}
+$$
+
+**(e)** Habit and errand ask for the same turn. The habit now helps, $m = s + r + q$, so she arrives at the pharmacy even when the errand adds little.
+
+**(f) Not supported.** Asked at the crossing, she may well say that she needs the medicine. In the model, the errand gave too little help at that moment. "She knows it" does not mean "it helps her now".
+
+[Step 1 of the lab](l15_lab_executive_function_personality.md#step-1-a-rule-that-helps-a-rule-that-does-not) lets you change these strengths in code.
+:::
+
+## Stopping
+
+#### Exercise 2 (Intermediate)
+
+**Ten presses.** A woman (invented) presses a key at each arrow. Here are ten presses with no stop signal, in ms, from the fastest to the slowest:
+
+$$
+320,\ 350,\ 370,\ 400,\ 420,\ 440,\ 490,\ 530,\ 580,\ 660
+$$
+
+On other trials the stop signal comes 140 ms after the arrow, and 3 stops in 10 fail.
+
+**(a)** What is her stopping time?
+
+**(b)** The brake stays the same, and the signal comes at 220 ms. How many of the ten presses would escape?
+
+**(c)** What mean does the model predict for the presses that escape in (a)? On the trials with a signal, the presses that escaped were measured: their mean is 352 ms. Compare it with the mean of all ten presses. May the time of (a) be computed? And if the measured mean were 476 ms?
+
+**(d)** Judge: "At 220 ms she fails twice as often: her brake got worse."
+
+::: {.solucion}
+**Answer:** (a) $230$ ms; (b) 6 of the ten; (c) about $347$ ms; with $352$ ms yes, with $476$ ms no; (d) not supported.
+
+**(a)** Three stops in ten fail, so $k = 3$. The third fastest press took 370 ms. The delay is taken away, because the brake can only start at the signal:
+
+$$
+\begin{aligned}
+T &= 370 - 140 \\
+&= 230
+\end{aligned}
+$$
+
+The 370 ms are the time of a press. They are counted from the arrow, and the stopping time is counted from the signal.
+
+**(b)** The stop now ends later:
+
+$$
+\begin{aligned}
+220 + 230 &= 450
+\end{aligned}
+$$
+
+Six presses are faster than 450 ms: 320, 350, 370, 400, 420 and 440. So 6 of the ten escape.
+
+**(c)** In (a) the three fastest presses escape. Their mean is
+
+$$
+\begin{aligned}
+\frac{320 + 350 + 370}{3} &\approx 347
+\end{aligned}
+$$
+
+The mean of all ten presses is
+
+$$
+\begin{aligned}
+\frac{320 + 350 + 370 + 400 + 420 + 440 + 490 + 530 + 580 + 660}{10} &= 456
+\end{aligned}
+$$
+
+In a race, the presses that escape are the fast ones. The stopping time should not be estimated when they are slower than the presses with no signal [established]{.evidence key="c06"} ([a consensus guide](https://doi.org/10.7554/eLife.46323)).
+
+- **352 ms** is under 456 ms, and near the 347 ms that the model predicts. The time may be computed.
+- **476 ms** is over 456 ms. The race does not describe these presses, so the time of (a) may not be computed.
+
+**(d) Not supported.** In (b) the brake is the same, 230 ms. The signal came later, so more presses were over before the stop ended.
+
+[Step 2 of the lab](l15_lab_executive_function_personality.md#step-2-measure-a-brake-that-nobody-sees) measures a brake in the same way, with code.
+:::
+
+#### Exercise 3 (Intermediate)
+
+**Three people, one task.** Ana, Beto and Carla (invented) do the stop task. For all of them the signal comes at 200 ms.
+
+| | Mean press (ms) | Failed stops | That share of the presses falls under (ms) |
+|---|---|---|---|
+| Ana | 470 | 50% | 460 |
+| Beto | 410 | 50% | 400 |
+| Carla | 560 | 20% | 460 |
+
+The last column is read like this: 50% of Ana's presses are faster than 460 ms, and 20% of Carla's.
+
+**(a)** What are the three stopping times?
+
+**(b)** Who has the fastest brake? Why does Beto fail as often as Ana?
+
+**(c)** How does Carla fail so seldom?
+
+**(d)** Judge each sentence. For the third, use this result: in 27 studies taken together, what people say of their own impulsiveness and what laboratory tasks show were related only weakly, with a correlation of 0.097 [supported]{.evidence key="c09"} ([a meta-analysis](https://doi.org/10.1016/j.cpr.2011.06.001)).
+
+- **(1)** "Ana and Beto have the same problem."
+- **(2)** "Carla has the best control."
+- **(3)** "Ana's brake is slow, so she buys on impulse."
+
+::: {.solucion}
+**Answer:** (a) $260$, $200$ and $260$ ms; (b) Beto; he presses faster; (c) her presses are slow, perhaps because she waits; (d) not supported, too strong, not supported.
+
+**(a)** The press time in the last column, minus the delay:
+
+$$
+\begin{aligned}
+460 - 200 &= 260 && \text{Ana} \\
+400 - 200 &= 200 && \text{Beto} \\
+460 - 200 &= 260 && \text{Carla}
+\end{aligned}
+$$
+
+**(b)** Beto has the fastest brake, 200 ms. He also presses faster: a mean of 410 ms against Ana's 470. His brake ends 60 ms sooner than hers, and his presses are 60 ms faster on average, so as many escape.
+
+**(c)** Her presses are slow, perhaps because she waits. Their mean is 560 ms, and most of them are not over when the stop ends. Her brake is no faster than Ana's: both take 260 ms.
+
+**(d)** The three verdicts:
+
+- **(1) Not supported.** The share of failed stops is the same, 50%, and it comes from two things: a slower brake in Ana, a faster act in Beto.
+- **(2) Too strong.** "She fails the fewest stops, with slow presses and a brake no faster than Ana's."
+- **(3) Not supported.** Tasks and what people say of themselves hardly go together, and nobody asked Ana about her purchases. A task is not a life.
+:::
+
+## Rare losses
+
+#### Exercise 4 (Intermediate)
+
+**A week with no fine.** Nina (invented) has two places to park. The street saves her 5 dollars each day, and it brings a fine of 80 dollars one day in ten, at random. The lot saves her 1 dollar each day, with no fine.
+
+**(a)** What is the mean of each choice, for a day?
+
+**(b)** After seven days with no fine, what has each choice saved? How probable is such a week in the street?
+
+**(c)** Take the rule of [section 2 of the concept page of Lesson 14](l14_concept_emotion_motivation_reward.qmd#c2-error): each day the value moves by a share of the surprise. The value of the street starts at 0, and the rate is one half. What is its value after three days with no fine? What does the learner not know?
+
+**(d)** Judge: "A week with no fine: the street is the better choice."
+
+::: {.solucion}
+**Answer:** (a) $-3$ and $+1$ dollars, so the lot is better; (b) $35$ and $7$ dollars, about $0.48$; (c) $4.375$; that a fine exists; (d) not supported.
+
+**(a)** The street wins 5 on every day, and loses 80 with probability $\frac{1}{10}$:
+
+$$
+\begin{aligned}
+5 - \frac{1}{10} \cdot 80 &= 5 - 8 \\
+&= -3
+\end{aligned}
+$$
+
+The lot has no loss, so its mean is $+1$. The lot is better.
+
+**(b)** The street has saved $7 \cdot 5 = 35$ dollars, and the lot $7 \cdot 1 = 7$. A day has no fine with probability $0.9$. For seven such days:
+
+$$
+\begin{aligned}
+0.9^{7} &\approx 0.48
+\end{aligned}
+$$
+
+**(c)** Each day with no fine gives 5:
+
+$$
+\begin{aligned}
+0 + \frac{1}{2} \cdot (5 - 0) &= 2.5 && \text{day 1} \\[6pt]
+2.5 + \frac{1}{2} \cdot (5 - 2.5) &= 3.75 && \text{day 2} \\[6pt]
+3.75 + \frac{1}{2} \cdot (5 - 3.75) &= 4.375 && \text{day 3}
+\end{aligned}
+$$
+
+The learner does not know that a fine exists. It learns from what came, and no fine has come yet.
+
+**(d) Not supported.** Such a week comes about half of the time with this losing option. The week shows what came, and the mean also counts the fine that has not come.
+:::
+
+#### Exercise 5 (Intermediate)
+
+**What does each study show?** Four studies used the card game of [section 3 of the concept page](l15_concept_executive_function_personality.qmd#c3-decks), where two decks win in the long run and two lose. *Ventromedial* means low and near the midline.
+
+| Study | Who | Result |
+|---|-----|-------|
+| **A** ([study](https://doi.org/10.1016/0010-0277(94)90018-3)) | people with damage to the ventromedial prefrontal cortex, and a comparison group | only the first seemed guided by what comes at once, and not by what comes later [supported]{.evidence key="c10"} |
+| **B** ([study](https://doi.org/10.1080/13854040802396586)) | people with frontal damage that reaches this place; a small group whose frontal damage does not; healthy people | both damaged groups took more cards from the losing decks than the healthy one [supported]{.evidence key="c14"} |
+| **C** ([study](https://doi.org/10.1037/a0029929)) | healthy people, in eight sets of data | they often prefer the decks with rare losses, and differ much among themselves [supported]{.evidence key="c12"} |
+| **D** ([study](https://doi.org/10.1093/cercor/bhh108)) | people with damage to this place; others with damage to the side of the frontal lobe; a comparison group | both kinds of damage lowered the score; after the first, and not the second, a difficulty in learning anew seemed to explain most of it [supported]{.evidence key="c13"} |
+
+Study D also gave a second test: learning anew when the good option changes.
+
+**(a)** For each study, who is compared with whom?
+
+**(b)** Name three reasons, from different studies, for one person's bad score. What can each study not say of one person?
+
+**(c)** What would study B have to find for a group's low score to point to one part of the frontal lobe? What would stay open?
+
+**(d)** Judge each sentence:
+
+- **(1)** from A: "The ventromedial prefrontal cortex is the decision center."
+- **(2)** from B: "A bad score does not say which part of the frontal lobe is damaged."
+- **(3)** from C: "Healthy people choose by the mean."
+- **(4)** from D: "People with this damage cannot think of the future."
+
+::: {.solucion}
+**Answer:** (a) in the table; (b) for example, damage there, damage elsewhere in the frontal lobe, a liking for rare losses; (c) a low score in the first group alone; (d) too strong, fits the evidence, not supported, too strong.
+
+**(a) and (b)** Each study compares groups, and leaves something open about one person:
+
+| Study | Compared | What it does not say of one person |
+|---|-----|-----|
+| **A** | damage there, against a comparison group (the article's summary does not say who they were) | that this damage is there |
+| **B** | damage there, frontal damage elsewhere, none | where the damage is |
+| **C** | healthy people only: nobody has damage | that rare losses are the reason |
+| **D** | damage there, damage to the side of the frontal lobe, a comparison group; two tasks | that slow learning anew is the reason |
+
+Reasons for one person's bad score are, for example: damage there (A); damage elsewhere in the frontal lobe (B); a liking for rare losses, with no damage (C); slow learning anew (D). A difference between groups is not a test of one person.
+
+**(c)** That the first group does worse than the other two, and that the second does no worse than healthy people. Three things would stay open:
+
+- **Places outside the frontal lobe.** People with damage to both amygdalae did badly in this game too [supported]{.evidence key="c15"} ([a study of both places](https://doi.org/10.1523/JNEUROSCI.19-13-05473.1999)).
+- **Healthy people** who score low.
+- **One person's score,** since a group's mean is not each person's score.
+
+**(d)** The four verdicts:
+
+- **(1) Too strong.** "These choices depended, at least in part, on something there."
+- **(2) Fits the evidence.** Both groups did badly, with damage in different parts.
+- **(3) Not supported.** They often prefer the decks with rare losses, and one of these loses in the long run.
+- **(4) Too strong.** "As a group they choose badly in this game, and a difficulty in learning anew may explain much of it."
+
+[Exercise 2 of the lab](l15_lab_executive_function_personality.md#exercise-2-a-line-that-calls-people-impaired) draws a line through healthy people's scores.
+:::
+
+## Tests and daily life
+
+#### Exercise 6 (Intermediate)
+
+**Good tests, six errands.** After a head injury Pablo, 34 (invented), loses two jobs: he comes late and leaves things half done. These are his $z$ scores:
+
+| Test | $z$ |
+|---|---|
+| intelligence | $1.1$ |
+| naming the ink | $-0.3$ |
+| holding a list | $-0.6$ |
+| six errands in 20 minutes, in the order he likes | $-2.7$ |
+
+**(a)** By the rule of [section 2 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms), a score is lost at $-2$ or under, and preserved at $-1$ or over. What is lost, and what is preserved?
+
+**(b)** What do the errands ask for that the other three tests do not?
+
+**(c)** By the model of [section 1 of the concept page](l15_concept_executive_function_personality.qmd#c1-rule), give two aids for his mornings, and say what each one adds.
+
+**(d)** Judge each sentence:
+
+- **(1)** "His tests are normal, so he does not want to work."
+- **(2)** "He failed the errands, so his frontal lobes are damaged."
+- **(3)** "He is intelligent, so his executive function is intact."
+
+::: {.solucion}
+**Answer:** (a) lost: the errands; preserved: the other three; (b) to set the order, to begin and to change task on his own; (c) for example, an alarm, and the same order every day; (d) not supported, too strong, not supported.
+
+**(a)** The errands are at $-2.7$, under $-2$: lost. The others, $1.1$, $-0.3$ and $-0.6$, are over $-1$: preserved.
+
+**(b)** In the errands he has to set the order, to begin, and to change task on his own. In the other three, the examiner says what to do and when. The errands are *open-ended* tasks, as in [section 4 of the concept page](l15_concept_executive_function_personality.qmd#c4-tests). Three people with injuries that involved the prefrontal cortex scored well in perception, language and intelligence, and had severe difficulties with tasks of this kind [supported]{.evidence key="c19"} ([a study of three people](https://doi.org/10.1093/brain/114.2.727)).
+
+**(c)** Two examples:
+
+- **An alarm for each task,** or a list in sight. It adds help for the rule: a larger $r$ at the moment when it is needed.
+- **The same order every day.** It adds practice, so more skill: a larger $s$.
+
+**(d)** The three verdicts:
+
+- **(1) Not supported.** One of his tests is not normal: the errands are clearly low. A normal score in the others is not a normal day.
+- **(2) Too strong.** "Frontal damage is one possible cause, to be looked for." These are not tests of a place: a review of three executive tests did not support a one-to-one relationship between executive functions and the frontal lobes [supported]{.evidence key="c17"} ([a meta-analytic review](https://doi.org/10.1007/s11065-006-9002-x)).
+- **(3) Not supported.** Executive functions are not the same as general intelligence [supported]{.evidence key="c03"} ([a review](https://doi.org/10.1016/j.cortex.2016.04.023)). And one of his tests of executive function, the errands, is lost.
+:::
+
+## When a person changes
+
+#### Exercise 7 (Intermediate)
+
+**Compared with whom?** Omar (invented) had a head injury in an accident a year ago. His sister rates him from 0 to 10, as he was before and as he is now. He rates himself too.
+
+| Trait | Sister: before | Sister: now | Omar: before | Omar: now |
+|---|---|---|---|---|
+| sociable | 3 | 3 | 4 | 4 |
+| calm | 8 | 4 | 8 | 7 |
+| careful | 7 | 4 | 7 | 6 |
+
+In people of his age, each trait has a mean of 6 and a standard deviation of 2.
+
+**(a)** By his sister's ratings, what is the change in each trait? What is his $z$ now?
+
+**(b)** Which trait is the lowest now? Which one changed the most? Why do the two answers differ?
+
+**(c)** He and his sister do not agree. Give two reasons, and a way to know more.
+
+**(d)** He also sleeps badly, takes a new medicine and has had no job since. What does this do to the sentence "the injury changed him"?
+
+**(e)** Judge: "He is another person."
+
+::: {.solucion}
+**Answer:** (a) changes $0$, $-4$ and $-3$; $z$ now $-1.5$, $-1$ and $-1$; (b) sociable; calm; (c) below; (d) it may be true and not the whole; (e) too strong.
+
+**(a)** The change is now minus before. The $z$ score is now minus the mean of his age, divided by the standard deviation:
+
+| Trait | Change | $z$ now |
+|---|---|---|
+| sociable | ${3 - 3 = 0}$ | ${(3 - 6)/2 = -1.5}$ |
+| calm | ${4 - 8 = -4}$ | ${(4 - 6)/2 = -1}$ |
+| careful | ${4 - 7 = -3}$ | ${(4 - 6)/2 = -1}$ |
+
+**(b)** The lowest is sociable. The one that changed the most is calm. The $z$ score compares him with other people, and the change compares him with himself. By his sister, he was no more sociable before the injury.
+
+**(c)** Two reasons, for example:
+
+- A person may be little aware of his own change. By the ratings of people who know them, a lack of insight was more frequent in seven people with damage to both ventromedial prefrontal regions than in people with damage outside the prefrontal cortex [supported]{.evidence key="c29"} ([a study with informants](https://doi.org/10.1207/S1532694205Barrash)).
+- His sister remembers the time before with today's worries.
+
+To know more, ask a third person who knew him before and knows him now. One informant is not yet the fact.
+
+**(d)** The sentence may be true, and not the whole. Bad sleep, a new medicine and a life with no job can each change how he acts.
+
+**(e) Too strong.** "By his sister, he is less calm and less careful than before; he is as sociable as he was."
+:::
+
+#### Exercise 8 (Intermediate)
+
+**A mouth, a dog, a name.** Teresa, 52 (invented), had an encephalitis, an inflammation of the brain, by the herpes virus some weeks ago. Since then
+
+- she puts pens and soap in her mouth
+- she picks up each object on the table, again and again
+- she strokes a dog that growls
+- she sees well, and cannot say what a comb is until she holds it
+- she does not remember this morning's visit
+
+**(a)** Name each sign. When an earlier lesson taught it, say which one.
+
+**(b)** Fill in the four levels: symptoms and signs, syndrome, etiology, mechanism. Write "open" where it is.
+
+**(c)** A published case: a man of 64 with an old stroke in the left temporal lobe had, after a seizure, some signs of this syndrome, among them putting things in his mouth, and did not recognize his family. All this went away soon after a medicine against seizures [supported]{.evidence key="c33"} ([the case report](https://doi.org/10.7759/cureus.31696)). What does this case add to "damage to both temporal lobes, for good"?
+
+**(d)** Judge each sentence:
+
+- **(1)** "Now we see what she is really like."
+- **(2)** "Her amygdala is damaged: that explains it all."
+
+::: {.solucion}
+**Answer:** (a) and (b) below; (c) the signs can come with damage seen on one side only, and they can pass; (d) not supported, too strong.
+
+**(a)** In the order of the list:
+
+| What she does | Sign | Taught in |
+|-----|-----|---|
+| pens and soap in her mouth | exploring with the mouth | this lesson |
+| each object, again and again | touching all that is in sight | this lesson |
+| strokes a dog that growls | little fear | [Lesson 14](l14_concept_emotion_motivation_reward.qmd#c1-parts) |
+| knows the comb by touch, not by sight | visual agnosia | [Lesson 6](../u02_perception/l06_concept_recognition_prosopagnosia_capgras.qmd#c2-agnosia) |
+| this morning's visit is gone | amnesia for what is new | [Lesson 10](../u03_memory_language/l10_concept_amnesia_confabulation.qmd#c1-line) |
+
+**(b)** The four levels:
+
+| Level | Teresa |
+|---|-------|
+| **Symptoms and signs** | the five of (a) |
+| **Syndrome** | Klüver-Bucy syndrome, not complete, with amnesia |
+| **Etiology** | the encephalitis by the herpes virus |
+| **Mechanism** | open: disturbed networks of the temporal lobes |
+
+The full syndrome also has changes in eating and in sexual behavior. In people it is rare, and it is attributed to disturbed networks of the temporal lobes [established]{.evidence key="c30"} ([a review](https://doi.org/10.1159/000475721)). The syndrome is the name of the set of signs. It is not their cause.
+
+**(c)** The signs can come with damage seen on one side only, and they can pass. The seizure may have disturbed more of the brain than the scar of the old stroke.
+
+**(d)** The two verdicts:
+
+- **(1) Not supported.** These are signs of a disease that began some weeks ago. They say nothing about her character.
+- **(2) Too strong.** "Damage to the amygdala may explain the lack of fear." The agnosia and the amnesia point to more places. And in monkeys, some changes were less marked when the lesion of the amygdala spared the fibers that pass through it, so the cut fibers probably added to the changes after a removal [supported]{.evidence key="c32"} ([a study in monkeys](https://doi.org/10.1046/j.1460-9568.1999.00854.x)).
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**Case file: a woman who lost interest.** This is a published case ([the published report](https://doi.org/10.4103/jfmpc.jfmpc_157_17); open it last, it gives the results away). A woman of 45, with no known illness before, withdraws from people. She is tired, sleeps much, and loses interest in her work and her family [supported]{.evidence key="c34"} (the same report).
+
+A change of personality within weeks or months is a reason to see a doctor; this page diagnoses nobody.
+
+**(1)** Commit to one hypothesis in writing, and say which result would change it:
+
+- **(i)** a depression
+- **(ii)** a disease of the brain
+- **(iii)** her situation
+
+Then open the three results one at a time. After each one, decide what it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: six months later"}
+After six months she behaves in ways that are not hers. She can no longer take care of herself, and she forgets. She has had no head injury and takes no drugs, and nobody in her family has had a psychiatric illness (the same report).
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks for (ii): a new change that grows, now with forgetting. (i) and (iii) stay possible.
+:::
+
+::: {.solucion title="Result 2: the examination"}
+She knows the day and the place. Her attention and her judgment are poor. In a short test of cognition she has 21 points of 30. The neurological examination is normal, but at the back of both eyes the optic nerve is swollen [supported]{.evidence key="c35"} (the same report). Such a swelling comes from raised pressure in the head [established]{.evidence key="c43"} ([a review](https://doi.org/10.1212/cont.0000000000001556)). The way of the optic nerve is in [section 2 of the concept page of Lesson 5](../u02_perception/l05_concept_visual_pathways_perception.qmd#c2-path).
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks strongly for (ii): a depression does not swell the optic nerves, and neither does a hard situation.
+:::
+
+::: {.solucion title="Result 3: the scan"}
+A scan shows a mass at the front, on both sides, 5.5 cm at its widest, that presses on the brain next to it. It is a meningioma [supported]{.evidence key="c36"} (the same report). A meningioma is a tumor of the brain's coverings, usually benign and slow to grow [supported]{.evidence key="c42"} ([a review](https://doi.org/10.3390/biomedicines9030319)).
+
+**For which hypothesis does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks for (ii): there is a mass, and it presses on the brain.
+:::
+
+After the three results, answer the rest.
+
+**(2)** Why could so large a mass leave the rest of the examination normal?
+
+**(3)** The mass was removed, and the symptoms resolved (the same report). Is this more than a scan alone? What else could explain that she got better?
+
+**(4)** Fill in the four levels: symptoms and signs, syndrome, etiology, mechanism. Write "open" where it is.
+
+**(5)** Judge each sentence:
+
+- **(a)** "It was a depression, and the tumor was a coincidence."
+- **(b)** "Whoever loses interest in work should have a brain scan."
+- **(c)** "It was her frontal lobe that lost interest."
+
+::: {.solucion}
+**Answer:** (1) open: what counts is that the results could change it; (2) slow growth, and an examination that asks for other things; (3) more than a picture, but one case; (4) in the table; (5) not supported, too strong, too strong.
+
+**(2)** Such tumors usually grow slowly. And the neurological examination asks for moving, feeling and reflexes, not for interest or plans.
+
+**(3)** Yes. The scan shows only that there was a mass while she was changed. Here the symptoms also ended after the mass was taken away: more than a picture. Still, it is one case with no comparison, and time, care and rest may have helped.
+
+**(4)** The four levels:
+
+| Level | The woman |
+|---|-------|
+| **Symptoms and signs** | withdrawal, no interest, tiredness and much sleep, changed behavior, forgetting, poor attention and judgment, swollen optic nerves |
+| **Syndrome** | an acquired change of personality and cognition |
+| **Etiology** | the meningioma |
+| **Mechanism** | open: the brain pressed next to the mass, the raised pressure |
+
+**(5)** The three verdicts:
+
+- **(a) Not supported.** The symptoms ended after the removal, and a depression does not explain the swollen nerves. The first name for a problem has to give way to new signs.
+- **(b) Too strong.** "A new change with signs like these is a reason to look." One case is not a rule for everybody who loses interest.
+- **(c) Too strong.** "The mass at the front probably had a part in her loss of interest." A person loses interest, not a lobe.
+:::
+
+## Judge a claim
+
+#### Exercise 10 (Advanced)
+
+**The shop that cancels late.** An online shop (invented) packs each order and sends it. Ten orders left these minutes after they were made:
+
+$$
+20,\ 25,\ 30,\ 35,\ 40,\ 45,\ 50,\ 60,\ 75,\ 90
+$$
+
+Customers who cancel do it 15 minutes after ordering, and 4 cancellations in 10 come too late. Nobody knows how long a cancellation takes to work.
+
+**(a)** Estimate it.
+
+**(b)** A second shop also gets its cancellations at 15 minutes, and 6 in 10 come too late. There are two explanations: every order leaves 10 minutes earlier than in the first shop; or cancelling takes 10 minutes longer. Show that both give 6 in 10. What would you ask the shop for?
+
+**(c)** The first shop now holds every order for 10 minutes before packing. How many of the ten cancellations fail now? Did cancelling get faster? What is the price?
+
+**(d)** Which of these words of [section 2 of the concept page](l15_concept_executive_function_personality.qmd#c2-race) can be used here, and which not: race, delay, stopping time, self-control?
+
+**(e)** Judge each sentence:
+
+- **(1)** "The second shop has the slower cancelling."
+- **(2)** "The second shop is impulsive."
+
+::: {.solucion}
+**Answer:** (a) $20$ minutes; (b) both give 6 in 10; ask for the times at which its orders leave with no cancellation; (c) $2$; no; each parcel leaves 10 minutes later; (d) the first three, not self-control; (e) not supported, not supported.
+
+**(a)** An order that leaves races against its cancellation. Four in ten escape, so take the fourth order, which leaves at 35 minutes, and take the delay away:
+
+$$
+\begin{aligned}
+T &= 35 - 15 \\
+&= 20
+\end{aligned}
+$$
+
+**(b)** Find where the cancellation ends, and count the orders that have left by then.
+
+- **Orders 10 minutes earlier.** They leave at 10, 15, 20, 25, 30, 35, 40, 50, 65 and 80. The cancellation still ends at $15 + 20 = 35$ minutes. Six have left: 10, 15, 20, 25, 30 and 35.
+- **Cancelling 10 minutes longer.** The orders leave as in the first shop. The cancellation ends at $15 + 30 = 45$ minutes. Six have left: 20, 25, 30, 35, 40 and 45.
+
+The share of failures is the same, so it cannot tell the two apart. Ask the second shop for the times at which its orders leave when there is no cancellation.
+
+**(c)** The ten orders now leave at 30, 35, 40, 45, 50, 55, 60, 70, 85 and 100 minutes, and the cancellation still ends at 35. Two have left, 30 and 35, so 2 of the ten fail. Cancelling did not get faster: it still takes 20 minutes. The price is that each parcel leaves 10 minutes later. Perhaps this is what Carla does in Exercise 3.
+
+**(d)** The first three fit. There is a race between sending and cancelling, a delay of 15 minutes, and a stopping time of 20. Self-control does not fit: the shop has no goal of its own to hold against a pull.
+
+**(e)** The two verdicts:
+
+- **(1) Not supported** by the share: its packing may be faster.
+- **(2) Not supported.** By (d), this is a word for people, and it explains nothing about a shop.
+
+In both cases, say only: "More of its cancellations come too late."
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**The habit added** (Exercise 1). "Skill, errand and habit are three strengths, so I add them."
+
+$$
+\begin{aligned}
+m &= 3 + 5 + 6 && \text{Incorrect: at the crossing the habit pulls the other way} \\
+&= 14
+\end{aligned}
+$$
+
+Right: the pull of the habit is taken away.
+
+$$
+3 + 5 - 6 = 2
+$$
+:::
+
+::: {.error-comun}
+**The mean press in place of the $k$-th** (Exercise 2). "Her mean press is 456 ms, so I take the delay from it."
+
+$$
+\begin{aligned}
+T &= 456 - 140 && \text{Incorrect: the mean press goes with a share near one half, not with 3 in 10} \\
+&= 316
+\end{aligned}
+$$
+
+Right: 3 stops in 10 fail, so take the third fastest press.
+
+$$
+370 - 140 = 230
+$$
+:::
+
+::: {.error-comun}
+**The fine left out** (Exercise 4). "The mean of the street is 5 dollars, since most days have no fine."
+
+$$
+\begin{aligned}
+5 - \frac{1}{10} \cdot 80 &= 5 && \text{Incorrect: the rare fine is left out}
+\end{aligned}
+$$
+
+Right: 5 dollars is the usual day, not the mean. The fine is rare and large, and the mean counts it with its probability.
+
+$$
+5 - \frac{1}{10} \cdot 80 = -3
+$$
+:::
+
+::: {.error-comun}
+**The lowest taken for the changed** (Exercise 7). "Sociable is the lowest, so sociable is what changed."
+
+Incorrect: the lowest $z$ compares Omar with other people. By his sister, he was as little sociable before.
+
+Right: compare him with himself. Calm changed the most, from 8 to 4.
+:::
+
+**Special case: every stop fails, or none does.** Then the formula gives no stopping time, only a limit. Take the presses and the delay of Exercise 2.
+
+- **If every stop fails,** the stop ends no earlier than the slowest press, 660 ms. The stopping time is at least $660 - 140 = 520$ ms.
+- **If none fails,** the stop ends no later than the fastest press, 320 ms. The stopping time is at most $320 - 140 = 180$ ms.
