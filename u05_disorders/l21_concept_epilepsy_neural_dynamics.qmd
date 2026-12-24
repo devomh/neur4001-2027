@@ -1,0 +1,475 @@
+---
+title: "Epilepsy and Neural Dynamics: When Activity Feeds Itself"
+unit: "V"
+lesson: 21
+type: concept
+tags: [epilepsy, seizures, EEG, photosensitivity, temporal lobe epilepsy, functional seizures, data leakage]
+difficulty: introductory
+duration: "75 mins"
+---
+
+This page explains seizures; it diagnoses nobody. With a question about an attack of your own or of someone near you, talk to a health professional. Change no medicine without the doctor.
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** a report of an attack: (a) tell apart a focal, a generalized, a provoked and a functional seizure, and a seizure from epilepsy; (b) separate symptom, syndrome, etiology and mechanism. *(Analyze)*
+- **Compute** with the models: (a) what the scalp shows of cells in step and out of step; (b) the line over which activity grows, and what a weaker brake or repeated flashes do. *(Apply)*
+- **Read** an EEG: (a) compute the strength of a rhythm, and name what else than the brain can raise it; (b) compute how probable a further seizure is after an EEG with or without discharges. *(Apply)*
+- **Evaluate** a machine that reads EEG: (a) find a leak between its training and its test; (b) say what its score allows, for new people and for a day of use. *(Evaluate)*
+- **Evaluate** a claim about seizures or epilepsy: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 19 ended with symptoms that no damage explains, and functional seizures are one of them. This lesson turns to the epileptic ones: activity of neurons that feeds itself and passes a line. It then asks how to see such activity in an EEG, and how to judge a machine that says it can.
+
+> **Practice:** [Lab — Epilepsy and Neural Dynamics](l21_lab_epilepsy_neural_dynamics.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u05_disorders/l21_lab_epilepsy_neural_dynamics.ipynb) ·
+> [Exercises with solutions](l21_exercises_epilepsy_neural_dynamics.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with the worked runs and part (a) of Step 2 of the lab where the page calls for them, and closes with the
+> **Key points**. The parts marked *Read later*, the closing sections from **To read later** on, the rest of the lab and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: a sign, a symptom and a sum. Answer before you open the box.
+
+1. From [Lesson 19](../u04_emotion_behavior/l19_concept_stress_anxiety_trauma_dissociation.qmd#c4-leg): a scan of a woman with a weak leg is normal. Does that show a functional weakness?
+2. From [Lesson 17](../u04_emotion_behavior/l17_concept_psychosis_hallucinations_belief.qmd#c1-levels): someone hears a voice that nobody else hears. Which illness is it?
+3. From [Lesson 2](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c3-sum): two inputs are each too weak to make a cell fire. When can they do it together?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. No. A positive sign shows it, such as a movement that is weak on request and strong by itself.
+2. One cannot say. Voices occur in many conditions, and in people with none.
+3. When the second comes before the first one's voltage has leaked away.
+:::
+
+## A cartoon and 685 children {#why-this-matters}
+
+A cartoon on Japanese television flashed red and blue, and 685 children visited a hospital [established]{.evidence key="c16"} ([a review of seizures set off by light and patterns](https://doi.org/10.1111/j.1528-1167.2005.31405.x)). The source counts visits, not seizures. Yet at most about 1 person in 4,000 can have a seizure from flashes, patterns or changes of color [established]{.evidence key="c15"} ([Visually sensitive seizures](https://doi.org/10.1111/epi.17175)).
+
+Why can light start a seizure, and why only in some?
+
+Commit first, in one line: **what differs in those who had a seizure, the light or the brain?** Section 1 comes back to your answer.
+
+This page has no flashing image, and nothing on it blinks.
+
+## 1. Activity that feeds itself
+
+### A seizure is an event, epilepsy a tendency {#c1-words}
+
+An **epileptic seizure** is a short time of signs or symptoms that come from abnormal activity of neurons in the brain, too much of it or too much in step [established]{.evidence key="c01"} ([the definition of 2005](https://doi.org/10.1111/j.0013-9580.2005.66104.x)). It is an event: it begins, and it ends. As in [Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd), a symptom is what the person notices, and a sign what an examiner finds.
+
+**Epilepsy** is not an event but a lasting tendency to have seizures. A person has it in any of three cases [established]{.evidence key="c02"} ([a practical clinical definition of epilepsy](https://doi.org/10.1111/epi.12550)):
+
+- at least two unprovoked seizures more than 24 hours apart, and those set off by a trigger such as flashes count;
+- one such seizure, and a risk of more of at least 60% over the next ten years;
+- a known epilepsy syndrome.
+
+A seizure is **provoked** when an acute disturbance brings it on, such as a severe change in the blood or the withdrawal of alcohol. It is kept apart from the unprovoked ones [established]{.evidence key="c10"} ([the definition of an acute symptomatic seizure](https://doi.org/10.1111/j.1528-1167.2009.02285.x)).
+
+::: {.callout-important title="One seizure is not yet epilepsy"}
+One seizure by itself does not signify epilepsy: up to 10% of people have one in their life [established]{.evidence key="c03"} ([WHO, Epilepsy](https://www.who.int/news-room/fact-sheets/detail/epilepsy)).
+:::
+
+Around 50 million people have epilepsy. It is not contagious. The stigma around it is often harder to overcome than the seizures [established]{.evidence key="c04"} ([the same page of the WHO](https://www.who.int/news-room/fact-sheets/detail/epilepsy)).
+
+### What the scalp adds up {#c1-step}
+
+The definition says "too much in step". What does that change in an EEG?
+
+The voltages of EEG come from potentials that inputs leave in many neurons in step [established]{.evidence key="c11"} ([a review of EEG source imaging](https://doi.org/10.3389/fneur.2019.00325)). An electrode is far from any single cell, so it shows a **sum**: at each moment, the waves of the cells added up. The **height** of the sum is its largest value.
+
+Take four invented cells. Each has the same wave, 1, 0, -1, 0, over four moments, and repeats it. Cells are **in step** when their waves rise and fall together.
+
+| Moment | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| **In step:** each of the four cells | 1 | 0 | -1 | 0 |
+| **the sum** | **4** | **0** | **-4** | **0** |
+| **One after another:** cell 1 | 1 | 0 | -1 | 0 |
+| cell 2, one moment later | 0 | 1 | 0 | -1 |
+| cell 3, two moments later | -1 | 0 | 1 | 0 |
+| cell 4, three moments later | 0 | -1 | 0 | 1 |
+| **the sum** | **0** | **0** | **0** | **0** |
+
+In step the sum is 4, 0, -4, 0, with a height of 4. One after another it is 0, 0, 0, 0: the waves cancel. Every cell does the same in both.
+
+![The waves of four cells (gray) and their sum (blue), in step on the left and one after another on the right.](assets/l21_step.svg){#fig-l21-step width="100%" fig-alt="Two columns over the moments 1 to 8. On the left, in step, four gray waves rise and fall together, and the blue sum under them swings between 4 and -4. On the right, one after another, each of the four gray waves is one moment behind the one above it, and the blue sum stays at 0."}
+
+The gray waves of the two columns have the same size. Only their timing differs, and with it the blue sum. So a rhythm in an EEG can grow tall because more cells are in step, without any of them doing more.
+
+How far single neurons fire in step in a seizure is another question, and its answer is debated. Recorded one by one in people with epilepsy, they fired very unevenly at the start and in the spread of a seizure, and nearly uniformly at its end [contested]{.evidence key="c12"} ([Single-neuron dynamics in human focal epilepsy](https://doi.org/10.1038/nn.2782)).
+
+### A loop with a line {#c1-loop}
+
+Neurons excite each other, so activity feeds itself: it is part of its own cause. Inhibition takes from it. Whether a push dies out or grows depends on which of the two wins.
+
+The lesson's model, an invented one, has two numbers. The **gain** $g$ says how many times the activity comes back at the next step. The **brake** $b$ says how much is taken from it:
+
+$$A_{\text{next}} = gA - b$$
+
+The activity is never under 0. A **kick** from outside, if there is one, is added after that, and the result is cut at 100, the ceiling.
+
+There is an activity at which nothing changes. There, what the loop adds is what the brake takes:
+
+$$
+\begin{aligned}
+gA - b &= A \\[6pt]
+(g - 1)\,A &= b \\[6pt]
+A &= \frac{b}{g - 1}
+\end{aligned}
+$$
+
+For a gain over 1 this is the **line**. Over it the activity grows, under it it falls, on it it stays. The reason: one step changes the activity by $(g - 1)A - b$. With a gain over 1 that is more than 0 when $A$ is over $\frac{b}{g - 1}$, and less than 0 when $A$ is under it.
+
+Take a gain of $g = 2$ and a brake of $b = 10$: at each step, twice the activity minus 10. The line is $\frac{10}{2 - 1} = 10$. Now push the loop once and let it go.
+
+- **A push to 8,** under the line. Twice 8 is 16, minus 10 is 6. Twice 6 is 12, minus 10 is 2. Twice 2 is 4, minus 10 is under 0, so 0.
+- **A push to 12,** over it. Twice 12 is 24, minus 10 is 14. Then 18, 26, 42, 74. Twice 74 is 148, minus 10 is 138, so the ceiling, 100.
+
+Then make the brake weaker, $b = 6$. The line falls to $\frac{6}{2 - 1} = 6$. The push to 8 is the same as before, but now it is over the line: twice 8 is 16, minus 6 is 10, and it runs away.
+
+| Push | Brake | Line | Activity, step by step |
+|---|---|---|---|
+| to 8 | 10 | 10 | 8, 6, 2, 0, 0, 0, 0, 0 |
+| to 12 | 10 | 10 | 12, 14, 18, 26, 42, 74, 100, 100 |
+| to 8 | 6 | 6 | 8, 10, 14, 22, 38, 70, 100, 100 |
+
+![Three runs of the loop. With brake 10, the push to 8 dies out (blue) and the push to 12 runs away (red). With brake 6, the push to 8 runs away too (orange). The dashed lines are at 10 and at 6.](assets/l21_loop.svg){#fig-l21-loop width="100%" fig-alt="A plot with the steps 0 to 7 on the horizontal axis and the activity, from 0 to 105, on the vertical axis. The blue run starts at 8, under the dashed line at 10, and falls to 0 by step 3. The red run starts at 12, over that line, and climbs to 100 by step 6. The orange run, with the weaker brake, starts at 8, over the dashed line at 6, and climbs to 100 by step 6."}
+
+The blue and the orange run start at the same point and part at once: the same push, another line. **Excitability** is how small a push is enough. A weaker brake lowers the line, so it makes the loop more excitable.
+
+[Run Step 2 of the lab](l21_lab_epilepsy_neural_dynamics.md#step-2-push-the-loop), "Push the loop": the worked runs, then part (a).
+
+What of this is in a brain?
+
+- **The brake.** Weakened inhibition by GABA can have a part in starting and spreading seizures, and strengthening it is a major way in which several medicines against seizures work [established]{.evidence key="c13"} ([a review of GABA in seizures and their treatment](https://doi.org/10.1007/s40263-023-01027-2)).
+- **The line.** A mathematical model tested on brain tissue of mice also has two states, normal and seizure, with a barrier between them. Even a normal brain can be pushed into a seizure [supported]{.evidence key="c14"} ([On the nature of seizure dynamics](https://doi.org/10.1093/brain/awu133)).
+- **What is missing.** Our loop goes to its ceiling and stays there. It does not say what ends a seizure.
+
+### Why flashes {#c1-flash}
+
+In **photosensitivity** flashes or patterns can set off a seizure. Take the same loop, with a gain of 2 and a brake of 10, and let each flash be a kick of 6. That is under the line of 10: one kick alone gives 6, then 2, then 0.
+
+- **A flash every step.** 6; then twice 6 minus 10 is 2, and the kick makes it 8; then 6 and the kick, 12. At the third flash the activity is over the line. From there it would grow even without another flash.
+- **A flash every second step.** 6, then 2; then 0 and the kick, 6 again. Each flash dies out before the next can add to it.
+
+| Flash | Activity, step by step |
+|---|---|
+| every step | 6, 8, 12, 20, 36, 68, 100, 100 |
+| every second step | 6, 2, 6, 2, 6, 2, 6, 2 |
+
+Too small alone, enough together: the second kick must come before the first has died out, as with the two weak inputs of Lesson 2.
+
+**Back to your answer.** The cartoon was the same for all. What differs, in the model, is the line. With a brake strong enough, the same flashes would never pass it; with one weak enough, a flash every second step would do.
+
+In people, bright flashes at 3 to 60 a second are a risk, most of all at 15 to 20 ([the review of visually sensitive seizures](https://doi.org/10.1111/epi.17175) again). The model does not say why faster still is not worse. Such light can set off a seizure in people who are predisposed. It is not known to raise the chance of a later epilepsy ([the review with the cartoon](https://doi.org/10.1111/j.1528-1167.2005.31405.x)).
+
+## 2. Where it starts and what is felt
+
+### Where it starts {#c2-kinds}
+
+To name a seizure, ask where it starts. Then ask whether the person answers during it and remembers it later: that is how **consciousness**, preserved or impaired, is judged here. The names are those of the updated classification of seizures, linked in the table.
+
+| Kind | Where it starts | What one may see |
+|---|------|--------|
+| **Focal, consciousness preserved** | in networks of one hemisphere [established]{.evidence key="c06"} ([classification](https://doi.org/10.1111/epi.18338)) | the person answers during it and recalls it later [established]{.evidence key="c07"} ([classification](https://doi.org/10.1111/epi.18338)) |
+| **Focal, consciousness impaired** | the same | the person does not answer, or does not recall it |
+| **Focal to bilateral tonic-clonic** | the same; then it spreads to both sides | consciousness is lost, the body stiffens, then jerks [established]{.evidence key="c08"} ([classification](https://doi.org/10.1111/epi.18338)) |
+| **Generalized** | at some point within networks on both sides, which it engages fast | it depends on the kind: two of them follow |
+
+Two kinds of generalized seizure:
+
+- **Generalized tonic-clonic.** Both sides stiffen, then jerk. Someone who saw only that, and not the start, cannot tell it from a focal seizure that spread [established]{.evidence key="c52"} ([an example in the classification](https://doi.org/10.1111/epi.18338)).
+- **Absence.** A short lapse that may look like a stare, after which the person can go on at once [established]{.evidence key="c09"} ([NINDS, Epilepsy and Seizures](https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures)). In children with absence epilepsy it lasts about ten seconds (the median), often with automatic acts too [supported]{.evidence key="c53"} ([a study of 416 children](https://doi.org/10.1212/wnl.0000000000004226)). It belongs to networks between the thalamus and the cortex [established]{.evidence key="c48"} ([a review of absence epilepsy](https://doi.org/10.1177/1535759719835355)).
+
+If the start is not known, the kind stays **unknown**. That is a correct answer, not a missing one.
+
+### Temporal lobe epilepsy {#c2-temporal}
+
+**Temporal lobe epilepsy** has the same four levels as every condition of this course.
+
+| Level | In temporal lobe epilepsy |
+|---|--------|
+| **Symptoms and signs** | Often an **aura**: nausea, fear, deja vu, a strange smell or taste [established]{.evidence key="c17"} ([NINDS](https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures)). It can be the whole seizure. Else a stare, a dream-like state or automatic acts follow, with impaired consciousness [established]{.evidence key="c18"} ([NINDS](https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures)). |
+| **Syndrome** | Temporal lobe epilepsy, the most common epilepsy syndrome in people with focal seizures. |
+| **Etiology** | Structural, genetic, infectious, metabolic, immune, or unknown, as in about half of all epilepsies [established]{.evidence key="c05"} ([WHO](https://www.who.int/news-room/fact-sheets/detail/epilepsy)). |
+| **Mechanism** | The lesson's picture: a loop that passes its line. |
+
+::: {.callout-important title="The aura is already the seizure"}
+An aura is what the person feels at the start of a seizure, before consciousness is impaired. When it comes alone, it is a focal seizure with consciousness preserved [established]{.evidence key="c56"} ([a glossary of the signs of seizures](https://doi.org/10.1684/epd.2022.1430)). So it is no warning before the seizure: it is its first part, or all of it.
+:::
+
+Repeated seizures of this kind often go with a scarred, shrunken hippocampus, says the same page of NINDS. It is the structure that [Lesson 9](../u03_memory_language/l09_concept_memory_systems_implicit_learning.qmd#c1-map) tied to memory for events. One scan does not tell which came first, the scar or the seizures.
+
+::::: {#brain-l21-temporal .brain-explorer regions="hippocampus:damaged amygdala:network thalamus:network insula:debated" side=both view=left others=10 zoom=1}
+![Places of this lesson, seen from the left: in red the hippocampus, in blue the amygdala and the thalamus, and in orange the insula.](figures/l21_temporal.png)
+
+The brain seen from the left, with the front at the left of the picture. Red marks a *damaged* place, blue a *part of the network*, and orange a *debated* place. Low, in the temporal lobe, is the hippocampus, in red: it is often scarred in temporal lobe epilepsy. Before it, in the same lobe, is the amygdala, in blue: a current there could bring deja vu or a vivid scene (next part). Near the middle of the brain is the thalamus, in blue: absences belong to networks between it and the cortex. Above the temporal lobe is the insula, in orange: it is debated as the place where a rare seizure of bliss begins (next part). The model draws the same half twice, so it cannot show that a focal seizure starts on one side.
+:::::
+
+### Fear, a memory, bliss {#c2-felt}
+
+What a person feels in a seizure is really lived. But what it is like does not tell where it comes from.
+
+- **A memory.** In 16 people with seizures involving the temporal lobe, and electrodes in the brain, a seizure could bring deja vu or a vivid scene. So could a current in the outer temporal cortex, the front of the hippocampus or the amygdala [supported]{.evidence key="c19"} ([a study of where deja vu and vivid memories arise](https://doi.org/10.1093/brain/117.1.71)).
+- **A sound.** Seizures can bring sounds too, such as a buzzing, and rarely a voice [established]{.evidence key="c54"} ([the glossary again](https://doi.org/10.1684/epd.2022.1430)).
+- **Bliss.** Rarely a seizure begins with bliss or serenity, which some people describe as mystic. Where that arises is debated; the authors of one review propose the insula [contested]{.evidence key="c21"} ([Ecstatic epileptic seizures](https://doi.org/10.3389/fnbeh.2016.00021)).
+
+Now go the other way round, from the feeling to its cause. About 74% of healthy people have had deja vu, and about 22% of people with epilepsy have it in their seizures [established]{.evidence key="c20"} ([a review of studies of deja vu](https://doi.org/10.3389/fneur.2024.1406889)). So deja vu alone says little about epilepsy. To go from a feeling to its cause is a reverse inference, as in [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c3-reverse): it needs to know how often the feeling comes without that cause.
+
+### An attack that is not epileptic {#c2-functional}
+
+A **functional seizure**, also called dissociative, is an attack of impaired awareness and reduced control. The person experiences it as involuntary, so it is no pretending. It lacks the changes in the nervous system that go with an epileptic seizure [established]{.evidence key="c22"} ([a definition by a task force on functional seizures](https://doi.org/10.1111/epi.18574)).
+
+As with the weak leg of [Lesson 19](../u04_emotion_behavior/l19_concept_stress_anxiety_trauma_dissociation.qmd#c4-leg), it has signs of its own. Closed eyes, the head or body moving from side to side, and a long course that comes and goes speak for it. No single one is proof [established]{.evidence key="c50"} ([a review of the signs that tell the two apart](https://doi.org/10.1136/jnnp.2009.197996)).
+
+What tells best is an attack recorded with video and EEG, together with the history and a witness [established]{.evidence key="c24"} ([minimum requirements for the diagnosis](https://doi.org/10.1111/epi.12356)). The EEG alone can miss a focal seizure: of 87 in which people answered and later recalled it, the EEG changed in 18 [supported]{.evidence key="c51"} ([a study with video and EEG](https://doi.org/10.1212/wnl.38.9.1347)).
+
+One name does not exclude the other. Over many studies, which vary widely, about 22% of people with *functional* seizures had epilepsy too [supported]{.evidence key="c23"} ([a review of people with both](https://doi.org/10.1016/j.yebeh.2018.10.010)). This is another group than the 22% with deja vu above. So the question is not "which kind of patient is this?" but "what was *this* attack?"
+
+## 3. Reading an EEG
+
+### A seizure, twenty seconds of it {#c3-trace}
+
+This is a real seizure. The person has epilepsy and was recorded in a hospital in Siena; the public file calls the person PN01 ([Siena Scalp EEG Database](https://doi.org/10.13026/5d4a-j060), version 1.0.0; Detti, 2020; PhysioNet; CC BY 4.0). The electrode, T3, is over the left temporal lobe. The upper row begins ten minutes before the seizure's start, and the lower one at it. That start is the one the clinicians marked. "Before" is not proven free of epileptic activity.
+
+![Twenty seconds of EEG of PN01 at electrode T3: ten minutes before the seizure (above) and from its marked start (below).](assets/l21_trace.svg){#fig-l21-trace width="100%" fig-alt="Two rows, each with 20 seconds of voltage from -200 to 200 microvolts. Above, ten minutes before: a low, irregular line with a few short bursts of quick swings, the tallest near second 8. Below, from the marked start: some slow swings, then from about second 4 a regular rhythm that grows for some seconds and goes on to the end of the row."}
+
+Look at the lower row. After about four seconds a rhythm of about 4 cycles a second (4 Hz) appears, grows, and goes on. The upper row has nothing like it. By section 1, a tall rhythm is the sum of cells in step. So look for a rhythm that was not there before, and that grows.
+
+Two warnings before you trust your eye:
+
+- **The scalp misses much.** Of about 600 epileptiform discharges (short sharp waves between seizures) recorded inside the brain, very few were seen on the scalp. It showed about nine in ten of those from more than 10 square centimeters of cortex, and one in ten of the smaller ones [supported]{.evidence key="c28"} ([Intracranial EEG substrates of scalp EEG interictal spikes](https://doi.org/10.1111/j.1528-1167.2005.11404.x)).
+- **It shows more than brain.** Muscles of the head can hide or imitate the brain's rhythms, those from 13 to 30 cycles a second among them [established]{.evidence key="c29"} ([a study of muscle activity in the EEG](https://doi.org/10.1016/s1388-2457(03)00093-2)). The quick bursts of the upper row may be muscle.
+
+### Measure the rhythm {#c3-strength}
+
+An eye can be led. A number says how strong one rhythm is in a piece of EEG. The idea: multiply the piece, value by value, with a wave of that rhythm. If the two rise and fall together, the products add up. If the piece has nothing of that rhythm, they cancel.
+
+One wave is not enough. A rhythm that is a quarter of a cycle late cancels with it, though it is just as strong. So multiply also with the wave's **twin**, the same wave a quarter of a cycle later. Add up each, square, and add both: squared, a sum under 0 counts as much as one over 0, and the two cannot cancel. For a rhythm of $f$ cycles a second in a piece with the values $x_t$ at the times $t$, the **strength** is
+
+$$P(f) = \left(\sum x_t \cos 2\pi f t\right)^2 + \left(\sum x_t \sin 2\pi f t\right)^2$$
+
+The cosine is the wave and the sine its twin. This is the power of [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c3-rhythm).
+
+Two invented pieces of one second, with four values each, at the moments 0, 1/4, 1/2 and 3/4 of the second: *before* is 1, 0, 1, -2 and *during* is 4, -1, -2, -1. The slow rhythm, 1 cycle a second, has the wave 1, 0, -1, 0 and the twin 0, 1, 0, -1.
+
+| | values | with the wave | with the twin | strength |
+|---|---|---|---|---|
+| **before** | 1, 0, 1, -2 | $1+0-1+0=0$ | $0+0+0+2=2$ | $0^2+2^2=4$ |
+| **during** | 4, -1, -2, -1 | $4+0+2+0=6$ | $0-1+0+1=0$ | $6^2+0^2=36$ |
+
+The slow rhythm is 9 times as strong during as before. The twin was needed: in the piece *before*, the slow rhythm starts later than the wave, and the wave alone gives 0.
+
+The fast rhythm, 2 cycles a second, has the wave 1, -1, 1, -1. Its twin is 0 at all four moments, so in the formula only the wave's term is left:
+
+$$
+\begin{aligned}
+\text{before:} \quad P(2) &= (1 - 0 + 1 + 2)^2 = 4^2 = 16 \\[6pt]
+\text{during:} \quad P(2) &= (4 + 1 - 2 + 1)^2 = 4^2 = 16
+\end{aligned}
+$$
+
+The strength of the fast rhythm is 16 in both: no change. So one rhythm grew, and not the whole signal.
+
+::: {.callout-warning title="A strength has no name on it"}
+The number says that a rhythm is strong, not who made it. Muscles and movement raise it too: between 13 and 30 cycles a second, ask about the muscles first.
+:::
+
+### A normal EEG {#c3-test}
+
+Between seizures an EEG can show **epileptiform discharges**, the short sharp waves of the first warning above. What do they say about the next seizure, and what does it say if there are none?
+
+Adults who had had a first unprovoked seizure had a routine EEG and were followed for at least a year. Discharges were found in 17.3% of those who had another seizure. None were found in 94.7% of those who had not [supported]{.evidence key="c25"} ([the diagnostic accuracy of routine EEG after a first seizure](https://doi.org/10.1111/ene.12739)). The studies behind these numbers vary widely.
+
+The first share, $s$, is the sensitivity, and the second, $c$, the specificity. This sensitivity is a share, not the $d'$ of [Lesson 7](../u02_perception/l07_concept_attention_bottlenecks.qmd#c4-watch). As in [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes), a finding multiplies the odds by a ratio of two shares:
+
+$$\text{ratio with a discharge} = \frac{s}{1 - c} \qquad\qquad \text{ratio without one} = \frac{1 - s}{c}$$
+
+Say that a further seizure had a probability of one half, so odds of 1.
+
+**With a discharge.** Among those with no other seizure, 100 less 94.7, that is 5.3%, had discharges.
+
+$$
+\begin{aligned}
+\text{ratio} &= \frac{17.3}{5.3} \approx 3.3 \\[6pt]
+\text{odds after} &\approx 1 \times 3.3 = 3.3 \\[6pt]
+\text{probability} &\approx \frac{3.3}{1 + 3.3} \approx 0.77
+\end{aligned}
+$$
+
+**Without one.** Among those with another seizure, 100 less 17.3, that is 82.7%, had none.
+
+$$
+\begin{aligned}
+\text{ratio} &= \frac{82.7}{94.7} \approx 0.87 \\[6pt]
+\text{odds after} &\approx 1 \times 0.87 = 0.87 \\[6pt]
+\text{probability} &\approx \frac{0.87}{1 + 0.87} \approx 0.47
+\end{aligned}
+$$
+
+A discharge takes one half to 0.77. An EEG without one takes it to 0.47, almost where one started. The two shares behind it are close: no discharge was found in 82.7% of those who had another seizure, and in 94.7% of those who had not.
+
+So "the EEG is normal, it is not epilepsy" does not follow. Before you trust a missing sign, ask how often it is missing in those who will have the seizure.
+
+## 4. A machine that reads
+
+### A reader that knows you {#c4-leak}
+
+A machine that reads EEG, here called a **reader**, learns from examples: its **training**. In a unit like that of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c2-unit), the examples set the weights. Then it is judged on other pieces, its **test**. Its **score** is the share of the test's pieces that it reads right.
+
+Two invented people, Ana and Ben, have four pieces each, and each piece is one number, the strength of a rhythm.
+
+![The eight pieces on one line of strengths: Ana's in blue, Ben's in orange; circles are before a seizure, triangles during one.](assets/l21_leak.svg){#fig-l21-leak width="100%" fig-alt="A line of strengths. From left to right: Ana's two pieces before, blue circles at 10 and 11; Ana's two during, blue triangles at 16 and 17; Ben's two before, orange circles at 20 and 21; Ben's two during, orange triangles at 26 and 27."}
+
+In both, a seizure raises the strength by 6. But Ben's numbers lie higher than Ana's all the time, as one person's voice is louder than another's. The reader is a simple one: it gives a new piece the name, *before* or *during*, of the nearest stored piece.
+
+**Test 1: one piece out.** The seven others are stored, and the reader names the one left out. The nearest stored piece is always the same person's: for Ana's 16 it is her 17, *during*. The score is 8 of 8.
+
+**Test 2: one person out.** Only the other person's pieces are stored.
+
+| New piece | Truth | Nearest stored piece | The reader says | |
+|---|---|---|---|---|
+| Ana 10 and 11 | before | Ben's 20, before | before | right |
+| Ana 16 and 17 | during | Ben's 20, before | before | wrong |
+| Ben 20 and 21 | before | Ana's 17, during | during | wrong |
+| Ben 26 and 27 | during | Ana's 17, during | during | right |
+
+The score is 4 of 8, as good as a coin. The reader had learned how Ana and Ben are, not what a seizure is.
+
+In Test 1 something about the test had reached the training: what is particular to each person. That is **data leakage**. With pieces of one person on both sides, a reader can use what is particular to that person, and its score is probably too high for new people.
+
+::: {.callout-tip title="Split by person"}
+Put all the pieces of a person in the training, or all of them in the test. Test on people, not on pieces.
+:::
+
+### What a score allows {#c4-score}
+
+This is no toy problem. On the recordings of the Siena database, 14 people with epilepsy, a neural network read 79.1% of the test's pieces right, seizure or not, when a person's pieces could be on both sides of the split. With each person on one side only, it read 65.1% right [supported]{.evidence key="c30"} ([Data leakage in deep learning studies of translational EEG](https://doi.org/10.3389/fnins.2024.1373515)). Of 63 studies that read a disorder from EEG with such networks, 17 clearly avoided this leak [supported]{.evidence key="c31"} ([the same article](https://doi.org/10.3389/fnins.2024.1373515)). In [Exercise 2 of the lab](l21_lab_epilepsy_neural_dynamics.md#exercise-2-who-is-in-the-test) you run both tests yourself, on parts of these recordings.
+
+A clean split does not end the questions. Three limits remain:
+
+- **Which people?** All 14 had epilepsy, and all were recorded in one hospital. The score does not say who has epilepsy, nor how the reader would do in another hospital.
+- **What was chosen?** If you try ten readers and keep the one that does best on the test's people, the test has leaked into your choice. Whatever is chosen with the test's people leaks.
+- **How many a day?** The test had as many pieces with a seizure as without. A day has not.
+
+The last one by hand, with an invented reader that is right in 9 of 10 pieces of either kind. An hour has 3,600 seconds, so 1,800 pieces of 2 seconds. In an hour without a seizure, 1 piece in 10 is read wrong: 180 false alarms.
+
+So a score holds, without a leak, for new people and pieces like those of the test. In a day most pieces have no seizure, and a reader that is wrong in few of a hundred can still ring mostly for nothing.
+
+## 5. What helps {#c5-care}
+
+*Read later.*
+
+Most people reach control of their seizures, and not all do. Of 1,795 people newly treated for epilepsy in one unit, 63.7% had been free of seizures for a year or more at the end of the study. Each further medicine that was tried helped less often [supported]{.evidence key="c32"} ([a study of 30 years of treatment](https://doi.org/10.1001/jamaneurol.2017.3949)). This is one unit's record, without a comparison, so it does not say how many would have become free without treatment.
+
+For some, there is surgery. In a randomized trial with 80 people with temporal lobe epilepsy, 58% of those assigned to surgery were free, after a year, of seizures that impair awareness. Of those who went on with medicines alone it was 8% [supported]{.evidence key="c33"} ([a randomized trial of surgery](https://doi.org/10.1056/nejm200108023450501)). Chance formed the two groups, so the difference can be laid to the surgery more safely than in a study that only watches ([Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-designs)).
+
+Surgery can also cost. H.M., of [Lesson 10](../u03_memory_language/l10_concept_amnesia_confabulation.qmd#c1-cases), was operated on to control his seizures, and afterwards his memory was severely impaired [established]{.evidence key="c34"} ([The legacy of patient H.M.](https://doi.org/10.1016/j.neuron.2008.12.023)).
+
+## 6. Two episodes
+
+### Two episodes, three lines {#c6-screen}
+
+*Read later.*
+
+You do not need the episodes of *Perception*. A story may be right, and its reason weak.
+
+Judge each line as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people). It **fits the evidence** if it claims no more than the evidence shows. It is **too strong** if a weaker version of the claim itself fits. It is **not supported** if the evidence goes against it or there is none, and no such version is left.
+
+**1. The boy who hears God** (*The Messenger*). Daniel Pierce, a professor of neuroscience, says of him: "Headaches, nausea, euphoria, voices. These are classic symptoms of temporal lobe epilepsy" [fictional]{.evidence key="c42"} ([transcript of The Messenger](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e05)).
+
+*Too strong.* A version that fits: "Some of these can come in a seizure." Section 2 has nausea, strong feelings and, rarely, a voice. But voices occur in many conditions, and in people with none, as in Lesson 17. In the story a tumor is found later. That does not make the first guess a finding.
+
+**2. Joan of Arc** (*The Messenger*). "Joan of Arc had temporal lobe epilepsy. It's why she thought that Angels were talking to her" [fictional]{.evidence key="c43"} ([the same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e05)).
+
+*Too strong.* A version that fits: "Joan may have had seizures: some authors read her account so" [contested]{.evidence key="c44"} ([Joan of Arc: Sanctity, witchcraft or epilepsy?](https://doi.org/10.1016/j.yebeh.2015.12.043)). The account is the record of her trial, of 1431. A text is no examination, so it stays contested.
+
+**3. The hacked video** (*Bolero*). Someone changes a gallery's video so that it brings on a seizure in a man known to be sensitive to flashes. He has the seizure, hits his head and dies [fictional]{.evidence key="c45"} ([transcript of Bolero](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e07)). The claim to judge: "a video can bring on a seizure".
+
+*Fits the evidence.* It says "can", and flashes on a screen can set off a seizure in people who are predisposed, as in section 1.
+
+## To read later {#to-read-later}
+
+**Capstone, week 11: your method on one page.** Plan the test before the model. Write down:
+
+- your question;
+- the data, and their license;
+- one independent unit: a person, not a piece;
+- the comparison;
+- which result would speak against your idea.
+
+If your project is "seizure detection, evaluated by patient", [section 4](#c4-score) lists the limits to state.
+
+**For your dossier: are neurons in step in a seizure?** The recordings of single neurons in section 1 speak against a simple yes for focal seizures. For absences too, how far the cells between thalamus and cortex fire in step is an open question [contested]{.evidence key="c49"} ([Current controversy: spikes, bursts, and synchrony](https://doi.org/10.1177/1535759719835355)). Write what each source measured, and in whom.
+
+## Common errors {#common-errors}
+
+- **"He had a seizure, so he has epilepsy."** One seizure by itself does not signify it. Ask: was it provoked? Was there another, more than 24 hours apart? Is the risk of more high?
+- **"The line is the brake."** In the loop of section 1 the line is 10 and the brake is 10, but only since the gain is 2. Divide the brake by the gain minus 1.
+- **"My reader has 8 of 8."** So had the one with Ana and Ben. Ask: were the test's people in the training? With one person left out, it had 4 of 8.
+
+## A frequent question {#a-frequent-question}
+
+**"What do I do if someone has a seizure?"** Stay, protect, count the minutes [established]{.evidence key="c35"} ([NHS, What to do if someone has a seizure](https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/)).
+
+- Note the time when it starts.
+- Move the person only if they are in danger. Cushion the head. Put nothing in the mouth.
+- When the convulsions stop, turn the person on the side. Stay with them.
+
+Call an ambulance [established]{.evidence key="c55"} ([the same page](https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/)) if:
+
+- it is the person's first seizure;
+- it lasts longer than is usual for them, or more than 5 minutes if you do not know what is usual;
+- they do not wake fully, or have several seizures without waking in between;
+- they are seriously injured;
+- they have difficulty breathing afterwards.
+
+## Exercises
+
+- **Analyze a report of an attack:** [Exercise 1 of the exercise page](l21_exercises_epilepsy_neural_dynamics.qmd#exercise-1-basic), five attacks; [Exercise 2 of the exercise page](l21_exercises_epilepsy_neural_dynamics.qmd#exercise-2-intermediate), one, two, and a scar; and [Exercise 9 of the exercise page](l21_exercises_epilepsy_neural_dynamics.qmd#exercise-9-advanced), the case file: the fear that rises.
+- **Compute with the models:** [Exercise 3 of the exercise page](l21_exercises_epilepsy_neural_dynamics.qmd#exercise-3-basic), nine cells and five; [Exercise 4 of the exercise page](l21_exercises_epilepsy_neural_dynamics.qmd#exercise-4-intermediate), a loop with another gain; and [Step 1 of the lab](l21_lab_epilepsy_neural_dynamics.md#step-1-a-hundred-cells-against-a-thousand) and [Step 2 of the lab](l21_lab_epilepsy_neural_dynamics.md#step-2-push-the-loop).
+- **Read an EEG:** [Exercise 5 of the exercise page](l21_exercises_epilepsy_neural_dynamics.qmd#exercise-5-intermediate), which rhythm grew; [Exercise 6 of the exercise page](l21_exercises_epilepsy_neural_dynamics.qmd#exercise-6-intermediate), children, and healthy young men; [Step 3 of the lab](l21_lab_epilepsy_neural_dynamics.md#step-3-find-the-hidden-rhythm); and [Exercise 1 of the lab](l21_lab_epilepsy_neural_dynamics.md#exercise-1-fourteen-seizures), fourteen seizures.
+- **Evaluate a machine that reads EEG:** [Exercise 7 of the exercise page](l21_exercises_epilepsy_neural_dynamics.qmd#exercise-7-basic), Eva and Finn; [Exercise 8 of the exercise page](l21_exercises_epilepsy_neural_dynamics.qmd#exercise-8-intermediate), four reports; [Exercise 10 of the exercise page](l21_exercises_epilepsy_neural_dynamics.qmd#exercise-10-advanced), an alarm for every day; and [Exercise 2 of the lab](l21_lab_epilepsy_neural_dynamics.md#exercise-2-who-is-in-the-test), who is in the test.
+- **Evaluate a claim about seizures or epilepsy:** Exercises 1, 2, 3, 4, 6, 8, 9 and 10 of the exercise page, and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Epileptic seizure** | an event | a short time of signs or symptoms from abnormal activity of neurons, too much of it or too much in step |
+| **Epilepsy** | a lasting tendency | two unprovoked seizures more than 24 hours apart, or one with a high risk of more, or a known syndrome |
+| **Provoked seizure** | an acute disturbance brings it on | kept apart from the unprovoked ones |
+| **Focal, generalized** | where does it start? | in networks of one hemisphere; at some point in networks on both sides; if nobody knows, unknown |
+| **Sum at the scalp** | cells in step or out of step | in step the waves add up; out of step they cancel, in part or wholly |
+| **Loop with a line** | activity feeds itself, in the model | next activity: $gA-b$; line, for a gain over 1: $\frac{b}{g-1}$ |
+| **Photosensitivity** | flashes or patterns set off a seizure | in the model, small kicks pass the line together if they come fast enough |
+| **Aura** | at the start of a seizure | already the seizure: its first part, or all of it |
+| **Functional seizure** | an attack that is not epileptic | involuntary; signs speak for it, none alone; video and EEG of an attack tell best |
+| **Strength of a rhythm** | how much of a rhythm is in a piece | $P(f)$: multiply with the wave, and with the twin; add up each, square, add both; it does not tell brain from muscle |
+| **Epileptiform discharge** | an EEG between seizures | ratio with it $\frac{s}{1-c}$, without it $\frac{1-s}{c}$; without one, epilepsy is not ruled out |
+| **Data leakage** | one person's pieces in training and in test | split by person |
+| **What a score allows** | after a clean split | new people and pieces like those of the test; count the false alarms of a day |
+
+## Key points {#key-points}
+
+- A seizure is a short time of signs or symptoms from abnormal activity of neurons; epilepsy is a lasting tendency to have them, and one seizure by itself does not signify it. A focal seizure starts in networks of one side of the brain and can spread; a generalized one starts at some point in networks on both sides and engages them fast.
+- The scalp shows a sum: cells in step add up, cells out of step cancel, in part or wholly. A rhythm can grow tall because more cells are in step, without any of them doing more.
+- In the model, with a gain over 1, activity has a line, the brake divided by the gain minus 1: under it a push dies out, over it the push grows. A weaker brake lowers the line, and small kicks can pass it together if they come fast enough.
+- The strength of a rhythm does not tell whether brain or muscle made it. Discharges in an EEG raise the odds of a further seizure; an EEG without them does not rule epilepsy out.
+- With pieces of one person in training and in test, the score is probably too high for new people: split by person. In a day most pieces have no seizure, so few errors in a hundred can still mean mostly false alarms.
+- What a person feels in a seizure is really lived, and an aura is already the seizure: its first part, or all of it. The feeling alone does not tell its cause: an attack recorded with video and EEG tells best whether it was epileptic or functional.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Epilepsy:** [Epilepsy](https://www.who.int/news-room/fact-sheets/detail/epilepsy), the WHO's short text for every reader.
+- **Kinds of seizures:** [Updated classification of epileptic seizures](https://doi.org/10.1111/epi.18338), with examples for each kind.
+- **Flashes:** [Visually sensitive seizures: An updated review by the Epilepsy Foundation](https://doi.org/10.1111/epi.17175).
+- **Functional seizures:** [Functional/dissociative seizures: Proposal for a new diagnostic label and definition by the ILAE task force](https://doi.org/10.1111/epi.18574).
+- **The leak:** [Data leakage in deep learning studies of translational EEG](https://doi.org/10.3389/fnins.2024.1373515), the study of section 4.

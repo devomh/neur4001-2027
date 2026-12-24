@@ -69,3 +69,9 @@
 - [L19 · Stress, anxiety, and trauma](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l19_concept_stress_anxiety_trauma_dissociation.md)
 - [L19 · Exercises](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l19_exercises_stress_anxiety_trauma_dissociation.md)
 - [L19 · Lab](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l19_lab_stress_anxiety_trauma_dissociation.md)
+
+## Unit V — Neurological Diseases and Disorders (L21)
+
+- [L21 · Epilepsy and neural dynamics](https://devomh.github.io/neur4001-2027/u05_disorders/l21_concept_epilepsy_neural_dynamics.md)
+- [L21 · Exercises](https://devomh.github.io/neur4001-2027/u05_disorders/l21_exercises_epilepsy_neural_dynamics.md)
+- [L21 · Lab](https://devomh.github.io/neur4001-2027/u05_disorders/l21_lab_epilepsy_neural_dynamics.md)

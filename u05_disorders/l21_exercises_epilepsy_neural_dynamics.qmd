@@ -1,0 +1,714 @@
+---
+title: "Epilepsy and Neural Dynamics: exercises"
+unit: "V"
+lesson: 21
+type: exercises
+tags: [epilepsy, seizure, eeg, temporal-lobe, photosensitivity, data-leakage]
+difficulty: introductory
+---
+
+# Epilepsy and Neural Dynamics: exercises
+
+> **Concept page:** [Epilepsy and Neural Dynamics: When Activity Feeds Itself](l21_concept_epilepsy_neural_dynamics.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, the cells, the loops, the readers and the numbers are invented, except where a study or a published case is linked. Nothing here is a diagnosis: a person who has attacks should talk to a health professional.
+
+**Sum at the scalp** ([section 1 of the concept page](l21_concept_epilepsy_neural_dynamics.qmd#c1-step)). At each moment, add the waves of all the cells. The **height** of the sum is its largest value.
+
+**Loop** ([section 1 of the concept page](l21_concept_epilepsy_neural_dynamics.qmd#c1-loop)), with a gain $g$ and a brake $b$. At each step:
+
+$$
+A_{\text{next}} = gA - b
+$$
+
+A result under 0 becomes 0. Then a **kick**, if there is one, is added, and a result over 100 is cut at 100. For a gain over 1, the **line** is
+
+$$
+\text{line} = \frac{b}{g - 1}
+$$
+
+Without kicks, the activity grows over the line and falls under it, until it reaches 100 or 0. On the line it stays.
+
+**Strength of a rhythm** ([section 3 of the concept page](l21_concept_epilepsy_neural_dynamics.qmd#c3-strength)), the power of [section 3 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c3-rhythm). For a rhythm of $f$ cycles a second, in a piece of EEG with the values $x_t$ at the times $t$:
+
+$$
+P(f) = \left(\sum x_t \cos 2\pi f t\right)^2 + \left(\sum x_t \sin 2\pi f t\right)^2
+$$
+
+The cosine is the **wave** and the sine is its **twin**. With four values in one second:
+
+| Rhythm | Wave | Twin |
+|----|---|---|
+| **slow**, 1 cycle a second | $1, 0, -1, 0$ | $0, 1, 0, -1$ |
+| **fast**, 2 cycles a second | $1, -1, 1, -1$ | $0, 0, 0, 0$ |
+
+**What a discharge says** ([section 3 of the concept page](l21_concept_epilepsy_neural_dynamics.qmd#c3-test)). Among the people who have a further seizure, $s$ is the share of EEGs with a discharge, the **sensitivity**. Among the others, $c$ is the share of EEGs without one, the **specificity**.
+
+$$
+\text{ratio with a discharge} = \frac{s}{1 - c}
+\qquad
+\text{ratio without one} = \frac{1 - s}{c}
+$$
+
+The odds after the EEG are the odds before it times the ratio, as in [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes). Odds of $o$ to 1 are the same as a probability of $\frac{o}{1 + o}$.
+
+**Score of a reader** ([section 4 of the concept page](l21_concept_epilepsy_neural_dynamics.qmd#c4-score)): the share of the test's pieces that it reads right.
+
+Give activities, strengths and heights as whole numbers, and probabilities and ratios with two decimals, unless a value needs more.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the claim itself fits the evidence.
+- **Not supported:** the evidence goes against it, or there is none, and no weaker version fits.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *established* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Attacks and names
+
+#### Exercise 1 (Basic)
+
+**Five attacks.** All five reports are invented.
+
+- **A.** Three times a month a discomfort rises from Vera's belly, with sudden fear, for a minute. She can talk through it, and she recalls it all.
+- **B.** Hugo stops in the middle of a sentence, stares, smacks his lips and does not answer for a minute. He remembers nothing of it.
+- **C.** Several times a day a girl of seven stops, stares for some seconds and goes on at once. The EEG shows both sides engaged almost at once.
+- **D.** Saul sees colored dots on the left. Then his head turns, he no longer answers, and his whole body stiffens and jerks.
+- **E.** For ten minutes Nora, her eyes closed, shakes, stops and shakes again, and does not answer. An attack recorded with video and EEG shows no epileptic activity. She cannot hold it back.
+
+**(a)** Which name fits each report best: focal with consciousness preserved, focal with consciousness impaired, focal to bilateral tonic-clonic, absence (generalized), or functional? By what in the report?
+
+**(b)** What are Vera's rising discomfort and Saul's dots called, and what are they?
+
+**(c)** Judge: "Nora is pretending."
+
+::: {.solucion}
+**Answer:** (a) A: focal, consciousness preserved; B: focal, consciousness impaired; C: absence; D: focal to bilateral tonic-clonic; E: functional; (b) auras, which are already the seizure; (c) not supported.
+
+**(a)** The name, and what in the report speaks for it:
+
+| Report | Name | By what |
+|--|---|------|
+| **A** | focal, consciousness preserved | she talks during the attack and recalls it all |
+| **B** | focal, consciousness impaired | he does not answer and recalls nothing, for a whole minute; an absence lasts some seconds |
+| **C** | absence (generalized) | it lasts some seconds and she goes on at once; the EEG shows both sides |
+| **D** | focal to bilateral tonic-clonic | the dots on the left tell of a start on one side; the stiffening alone would not |
+| **E** | functional | a long course that comes and goes, closed eyes, and no epileptic activity in the recorded attack |
+
+Hugo and the girl both stare, so the stare does not tell the two apart. The length and what comes after it do.
+
+For Nora, a long duration, a course that comes and goes and closed eyes are signs with good evidence behind them, but no single sign is enough alone [established]{.evidence key="c50"} ([a review of the signs](https://doi.org/10.1136/jnnp.2009.197996)).
+
+These names fit what is told. Only a professional's examination decides.
+
+**(b)** Both are **auras**. An aura is not a warning that comes before the seizure: it is already the seizure. Vera's aura is all of her seizure. Saul's is the first part of his.
+
+**(c) Not supported.** Functional seizures are experienced as involuntary, and this is what sets them apart from pretending [established]{.evidence key="c22"} ([the definition by a task force of the International League Against Epilepsy](https://doi.org/10.1111/epi.18574)). The report says it too: she cannot hold it back.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**One, two, and a scar.** All five people are invented.
+
+- **Ines** had one seizure, and no cause was found. Her risk of another in the next ten years is put at about 40%.
+- **Omar** had two seizures, three weeks apart. No cause was found.
+- **Pau** had two seizures on one afternoon, when his blood sugar was extremely low.
+- **Rosa** had two seizures, months apart, each in front of flashing lights.
+- **Teo** has had seizures since he was 15: nausea, then a stare and restless hands. The scan shows a scarred left hippocampus.
+
+**(a)** By the definition of [section 1 of the concept page](l21_concept_epilepsy_neural_dynamics.qmd#c1-words), who has epilepsy? Which condition is met or missing?
+
+**(b)** Give Teo's four levels, as far as they are told: symptoms, syndrome, etiology, mechanism.
+
+**(c)** Judge: "The scar is the cause of Teo's seizures."
+
+::: {.solucion}
+**Answer:** (a) Omar, Rosa and Teo, by the definition; Ines and Pau do not; (b) in the table; (c) too strong.
+
+**(a)** Before you count seizures, ask whether they were provoked:
+
+| Person | Epilepsy? | Condition |
+|--|--|------|
+| **Ines** | no | one seizure, and a risk under 60% |
+| **Omar** | yes | two unprovoked seizures, more than 24 hours apart |
+| **Pau** | no | both seizures were provoked by the very low blood sugar, an acute disturbance |
+| **Rosa** | yes | two seizures more than 24 hours apart; seizures set off by a trigger such as flashes count |
+| **Teo** | yes | seizures over years, and a syndrome that fits |
+
+**(b)** Teo's four levels:
+
+| Level | Teo |
+|---|------|
+| **Symptoms** | nausea, a stare, automatic acts of the hands |
+| **Syndrome** | temporal lobe epilepsy fits |
+| **Etiology** | perhaps structural, the scar; not settled |
+| **Mechanism** | not told |
+
+**(c) Too strong.** Repeated seizures of the temporal lobe often go together with a shrunken and scarred hippocampus [established]{.evidence key="c18"} ([NINDS, Epilepsy and Seizures](https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures)). One scan does not tell which came first. A version that fits: "The scar may be a cause of Teo's seizures, a consequence of them, or both."
+
+Two things found together are not yet a cause and its effect ([Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-cause)).
+:::
+
+## Two models
+
+#### Exercise 3 (Basic)
+
+**Nine cells and five.** The cells are invented. Every cell has the wave $1, 0, -1, 0$, repeated. A cell that starts at moment 2 has $0, 1, 0, -1$ at the four moments, and so on.
+
+- **Group P** has 9 cells: 3, 2, 2 and 2 of them start at moments 1, 2, 3 and 4.
+- **Group Q** has 5 cells, and all of them start at moment 1.
+
+**(a)** Find the sum of P at the four moments.
+
+**(b)** Find the sum of Q. Which group looks taller at the scalp, and which has more active cells?
+
+**(c)** Two of P's cells move from moment 1 to moment 3. Find the new sum, and its height.
+
+**(d)** Judge: "Q is taller, so it has more active cells than P."
+
+::: {.solucion}
+**Answer:** (a) $1, 0, -1, 0$; (b) $5, 0, -5, 0$: Q is taller, and P has more active cells; (c) $-3, 0, 3, 0$, with a height of 3; (d) not supported.
+
+**(a)** The cells that start at moments 1, 2, 3 and 4 have these waves:
+
+| Start | Wave | Cells in P |
+|--|---|--|
+| moment 1 | $1, 0, -1, 0$ | 3 |
+| moment 2 | $0, 1, 0, -1$ | 2 |
+| moment 3 | $-1, 0, 1, 0$ | 2 |
+| moment 4 | $0, -1, 0, 1$ | 2 |
+
+Add the waves, one moment at a time:
+
+$$
+\begin{aligned}
+3(1) + 2(0) + 2(-1) + 2(0) &= 1 && \text{moment 1} \\
+3(0) + 2(1) + 2(0) + 2(-1) &= 0 && \text{moment 2} \\
+3(-1) + 2(0) + 2(1) + 2(0) &= -1 && \text{moment 3} \\
+3(0) + 2(-1) + 2(0) + 2(1) &= 0 && \text{moment 4}
+\end{aligned}
+$$
+
+Two cells at each start cancel. What is left is the wave of one cell.
+
+**(b)** The five cells of Q are in step, so their waves add up in full:
+
+$$
+\begin{aligned}
+5(1) &= 5 && \text{moment 1} \\
+5(0) &= 0 && \text{moment 2} \\
+5(-1) &= -5 && \text{moment 3} \\
+5(0) &= 0 && \text{moment 4}
+\end{aligned}
+$$
+
+Q has a height of 5, and P has a height of 1. Q looks taller, and P has more active cells: 9 against 5.
+
+**(c)** Now 1, 2, 4 and 2 cells start at moments 1, 2, 3 and 4:
+
+$$
+\begin{aligned}
+1(1) + 2(0) + 4(-1) + 2(0) &= -3 && \text{moment 1} \\
+1(0) + 2(1) + 4(0) + 2(-1) &= 0 && \text{moment 2} \\
+1(-1) + 2(0) + 4(1) + 2(0) &= 3 && \text{moment 3} \\
+1(0) + 2(-1) + 4(0) + 2(1) &= 0 && \text{moment 4}
+\end{aligned}
+$$
+
+The largest value is 3, so the height went from 1 to 3. Every cell is as active as before: two of them changed their moment.
+
+**(d) Not supported.** Q has fewer active cells, 5 against 9. The height goes with the cells that are in step, so counting cells does not give it: their waves have to be added.
+:::
+
+#### Exercise 4 (Intermediate)
+
+**A loop with another gain.** The loop is invented. It has a gain of 3 and a brake of 8, and it runs by the rule at the top of this page.
+
+**(a)** Find the line. Then follow a push to 3 and a push to 5, step by step, to the end.
+
+**(b)** A medicine raises the brake to 14. Find the new line, and follow the push to 5 again.
+
+**(c)** Without the medicine, flashes arrive, and each one is a kick of 3. The activity is 0 before the first flash, which takes it to 3: this is step 1. Give the first four steps with a flash at every step, and with a flash at every second step. Which one runs away?
+
+**(d)** Judge: "The medicine makes a seizure impossible."
+
+::: {.solucion}
+**Answer:** (a) the line is 4; the push to 3 gives 3, 1, 0, and the push to 5 gives 5, 7, 13, 31, 85, 100; (b) the line is 7, and the push to 5 gives 5, 1, 0; (c) 3, 4, 7, 16, which runs away, and 3, 1, 3, 1, which does not; (d) too strong.
+
+**(a)** The line:
+
+$$
+\begin{aligned}
+\text{line} &= \frac{8}{3 - 1} \\
+&= 4
+\end{aligned}
+$$
+
+The push to 3 is under the line, so it dies out:
+
+$$
+\begin{aligned}
+3 \cdot 3 - 8 &= 1 \\
+3 \cdot 1 - 8 &= -5 && \text{under 0, so the activity is 0}
+\end{aligned}
+$$
+
+The push to 5 is over the line, so it grows until the cut:
+
+$$
+\begin{aligned}
+3 \cdot 5 - 8 &= 7 \\
+3 \cdot 7 - 8 &= 13 \\
+3 \cdot 13 - 8 &= 31 \\
+3 \cdot 31 - 8 &= 85 \\
+3 \cdot 85 - 8 &= 247 && \text{over 100, so the activity is 100}
+\end{aligned}
+$$
+
+**(b)** With a brake of 14:
+
+$$
+\begin{aligned}
+\text{line} &= \frac{14}{3 - 1} \\
+&= 7
+\end{aligned}
+$$
+
+Now the push to 5 is under the line:
+
+$$
+\begin{aligned}
+3 \cdot 5 - 14 &= 1 \\
+3 \cdot 1 - 14 &= -11 && \text{under 0, so the activity is 0}
+\end{aligned}
+$$
+
+**(c)** At each step apply the gain and the brake first, then add the kick if there is a flash. The next step starts from the activity with its kick.
+
+| Step | A flash at every step | A flash at every second step |
+|--|----|----|
+| 1 | 3 | 3 |
+| 2 | ${3 \cdot 3 - 8 + 3 = 4}$ | ${3 \cdot 3 - 8 = 1}$, no flash |
+| 3 | ${3 \cdot 4 - 8 + 3 = 7}$ | 0, then the kick: 3 |
+| 4 | ${3 \cdot 7 - 8 + 3 = 16}$ | ${3 \cdot 3 - 8 = 1}$, no flash |
+
+With a flash at every step the activity reaches the line at step 2, and the next kick takes it over: it runs away. With a flash at every second step the activity falls to 1 in between, and then 3 and 1 repeat.
+
+**(d) Too strong.** In the model, a version that fits is "It takes a larger push": with the medicine, a push over 7 still runs away.
+:::
+
+## Reading an EEG
+
+#### Exercise 5 (Intermediate)
+
+**Which rhythm grew?** Here are two invented pieces of one second, with four values each:
+
+| Piece | Values |
+|--|---|
+| **before** | $2, 1, 0, -3$ |
+| **during** | $4, -3, 0, -1$ |
+
+**(a)** Find the strength of the slow rhythm in each piece, with the wave and its twin.
+
+**(b)** Find the strength of the fast rhythm in each piece.
+
+**(c)** Which rhythm grew, and how many times?
+
+**(d)** In a real EEG, the band from 13 to 30 cycles a second grew. Give two explanations. How would you decide between them?
+
+::: {.solucion}
+**Answer:** (a) 20 before and 20 during: the same; (b) 16 before and 64 during; (c) the fast one, 4 times; (d) brain or muscle: look at the video.
+
+**(a)** Multiply each value by the wave and add; do the same with the twin; then square each sum and add the squares. Before:
+
+$$
+\begin{aligned}
+2(1) + 1(0) + 0(-1) + (-3)(0) &= 2 && \text{with the wave} \\
+2(0) + 1(1) + 0(0) + (-3)(-1) &= 4 && \text{with the twin} \\
+2^2 + 4^2 &= 20
+\end{aligned}
+$$
+
+During:
+
+$$
+\begin{aligned}
+4(1) + (-3)(0) + 0(-1) + (-1)(0) &= 4 && \text{with the wave} \\
+4(0) + (-3)(1) + 0(0) + (-1)(-1) &= -2 && \text{with the twin} \\
+4^2 + (-2)^2 &= 20
+\end{aligned}
+$$
+
+The slow rhythm has the same strength in both pieces. Two slips hide this:
+
+- Without the twin, the strengths would be 4 and 16, and the rhythm seems to grow.
+- With the two sums added before squaring, they would be 36 and 4, and the rhythm seems to fall.
+
+**(b)** The twin of the fast rhythm is all zeros, so the wave is enough:
+
+$$
+\begin{aligned}
+2(1) + 1(-1) + 0(1) + (-3)(-1) &= 4 && \text{before} \\
+4^2 &= 16 \\
+4(1) + (-3)(-1) + 0(1) + (-1)(-1) &= 8 && \text{during} \\
+8^2 &= 64
+\end{aligned}
+$$
+
+**(c)** The fast rhythm grew:
+
+$$
+\begin{aligned}
+\frac{64}{16} &= 4 && \text{times}
+\end{aligned}
+$$
+
+**(d)** Either cells of the brain give more of these rhythms at the scalp, or muscles of the head are tense. Even weakly tensed, these muscles give voltages at the scalp that can imitate rhythms of the EEG, among them those from 13 to 30 cycles a second [established]{.evidence key="c29"} ([a study of muscle activity in the EEG](https://doi.org/10.1016/s1388-2457(03)00093-2)). To decide, look at the video for movement or a tense jaw at that moment.
+:::
+
+#### Exercise 6 (Intermediate)
+
+**Children, and healthy young men.** In children after a first unprovoked seizure, discharges in a routine EEG had a sensitivity of 57.8% and a specificity of 69.6% for a further seizure [supported]{.evidence key="c26"} ([a review of routine EEG after a first seizure](https://doi.org/10.1111/ene.12739)).
+
+**(a)** Find the ratio with a discharge, and the ratio without one.
+
+**(b)** Start from a probability of one half. Find the probability of a further seizure after an EEG with a discharge, and after an EEG without one.
+
+**(c)** Compare with the adults of [section 3 of the concept page](l21_concept_epilepsy_neural_dynamics.qmd#c3-test): in whom does an EEG without discharges say more? Why?
+
+**(d)** Of 13,658 healthy young men examined for aircrew training, 69 had clear discharges. Of 43 of these, followed for years, one developed epilepsy [supported]{.evidence key="c27"} ([a study of candidates for aircrew training](https://doi.org/10.1016/0013-4694(93)90069-8)). What share of the men had discharges? Then judge:
+
+- **(1)** "Of such men with discharges, more develop epilepsy than do not."
+- **(2)** "An EEG without discharges rules out a further seizure in a child."
+
+::: {.solucion}
+**Answer:** (a) 1.90 with a discharge and 0.61 without; (b) 0.66 with one and 0.38 without; (c) in children; (d) 0.5%; (1) not supported, (2) too strong.
+
+**(a)** With $s = 0.578$ and $c = 0.696$:
+
+$$
+\begin{aligned}
+\frac{0.578}{1 - 0.696} &\approx 1.90 && \text{with a discharge} \\[14pt]
+\frac{1 - 0.578}{0.696} &\approx 0.61 && \text{without one}
+\end{aligned}
+$$
+
+**(b)** A probability of one half is odds of 1 to 1, so the odds after are the ratio itself:
+
+$$
+\begin{aligned}
+\frac{1.90}{1 + 1.90} &\approx 0.66 && \text{with a discharge} \\[14pt]
+\frac{0.61}{1 + 0.61} &\approx 0.38 && \text{without one}
+\end{aligned}
+$$
+
+The sensitivity, 57.8%, is not the probability of a further seizure. It is the share with a discharge among those who did have one.
+
+**(c)** In children. In adults the sensitivity is 17.3% and the specificity is 94.7% [supported]{.evidence key="c25"} ([the same review](https://doi.org/10.1111/ene.12739)):
+
+$$
+\begin{aligned}
+\frac{1 - 0.173}{0.947} &\approx 0.87 && \text{without a discharge, in adults}
+\end{aligned}
+$$
+
+This is nearer to 1 than 0.61, so in adults the odds move less. The reason is the sensitivity: among those who will have another seizure, discharges are missing less often in children than in adults, so their absence counts more.
+
+**(d)** The share:
+
+$$
+\begin{aligned}
+\frac{69}{13658} &\approx 0.005 && \text{that is, 0.5\%}
+\end{aligned}
+$$
+
+- **(1) Not supported.** Of the 43 who were followed, 1 developed epilepsy and 42 did not.
+- **(2) Too strong.** A version that fits: "It lowers the probability of a further seizure in a child, from one half to 0.38."
+:::
+
+## Testing a reader
+
+#### Exercise 7 (Basic)
+
+**Eva and Finn.** The people are invented, and so is the strength of the rhythm in each of their eight pieces:
+
+| Person | Before | During |
+|--|---|---|
+| **Eva** | 10 and 12 | 20 and 22 |
+| **Finn** | 15 and 17 | 25 and 27 |
+
+A reader stores some pieces with their names, before or during. It gives a new piece the name of the nearest stored one.
+
+**(a)** Each piece is taken out alone, with the seven others stored. How many does the reader get right?
+
+**(b)** Each person is taken out whole, with the other person's four pieces stored. How many are right? Which pieces go wrong, and why?
+
+**(c)** A hospital wants the reader for new patients. Which score do you report, and what does it not tell?
+
+::: {.solucion}
+**Answer:** (a) 8 of 8; (b) 6 of 8: Eva's 20 (during) and Finn's 17 (before) go wrong; (c) the score of (b), 6 of 8.
+
+**(a)** The nearest stored piece is always the same person's other piece of the same name, at a distance of 2. For Eva's 12, for example, the 10 is at 2 and Finn's 15 is at 3. All 8 are right.
+
+**(b)** Now only the other person's pieces are stored:
+
+| Piece | True name | Nearest stored | Name given | Right? |
+|---|--|---|--|--|
+| Eva's 10 | before | Finn's 15 | before | yes |
+| Eva's 12 | before | Finn's 15 | before | yes |
+| Eva's 20 | during | Finn's 17 | before | **no** |
+| Eva's 22 | during | Finn's 25 | during | yes |
+| Finn's 15 | before | Eva's 12 | before | yes |
+| Finn's 17 | before | Eva's 20 | during | **no** |
+| Finn's 25 | during | Eva's 22 | during | yes |
+| Finn's 27 | during | Eva's 22 | during | yes |
+
+Eva's 20 and Finn's 17 go wrong because each is nearer to the other person's piece of the other name.
+
+**(c)** Report the score of (b). In (a) each person's other pieces were stored, and a new patient has none there.
+
+It does not tell much yet. The test has eight pieces but only two people, and two people are few. And in a day most pieces have no seizure, while here half of them have one.
+:::
+
+#### Exercise 8 (Intermediate)
+
+**Four reports.** Four invented readers of EEG are tested on 40 people with epilepsy.
+
+- **A.** All the pieces are mixed, and one in five is drawn for the test: 96% right.
+- **B.** 30 people are in the training and 10 others in the test, with as many pieces of each kind: 71% right.
+- **C.** As B, but the test holds whole recordings, where 95 pieces of 100 have no seizure: 95% right.
+- **D.** The electrodes that worked best in all 40 people are chosen first; then as B: 80% right.
+
+**(a)** In which reports is there a leak, and what leaked?
+
+**(b)** What would a reader that always says "no seizure" get in B and in C? So what does C show?
+
+**(c)** Which score would you trust most for a new person like these?
+
+**(d)** Judge each sentence:
+
+- **(1)** "C's 95% shows a better reader than B's 71%."
+- **(2)** "B's reader gets about 71% of anybody's pieces right."
+- **(3)** "With B one can screen a school for epilepsy."
+
+::: {.solucion}
+**Answer:** (a) in A and in D; (b) 50% in B and 95% in C, so C shows nothing beyond that constant answer; (c) B's; (d) (1) not supported, (2) too strong, (3) not supported.
+
+**(a)** In A, pieces of the same person are in the training and in the test. In D, the electrodes were chosen with the people of the test: they helped to build the reader that is then tested on them. In B and in C the people of the test are not in the training.
+
+**(b)** The constant answer is right in every piece without a seizure and in no other. In B these are half of the pieces: 50%. In C they are 95 of 100: 95%. C's reader scores no higher than an answer that never looks at the EEG.
+
+**(c)** B's. Its test has people the reader never saw, and 71% is over the 50% of the constant answer.
+
+**(d)** The three verdicts:
+
+- **(1) Not supported.** The two tests differ, so the two scores cannot be compared, and 95% in C needs no skill.
+- **(2) Too strong.** A version that fits: "B's reader gets about 71% right of the pieces of new people like these 40, with as many pieces of each kind."
+- **(3) Not supported.** The reader never saw a person without epilepsy. And it tells pieces apart, with a seizure or without one, not people with epilepsy from people without it.
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**The fear that rises.** This is a published case, retold from [Temporal Lobe Epilepsy Masquerading as Panic Attacks: A Case Report](https://doi.org/10.3390/healthcare14040445) by Cholette-Tétrault and others (2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A part of her history is left out here.
+
+A woman of 46 has, several times a week, episodes of intense fear without a trigger. Often a discomfort rises in her upper belly, she sweats and she breathes fast. She stops what she is doing, becomes mute, bends her head and covers her face. The episodes were taken for panic attacks, and medicines and a psychotherapy have not ended them [supported]{.evidence key="c36"} ([the case report](https://doi.org/10.3390/healthcare14040445)).
+
+**(1)** What are these episodes? Commit to one hypothesis in writing, and say what would change it:
+
+- **(i)** panic attacks
+- **(ii)** focal seizures with fear
+- **(iii)** functional seizures
+
+Then open the three results one at a time. After each one, decide which hypotheses it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: her history"}
+She had a first tonic-clonic seizure at 13. Her epilepsy was called generalized, mainly by how the seizures looked. She reports no warning before them [supported]{.evidence key="c37"} ([the same report](https://doi.org/10.3390/healthcare14040445)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+She has epilepsy, so (ii) is more probable than before.
+
+Hypotheses (i) and (iii) stay possible, since people with epilepsy can have them too. Over many studies, on average 12% of people with epilepsy had functional seizures as well, with wide differences between studies [supported]{.evidence key="c23"} ([a review of people with both](https://doi.org/10.1016/j.yebeh.2018.10.010)). And of 12 people with epilepsy and fear in their seizures, 4 had panic disorder too [supported]{.evidence key="c41"} ([a study of fear in seizures](https://doi.org/10.1016/s1525-5050(02)00045-8)).
+
+The word "generalized" weighs little against (ii), since it rested mainly on how the seizures looked. When the start was not seen, the stiffening and jerking of both sides does not tell whether a seizure is focal or generalized [established]{.evidence key="c52"} ([the classification of the International League Against Epilepsy](https://doi.org/10.1111/epi.18338)).
+:::
+
+::: {.solucion title="Result 2: a recorded episode"}
+One of her typical episodes is recorded with video and EEG. It starts together with epileptiform activity over the left middle temporal region [supported]{.evidence key="c38"} ([the same report](https://doi.org/10.3390/healthcare14040445)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks for (ii), and strongly: the episode and the epileptiform activity start together.
+
+It speaks against (i) and (iii) for this episode. It does not show what each of the other episodes was.
+:::
+
+::: {.solucion title="Result 3: the MRI"}
+The MRI shows no structural abnormality of the temporal lobe ([the same report](https://doi.org/10.3390/healthcare14040445)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It excludes none of the three. At most it weighs a little against (ii).
+
+A structural MRI shows tissue, not activity ([section 4 of the concept page of Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c4-choose)), and a normal one does not exclude temporal lobe epilepsy [supported]{.evidence key="c47"} ([the same report](https://doi.org/10.3390/healthcare14040445)).
+:::
+
+::: {.solucion title="Questions 2 to 5: open them after result 3"}
+The diagnosis becomes temporal lobe epilepsy with fear in the seizure. Treated for focal seizures, she has rarer and milder episodes during her stay [supported]{.evidence key="c39"} ([the same report](https://doi.org/10.3390/healthcare14040445)).
+
+**(2)** The report compares the two kinds of attack in a table [supported]{.evidence key="c40"} ([the same report](https://doi.org/10.3390/healthcare14040445)). Some of its rows:
+
+| | Temporal lobe seizure | Panic attack |
+|---|----|----|
+| **Consciousness** | impaired | usually preserved |
+| **Length** | under two minutes | can last over five minutes |
+| **Deja vu, automatic acts** | common | unusual |
+| **Anxiety about the next one** | unusual | common |
+
+The first row is simpler than the facts: a focal seizure can also leave consciousness preserved ([section 2 of the concept page](l21_concept_epilepsy_neural_dynamics.qmd#c2-kinds)).
+
+What in the first description points to a seizure, and what is not told?
+
+**(3)** Give the four levels, as they stand now: symptoms, syndrome, etiology, mechanism.
+
+**(4)** She got better after the change of treatment. How strong is this evidence, beside Result 2?
+
+**(5)** Judge each sentence:
+
+- **(a)** "None of her episodes was a panic attack."
+- **(b)** "The normal MRI shows that this is not epilepsy."
+- **(c)** "Her fear was not real fear."
+:::
+
+::: {.solucion}
+**Answer:** (1) open: the replies weigh it; (2) she stops and becomes mute, and the discomfort rises; the length, her answers, her recall, the fear of the next one and deja vu are not told; (3) in the table; (4) weaker than Result 2; (5) (a) too strong, (b) not supported, (c) not supported.
+
+**(1)** Your first choice is open. What counts is that you said what would change it, and that you weighed each result.
+
+**(2)** Two things point to a seizure: she stops and becomes mute, and a discomfort rises, as in Vera's seizure in Exercise 1. The first description does not tell how long an episode lasts, whether she answers or recalls it, whether she fears the next one, or whether she has deja vu. Covering her face may be an automatic act or not: the description does not settle it.
+
+**(3)** The four levels, now:
+
+| Level | Her case |
+|---|------|
+| **Symptoms** | fear, a rising discomfort, mute during the episode |
+| **Syndrome** | temporal lobe epilepsy |
+| **Etiology** | not told; no structural cause was seen |
+| **Mechanism** | abnormal activity over the left temporal lobe |
+
+**(4)** Weaker. This is one person, with no comparison, and episodes come and go, so they can become rarer without the change. Result 2 shows the activity at the start of the episode itself.
+
+**(5)** The three verdicts:
+
+- **(a) Too strong.** A version that fits: "The recorded episode was a seizure." One person can have both, as in the study of fear in seizures.
+- **(b) Not supported.** A normal MRI does not exclude this epilepsy. A normal scan is not a normal brain.
+- **(c) Not supported.** The cause of her fear was a seizure, and she lived it as fear.
+
+The first name, panic attacks, was taken to explain all that followed. A first name is a hypothesis too.
+:::
+
+## An alarm for every day
+
+#### Exercise 10 (Advanced)
+
+**A device that rings.** The reader and the costs are invented; the device's results in (b) are published.
+
+**(a)** A reader is wrong in 1 of 100 pieces of 2 seconds without a seizure. How many pieces does a day have? In a day without a seizure, how many false alarms are there, on average?
+
+**(b)** Over 31 studies, most in people watched in a hospital, wearable devices found 89.9% of tonic-clonic seizures, with 1.43 false alarms in 24 hours [supported]{.evidence key="c46"} ([a review of wearable devices](https://doi.org/10.3389/fbioe.2026.1833080)). An invented person has 6 such seizures in 30 days. In that time, how many false rings and how many true rings are there, on average? What is the probability that a ring is a seizure?
+
+**(c)** In invented units, a ring costs the family 1. A seizure with nobody near costs 50, and a true ring saves this cost. By the line of [section 1 of the concept page of Lesson 19](../u04_emotion_behavior/l19_concept_stress_anxiety_trauma_dissociation.qmd#c1-alarm), is a ring worth it?
+
+**(d)** Judge each sentence:
+
+- **(1)** "With these costs the device is not worth wearing, since most of its rings are false."
+- **(2)** "It finds 90 of 100 such seizures at home as well."
+
+::: {.solucion}
+**Answer:** (a) 43,200 pieces and 432 false alarms; (b) 43 false rings and 5.4 true ones, and a probability of 0.11; (c) yes: 0.11 is over the line, 0.02; (d) (1) not supported, (2) too strong.
+
+**(a)** A day has $24 \cdot 60 \cdot 60 = 86400$ seconds:
+
+$$
+\begin{aligned}
+\frac{86400}{2} &= 43200 && \text{pieces} \\[14pt]
+\frac{43200}{100} &= 432 && \text{false alarms}
+\end{aligned}
+$$
+
+A small share of errors is not a small number of errors: 1 in 100 is 432 a day.
+
+**(b)** In 30 days:
+
+$$
+\begin{aligned}
+1.43 \cdot 30 &\approx 43 && \text{false rings} \\
+0.899 \cdot 6 &\approx 5.4 && \text{true rings} \\[8pt]
+\frac{5.4}{5.4 + 43} &\approx 0.11 && \text{a ring is a seizure}
+\end{aligned}
+$$
+
+**(c)** The line is the cost of a ring over the cost of the harm that it prevents:
+
+$$
+\begin{aligned}
+\frac{1}{50} &= 0.02
+\end{aligned}
+$$
+
+The probability, 0.11, is over the line, so a ring is worth its cost on average. This holds while the family still comes: a true ring that nobody answers saves nothing.
+
+**(d)** The two verdicts:
+
+- **(1) Not supported.** Most rings are false, but by (c) the device still pays with these costs.
+- **(2) Too strong.** A version that fits: "Mostly in people watched in a hospital, such devices found about 90 of 100 tonic-clonic seizures." At home they may do otherwise.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**The brake divided by the gain.** For the loop of Exercise 4, with a gain of 3 and a brake of 8:
+
+$$
+\begin{aligned}
+\text{line} &= \frac{8}{3} \approx 2.67 && \text{Incorrect: the brake is divided by the gain, not by the gain minus 1}
+\end{aligned}
+$$
+
+By this line, a push to 3 would run away. One step shows that it falls:
+
+$$
+\begin{aligned}
+3 \cdot 3 - 8 &= 1
+\end{aligned}
+$$
+
+The right line divides the brake by the gain minus 1:
+
+$$
+\begin{aligned}
+\text{line} &= \frac{8}{3 - 1} \\
+&= 4
+\end{aligned}
+$$
+:::
+
+**Exactly on the line.** Without a kick, the activity stays there. In the loop of Exercise 4, from an activity of 4:
+
+$$
+\begin{aligned}
+3 \cdot 4 - 8 &= 4
+\end{aligned}
+$$
+
+**A gain of 1 or less.** With a brake over 0, and without kicks, every push dies out: the gain gives back no more than there was, and the brake then takes from it. There is no line, and the formula for it does not apply.
