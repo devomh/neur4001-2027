@@ -1,0 +1,501 @@
+---
+title: "Obsessions, Compulsions, and Habits: What Keeps an Act Going"
+unit: "IV"
+lesson: 18
+type: concept
+tags: [obsession, compulsion, obsessive-compulsive disorder, relief, exposure and response prevention, habit, base rate]
+difficulty: introductory
+duration: "75 mins"
+---
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** a report of a repeated thought or act: (a) tell obsession and compulsion apart from a worry, a habit, a delusion and thoughts of a loved person; (b) separate symptom, syndrome, etiology and mechanism. *(Analyze)*
+- **Compute** with the model of relief: (a) the value that an act gains; (b) the fear that is left when the act is done and when it is held back. *(Apply)*
+- **Analyze** why an act goes on though it gains nothing: (a) fear or habit, by taking away its reason; (b) what evidence from the brain, from heredity and from treatment shows of it. *(Analyze)*
+- **Use** the score of a questionnaire: (a) compute how probable the condition is once the score reaches a line; (b) find what else goes with the score. *(Apply)*
+- **Evaluate** a claim about obsessions, compulsions, habits or love: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 17 asked how a belief can stay though proof goes against it. This lesson asks how an act can go on though it gains nothing. One idea runs through it: such an act can go on because it brings relief, because it keeps the fear from being tested, or because practice has made it a habit.
+
+> **Practice:** [Lab — Obsessions, Compulsions, and Habits](l18_lab_obsessions_compulsions_habits.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u04_emotion_behavior/l18_lab_obsessions_compulsions_habits.ipynb) ·
+> [Exercises with solutions](l18_exercises_obsessions_compulsions_habits.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 5, with the worked run and part (a) of Steps 1 to 3 of the lab where the page calls for them, and closes with the
+> **Key points**. The parts marked *Read later*, the closing sections from **To read later** on, the rest of the three steps, the lab's two exercises and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: trust, value and odds. Answer before you open the box.
+
+1. From [Lesson 17](l17_concept_psychosis_hallucinations_belief.qmd#c4-keeps): a man thinks that his friend would say "nobody follows you" whatever is true. What does her denial change?
+2. From [Lesson 14](l14_concept_emotion_motivation_reward.qmd#c2-error): an act has a value of 0 and brings a reward of 8. The rate is one half. What is its value after one time? After two?
+3. From [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes): the odds of an event are 1 to 99. A response comes 9 times more often with the event than without it, and it has just come. What are the odds now?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. Nothing. Its likelihood ratio is 1.
+2. 4, and then 6. Each time the value moves half of the way to 8.
+3. 9 to 99, about 1 in 12. The event is still improbable.
+:::
+
+## Back to the door {#why-this-matters}
+
+You lock the door, walk to the corner, and go back to see whether you locked it. It was locked.
+
+In a survey of adults in the United States, 15.4% told of checking things over and over at some time in life. About 12 in 100 of these had had obsessive-compulsive disorder [supported]{.evidence key="c04"} ([The epidemiology of obsessive-compulsive disorder in the National Comorbidity Survey Replication](https://doi.org/10.1038/mp.2008.94)). So the same act can belong to an ordinary evening or to an illness.
+
+What keeps an act going when it gains nothing, and when is it an illness?
+
+Commit first, in one line: **why does the act come back, if the door was locked every time?** Sections 2 and 3 give three answers.
+
+This page is not medical advice.
+
+## 1. Thoughts and acts that come back
+
+### Obsession, compulsion, and what they are not {#c1-words}
+
+A person tells you of something that keeps coming back. Ask three questions. Is it a thought or an act? Is it wanted? What is it for? The answers help to separate six words:
+
+| Word | What it is | Example |
+|---|---|---|
+| **Obsession** | a thought, urge or image that comes back, unwanted, and makes most people anxious [established]{.evidence key="c01"} ([National Institute of Mental Health](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over)) | "my hands are contaminated" |
+| **Compulsion** | an act, or a word said in the mind, that the person feels driven to repeat, often in answer to an obsession | washing again |
+| **Worry** | a thought about a concern of real life [established]{.evidence key="c09"} ([Obsessive-compulsive disorder](https://doi.org/10.1038/s41572-019-0102-3), a review) | how to pay the rent |
+| **Habit** | an act run by practice, without fear | pressing the light switch of a room that has no bulb |
+| **Impulse control disorder** ([Lesson 14](l14_concept_emotion_motivation_reward.qmd#c4-drug)) | a behavior that a person cannot hold back though it does harm; it often pleases, above all in the short term | gambling |
+| **Delusion** ([Lesson 17](l17_concept_psychosis_hallucinations_belief.qmd#c1-words)) | a fixed belief, held despite evidence to the contrary | being sure that the newsreader speaks about you |
+
+A compulsion, as a rule, gives no pleasure. It may bring a relief that does not last [established]{.evidence key="c02"} ([the same page of the National Institute of Mental Health](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over)).
+
+One border is not sharp. A person with OCD (the disorder that the next part defines) may see that the fear is excessive, or may be sure of it. The manual DSM-5 has a name for each case, from good insight to none [established]{.evidence key="c07"} ([the review in the table](https://doi.org/10.1038/s41572-019-0102-3)).
+
+Some obsessions are images of harming someone. They distress the person who has them, are often misdiagnosed, and are highly stigmatized [established]{.evidence key="c35"} ([a review of aggressive obsessions](https://doi.org/10.1016/j.jpsychires.2026.01.051)). Such an image is a symptom that frightens the person, not a wish.
+
+### Common, and not yet an illness {#c1-ordinary}
+
+Unwanted thoughts are common, and so is going back to check a lock [established]{.evidence key="c06"} ([the same review](https://doi.org/10.1038/s41572-019-0102-3)). In the survey of the opening:
+
+- 28.2% of the people assessed told of obsessions or compulsions at some time in life;
+- 2.3% had had obsessive-compulsive disorder at some time in life, and 1.2% in the last 12 months [established]{.evidence key="c03"} ([the survey](https://doi.org/10.1038/mp.2008.94)).
+
+Children have rituals too. Parents told of more compulsive-like behavior at 2 to 4 years than in babies or in older children. At those ages it seems a part of normal behavior [supported]{.evidence key="c05"} ([Ritual, habit, and perfectionism](https://doi.org/10.1111/j.1467-8624.1997.tb01925.x)).
+
+What makes the difference, then? **Obsessive-compulsive disorder (OCD)** is the name when the thoughts or acts take much time, such as more than an hour a day, or cause marked distress or trouble in daily life [established]{.evidence key="c47"} ([the criteria of DSM-5, in the review](https://doi.org/10.1038/s41572-019-0102-3)).
+
+::: {.callout-important title="Time, distress, trouble"}
+Ask how much time it takes, how much it distresses, and what it gets in the way of. No number of repetitions and no single act makes the diagnosis.
+:::
+
+Take *counting*. It can be a compulsion, and it is often sorted with symmetry, order and repeating [supported]{.evidence key="c08"} ([a meta-analysis of the symptoms of OCD](https://doi.org/10.1176/appi.ajp.2008.08020320)). Someone who counts the stairs, and loses neither time nor peace over it, just counts the stairs.
+
+### Four levels again {#c1-levels}
+
+[Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words) asked four questions about a patient. Here they are for OCD:
+
+| Level | Obsessive-compulsive disorder |
+|---|------|
+| **Symptoms and signs** | unwanted thoughts; washing, checking, counting, words repeated in the mind; hands sore from washing |
+| **Syndrome** | obsessive-compulsive disorder: a name for the set |
+| **Etiology** | no single cause; in Swedish twins genetic differences account for about half of the variance [supported]{.evidence key="c32"} ([Heritability of Clinically Diagnosed Obsessive-Compulsive Disorder Among Twins](https://doi.org/10.1001/jamapsychiatry.2024.0299)); section 4 has the numbers |
+| **Mechanism** | open; sections 2 to 4 are proposals for parts of it |
+
+The symptoms are often sorted in four groups, those of the meta-analysis above: symmetry, forbidden thoughts, cleaning and hoarding. One person washes. Another puts things in order. Two people can share the name and no symptom.
+
+So the name of a set is not its cause. "He washes because he has OCD" names the set again.
+
+People are not their diagnosis either. This course says "a person with OCD", never "an obsessive".
+
+### In love is not ill {#c1-love}
+
+In *Romeo*, an episode of the series *Perception*, someone says that what one takes for love is sometimes "really just an unhealthy fixation" [fictional]{.evidence key="c45"} ([transcript of Romeo](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e14)). "Fixation" is the episode's word. It names no condition.
+
+Much thought is not yet an obsession. By one review, still a preprint, people in love think of the loved one for about half of their waking hours, and the mechanism is unlikely to be that of OCD [contested]{.evidence key="c10"} ([Obsessive Thinking About a Loved One in Romantic Love](https://doi.org/10.31234/osf.io/zsaq9_v2)). This is contested, since a small study of 1999 had found one likeness in the blood [contested]{.evidence key="c11"} ([Alteration of the platelet serotonin transporter in romantic love](https://doi.org/10.1017/s0033291798007946)). [Exercise 8 of the exercise page](l18_exercises_obsessions_compulsions_habits.qmd#exercise-8-intermediate) takes up that study.
+
+The questions of the first table separate the two. Are the thoughts wanted? In love, mostly yes: closeness to that person is sought, as in the attachment of [Lesson 14](l14_concept_emotion_motivation_reward.qmd#c3-bond). Is there an act to be rid of them? In OCD there often is.
+
+To be certain, against all evidence, that a stranger loves you is another thing: a delusion.
+
+## 2. What relief teaches
+
+### Relief as a reward {#c2-relief}
+
+An act that gains nothing outside can still be paid. The pay is the end of something bad.
+
+Here is an invented example, which runs through this section. Each night a man thinks "the stove is on". He goes back to look. The stove is off, and the distress goes. A small model follows him, with four words:
+
+- the **fear** $f$: the harm that he expects when the worry comes, from 0 to 10. In the model the distress is as large as the fear;
+- the **relief**: the distress that the act takes away, here all of it, $f$;
+- the **cost** $c$: what the act takes in time and effort, on the same scale;
+- the **gain**: the relief minus the cost, $f - c$.
+
+The **value** of the act moves as in [Lesson 14](l14_concept_emotion_motivation_reward.qmd#c2-error). The gain takes the place of the reward:
+
+$$
+\text{new value} = \text{value} + \text{rate} \times (\text{gain} - \text{value})
+$$
+
+His fear is $f = 8$ and looking costs $c = 3$, so the gain is $8 - 3 = 5$. A new act has a value of 0, and the first look is a try. With a rate of one half:
+
+$$
+\begin{aligned}
+&\text{look 1:} & 0 + 0.5 \times (5 - 0) &= 2.50 \\
+&\text{look 2:} & 2.50 + 0.5 \times (5 - 2.50) &= 3.75 \\
+&\text{look 3:} & 3.75 + 0.5 \times (5 - 3.75) &\approx 4.38
+\end{aligned}
+$$
+
+The value goes on toward 5. After the first try, the man goes on looking while the value is over 0.
+
+Nothing outside was gained: the stove was off each time. The reward came from inside. This is called **negative reinforcement**: "negative" for taken away, not for bad.
+
+The relief must be more than the cost. If looking cost him more than it relieves, the value would fall under 0 at the first try, and he would not look again.
+
+### What the act keeps from being learned {#c2-keeps}
+
+The stove was never on. Why does the man not learn that, and lose the fear?
+
+Ask what he makes of a night when nothing burns. He may put it down to his act. The **credit** $k$, from 0 to 1, is the share of "nothing happened" that he puts down to it. Only the rest can teach him that the stove is safe:
+
+$$
+\begin{aligned}
+&\text{act done:} & \text{new fear} &= \text{fear} - \text{rate} \times (1 - k) \times \text{fear} \\
+&\text{act held back:} & \text{new fear} &= \text{fear} - \text{rate} \times \text{fear}
+\end{aligned}
+$$
+
+Follow the same man through three kinds of night.
+
+**He looks.** Nothing burns, and he thinks "because I looked". All the credit goes to the act, $k = 1$, and the fear stays: $8 - 0.5 \times 0 \times 8 = 8$. It is 8 night after night. So is the relief, which pays the act again.
+
+**He holds back.** The distress stays a while. Nothing burns, and no act can take the credit. The fear falls:
+
+$$
+\begin{aligned}
+&\text{night 1:} & 8 - 0.5 \times 8 &= 4 \\
+&\text{night 2:} & 4 - 0.5 \times 4 &= 2 \\
+&\text{night 3:} & 2 - 0.5 \times 2 &= 1
+\end{aligned}
+$$
+
+Suppose that he has looked for a long time, so that the value of looking is 5, and that he then holds back on two nights only. The value stays at 5 on those nights, since it changes only when he looks. The fear is now 2, and a look brings $2 - 3 = -1$. If he looks again, its value falls:
+
+$$
+\begin{aligned}
+&\text{look 1:} & 5 + 0.5 \times (-1 - 5) &= 2.00 \\
+&\text{look 2:} & 2.00 + 0.5 \times (-1 - 2.00) &= 0.50 \\
+&\text{look 3:} & 0.50 + 0.5 \times (-1 - 0.50) &= -0.25
+\end{aligned}
+$$
+
+The value is under 0, and he stops.
+
+**He sleeps elsewhere.** No worry comes, and no lesson either. In the model, avoiding what brings the fear teaches nothing.
+
+![The fear (red circles) and the value of looking (blue squares), day by day. On the left he looks every day. On the right he holds back on days 1 and 2, in the gray band. One day is one night of the story.](assets/l18_relief.svg){#fig-l18-relief width="100%" fig-alt="Two panels, each with days 0 to 10 on the horizontal axis, a vertical axis from -2 to 9 and a dashed line at 0. Left, he looks every day: the fear is flat at 8 and the value of looking flat at 5. Right, a gray band marks days 1 and 2, when he holds back: the fear falls from 8 to 4 to 2 and the value stays at 5. On days 3 to 5 he looks: the fear stays at 2 and the value falls to 2, 0.5 and -0.25. From day 6 he looks no more, and the fear falls again toward 0."}
+
+Read @fig-l18-relief from left to right. On the left both lines are flat: he looks each day, and nothing changes. On the right the fear falls in the gray band, stays while he looks on days 3 to 5, and falls again once the value is under 0 and he looks no more.
+
+The nights when he looks and the nights when he holds back all end well. With all the credit to the look, only the second kind teaches him that the stove is safe.
+
+**Run [Step 1 of the lab](l18_lab_obsessions_compulsions_habits.md#step-1-the-stove-sixty-nights).** You follow the man for sixty nights there.
+
+### The same in an experiment {#c2-evidence}
+
+The man is invented. Does the like happen to people?
+
+In an experiment, people learned that a signal announced a shock, and that an act avoided it. Then the signal brought no shock any more. Those who could go on with the act kept expecting the shock. Those who could not learned that the signal was safe [supported]{.evidence key="c13"} ([Safety behaviours preserve threat beliefs](https://doi.org/10.1016/j.brat.2009.04.013)). An act that protects from nothing can keep the fear. This was a fear made in a laboratory, not OCD.
+
+One treatment has the same idea. In **exposure and response prevention (ERP)** the person comes, step by step, into contact with what brings the fear, and holds the compulsion back [established]{.evidence key="c14"} ([Obsessive-compulsive disorder](https://doi.org/10.1038/s41572-019-0102-3), the review of section 1). It is done with a trained professional, at an agreed pace.
+
+ERP helps, on average; section 4 has the numbers. Whether it helps for the model's reason alone is not shown.
+
+### A minute without a white bear {#c2-bear}
+
+*Read later.*
+
+Pushing a thought away is an act too. Try it. Nothing is recorded, and any result is fine.
+
+1. For one minute, think of anything except a white bear. Make a mark on paper each time it comes.
+2. For another minute you may think of the bear. Make marks again.
+
+Compare the two rows of marks. In a meta-analysis of 2001, pushing a thought away was followed by a small to moderate rebound of it. People with a diagnosis showed no larger rebound, in few studies [established]{.evidence key="c21"} ([Paradoxical effects of thought suppression](https://doi.org/10.1016/s0272-7358(00)00057-x)).
+
+### The more you check, the less you trust {#c2-doubt}
+
+*Read later.*
+
+You check to be sure. What does checking do to being sure?
+
+In an experiment, healthy people checked a virtual gas stove again and again. Others checked light bulbs. Those who had checked the stove remembered it with less detail and less confidence, and no less accurately [supported]{.evidence key="c20"} ([Repeated checking causes memory distrust](https://doi.org/10.1016/s0005-7967(02)00012-8)).
+
+Many studies together found a considerable loss of confidence, and a minor one of accuracy. The results from people without a diagnosis may hold less for people with OCD [established]{.evidence key="c19"} ([Memory confidence and memory accuracy deterioration following repeated checking](https://doi.org/10.1016/j.jbtep.2023.101855)).
+
+The memory is almost as right, and feels much less sure. That suggests a possible loop: doubt, a check, a relief for now, a paler memory, more doubt. The model of the stove leaves this loop out.
+
+## 3. Fear or habit?
+
+### By goal or by habit {#c3-habit}
+
+You press the switch of a room whose bulb is gone, and you know that it is gone. No fear moves you, and no relief comes. What runs the act?
+
+An act **by goal** follows what its outcome is worth now. A **habit**, the strong and practised answer of [Lesson 15](l15_concept_executive_function_personality.qmd#c1-rule), runs whatever the outcome is worth. While the outcome is wanted, the two can look alike. So take the reason away, and look.
+
+In the lesson's model an act has a **pull**, made of both:
+
+$$
+\text{pull} = (1 - h)\,G + h\,H
+$$
+
+- $G$ is what the outcome is worth to the person now: 1 if it is wanted, 0 if not;
+- $H$ is the **strength** of the habit, from 0 to 1. It grows with practice;
+- $h$ is the **habit's share**, from 0 to 1: how much the habit counts in this person.
+
+The act is done when the pull is over 0.5.
+
+Take an invented person with a habit's share of $h = 0.80$. Each week of practice adds half of what the strength lacks to 1. After one week it is $H = 0.50$, after two 0.75, and after three 0.875:
+
+$$
+\begin{aligned}
+&\text{1 week, wanted:} & 0.20 \times 1 + 0.80 \times 0.50 &= 0.60 \\
+&\text{1 week, not wanted:} & 0.20 \times 0 + 0.80 \times 0.50 &= 0.40 \\
+&\text{3 weeks, wanted:} & 0.20 \times 1 + 0.80 \times 0.875 &= 0.90 \\
+&\text{3 weeks, not wanted:} & 0.20 \times 0 + 0.80 \times 0.875 &= 0.70
+\end{aligned}
+$$
+
+Suppose that the outcome loses its worth after one week, and the person knows it. The pull is 0.40, and there is no act. The act still needed its goal: the habit alone was not enough. If that happens after three weeks, the pull is 0.70 without any goal. The act goes on, and it is a habit.
+
+![The pull of the act, week by week, for a habit's share of 0.80.](assets/l18_pull.svg){#fig-l18-pull width="100%" fig-alt="A plot of the pull, from 0 to 1, against 1 to 6 weeks of practice. Blue circles, the outcome wanted, rise from 0.60 to almost 1. Orange squares, the outcome not wanted, stay 0.20 lower: they start at 0.40, under a dashed line at 0.5, are over it from week 2, and rise to almost 0.80."}
+
+In @fig-l18-pull the blue line is over 0.5 from the first week on. The orange one is under it at week 1 and over it from week 2. From then on this person's act no longer needs its reason.
+
+Another person has a share of $h = 0.40$. After the same three weeks, with the outcome not wanted, the pull is $0.60 \times 0 + 0.40 \times 0.875 = 0.35$, and this person stops.
+
+::: {.callout-warning title="Is the reason really gone?"}
+If the person does not believe that the reason is gone, or the act still brings relief, then $G$ is still 1. With the share of $h = 0.40$ and a strength of 0, the pull is $0.60 \times 1 + 0.40 \times 0 = 0.60$. The act goes on by fear or relief, and no habit is needed.
+:::
+
+So going on shows a habit, in the model, only if the person expects no harm without the act and gets no relief from it. In people there is another reading: a weak control by goals.
+
+**Run [Step 2 of the lab](l18_lab_obsessions_compulsions_habits.md#step-2-the-reason-is-gone).** There the reason is taken away after more and more practice.
+
+### Rats, wires, and a dispute {#c3-evidence}
+
+Is a compulsion such a habit? Look at what was found.
+
+**Rats.** Rats trained to press a lever for sugar went on pressing after the sugar had been made unpleasant to them. Rats with a lesion of the outer, upper part of the striatum pressed less [supported]{.evidence key="c22"} ([Lesions of dorsolateral striatum preserve outcome expectancy but disrupt habit formation](https://doi.org/10.1111/j.1460-9568.2004.03095.x)). The habit depended on something there.
+
+**A wire.** In one study 25 people with OCD and 25 others learned to avoid a shock by an act. Then its wire was disconnected in front of them. After long practice those with OCD went on with the act more. Yet the groups did not differ in how likely they rated a shock: very unlikely. Asked why, 9 of the 25 with OCD and 2 of the others gave a belief, such as that it could still shock them [supported]{.evidence key="c24"} ([Enhanced avoidance habits in obsessive-compulsive disorder](https://doi.org/10.1016/j.biopsych.2013.02.002)). For those people the reason may not have been gone.
+
+**Worth and goals.** In another study people with OCD also went on more for outcomes that had lost their worth; most of them took medicines [supported]{.evidence key="c23"} ([Disruption in the balance between goal-directed behavior and habit learning](https://doi.org/10.1176/appi.ajp.2011.10071062)). In 1,413 people tested online, more compulsive behavior and intrusive thought went with a weaker control by goals [supported]{.evidence key="c26"} ([Characterizing a psychiatric symptom dimension](https://doi.org/10.7554/elife.11305)).
+
+**Studies together.** Over 7 studies of tests in which an outcome loses its worth, people with OCD did not differ significantly from others. The quality of this evidence was very low [supported]{.evidence key="c48"} ([a meta-analysis of learning in OCD](https://doi.org/10.1016/j.cpr.2025.102661)).
+
+**The dispute.** Five attempts to build habits in healthy people by long practice failed. The authors propose a weak control by goals in place of strong habits [contested]{.evidence key="c25"} ([Five failures in experimental habit induction](https://doi.org/10.1037/xge0000402)).
+
+So the habit account of OCD is contested, and a habit in a task is not yet a compulsion.
+
+## 4. Brain, genes, treatment
+
+### A loop, not a center {#c4-loop}
+
+Is there a place for all this? Models of OCD propose changes in loops: from the cortex to the striatum, to the thalamus and back [established]{.evidence key="c29"} ([Obsessive-compulsive disorder](https://doi.org/10.1038/s41572-019-0102-3), the review of section 1). The pallidum is a station between the striatum and the thalamus [established]{.evidence key="c49"} ([Anatomy and Physiology 2e](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system)).
+
+```{mermaid}
+%%| label: fig-l18-loop
+%%| fig-cap: "One loop, from the cortex and back to it."
+%%| fig-alt: "Four boxes joined by arrows in a ring: the cortex sends to the striatum, the striatum to the pallidum, the pallidum to the thalamus, and the thalamus back to the cortex."
+%%{init: {"flowchart": {"nodeSpacing": 45, "rankSpacing": 60, "padding": 10}}}%%
+flowchart LR
+  C["cortex"] --> S["striatum"]
+  S --> P["pallidum"]
+  P --> T["thalamus"]
+  T --> C
+```
+
+Follow the arrows of @fig-l18-loop: cortex, striatum, pallidum, thalamus, and the cortex again. The loop is a model, and none of its places is "the center of OCD".
+
+Three findings, each of another kind:
+
+- **Activity.** With symptoms provoked in a scanner, people with OCD, as a group, had more activity than others in the right striatum and the insula, and less in the left orbitofrontal cortex [supported]{.evidence key="c30"} ([Symptom provocation in obsessive-compulsive disorder](https://doi.org/10.1016/j.jpsychires.2021.12.029)).
+- **A cause, in mice.** Stimulating the path from the orbitofrontal cortex to the striatum for days was followed by more grooming, for 2 weeks after it ended [supported]{.evidence key="c28"} ([Repeated cortico-striatal stimulation generates persistent OCD-like behavior](https://doi.org/10.1126/science.1234733)). The act looks like a compulsion. That does not make it one.
+- **Size.** The pallidum of adults with OCD is larger on average than that of others, by a difference of $d = 0.16$ [supported]{.evidence key="c31"} ([Distinct Subcortical Volume Alterations in Pediatric and Adult OCD](https://doi.org/10.1176/appi.ajp.2016.16020201)).
+
+The number $d$ is that of [Lesson 7](../u02_perception/l07_concept_attention_bottlenecks.qmd#c4-groups): the difference between two means, counted in SDs. With 0.16 of an SD between them, the two groups overlap almost whole. The size of a pallidum does not tell who has OCD.
+
+:::: {#brain-l18-loop .brain-explorer regions="orbitofrontal:debated CgGr:debated striatum:network globus-pallidus:network thalamus:network" side=both view=front others=10}
+![Places of this lesson, seen from the front: in blue the striatum, and in orange the orbitofrontal cortex and the front of the cingulate cortex.](figures/l18_loop.png)
+
+The brain seen from the front. Blue marks a *part of the network*, and orange a *debated* place. In blue, deep in each half, is the striatum. From the front, the striatum and the cingulate cortex hide almost all of the pallidum and the thalamus, the other two deep places of the loop: open the 3D model and turn it to see them. In orange are two parts of the cortex: the cingulate cortex, whose front is shown (the label "cingulate gyrus, rostral (anterior) part"), and the orbitofrontal cortex, over the eyes (the label "orbital gyri"). They are debated because imaging finds more activity there in some tasks and less in others [supported]{.evidence key="c46"} ([the review of section 1](https://doi.org/10.1038/s41572-019-0102-3)). For the orbitofrontal cortex, the lower activity is that of the scanner studies above, on the left only.
+::::
+
+### Genes count, and do not decide {#c4-causes}
+
+*Read later.*
+
+The Swedish study of section 1 looked at pairs of twins with a diagnosis of OCD. Among identical pairs, both twins had it in 15, and one alone in 199. Among fraternal pairs, the numbers were 7 and 412.
+
+Take the twins who are ill, and ask how many have a twin who is ill too. A pair with both ill counts two:
+
+$$
+\begin{aligned}
+&\text{identical:} & \frac{2 \times 15}{2 \times 15 + 199} &= \frac{30}{229} \approx 0.13 \\[6pt]
+&\text{fraternal:} & \frac{2 \times 7}{2 \times 7 + 412} &= \frac{14}{426} \approx 0.03
+\end{aligned}
+$$
+
+That is 30 of 229 (13%) against 14 of 426 (3%). There is more likeness where more genes are shared, and it is far from always.
+
+The study estimates that genetic differences account for 50% of the variance. As in [Lesson 12](../u03_memory_language/l12_concept_neurodevelopment_intelligence.qmd#c4-share), that is a share of the differences between people, in that population. It is not half of any single person's OCD.
+
+There is no single gene either. About 11,500 common variants are estimated to explain most of the part of OCD that common variants account for, and that part is itself small [supported]{.evidence key="c33"} ([Genome-wide analyses identify 30 loci associated with obsessive-compulsive disorder](https://doi.org/10.1038/s41588-025-02189-z)).
+
+### What helps, and what that shows {#c4-treatment}
+
+*Read later.*
+
+A trial with 122 adults with OCD compared four treatments. The table gives the share of people who responded to each [supported]{.evidence key="c15"} ([a randomized trial of ERP, clomipramine and both](https://doi.org/10.1176/appi.ajp.162.1.151)):
+
+| Treatment | Responded |
+|---|---|
+| ERP | 62% |
+| the medicine clomipramine | 42% |
+| both | 70% |
+| a placebo pill | 8% |
+
+In a meta-analysis ERP did better than a placebo, and did not differ from other therapies [supported]{.evidence key="c16"} ([The effect of exposure and response prevention therapy on obsessive-compulsive disorder](https://doi.org/10.1016/j.psychres.2022.114861)).
+
+**Selective serotonin reuptake inhibitors (SSRIs)** are medicines that slow the return of serotonin into the cell. A response came 1.84 times as often with them as with a placebo, and adverse effects were more frequent too [established]{.evidence key="c17"} ([SSRIs versus placebo for OCD](https://doi.org/10.1002/14651858.cd001765.pub3)).
+
+Is a lack of serotonin, then, the primary cause of OCD? There is little evidence of that [supported]{.evidence key="c18"} ([the review of section 1](https://doi.org/10.1038/s41572-019-0102-3)). A treatment that works does not name the cause.
+
+Nobody stops or changes a medicine without the doctor who prescribes it.
+
+## 5. A score and a person
+
+### Over the line {#c5-score}
+
+A questionnaire asks about unwanted thoughts and repeated acts, and adds up the answers. Someone's total reaches a line: it is at the line or over it. Does this person have the condition?
+
+Ask first how common the condition is among the people asked: this is the **base rate**. In this invented example, 80% of the people with the condition reach the line, and 10% of the people without it. Give the form to 1,000 people, of whom 1% have the condition:
+
+| | People | Reach the line |
+|---|---|---|
+| **With the condition** | 10 | 8 |
+| **Without it** | 990 | 99 |
+| **All** | 1,000 | 107 |
+
+Of the 107 who reach the line, 8 have the condition:
+
+$$
+\frac{8}{107} \approx 0.07
+$$
+
+More of the many without it reach the line than of the few with it. So most of those who reach it do not have the condition.
+
+The odds of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes) say the same in one step. The *hits* are the share that reaches the line among people with the condition, and the *false alarms* the share among the others:
+
+$$
+\text{odds after} = \text{odds before} \times \frac{\text{hits}}{\text{false alarms}}
+$$
+
+Here the odds before are 1 to 99, and the ratio is $\frac{80}{10} = 8$. The odds after are 8 to 99: 8 people with it for 99 without it, as in the table.
+
+Is the form useless? No. A probability of 0.07 is far more than 1 in 100. The form chooses whom to talk with. It makes no diagnosis.
+
+A score can rise for another reason too. An anxious person may say yes to many of the questions without having the condition. In the answers of real people, [Exercise 1 of the lab](l18_lab_obsessions_compulsions_habits.md#exercise-1-one-in-four-1413-people) shows that the score goes with low mood too, and [Exercise 2 of the lab](l18_lab_obsessions_compulsions_habits.md#exercise-2-counting-and-the-same-total) that people with one total can differ in their answers.
+
+A real questionnaire can do worse than the invented one. The OCI-R asks about the symptoms of OCD, with a line of 21 points. In its first study it found 65.6% of the people with OCD, and only 63.9% of the people without anxiety disorders were under the line [supported]{.evidence key="c36"} ([a later study of the OCI-R, which reports the first](https://doi.org/10.4103/psychiatry.indianjpsychiatry_171_18)).
+
+**Run [Step 3 of the lab](l18_lab_obsessions_compulsions_habits.md#step-3-a-line-and-who-reaches-it).** You change how common the condition is there.
+
+## 6. Three episodes
+
+### Three episodes, three lines {#c6-screen}
+
+*Read later.*
+
+You do not need the episodes of *Perception*. A character's line is not evidence.
+
+Judge each line as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people). It **fits the evidence** if it claims no more than the evidence shows. It is **too strong** if a weaker version of the claim itself fits. It is **not supported** if the evidence goes against it or there is none, and no such version is left.
+
+**1. Twelve times** (*Romeo*). Daniel Pierce, a professor of neuroscience, tells his class: "You wash them 12 times in a row after touching a doorknob. That's obsessive compulsive disorder" [fictional]{.evidence key="c42"} ([transcript of Romeo](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e14)).
+
+*Too strong.* A version that fits: "It can be a compulsion." Time, distress or trouble in daily life decides, not the number twelve.
+
+**2. Numbers on a rifle** (*Silence*). A shooter's rifle has many numbers etched on it. It is said that he "might have" arithmomania, "an obsession with counting things", a "type of O.C.D" [fictional]{.evidence key="c43"} ([transcript of Silence](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e09)). "Arithmomania" is an old name for a compulsion to count.
+
+*Too strong.* A version that fits: "Counting can be a compulsion of OCD." Counting is an act, so the word is compulsion, not obsession. And many numbers on a rifle show no reason for them. No evidence of this lesson joins counting to violence.
+
+**3. A circuit to disable** (*Asylum*). A surgery "can disable the neurological circuit where this patient's O.C.D. impulses form" [fictional]{.evidence key="c44"} ([transcript of Asylum](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e08)).
+
+*Too strong.* A version that fits: "It may lower the symptoms of some people." A surgery with radiation was tested in one randomized trial. Its main measure missed statistical significance, though the symptom scores fell more than with a simulated surgery [supported]{.evidence key="c34"} ([the review of section 1](https://doi.org/10.1038/s41572-019-0102-3)).
+
+## To read later {#to-read-later}
+
+**For your dossier:** "Are compulsions habits?" A dispute with two tests is a good question. Section 3 has one study for each side: [the disconnected wire](https://doi.org/10.1016/j.biopsych.2013.02.002) and [the five failed attempts](https://doi.org/10.1037/xge0000402). For each, write down who was compared, and what result would count against that side.
+
+## Common errors {#common-errors}
+
+- **"He looks at the stove every night, so he has OCD."** Neither the act nor its number makes the diagnosis. Of the man of section 2, ask how much time it takes, how much it distresses him, and what trouble it brings.
+- **"He looked, and the house never burned, so looking works."** The nights without looking end the same way. To know what an act does, look also at the nights when it is not done.
+- **"A medicine that acts on serotonin helps, so OCD is a lack of serotonin."** A cast helps a broken bone, and no bone breaks for lack of a cast. What helps does not show what caused.
+
+## A frequent question {#a-frequent-question}
+
+**"I check the door three times every night. Do I have OCD?"**
+
+That alone does not say so. In [the survey of the opening](https://doi.org/10.1038/mp.2008.94), about 12 in 100 of the people who told of checking things over and over had had OCD.
+
+If it takes an hour a day, frightens you or gets in the way of your life, talk to a health professional. There are treatments that help: [ERP](https://doi.org/10.1176/appi.ajp.162.1.151) and [medicines](https://doi.org/10.1002/14651858.cd001765.pub3), in the studies of section 4. An unwanted thought is no shame there.
+
+## Exercises
+
+- **Analyze a report of a repeated thought or act:** [Exercise 1 of the exercise page](l18_exercises_obsessions_compulsions_habits.qmd#exercise-1-basic), six reports; [Exercise 2 of the exercise page](l18_exercises_obsessions_compulsions_habits.qmd#exercise-2-intermediate), three people who count; [Exercise 8 of the exercise page](l18_exercises_obsessions_compulsions_habits.qmd#exercise-8-intermediate), twenty in love; and [Exercise 9 of the exercise page](l18_exercises_obsessions_compulsions_habits.qmd#exercise-9-advanced), the case file: music that will not stop.
+- **Compute with the model of relief:** [Exercise 3 of the exercise page](l18_exercises_obsessions_compulsions_habits.qmd#exercise-3-basic), the clean cup; [Exercise 4 of the exercise page](l18_exercises_obsessions_compulsions_habits.qmd#exercise-4-intermediate), five ways to spend three days; [Exercise 10 of the exercise page](l18_exercises_obsessions_compulsions_habits.qmd#exercise-10-advanced), the robot that takes the long way; and [Step 1 of the lab](l18_lab_obsessions_compulsions_habits.md#step-1-the-stove-sixty-nights), the stove.
+- **Analyze why an act goes on though it gains nothing:** [Exercise 5 of the exercise page](l18_exercises_obsessions_compulsions_habits.qmd#exercise-5-intermediate), the wire on the table; [Exercise 6 of the exercise page](l18_exercises_obsessions_compulsions_habits.qmd#exercise-6-intermediate), what each finding shows; the case file too; and [Step 2 of the lab](l18_lab_obsessions_compulsions_habits.md#step-2-the-reason-is-gone), the reason is gone.
+- **Use the score of a questionnaire:** [Exercise 7 of the exercise page](l18_exercises_obsessions_compulsions_habits.qmd#exercise-7-intermediate), a form at the door; [Step 3 of the lab](l18_lab_obsessions_compulsions_habits.md#step-3-a-line-and-who-reaches-it), a line, and who reaches it; [Exercise 1 of the lab](l18_lab_obsessions_compulsions_habits.md#exercise-1-one-in-four-1413-people), one in four; and [Exercise 2 of the lab](l18_lab_obsessions_compulsions_habits.md#exercise-2-counting-and-the-same-total), counting, and the same total.
+- **Evaluate a claim about obsessions, compulsions, habits or love:** Exercises 2, 5, 6, 8, 9 and 10 of the exercise page, and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Obsession, compulsion** | a thought or an act comes back | an obsession is an unwanted thought, urge or image; a compulsion is an act, open or in the mind, that one feels driven to repeat |
+| **What an obsession is not** | the thought or act has another name | a worry is about real life, a habit runs without fear, a delusion is believed, and thoughts of a loved person are mostly wanted |
+| **Obsessive-compulsive disorder (OCD)** | much time, marked distress or trouble in daily life | no number of repetitions and no single act makes the diagnosis |
+| **Relief as a teacher** | an act takes a distress away | gain: $f-c$; new value: $\text{value}+\text{rate}\times(\text{gain}-\text{value})$ |
+| **Credit** | the act is done, and nothing bad happens | new fear: $\text{fear}-\text{rate}\times(1-k)\times\text{fear}$; with $k=1$ it stays |
+| **Held back** | the act is not done, and nothing bad happens | new fear: $\text{fear}-\text{rate}\times\text{fear}$ |
+| **ERP** | a treatment for OCD, with a trained professional | gradual contact with what brings the fear, while the compulsion is held back |
+| **Checking and doubt** | one checks again and again | confidence falls much more than accuracy |
+| **Goal, habit, pull** | the outcome loses its worth: does the act go on? | pull: $(1-h)G+hH$; the act is done when it is over 0.5 |
+| **The habit account of OCD** | a needless act goes on in a task | contested: strong habits, or a weak control by goals |
+| **Loops of cortex and striatum** | groups are compared | a small average difference does not tell who has OCD |
+| **A score, a line, a base rate** | a score reaches a line | odds after: odds before times $\frac{\text{hits}}{\text{false alarms}}$ |
+
+## Key points {#key-points}
+
+- An obsession is an unwanted thought that comes back (a worry is about a concern of real life); a compulsion is an act that the person feels driven to repeat, often to be rid of the distress. Both are common in a mild form: much time, or marked distress or trouble in daily life, makes the difference, not the act or its number.
+- Relief teaches as a reward does: in the model an act that takes a fear away gains value, from 0, when the relief is more than its cost, though nothing outside is gained.
+- In the model, an act that gets all the credit for "nothing happened" keeps the fear as it was; holding the act back, in contact with what is feared, lets the fear fall: the idea of ERP.
+- Take the reason away and see whether the act goes on. If the person still expects the harm, or gets relief from the act, that can explain it, and the test cannot show a habit; if neither, the model calls it a habit, and in people a weak control by goals is another reading. People with OCD went on more in some studies, not over all of them: the habit account is contested.
+- Differences in brain loops, genes and the response to a medicine are found by comparing groups. None of them alone tells who has OCD, and a medicine that helps does not show the cause.
+- Where more of the many without a condition than of the few with it reach the line, most people at the line do not have it. A score can also go with anxiety and with low mood, and two people with one total can have different troubles.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **OCD:** [Obsessive-compulsive disorder](https://doi.org/10.1038/s41572-019-0102-3), a review of the whole condition.
+- **The survey:** [The epidemiology of obsessive-compulsive disorder in the National Comorbidity Survey Replication](https://doi.org/10.1038/mp.2008.94), the numbers of the opening.
+- **Checking:** [Memory confidence and memory accuracy deterioration following repeated checking: A systematic review and meta-analysis](https://doi.org/10.1016/j.jbtep.2023.101855), what many studies found together.
+- **Habits:** [Shifting the balance between goals and habits: Five failures in experimental habit induction](https://doi.org/10.1037/xge0000402), one side of the dispute of section 3.
+- **The online study:** [Characterizing a psychiatric symptom dimension related to deficits in goal-directed control](https://doi.org/10.7554/elife.11305), whose data the lab's exercises use.

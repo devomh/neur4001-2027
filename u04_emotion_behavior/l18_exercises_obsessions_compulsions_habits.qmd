@@ -1,0 +1,668 @@
+---
+title: "Obsessions, Compulsions, and Habits: exercises"
+unit: "IV"
+lesson: 18
+type: exercises
+tags: [obsession, compulsion, habit, OCD, relief, exposure and response prevention, screening, love]
+difficulty: introductory
+---
+
+# Obsessions, Compulsions, and Habits: exercises
+
+> **Concept page:** [Obsessions, Compulsions, and Habits: What Keeps an Act Going](l18_concept_obsessions_compulsions_habits.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, the robot and the numbers are invented, except where a study or a published case is linked.
+
+**Value of an act** ([section 2 of the concept page](l18_concept_obsessions_compulsions_habits.qmd#c2-relief)). The **fear** is the harm that the person expects when the worry comes, from 0 to 10; in the model the distress is as large as the fear. The **relief** is the distress that the act takes away, here all of it. The **cost** is what the act takes in time and effort, on the same scale. The **gain** is the relief minus the cost:
+
+$$
+\text{gain} = \text{fear} - \text{cost}
+$$
+
+$$
+\text{new value} = \text{value} + \text{rate} \cdot (\text{gain} - \text{value})
+$$
+
+A new act starts from a value of 0. The first time is a try; after it, the act goes on while its value is over 0.
+
+**Fear after a day** ([section 2 of the concept page](l18_concept_obsessions_compulsions_habits.qmd#c2-keeps)). The **credit** $k$, from 0 to 1, is the share of "nothing happened" that the person puts down to the act. When the act is held back:
+
+$$
+\text{new fear} = \text{fear} - \text{rate} \cdot \text{fear}
+$$
+
+When the act is done:
+
+$$
+\text{new fear} = \text{fear} - \text{rate} \cdot (1 - k) \cdot \text{fear}
+$$
+
+A day of the model is no real day.
+
+**Pull of a practiced act** ([section 3 of the concept page](l18_concept_obsessions_compulsions_habits.qmd#c3-habit)). $G$ is what its outcome is worth to the person now: 1 if it is wanted, 0 if not. $H$ is the **strength** of the habit, from 0 to 1, which grows with practice. $h$ is the **habit's share**, from 0 to 1:
+
+$$
+\text{pull} = (1 - h)\,G + h\,H
+$$
+
+The act is done when the pull is over 0.5.
+
+**Score** ([section 5 of the concept page](l18_concept_obsessions_compulsions_habits.qmd#c5-score)). A person reaches the line with a score at the line or over it. The hits are the share of the people with the condition who reach it, and the false alarms the share of the people without it who do:
+
+$$
+\text{odds after} = \text{odds before} \cdot \frac{\text{hits}}{\text{false alarms}}
+$$
+
+Odds $o$ are the same as a probability of $\frac{o}{1 + o}$.
+
+Give values, pulls and probabilities with two decimals, and percentages as whole numbers.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the claim itself fits the evidence.
+- **Not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *established* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Words and persons
+
+#### Exercise 1 (Basic)
+
+**Six reports.** All six are invented.
+
+- **A.** Nadia is holding her sister's baby when she sees an image of dropping him. It horrifies her. It comes back every day, and she no longer holds him.
+- **B.** Hugo washes his hands until they bleed, three hours a day. He says that it makes no sense, and that he feels better for ten minutes.
+- **C.** Ines bites her nails when she reads, and does not notice.
+- **D.** Omar is certain that a neighbor poisons his water, whatever the tests say.
+- **E.** Lia has met Pau, and thinks of him half of the day, with pleasure.
+- **F.** Teo lies awake over this month's rent.
+
+**(a)** For each report: is it a thought or an act? Is it wanted? What is it for? Which word fits: obsession, compulsion, habit, delusion, worry, or none of them?
+
+**(b)** Write Hugo's four levels, as far as the report goes: symptoms and signs, syndrome, etiology, mechanism.
+
+**(c)** Judge each sentence:
+
+1. "Nadia is a danger to the baby."
+2. "Hugo washes because he likes it."
+
+::: {.solucion}
+**Answer:** (a) A obsession, B compulsion, C habit, D delusion, E none, F worry; (b) in the table; (c) both not supported.
+
+**(a)** B and C are acts, and the others are thoughts.
+
+| Report | Wanted? | What for? | Word |
+|---|---|---|---|
+| **A**, a thought | no, it horrifies her | nothing | **obsession** |
+| **B**, an act | no, he is driven to it | relief | **compulsion** |
+| **C**, an act | done without noticing | nothing that she tells | **habit** |
+| **D**, a thought | he believes it | nothing | **delusion** |
+| **E**, a thought | yes | pleasure | **none**: love |
+| **F**, a thought | no | a real concern | **worry** |
+
+Nadia's report holds an act too: not holding the baby is a way to avoid the image.
+
+**(b)** The four levels:
+
+| Level | Hugo |
+|---|-------|
+| **Symptoms and signs** | the washing, three hours a day, the sore hands; what he fears is not told |
+| **Syndrome** | OCD fits what is told, and a professional decides |
+| **Etiology** | not told |
+| **Mechanism** | relief, as a proposal |
+
+**(c)** The two verdicts:
+
+1. **Not supported.** An unwanted thought is not a wish. Thoughts of harming someone, also without intention, are common in OCD, distress the person, and are often misread [established]{.evidence key="c35"} ([a review](https://doi.org/10.1016/j.jpsychires.2026.01.051)). What the report tells is that the image horrifies Nadia, and that she avoids the harm.
+2. **Not supported.** Hugo tells of relief, not of pleasure. This is also what people with OCD generally tell: no pleasure from the act, and perhaps a relief for a time [established]{.evidence key="c02"} ([National Institute of Mental Health](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over)).
+
+A repeated act is not yet a compulsion: Ines repeats hers too, and no fear drives it in her report ([section 1 of the concept page](l18_concept_obsessions_compulsions_habits.qmd#c1-words)).
+:::
+
+#### Exercise 2 (Intermediate)
+
+**Three people who count.** All three are invented.
+
+- **Lena** counts the stairs she climbs. She likes to know, and forgets the number at the top.
+- **Mauro** must count to 13 before he leaves any room, or his son will be hurt. It takes him two hours a day. He says: "I know that it changes nothing, and I cannot leave."
+- **Olga** counts red cars, sure that their number is an order meant for her.
+
+**(a)** What is each counting for? Which word fits?
+
+**(b)** What sets Mauro apart from Lena? What sets him apart from Olga?
+
+**(c)** Judge each sentence. "Arithmomania" is an old name for a compulsion to count.
+
+1. "All three have arithmomania."
+2. "Lena has a mild form of what Mauro has."
+
+::: {.solucion}
+**Answer:** (a) Lena a pastime, Mauro a compulsion with an obsession, Olga an act that follows from a delusion; (b) from Lena the fear, the time and the trouble, from Olga that he does not believe it; (c) too strong, not supported.
+
+**(a)** The act is the same, and its goal is not:
+
+- **Lena** counts to know the number. It is a pastime. It is not a habit in this lesson's sense, since she does it for its goal.
+- **Mauro** counts to keep a harm away and to ease his fear. It is a compulsion, and it goes with an obsession: his son hurt.
+- **Olga** counts to read a message. Her act follows from a delusion.
+
+**(b)** From Lena: the fear, the two hours, and the trouble it brings him. From Olga: she believes in the order, and he says that his counting changes nothing. The line is not always so sharp: the manual DSM-5 describes OCD with good, with poor and with absent insight [established]{.evidence key="c07"} ([a review](https://doi.org/10.1038/s41572-019-0102-3)).
+
+**(c)** The two verdicts:
+
+1. **Too strong.** "One of the three, Mauro, has it." Lena is not driven to count, and Olga obeys a delusion.
+2. **Not supported.** Her report tells of no fear, no time lost and no distress. The same act does not make the same condition.
+:::
+
+## Relief and fear
+
+#### Exercise 3 (Basic)
+
+**The clean cup.** An invented case: before each coffee Marta thinks "the cup is dirty", with a fear of $5$. Washing it again takes the distress away and costs $2$. The rate is one half, and the act gets all the credit.
+
+**(a)** Compute the gain, and the value of washing, from $0$, after one, two and three coffees. Where does it settle?
+
+**(b)** What is the fear after those three coffees?
+
+**(c)** Now she drinks without washing. Compute the fear after one such coffee, and after two.
+
+**(d)** After how many such coffees is washing no longer worth its cost? If she then washes once, from the value after three coffees, what is its new value?
+
+::: {.solucion}
+**Answer:** (a) a gain of $3$, values of $1.50$, $2.25$ and $2.63$, and it settles at $3$; (b) still $5$; (c) $2.5$ and $1.25$; (d) after two, and the value falls from $2.63$ to $0.94$.
+
+**(a)** The gain is the relief minus the cost:
+
+$$
+\begin{aligned}
+5 - 2 &= 3
+\end{aligned}
+$$
+
+Each coffee moves the value half of the way to the gain:
+
+$$
+\begin{aligned}
+0 + 0.5 \cdot (3 - 0) &= 1.50 && \text{after one coffee} \\
+1.50 + 0.5 \cdot (3 - 1.50) &= 2.25 && \text{after two} \\
+2.25 + 0.5 \cdot (3 - 2.25) &= 2.625 && \text{after three}
+\end{aligned}
+$$
+
+With two decimals, the last is $2.63$. The value settles at $3$, the gain: there the difference is $0$, and nothing more changes.
+
+**(b)** The act is done and gets all the credit, so $k = 1$:
+
+$$
+\begin{aligned}
+5 - 0.5 \cdot (1 - 1) \cdot 5 &= 5
+\end{aligned}
+$$
+
+It is the same after each coffee. The washing takes away the distress of the moment, and leaves the fear for the next cup as it was.
+
+**(c)** The act is held back:
+
+$$
+\begin{aligned}
+5 - 0.5 \cdot 5 &= 2.5 && \text{after one coffee} \\
+2.5 - 0.5 \cdot 2.5 &= 1.25 && \text{after two}
+\end{aligned}
+$$
+
+**(d)** After one such coffee the fear is $2.5$, still over the cost of $2$. After two it is $1.25$, under the cost, so washing would now bring a loss:
+
+$$
+\begin{aligned}
+1.25 - 2 &= -0.75
+\end{aligned}
+$$
+
+If she washes once, the value moves half of the way to this gain:
+
+$$
+\begin{aligned}
+2.63 + 0.5 \cdot (-0.75 - 2.63) &= 0.94
+\end{aligned}
+$$
+
+:::
+
+#### Exercise 4 (Intermediate)
+
+**Five ways to spend three days.** An invented case: Tomas fears that his computer's files are lost, a fear of $10$ each evening. The rate is one half. Compute his fear after three days, if on each of them:
+
+**(a)** he opens every folder, and thinks "they are safe because I looked";
+
+**(b)** his brother says "they are safe", and he puts it all down to his brother;
+
+**(c)** he looks, and puts half of it down to the looking;
+
+**(d)** he does not look, and stays with the distress;
+
+**(e)** he puts the computer in a drawer, and does not think of it.
+
+**(f)** Which of the five have the same end, and why? Which is the idea of exposure and response prevention (ERP)?
+
+::: {.solucion}
+**Answer:** (a), (b) and (e) still $10$; (c) $4.22$; (d) $1.25$; (f) (a), (b) and (e) have the same end, and (d) is the idea of ERP.
+
+**(a)** and **(b)** All the credit goes to the looking, or to the brother's words, so $k = 1$:
+
+$$
+\begin{aligned}
+10 - 0.5 \cdot (1 - 1) \cdot 10 &= 10
+\end{aligned}
+$$
+
+**(c)** Half of the credit goes to the looking, so $k = 0.5$:
+
+$$
+\begin{aligned}
+10 - 0.5 \cdot (1 - 0.5) \cdot 10 &= 7.5 && \text{day 1} \\
+7.5 - 0.5 \cdot (1 - 0.5) \cdot 7.5 &= 5.625 && \text{day 2} \\
+5.625 - 0.5 \cdot (1 - 0.5) \cdot 5.625 &\approx 4.22 && \text{day 3}
+\end{aligned}
+$$
+
+With two decimals, day 2 gives $5.63$. Half of the credit is not half of the fear: each day takes away a quarter of it.
+
+**(d)** The act is held back:
+
+$$
+\begin{aligned}
+10 - 0.5 \cdot 10 &= 5 && \text{day 1} \\
+5 - 0.5 \cdot 5 &= 2.5 && \text{day 2} \\
+2.5 - 0.5 \cdot 2.5 &= 1.25 && \text{day 3}
+\end{aligned}
+$$
+
+**(e)** The worry does not come, so nothing is learned, and the fear is still $10$ for the evening when he opens the drawer.
+
+**(f)** (a), (b) and (e) end where they began. In (a) and (b) something else takes the credit for the safe files: the looking, or the brother. In (e) there is no worry to learn from. To avoid the worry is not to hold back the act: only in (d) does he meet the worry and leave out the act. That is the idea of ERP, which is done with a trained professional, by steps ([section 2 of the concept page](l18_concept_obsessions_compulsions_habits.qmd#c2-evidence)).
+:::
+
+## Fear, habit, evidence
+
+#### Exercise 5 (Intermediate)
+
+**The wire on the table.** An invented case: three people press a pedal to avoid a small shock. After long practice the habit has a strength of $0.62$ in each of them. Then the wire is taken off and laid on the table.
+
+- **Vera** has a habit's share of $0.85$. She knows that no shock can come, and pressing brings her no relief.
+- **Raul** has a habit's share of $0.30$. He knows it too, and pressing brings him no relief.
+- **Sara** has Raul's share, and thinks that the wire is a trick.
+
+**(a)** Compute the pull for each. Who goes on pressing?
+
+**(b)** Why does each of the two who go on do so? What would tell them apart?
+
+**(c)** In a study with such a wire, people with OCD went on more than others after long practice. The groups did not differ in how likely they rated a shock, which was very unlikely, nor, after short practice, in the act [supported]{.evidence key="c24"} ([the study](https://doi.org/10.1016/j.biopsych.2013.02.002)). Which reason does each of these two findings of no difference speak against? Is fear ruled out?
+
+**(d)** Judge: "OCD is a habit gone wrong."
+
+::: {.solucion}
+**Answer:** (a) Vera $0.53$ and Sara $0.89$ go on, Raul $0.19$ stops; (b) Vera by habit, Sara by fear, and a question on the shock tells them apart; (c) a higher expected risk, and a trouble in learning that the wire was off; fear is not ruled out; (d) too strong.
+
+**(a)** For Vera and Raul the outcome is worth nothing now, so $G = 0$. Sara still wants to avoid a shock, so $G = 1$.
+
+$$
+\begin{aligned}
+(1 - 0.85) \cdot 0 + 0.85 \cdot 0.62 &\approx 0.53 && \text{Vera} \\
+(1 - 0.30) \cdot 0 + 0.30 \cdot 0.62 &\approx 0.19 && \text{Raul} \\
+(1 - 0.30) \cdot 1 + 0.30 \cdot 0.62 &\approx 0.89 && \text{Sara}
+\end{aligned}
+$$
+
+Vera and Sara are over $0.5$ and go on. Raul stops.
+
+**(b)** In the model, Vera goes on by habit: her outcome counts for nothing, and the habit alone takes her over the line. Sara goes on by fear: her habit alone would give Raul's pull, $0.19$. The act looks the same in both. To tell them apart, ask each how likely a shock is.
+
+**(c)** Each finding speaks against one reason:
+
+- **Equal ratings** speak against the idea that people with OCD went on because they expected the shock more.
+- **No difference after short practice** speaks against a trouble in learning that the wire was off.
+
+Fear is not ruled out. Asked afterwards, 9 of the 25 people with OCD, and 2 of the 25 others, gave as a reason a belief such as that it could still shock them (the same study).
+
+**(d) Too strong.** "In one task, people with OCD went on more with an act that was no longer needed." Whether such results show a strong habit or a weak control by goals is open: some authors propose the second [contested]{.evidence key="c25"} ([their study](https://doi.org/10.1037/xge0000402)).
+
+An act that goes on is not yet a habit. Ask first what the person expects and feels ([section 3 of the concept page](l18_concept_obsessions_compulsions_habits.qmd#c3-habit)).
+:::
+
+#### Exercise 6 (Intermediate)
+
+**What each finding shows.** Four findings:
+
+- **Mice.** Those whose path from the orbitofrontal cortex to the striatum was stimulated on several days groomed more [supported]{.evidence key="c28"} ([the study](https://doi.org/10.1126/science.1234733)).
+- **Volumes.** The pallidum of adults with OCD is larger on average than that of others, by a $d$ of $0.16$, and more so in those on medicines [supported]{.evidence key="c31"} ([the analysis](https://doi.org/10.1176/appi.ajp.2016.16020201)).
+- **Twins.** Of the identical twins with OCD, 30 of 229 (13%) had a twin with it too. Of the fraternal twins with OCD, 14 of 426 (3%) did [supported]{.evidence key="c32"} ([the study](https://doi.org/10.1001/jamapsychiatry.2024.0299); the counts of persons come from its counts of pairs).
+- **Medicines.** Selective serotonin reuptake inhibitors (SSRIs), those that slow the return of serotonin into the cell, help more often than a placebo [established]{.evidence key="c17"} ([a review of trials](https://doi.org/10.1002/14651858.cd001765.pub3)).
+
+**(a)** Which of them changed something, and which only compared groups?
+
+**(b)** Take two bell curves of the same SD. What share of the people with OCD have a pallidum over the others' mean? For a bell curve of mean 0 and SD 1, a share of 0.564 is below 0.16.
+
+**(c)** Judge each sentence:
+
+1. "In mice, that path can bring on repeated grooming."
+2. "OCD in people comes from an overactive orbitofrontal cortex."
+3. "A scan can show whether I have OCD."
+4. "Genes count in OCD, and do not decide alone."
+
+::: {.solucion}
+**Answer:** (a) changed: the mice and the medicines; compared: the volumes and the twins; (b) $56$%; (c) fits, too strong, not supported, fits.
+
+**(a)** In the mice a path was stimulated, and in the trials a lot decided who got the medicine and who the placebo. For the volumes and the twins nobody changed anything: people were measured or counted as they were.
+
+**(b)** The others' mean lies $0.16$ SD under the mean of the people with OCD. The share of a bell curve over $-0.16$ is the same as the share under $0.16$, which is $0.564$, or $56$%.
+
+With no difference at all it would be 50%. So the pallidum tells almost nothing about one person. The medicines are a third thing: they go with OCD, and the difference was larger in those who took them.
+
+**(c)** The four verdicts:
+
+1. **Fits the evidence.** The path was stimulated, and the grooming followed.
+2. **Too strong.** "A change in that loop may take part in OCD." The mice are not people, and in people groups were compared. When symptoms were provoked in a scanner, people with OCD had less activity than others in the left orbitofrontal cortex, not more [supported]{.evidence key="c30"} ([a meta-analysis](https://doi.org/10.1016/j.jpsychires.2021.12.029)). In some other tasks that cortex is more active [supported]{.evidence key="c46"} ([a review](https://doi.org/10.1038/s41572-019-0102-3)), so "overactive" does not hold in general.
+3. **Not supported.** By (b), a difference between the means of two groups is not a test for one person.
+4. **Fits the evidence.** They count: the twin has OCD more often when the two are identical. They do not decide alone: of the 229 identical twins with OCD, 199 had a twin with no such diagnosis.
+
+[Section 4 of the concept page](l18_concept_obsessions_compulsions_habits.qmd#c4-loop) takes up the loop, the genes and the treatment.
+:::
+
+## A score, a study
+
+#### Exercise 7 (Intermediate)
+
+**A form at the door.** An invented form finds $90$ in $100$ of the people with a condition: they reach its line. Of those without it, $20$ in $100$ reach the line too.
+
+**(a)** A university gives the form to 1,000 students, and $2$ in $100$ of them have the condition. How many with the condition, and how many without it, reach the line? What is the probability of the condition for a student who does?
+
+**(b)** A clinic gives it to 1,000 people, and $25$ in $100$ of them have the condition. Answer the same questions.
+
+**(c)** A student of (a) who reached the line has an interview. It is independent of the form among those with the condition, and also among those without it. It says "yes" to $90$ in $100$ of the people with the condition and to $5$ in $100$ of the others, and now it says "yes" to this student. What is the probability of the condition?
+
+**(d)** The students who reached the line also sleep less than the others. Give two readings.
+
+::: {.solucion}
+**Answer:** (a) $18$ with it and $196$ without, a probability of $0.08$; (b) $225$ with it and $150$ without, $0.60$; (c) $0.62$; (d) the condition may cost sleep, or something else may raise the score.
+
+**(a)** Of the 1,000 students, 20 have the condition and 980 do not:
+
+$$
+\begin{aligned}
+0.90 \cdot 20 &= 18 && \text{with it, at the line} \\
+0.20 \cdot 980 &= 196 && \text{without it, at the line}
+\end{aligned}
+$$
+
+The probability is the share of those at the line who have the condition:
+
+$$
+\begin{aligned}
+\frac{18}{18 + 196} &\approx 0.08
+\end{aligned}
+$$
+
+**(b)** Of the 1,000 people, 250 have the condition and 750 do not:
+
+$$
+\begin{aligned}
+0.90 \cdot 250 &= 225 \\
+0.20 \cdot 750 &= 150 \\
+\frac{225}{225 + 150} &= 0.60
+\end{aligned}
+$$
+
+The form is the same. What changed is how common the condition is among the people who fill it in.
+
+**(c)** At the line the odds are 18 to 196. The interview multiplies them by its own ratio:
+
+$$
+\begin{aligned}
+\frac{90}{5} &= 18 \\[6pt]
+\frac{18}{196} \cdot 18 &\approx 1.65 \\[6pt]
+\frac{1.65}{1 + 1.65} &\approx 0.62
+\end{aligned}
+$$
+
+The two ratios can be multiplied because the interview is independent of the form in each of the two groups ([section 1 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-copies)).
+
+**(d)** For example:
+
+- the condition costs sleep, so the people who have it sleep less;
+- little sleep, or a third thing such as exams, raises the score of people without the condition.
+
+By (a), most of the students at the line do not have the condition, so the second reading counts.
+:::
+
+#### Exercise 8 (Intermediate)
+
+**Twenty in love.** In 1999 a study compared 20 people newly in love, 20 with OCD and no medicine, and 20 others. A protein that carries serotonin was less dense in the platelets of the blood of the first two groups [contested]{.evidence key="c11"} ([the study](https://doi.org/10.1017/s0033291798007946)). Later, 810 young adults in love answered a survey. Those who took medicines that act on that protein did not think about the loved one less than the others [supported]{.evidence key="c12"} ([the survey](https://doi.org/10.1016/j.jad.2025.01.103)).
+
+**(a)** What did the first study measure, and where?
+
+**(b)** If love and OCD shared that mechanism, what might one expect of the survey? Why else might it not be found?
+
+**(c)** Name two things that set a lover's thoughts apart from an obsession.
+
+**(d)** Judge each sentence:
+
+1. "In one study of 60 people, love and OCD were alike in a measure of the blood."
+2. "Being in love is a mild OCD."
+
+::: {.solucion}
+**Answer:** (a) a protein, in the blood; (b) fewer such thoughts with the medicine, and a third cause can hide a difference; (c) they are mostly wanted, and there is no act to be rid of them; (d) fits, not supported.
+
+**(a)** The density of a protein in the platelets of the blood. It measured nothing in the brain, and no thought.
+
+**(b)** These medicines help in OCD. If the mechanism were shared, one might expect fewer thoughts of the loved one in those who take them. The survey found no such difference. But nobody drew lots for the medicine, so a third cause can hide a difference. For example, those who take it may have had more such thoughts before.
+
+**(c)** They are mostly wanted. And there is no act done to be rid of them ([section 1 of the concept page](l18_concept_obsessions_compulsions_habits.qmd#c1-love)).
+
+**(d)** The two verdicts:
+
+1. **Fits the evidence.** It names the one study, its size and what was measured.
+2. **Not supported.** Two groups that are alike in one measure do not have one condition, and by (c) the experience differs. A review, still a preprint, finds it unlikely that the two share their mechanisms [contested]{.evidence key="c10"} ([the review](https://doi.org/10.31234/osf.io/zsaq9_v2)).
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**Case file: music that will not stop.** This is a published case, its facts retold here in our words. It leaves out one symptom that is told there. A woman of 51 has had obsessive-compulsive disorder since she was 15. At 45 she was found to have a disease of the ear that costs hearing. About three months later music began that nobody else heard, and it went on without a pause. It is "terribly annoying", and she cannot concentrate on a conversation [supported]{.evidence key="c37"} ([Islam and others, 2014](https://doi.org/10.1186/1752-1947-8-384), CC BY 4.0; open it last, it gives the results away).
+
+**(1)** What is this music? Commit to one hypothesis in writing, and say which result would change it:
+
+- **(i)** a musical hallucination, as in the case file of Lesson 17, [Exercise 9 of L17](l17_exercises_psychosis_hallucinations_belief.qmd#exercise-9-advanced)
+- **(ii)** an obsession
+- **(iii)** a tune stuck in the head, as is common
+
+Then open the three results one at a time. After each one, decide which hypotheses it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: where the music is"}
+The music comes from inside her head, she says, and not from outside. It is worse in quiet places, and it got worse with her hearing [supported]{.evidence key="c38"} ([the same report](https://doi.org/10.1186/1752-1947-8-384)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks against (i), since she places the music inside, though that does not decide. The quiet places and the hearing loss fit both (i) and (ii).
+:::
+
+::: {.solucion title="Result 2: a first medicine, and tests"}
+A medicine for psychosis brought no significant improvement. Tests then showed severe OCD, with good insight [supported]{.evidence key="c39"} ([the same report](https://doi.org/10.1186/1752-1947-8-384)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks for (ii): the tests find a severe OCD, and she sees it as such. The medicine that did not help says little against (i): as Lesson 17's case file reports, the most common cause of musical hallucinations is hearing loss with no other disease.
+:::
+
+::: {.solucion title="Result 3: other medicines"}
+With a medicine for OCD, her score of severity fell from 36 to 26 in six weeks. With a second one added, it was 15 at three months, a mild OCD [supported]{.evidence key="c40"} ([the same report](https://doi.org/10.1186/1752-1947-8-384)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks for (ii), but weakly: this is one person, with no comparison.
+
+Against (iii) speaks what was told from the start: the time the music takes, the distress, and the conversations lost.
+:::
+
+After the three results, open the other questions and answer them.
+
+::: {.solucion title="Questions 2 to 5: open them after result 3"}
+**(2)** She sometimes sings another tune, or plays loud music, to push the first away. By the model of relief, what does that teach?
+
+**(3)** Fill in the four levels for the woman: symptoms and signs, syndrome, etiology, mechanism. Write "open" where it is.
+
+**(4)** What sets her apart from the woman of Lesson 17's case file? What do the two share?
+
+**(5)** Judge each sentence:
+
+- **(a)** "Her hearing loss caused the music."
+- **(b)** "The medicine helped, so her brain lacked serotonin."
+- **(c)** "She hears music that nobody plays, so she has a psychotic illness."
+:::
+
+::: {.solucion}
+**Answer:** (1) open: what counts is that a result could change it; (2) the act gains value if the relief is more than the cost; (3) in the table; (4) she has had OCD for years, and the other had no such history; both have music with no source, and a hearing loss; (5) too strong, not supported, not supported.
+
+**(2)** The other tune brings a relief for now. If the relief is more than the cost, the act gains value. The credit has no place here: the case tells of no harm that she expects, so there is no "nothing happened" to put down to the act.
+
+**(3)** The four levels:
+
+| Level | The woman |
+|---|-------|
+| **Symptoms and signs** | unwanted music, annoyance, no concentration, acts against the music |
+| **Syndrome** | OCD |
+| **Etiology** | open, with a hearing loss that may take part |
+| **Mechanism** | open: the authors propose that less sound from outside may stimulate the auditory cortex, in musical obsessions as in musical hallucinations [contested]{.evidence key="c41"} ([the same report](https://doi.org/10.1186/1752-1947-8-384)) |
+
+**(4)** This woman has had OCD for years, and the other had no such history. This one also places the music inside her head and pushes it away; Lesson 17's report, as told there, does not say whether the other did. Both women have music with no source, and a hearing loss. A sound with no source is not always read as a hallucination: ask where the person places it, and what she does about it.
+
+**(5)** The three verdicts:
+
+- **(a) Too strong.** "The music began soon after the disease of her ear was found, and got worse with her hearing." That one came after the other does not show the cause.
+- **(b) Not supported.** This is one person, and two medicines. And what helps does not name the cause ([section 4 of the concept page](l18_concept_obsessions_compulsions_habits.qmd#c4-treatment)).
+- **(c) Not supported.** By Result 1 she places the music inside her head. By Result 2 her insight is good, a medicine for psychosis brought no significant improvement, and the tests showed OCD.
+:::
+
+## Judge a claim
+
+#### Exercise 10 (Advanced)
+
+**The robot that takes the long way.** An invented case: a hospital's robot keeps an expected delay for each corridor. Building works once held it up for $16$ minutes in one of them, so it now expects $16$ minutes there. It takes the other way, $5$ minutes longer, while the expected delay is over that. The works ended that same night.
+
+**(a)** What does the robot learn of the corridor on its next 100 trips? Which night of the man with the stove is this like ([section 2 of the concept page](l18_concept_obsessions_compulsions_habits.qmd#c2-keeps))?
+
+**(b)** An engineer sends it through the corridor. Each trip with no delay halves the expected delay. After how many such trips does the robot choose the corridor by itself?
+
+**(c)** Instead, she gives it a rule: on 1 trip in 10, by chance, take the way that looks worse. On average, after how many trips has it gone through the corridor as often as in (b)?
+
+**(d)** For which corridors would that rule be a mistake?
+
+**(e)** Judge each sentence:
+
+1. "The robot has OCD."
+2. "What it avoids, it cannot find out."
+
+::: {.solucion}
+**Answer:** (a) nothing, as on a night when the man sleeps elsewhere; (b) $2$; (c) $20$; (d) those where the harm is real; (e) not supported, fits.
+
+**(a)** Nothing. The robot expects $16$ minutes, more than $5$, so it takes the other way, and never sees that the works are over. After 100 trips it still expects $16$. It is like the nights when the man sleeps elsewhere: no worry, and no lesson. The 100 long ways are no proof that the corridor is slow.
+
+**(b)** Two trips:
+
+$$
+\begin{aligned}
+\frac{16}{2} &= 8 && \text{after one trip, still over 5} \\[6pt]
+\frac{8}{2} &= 4 && \text{after two, under 5}
+\end{aligned}
+$$
+
+**(c)** It takes 10 trips on average for each time through the corridor, and it needs two:
+
+$$
+\begin{aligned}
+2 \cdot 10 &= 20
+\end{aligned}
+$$
+
+**(d)** Those where the harm is real, such as one with stairs, or one that leads through an operating room. A test must be safe. It is so in ERP too: the person meets what is feared and is not dangerous.
+
+**(e)** The two verdicts:
+
+1. **Not supported.** The robot has no distress and no unwanted thought. It shares one thing with the man: what is avoided is not tested.
+2. **Fits the evidence,** for this robot: it learns of a corridor by going through it. A robot that hears from others could find out without going.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**The relief without its cost.** The first value of washing in Exercise 3:
+
+$$
+\begin{aligned}
+V &= 0 + 0.5 \cdot (5 - 0) && \text{Incorrect: the cost is left out} \\
+&= 2.50
+\end{aligned}
+$$
+
+The gain is the relief minus the cost, $5 - 2 = 3$:
+
+$$
+\begin{aligned}
+0 + 0.5 \cdot (3 - 0) &= 1.50
+\end{aligned}
+$$
+:::
+
+::: {.error-comun}
+**The strength taken for the pull.** Raul in Exercise 5, who wants nothing of the act now:
+
+$$
+\begin{aligned}
+\text{pull} &= H && \text{Incorrect: this is the strength, not the pull} \\
+&= 0.62
+\end{aligned}
+$$
+
+Only the habit's share of the strength counts:
+
+$$
+\begin{aligned}
+0.30 \cdot 0.62 &\approx 0.19
+\end{aligned}
+$$
+
+With $0.62$ he would go on pressing. With $0.19$ he stops.
+:::
+
+::: {.error-comun}
+**A share taken for its reverse.** The probability of the condition for a student who reaches the line, in Exercise 7:
+
+$$
+\begin{aligned}
+p &= \frac{18}{20} && \text{Incorrect: 20 have the condition, and 214 are at the line} \\[6pt]
+&= 0.90
+\end{aligned}
+$$
+
+The $0.90$ is the share of the people with the condition who reach the line. The question is the share of those at the line who have the condition:
+
+$$
+\begin{aligned}
+\frac{18}{18 + 196} &\approx 0.08
+\end{aligned}
+$$
+:::
+
+**Special cases:**
+
+- **A fear equal to the cost.** The gain is $0$. The value of a new act stays at $0$, so after the try it does not go on.
+- **A credit of 0.** The person looks, and puts nothing down to the looking. The two formulas of the fear are then the same: a look teaches as much as holding back.
+- **A habit's share of 0.** The pull is $G$. Once the outcome is not wanted it is $0$, and there is no act, however long the practice was.

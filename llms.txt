@@ -49,7 +49,7 @@
 - [L12 · Exercises](https://devomh.github.io/neur4001-2027/u03_memory_language/l12_exercises_neurodevelopment_intelligence.md)
 - [L12 · Lab](https://devomh.github.io/neur4001-2027/u03_memory_language/l12_lab_neurodevelopment_intelligence.md)
 
-## Unit IV — Emotion, Behavior, and Neuropsychiatry (L14–L17)
+## Unit IV — Emotion, Behavior, and Neuropsychiatry (L14–L18)
 
 - [L14 · Emotion, motivation, and reward](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l14_concept_emotion_motivation_reward.md)
 - [L14 · Exercises](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l14_exercises_emotion_motivation_reward.md)
@@ -63,3 +63,6 @@
 - [L17 · Psychosis and belief](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l17_concept_psychosis_hallucinations_belief.md)
 - [L17 · Exercises](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l17_exercises_psychosis_hallucinations_belief.md)
 - [L17 · Lab](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l17_lab_psychosis_hallucinations_belief.md)
+- [L18 · Obsessions and habits](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l18_concept_obsessions_compulsions_habits.md)
+- [L18 · Exercises](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l18_exercises_obsessions_compulsions_habits.md)
+- [L18 · Lab](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l18_lab_obsessions_compulsions_habits.md)
