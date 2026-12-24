@@ -120,7 +120,7 @@ website:
         href: u04_emotion_behavior/l19_exercises_stress_anxiety_trauma_dissociation.qmd
       - text: <span class="nav-lnum">L19 · </span>Lab
         href: u04_emotion_behavior/l19_lab_stress_anxiety_trauma_dissociation.md
-    - section: Unit V — Neurological Diseases and Disorders (L21)
+    - section: Unit V — Neurological Diseases and Disorders (L21–L22)
       contents:
       - text: L21 · Epilepsy and neural dynamics
         href: u05_disorders/l21_concept_epilepsy_neural_dynamics.qmd
@@ -128,3 +128,9 @@ website:
         href: u05_disorders/l21_exercises_epilepsy_neural_dynamics.qmd
       - text: <span class="nav-lnum">L21 · </span>Lab
         href: u05_disorders/l21_lab_epilepsy_neural_dynamics.md
+      - text: L22 · Motor and Autonomic Disorders
+        href: u05_disorders/l22_concept_motor_autonomic_movement.qmd
+      - text: <span class="nav-lnum">L22 · </span>Exercises
+        href: u05_disorders/l22_exercises_motor_autonomic_movement.qmd
+      - text: <span class="nav-lnum">L22 · </span>Lab
+        href: u05_disorders/l22_lab_motor_autonomic_movement.md

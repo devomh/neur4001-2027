@@ -1,0 +1,766 @@
+---
+title: "Motor, Autonomic and Movement Disorders: exercises"
+unit: "V"
+lesson: 22
+type: exercises
+tags: [hemiparesis, parkinsonism, tics, anisocoria, horner-syndrome, deep-brain-stimulation]
+difficulty: introductory
+---
+
+# Motor, Autonomic and Movement Disorders: exercises
+
+> **Concept page:** [Motor, Autonomic and Movement Disorders: A Way, a Gate and Two Pulls](l22_concept_motor_autonomic_movement.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The people, the gates, the eyes and the numbers are invented, except where a study or a published case is linked. Nothing here is a diagnosis. Sudden signs of a stroke, or a sudden small or wide pupil with pain or a drooping lid, need emergency help at once. Change no medicine without the doctor who prescribes it.
+
+**Gate** ([section 2 of the concept page](l22_concept_motor_autonomic_movement.qmd#c2-gate)). A movement has an **ask** $a$, how strongly the cortex asks for it. The dopamine is $d$, from 0 to 1. The **hold** at rest is $R$. The go way takes $da$ from it, and the stop way adds $(1 - d)a$:
+
+$$
+\text{hold} = R - da + (1 - d)a
+$$
+
+A result under 0 becomes 0. The movement starts when the hold is **under** the limit $L$. In every gate here $L$ is over 0 and under $R$.
+
+- **With the stop way whole.** For $d$ over 0.5, a movement starts when its ask is over $\frac{R - L}{2d - 1}$. For a $d$ of 0.5 or less, no ask is enough.
+- **With a cut.** The stop is multiplied by the part $k$ that is left. If $d$ is over $(1 - d)k$, the ask must be over $\frac{R - L}{d - (1 - d)k}$. If it is not, no ask is enough.
+
+**Pupil** ([section 3 of the concept page](l22_concept_motor_autonomic_movement.qmd#c3-pulls)), in millimeters:
+
+$$
+\text{size} = \text{base} + \text{widening pull} - \text{narrowing pull}
+$$
+
+Each pull has one value in the light and one in the dark. Damage multiplies one pull by the part that is left. The **difference** between two pupils is the larger minus the smaller.
+
+**Typical speed** of a finger ([section 4 of the concept page](l22_concept_motor_autonomic_movement.qmd#c4-switch)): the standard deviation of its speed, one number for each recording.
+
+**Recovery** ([section 4 of the concept page](l22_concept_motor_autonomic_movement.qmd#c4-start)). The score of arm movement goes from 0 to 66:
+
+$$
+\text{loss} = 66 - \text{start}
+\qquad
+\text{gain} = \text{end} - \text{start}
+$$
+
+Give asks and holds with up to two decimals, pupils with one, and ratios with two.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** it claims no more than the evidence shows.
+- **Too strong:** a weaker version of the claim itself fits the evidence.
+- **Not supported:** the evidence goes against it, or there is none, and no weaker version fits.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *established* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Signs and names
+
+#### Exercise 1 (Basic)
+
+**Five people.** All five reports are invented.
+
+- **A.** Four months after a stroke, Rosa's right arm is weak. It resists a quick stretch, and its reflexes are brisk.
+- **B.** A nerve of Karim's left forearm was crushed. Two fingers are weak and loose, and a reflex there is gone.
+- **C.** Elif has become slow, with small steps and small writing. Her right hand shakes in her lap and calms when she takes a cup. Her strength is full.
+- **D.** For two years Noah, who is 9, has blinked hard and cleared his throat many times a day. He feels an urge first.
+- **E.** June's hands shake when she lifts a cup, and lie still in her lap. Nothing else is found.
+
+**(a)** Which name fits each report best, and by what in the report: weakness from the first nerve cell, weakness from the last nerve cell, parkinsonism, tics, or a tremor in action?
+
+**(b)** For A and B: which side is damaged, and of what?
+
+**(c)** Judge: "Noah can hold his tics back in class, so he makes them on purpose."
+
+::: {.solucion}
+**Answer:** (a) A: weakness from the first cell; B: weakness from the last cell; C: parkinsonism; D: tics; E: a tremor in action; (b) A: most probably the left half of the brain; B: the left forearm itself; (c) not supported.
+
+**(a)** The name, and what in the report speaks for it:
+
+| Report | Name | By what |
+|--|---|------|
+| **A** | weakness from the first nerve cell | the arm is stiff and the reflexes are brisk |
+| **B** | weakness from the last nerve cell | the fingers are loose, a reflex is lost, and the muscles are those of one nerve |
+| **C** | parkinsonism | slow and small movements, and a tremor at rest |
+| **D** | tics | movements and sounds that come back, each after an urge |
+| **E** | a tremor in action | the hands shake with the cup and are still at rest |
+
+Rosa and Karim are both weak. What tells them apart is the rest of the report: strong reflexes and stiffness, together with weakness, are signs of damage to the first cell [established]{.evidence key="c02"} ([a textbook of physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/16-4-the-sensory-and-motor-exams)).
+
+Elif is slow, but she is not weak: her strength is full. Slowness with a tremor at rest is parkinsonism ([section 2 of the concept page](l22_concept_motor_autonomic_movement.qmd#c2-parkinson)). What causes it is a second question.
+
+Noah has had tics of both kinds, movements and sounds, for two years, and he is 9. This fits Tourette syndrome, which is thought of when both kinds began before the age of 18 and have lasted a year or more [established]{.evidence key="c42"} ([how it is recognized](https://www.nhs.uk/conditions/tourettes-syndrome/)).
+
+June's tremor comes with movement and not at rest, as in essential tremor [established]{.evidence key="c46"} ([a description of essential tremor](https://medlineplus.gov/genetics/condition/essential-tremor/)). Elif's tremor does the opposite. So a tremor alone does not mean Parkinson's disease.
+
+These names fit what is told. Only a professional's examination decides.
+
+**(b)** Rosa's weak arm is the right one, so the damage is most probably in the left half of the brain. After such a stroke the weak side is nearly always the opposite one: among 2,433 people with a blocked vessel in one half of the brain and a weakness of one side, 4 were weak on the side of the stroke [supported]{.evidence key="c04"} ([a study of one hospital](https://doi.org/10.1093/esj/aakag071)).
+
+Karim's damage is where the report says, in the left forearm itself. A nerve of the arm is already past the crossing, so the weakness is on the side of the damage.
+
+**(c) Not supported.** Tics can sometimes be held back in part, against an urge that builds up until the tic comes [established]{.evidence key="c41"} ([an overview of tics](https://www.nhs.uk/conditions/tics/)). Holding them back for a time does not show that he makes them on purpose.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**One syndrome, two causes; one cause, two pictures.** All four people are invented.
+
+- **Tomas**, 71, has become slow and stiff over three years. One hand shakes at rest. He takes no medicine.
+- **Vera**, 48, has become slow and stiff in the two months since she began a medicine against nausea. It is one of those that can do this.
+- **Ada** and her son **Leo** have the same change in the gene *NF1*. Ada has spots on the skin and small lumps under it. Leo has spots, a tumor of the optic nerve and great difficulty with attention.
+
+Tomas and Vera have full strength.
+
+**(a)** Give the four levels (symptoms and signs, syndrome, etiology, mechanism) for Tomas and for Vera, as far as they are told. Where do the two part?
+
+**(b)** For Ada and Leo: which level is the same, and which differs?
+
+**(c)** Judge each sentence:
+
+1. "Vera has Parkinson's disease, since she has parkinsonism."
+2. "Leo has more signs than his mother, so his gene is more damaged."
+
+::: {.solucion}
+**Answer:** (a) the same syndrome, parkinsonism; they part at the etiology; (b) the etiology is the same, the signs differ; (c) 1 and 2: not supported.
+
+**(a)** The four levels:
+
+| Level | Tomas | Vera |
+|---|-----|-----|
+| **Symptoms and signs** | slow, stiff, a tremor at rest | slow, stiff |
+| **Syndrome** | parkinsonism | parkinsonism |
+| **Etiology** | perhaps Parkinson's disease, for a doctor to say | perhaps the medicine |
+| **Mechanism** | if it is Parkinson's disease, lost dopamine cells | not told |
+
+They part at the etiology. Certain medicines used against nausea or for mental disorders can cause parkinsonism [established]{.evidence key="c16"} ([a medical encyclopedia](https://medlineplus.gov/ency/article/000759.htm)).
+
+**(b)** The etiology is the same: one change in one gene. The signs differ.
+
+**(c)**
+
+1. **Not supported.** Parkinsonism is a syndrome with several causes, and the timing points to the medicine. Vera should tell the doctor who prescribed it, and stop nothing on her own.
+2. **Not supported.** The change in the gene is the same in both. The signs of neurofibromatosis type 1 vary widely from person to person [established]{.evidence key="c49"} ([a description of the condition](https://medlineplus.gov/genetics/condition/neurofibromatosis-type-1/)).
+
+The two errors mirror each other. The first takes the syndrome for its cause; the second expects one picture from one gene.
+:::
+
+## The gate
+
+#### Exercise 3 (Basic)
+
+**Another gate.** An invented gate has a hold at rest of $R = 9$ and a limit of $L = 3$. The dopamine is $d = 0.75$.
+
+**(a)** Compute go, stop and hold for an ask of 8, and for an ask of 16. Which movement starts?
+
+**(b)** Over which ask does a movement start?
+
+**(c)** An ask grows by 4 at each step, from 4 at step 1. At which step does the movement start?
+
+::: {.solucion}
+**Answer:** (a) for 8: go 6, stop 2, hold 5, and it does not start; for 16: go 12, stop 4, hold 1, and it starts; (b) over 12; (c) at step 4.
+
+**(a)** For the ask of 8:
+
+$$
+\begin{aligned}
+\text{go} &= 0.75 \cdot 8 \\
+&= 6
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\text{stop} &= (1 - 0.75) \cdot 8 \\
+&= 2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\text{hold} &= 9 - 6 + 2 && \text{the go way takes, the stop way adds} \\
+&= 5
+\end{aligned}
+$$
+
+The hold of 5 is not under the limit of 3, so this movement does not start. Do not forget the stop way: without it the hold would come out as 3.
+
+For the ask of 16:
+
+$$
+\begin{aligned}
+\text{go} &= 0.75 \cdot 16 \\
+&= 12
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\text{stop} &= (1 - 0.75) \cdot 16 \\
+&= 4
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\text{hold} &= 9 - 12 + 4 \\
+&= 1
+\end{aligned}
+$$
+
+The hold of 1 is under 3, so this movement starts.
+
+**(b)** The dopamine is over 0.5, so the formula applies:
+
+$$
+\begin{aligned}
+\text{the ask to pass} &= \frac{9 - 3}{2 \cdot 0.75 - 1} \\[6pt]
+&= \frac{6}{0.5} \\
+&= 12
+\end{aligned}
+$$
+
+A movement starts when its ask is over 12.
+
+**(c)** At step 4:
+
+| Step | Ask | Hold | Under 3? |
+|--|--|--|--|
+| 1 | 4 | 7 | no |
+| 2 | 8 | 5 | no |
+| 3 | 12 | 3 | no |
+| 4 | 16 | 1 | yes |
+
+At step 3 the hold is exactly 3. That is at the limit, not under it, so the movement waits for one more step.
+:::
+
+#### Exercise 4 (Intermediate)
+
+**Less, more, and cut.** Take the gate of Exercise 3, with $R = 9$ and $L = 3$. The dopamine is now $d = 0.5$.
+
+**(a)** Compute the hold for asks of 4, 10 and 40. From which ask on does a movement start?
+
+**(b)** Levodopa raises the dopamine to 0.9. Over which ask does a movement start now? Then take a small movement that nobody meant, with an ask of 8. What happened to it in Exercise 3, what happens to it now, and what is this in the clinic?
+
+**(c)** Go back to a dopamine of 0.5, without levodopa. Half of the stop way is cut. Over which ask does a movement start?
+
+**(d)** Judge each sentence:
+
+1. "Since levodopa opens the gate, it gives the lost cells back."
+2. "In the model, a movement can be freed without more dopamine."
+
+You can check your numbers with the gate of [Step 1 of the lab](l22_lab_motor_autonomic_movement.md#step-1-open-the-gate).
+
+::: {.solucion}
+**Answer:** (a) 9 each time, so no ask is enough; (b) over 7.5; the small movement was held, and now its hold is 2.6 and it starts: the model's dyskinesia; (c) over 24; (d) 1: not supported; 2: fits the evidence.
+
+**(a)** With a dopamine of 0.5, go and stop are both half of the ask:
+
+$$
+\begin{aligned}
+9 - 2 + 2 &= 9 && \text{ask of 4} \\
+9 - 5 + 5 &= 9 && \text{ask of 10} \\
+9 - 20 + 20 &= 9 && \text{ask of 40}
+\end{aligned}
+$$
+
+What the go way takes, the stop way gives back. The hold stays at 9, whatever the ask, and no movement starts.
+
+**(b)** With a dopamine of 0.9:
+
+$$
+\begin{aligned}
+\text{the ask to pass} &= \frac{9 - 3}{2 \cdot 0.9 - 1} \\[6pt]
+&= \frac{6}{0.8} \\
+&= 7.5
+\end{aligned}
+$$
+
+For the ask of 8, go is $0.9 \cdot 8 = 7.2$ and stop is $0.1 \cdot 8 = 0.8$:
+
+$$
+\begin{aligned}
+\text{hold} &= 9 - 7.2 + 0.8 \\
+&= 2.6
+\end{aligned}
+$$
+
+In Exercise 3 its hold was 5, and the movement was held. Now the hold is under 3, and it starts though nobody meant it. This is the model's **dyskinesia**, the unwanted movements of [section 2 of the concept page](l22_concept_motor_autonomic_movement.qmd#c2-less). More dopamine is not always better: it frees movements that nobody meant too.
+
+**(c)** The go way is whole. Only the stop is halved:
+
+$$
+\begin{aligned}
+\text{the ask to pass} &= \frac{9 - 3}{0.5 - 0.5 \cdot 0.5} \\[6pt]
+&= \frac{6}{0.25} \\
+&= 24
+\end{aligned}
+$$
+
+**(d)**
+
+1. **Not supported.** The brain turns levodopa into dopamine, and cells go on being lost over the years [established]{.evidence key="c62"} ([a description of the treatment](https://www.nhs.uk/conditions/parkinsons-disease/treatment/)). A trial with 445 people found no effect of levodopa on the course of the disease [supported]{.evidence key="c17"} ([the trial](https://doi.org/10.1056/NEJMoa1809983)).
+2. **Fits the evidence** of (c). The dopamine stayed at 0.5, where no ask was enough, and with the cut an ask over 24 starts a movement.
+:::
+
+## Two pulls
+
+#### Exercise 5 (Intermediate)
+
+**An older pair of eyes.** These are the invented eyes of an older person. The base is 3 mm. The pulls, in millimeters:
+
+| Pull | In the light | In the dark |
+|---|--|--|
+| **widening** | 1 | 2 |
+| **narrowing** | 1.5 | 0 |
+
+**(a)** How large is a healthy pupil in the light and in the dark?
+
+**(b)** The left eye keeps half of its widening pull. Give its two sizes, and the difference between the two pupils in the light and in the dark.
+
+**(c)** Instead, the left eye loses its whole narrowing pull. Give the same four numbers.
+
+**(d)** A friend has the same healthy values. The friend's left pupil has 3.4 mm in the light and 5 in the dark. Which pull is weak, and how much of it is left?
+
+::: {.solucion}
+**Answer:** (a) 2.5 and 5 mm; (b) 2 and 4 mm, with differences of 0.5 and then 1; (c) 4 and 5 mm, with differences of 1.5 and then 0; (d) the narrowing pull; 0.4 of it is left.
+
+**(a)** Base, plus the widening pull, minus the narrowing pull:
+
+$$
+\begin{aligned}
+3 + 1 - 1.5 &= 2.5 && \text{in the light} \\
+3 + 2 - 0 &= 5 && \text{in the dark}
+\end{aligned}
+$$
+
+**(b)** Only the widening pull is halved:
+
+$$
+\begin{aligned}
+3 + 0.5 \cdot 1 - 1.5 &= 2 && \text{in the light} \\
+3 + 0.5 \cdot 2 - 0 &= 4 && \text{in the dark}
+\end{aligned}
+$$
+
+The differences from the healthy right eye:
+
+$$
+\begin{aligned}
+2.5 - 2 &= 0.5 && \text{in the light} \\
+5 - 4 &= 1 && \text{in the dark}
+\end{aligned}
+$$
+
+The difference grows in the dark, where the widening pull is larger.
+
+**(c)** The narrowing pull is 0 in both lights:
+
+$$
+\begin{aligned}
+3 + 1 - 0 &= 4 && \text{in the light} \\
+3 + 2 - 0 &= 5 && \text{in the dark}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+4 - 2.5 &= 1.5 && \text{in the light} \\
+5 - 5 &= 0 && \text{in the dark}
+\end{aligned}
+$$
+
+The difference grows in the light, where the narrowing pull works. Here the larger pupil is the ill one.
+
+**(d)** In the dark the pupil has the healthy 5 mm. A weak widening pull would make it smaller there, so the weak pull is the narrowing one. Let $p$ be the part that is left. In the light:
+
+$$
+\begin{aligned}
+3 + 1 - 1.5p &= 3.4 \\
+1.5p &= 0.6 \\
+p &= 0.4
+\end{aligned}
+$$
+:::
+
+#### Exercise 6 (Intermediate)
+
+**Three pairs of pupils.** The three people are invented. The sizes are in millimeters, the right pupil first and then the left.
+
+| Person | In the light | In the dark |
+|--|---|---|
+| **A** | 3.0 and 3.4 | 6.2 and 6.7 |
+| **B** | 2.6 and 3.0 | 4.1 and 6.4 |
+| **C** | 6.3 and 3.1 | 6.6 and 6.5 |
+
+- **A.** The lids are level. A photograph of ten years ago shows the same.
+- **B.** It is so since yesterday, with pain in the neck. The right lid is a little lower.
+- **C.** It is so since this morning, with a strong headache. The right lid hangs, and the right eye turns outward.
+
+**(a)** Compute each person's difference in the light and in the dark.
+
+**(b)** Which pull, of which eye, is weak, if any? By which nerve or way does it come?
+
+**(c)** Who needs emergency help?
+
+**(d)** Judge each sentence:
+
+1. "A and B differ alike in the light, so they have the same thing."
+2. "A's pupils are unequal, so a nerve is damaged."
+3. "In B the left pupil is too large."
+
+::: {.solucion}
+**Answer:** (a) A: 0.4, then 0.5; B: 0.4, then 2.3; C: 3.2, then 0.1; (b) A: probably none; B: the widening pull of the right eye, by the sympathetic way; C: the narrowing pull of the right eye, by the oculomotor nerve; (c) B and C; (d) 1, 2 and 3: not supported.
+
+**(a)** The larger minus the smaller:
+
+| Person | In the light | In the dark | The difference |
+|--|---|---|----|
+| **A** | $3.4 - 3.0 = 0.4$ | $6.7 - 6.2 = 0.5$ | is about the same |
+| **B** | $3.0 - 2.6 = 0.4$ | $6.4 - 4.1 = 2.3$ | grows in the dark |
+| **C** | $6.3 - 3.1 = 3.2$ | $6.6 - 6.5 = 0.1$ | grows in the light |
+
+**(b)**
+
+- **A.** Probably no pull is weak. The difference is small, about the same in both lights, and at least ten years old, and the lids are level.
+- **B.** The difference grows in the dark, so a widening pull is weak, and the pupil that stays small is the right one. With the lower right lid this is **Horner syndrome**, from damage to the sympathetic way.
+- **C.** The difference grows in the light, so a narrowing pull is weak, and the pupil that stays wide is the right one. That pull comes by the oculomotor nerve. Damage to it can also make the lid droop and the eye move less [established]{.evidence key="c33"} ([a review of oculomotor nerve damage](https://doi.org/10.31083/RN40930)).
+
+**(c)** **B and C, at once.**
+
+- **B.** A new Horner syndrome with pain in the neck can come from a tear in the wall of an artery of the neck, a major cause of stroke in young adults [established]{.evidence key="c32"} ([a review of such tears](https://doi.org/10.1016/S1474-4422(09)70084-5)).
+- **C.** The most dangerous cause of such damage is an aneurysm, a bulge of an artery, that presses on the nerve ([the same review as in (b)](https://doi.org/10.31083/RN40930)).
+
+**(d)**
+
+1. **Not supported.** In the light both differ by 0.4 mm. The dark parts them: 0.5 mm in A, 2.3 mm in B. One light is not enough.
+2. **Not supported.** Such a difference is common in healthy people: at any one examination in dim light, 19% of 128 healthy people had pupils that differed by 0.4 mm or more [supported]{.evidence key="c28"} ([a study with photographs](https://doi.org/10.1016/0002-9394(87)90296-0)).
+3. **Not supported.** The left pupil widens in the dark as it should, from 3.0 to 6.4 mm. The right one is too small there. The larger pupil is not always the ill one.
+:::
+
+## A change
+
+#### Exercise 7 (Basic)
+
+**Four switches.** Four invented people with Parkinson's disease have a stimulator. The table gives the typical speed of a finger at rest with the stimulator on, with it off, and an hour after it was stopped. The unit is mm a second, except where the table gives another.
+
+| Person | On | Off | An hour after the stop |
+|--|--|---|---|
+| **Paz** | 6 | 120 | 90 |
+| **Quin** | 4 | 5 | 5.2 |
+| **Remy** | 9 | 60 | 10 |
+| **Sol** | 150 | 0.2 m a second | 0.19 m a second |
+
+**(a)** Compute the ratio of on to off for each person. For Sol, mind the units.
+
+**(b)** In whom do the three numbers speak for the stimulator? In whom does the third number speak against it, and what may have happened there? In whom is there too little to tell?
+
+**(c)** What does the mean of the four ratios hide?
+
+**(d)** Judge: "Quin's stimulator does nothing."
+
+[Exercise 1 of the lab](l22_lab_motor_autonomic_movement.md#exercise-1-twelve-fingers) has real recordings of this kind.
+
+::: {.solucion}
+**Answer:** (a) Paz 0.05, Quin 0.80, Remy 0.15, Sol 0.75; (b) for it: Paz, and Sol with a small fall; against it: Remy, perhaps a passing burst; too little to tell: Quin; (c) that the four people differ; (d) too strong.
+
+**(a)** Sol's numbers first need one unit:
+
+$$
+\begin{aligned}
+0.2 \cdot 1000 &= 200 && \text{Sol, off, in mm a second}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{6}{120} &= 0.05 && \text{Paz} \\[6pt]
+\frac{4}{5} &= 0.80 && \text{Quin} \\[6pt]
+\frac{9}{60} &= 0.15 && \text{Remy} \\[6pt]
+\frac{150}{200} &= 0.75 && \text{Sol}
+\end{aligned}
+$$
+
+With the units mixed, Sol's ratio would come out as $\frac{150}{0.2} = 750$.
+
+**(b)**
+
+- **Paz: for it.** The speed is small only with the stimulator on. An hour after the stop it is still 90 mm a second.
+- **Sol: for it, with a small fall.** The two values without the current, 200 and 190 mm a second, are both over the 150 with it.
+- **Remy: the third number is against it.** An hour after the stop the finger is about as still, at 10 mm a second, as with the stimulator on, at 9. The large value of 60 may have been a passing burst of the tremor.
+- **Quin: too little to tell.** The ratio is like Sol's, but it stands for a change of 1 mm a second.
+
+Remy shows why one pair of numbers is no proof: with "on" and "off" alone, the fall looks large.
+
+**(c)** It hides that Paz's effect is large, Sol's small, Remy's doubtful, and Quin's not to be told.
+
+**(d) Too strong.** A version that fits: "It changes hardly anything in this finger at rest." Quin's finger is nearly still without the current too, and Quin may have the stimulator for another sign.
+:::
+
+#### Exercise 8 (Intermediate)
+
+**Two clinics.** Each invented clinic has four people after a stroke. Their scores of arm movement, of 66:
+
+| Clinic | Score | Person 1 | Person 2 | Person 3 | Person 4 |
+|---|--|--|--|--|--|
+| **North** | start | 10 | 20 | 40 | 50 |
+| | end | 22 | 28 | 51 | 59 |
+| **South** | start | 6 | 16 | 36 | 46 |
+| | end | 52 | 42 | 42 | 52 |
+
+**(a)** In each clinic, compute the mean gain of the two people who started low, and of the two who started high.
+
+**(b)** Compute the mean end of the same pairs.
+
+**(c)** In which clinic does the start say something of the end? In which does the gain go with the loss?
+
+**(d)** Judge each sentence. The *70% rule* says that most people regain about 70% of what a stroke took ([section 4 of the concept page](l22_concept_motor_autonomic_movement.qmd#c4-start)).
+
+1. "In South a low start was no bad sign for the end."
+2. "In North the start is useless: everybody gained the same on average."
+3. "South's numbers prove the 70% rule."
+
+::: {.solucion}
+**Answer:** (a) North: 10 and 10; South: 36 and 6; (b) North: 25 and 55; South: 47 and 47; (c) the end: North; the gain: South; (d) 1: fits the evidence, for these four; 2 and 3: not supported.
+
+**(a)** Each person's gain is the end minus the start:
+
+| Clinic | Person 1 | Person 2 | Person 3 | Person 4 |
+|---|--|--|--|--|
+| **North** | 12 | 8 | 11 | 9 |
+| **South** | 46 | 26 | 6 | 6 |
+
+Persons 1 and 2 started low, persons 3 and 4 high. The means:
+
+$$
+\begin{aligned}
+\frac{12 + 8}{2} &= 10 && \text{North, low} \\[6pt]
+\frac{11 + 9}{2} &= 10 && \text{North, high} \\[6pt]
+\frac{46 + 26}{2} &= 36 && \text{South, low} \\[6pt]
+\frac{6 + 6}{2} &= 6 && \text{South, high}
+\end{aligned}
+$$
+
+**(b)**
+
+$$
+\begin{aligned}
+\frac{22 + 28}{2} &= 25 && \text{North, low} \\[6pt]
+\frac{51 + 59}{2} &= 55 && \text{North, high} \\[6pt]
+\frac{52 + 42}{2} &= 47 && \text{South, low} \\[6pt]
+\frac{42 + 52}{2} &= 47 && \text{South, high}
+\end{aligned}
+$$
+
+**(c)** The start says something of the end in **North**: the two who started low ended at 25 on average, the other two at 55. In South both pairs ended at 47.
+
+The gain goes with the loss in **South**: the two who had lost more gained 36 on average, the other two 6. In North both pairs gained 10.
+
+**(d)**
+
+1. **Fits the evidence**, for these four people: both pairs end at the same mean.
+2. **Not supported.** The start tells the end there, 25 against 55. The gain alone does not show it.
+3. **Not supported.** By the rule, both pairs would regain about 70% of their loss. The two who started low had lost 60 and 50 points, the other two 30 and 20:
+
+$$
+\begin{aligned}
+\frac{46 + 26}{60 + 50} &= \frac{72}{110} \\[6pt]
+&\approx 0.65
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{6 + 6}{30 + 20} &= \frac{12}{50} \\[6pt]
+&= 0.24
+\end{aligned}
+$$
+
+The first two regained 72 of the 110 points lost (65%), the others 12 of the 50 points lost (24%). And a gain that goes with the loss proves no rule: it can also come out when the ends do not depend on the start, as in [Step 3 of the lab](l22_lab_motor_autonomic_movement.md#step-3-a-recovery-without-a-rule).
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**One pupil in the mirror.** This is a published case, retold and shortened from [a case report](https://doi.org/10.7759/cureus.86775) by El Farsi and others (2025), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The title of the report gives the answer away, so it comes last here.
+
+A woman of 44 has had for five days a new headache, at the back left of the head, and pain in the neck. In the mirror she has seen that her pupils are unequal. She had no injury [supported]{.evidence key="c54"} ([the case report](https://doi.org/10.7759/cureus.86775)).
+
+**(1)** What makes her pupils unequal? Commit to one hypothesis in writing, and say what would change it:
+
+- **(i)** a harmless difference
+- **(ii)** the narrowing pull of the right eye is weak
+- **(iii)** the widening pull of the left eye is weak
+
+Then open the three results one at a time. After each one, decide which hypotheses it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: the examination"}
+The left pupil has 3 mm, the right one 4 mm. The left upper lid droops a little. The sweat of the face is normal [supported]{.evidence key="c55"} ([the same report](https://doi.org/10.7759/cureus.86775)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+The lid droops on the left, on the side of the smaller pupil. This speaks for (iii).
+
+It speaks against (i), since a harmless difference does not explain the droop, and against (ii), which would put the trouble in the right eye.
+:::
+
+::: {.solucion title="Result 2: a dark room"}
+In a dark room the left pupil widens later than the right one [supported]{.evidence key="c56"} ([the same report](https://doi.org/10.7759/cureus.86775)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks for (iii). In the dark the widening pull should do its work, and there the left pupil is slow.
+
+It speaks against (ii), since a weak narrowing pull of the right eye would not make the left pupil slow in the dark. And it speaks against (i), since with a harmless difference no pull is weak.
+:::
+
+::: {.solucion title="Result 3: pictures of the neck and the brain"}
+The pictures show a tear in the wall of the left carotid artery, in the neck. The artery is narrowed by 90%, but the flow beyond it is preserved, and there is no stroke [supported]{.evidence key="c57"} ([the same report](https://doi.org/10.7759/cureus.86775)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks for (iii), and it gives the cause. The sympathetic way to the eye goes down the cord, leaves it in the chest and goes up the neck [established]{.evidence key="c31"} ([a review of Horner syndrome](https://doi.org/10.1021/acschemneuro.7b00405)). The tear is in the neck too, on the left.
+
+So it speaks against (i): the difference has a cause that is not harmless. It gives (ii) no support, since the tear is on the left and (ii) is about the right eye.
+:::
+
+::: {.solucion title="Questions 2 to 5: open them after the results"}
+**(2)** Give the four levels: symptoms and signs, syndrome, etiology, mechanism.
+
+**(3)** This artery feeds the left half of the brain. Suppose a clot had gone up from the tear and cut the motor pathway there. Which side would be weak? After some weeks, would the weakness have the pattern of the first nerve cell or of the last?
+
+**(4)** She was treated against clots, and four months later the artery was normal ([the same report](https://doi.org/10.7759/cureus.86775)). How strong is this evidence that the treatment healed it?
+
+**(5)** Judge each sentence:
+
+- **(a)** "Her one millimeter is harmless."
+- **(b)** "Her sweat is normal, so it is not Horner syndrome."
+- **(c)** "A new small pupil with pain in the neck needs emergency help."
+:::
+
+::: {.solucion}
+**Answer:** (1) open: the first story does not settle it, and the results speak for (iii); (2) Horner syndrome, here partial, from a tear in the wall of the left carotid artery; (3) the right side, nearly always, in the pattern of the first cell; (4) weak; (5) a and b: not supported; c: fits the evidence.
+
+**(1)** Any of the three was a fair first choice. What counts is that you wrote what would change it, and that you changed it when the results did.
+
+**(2)**
+
+| Level | In this case |
+|---|-----|
+| **Symptoms and signs** | headache, pain in the neck, a small left pupil, a drooping left lid |
+| **Syndrome** | Horner syndrome, here partial: the sweat is normal |
+| **Etiology** | a tear in the wall of the left carotid artery; why it tore is not told |
+| **Mechanism** | the widening pull of the left eye is weak |
+
+**(3)** The **right** side. After a stroke in one half of the brain, the weak side is nearly always the opposite one ([the study of Exercise 1](https://doi.org/10.1093/esj/aakag071)).
+
+The pattern would be the **first cell's**. The hand is loose at first and can turn stiff with time, typically one to three weeks after the start, but not in everybody [supported]{.evidence key="c63"} ([a review of hands after a stroke](https://doi.org/10.3390/jcm12237497)). Brisk reflexes belong to the same pattern ([the textbook of Exercise 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/16-4-the-sensory-and-motor-exams)).
+
+**(4) Weak.** This is one person, with no comparison. The artery may have healed by itself. A recovery after a treatment is not yet an effect of the treatment.
+
+**(5)**
+
+- **(a) Not supported.** The size of the difference does not decide. The lid, the pain and the dark room do, and together they speak for a weak widening pull.
+- **(b) Not supported.** Less sweat on one side of the face is less common in Horner syndrome than the small pupil and the drooping lid [established]{.evidence key="c60"} ([the review of Horner syndrome](https://doi.org/10.1021/acschemneuro.7b00405)). The pupil and the lid are enough here.
+- **(c) Fits the evidence.** Such a pupil can come from a tear like hers, and these tears are a major cause of stroke in young adults ([the review of Exercise 6](https://doi.org/10.1016/S1474-4422(09)70084-5)).
+
+The report's title is *Partial Horner's Syndrome as a Manifestation of Carotid Artery Dissection: A Case Report and Diagnostic Approach*. A *dissection* is such a tear.
+:::
+
+## A group without the current
+
+#### Exercise 10 (Advanced)
+
+**Operated on, and left switched off.** In a trial, 136 people with Parkinson's disease had a stimulator implanted. A draw decided who had it switched on at once and who after three months. *Good hours* are the hours a day in which the medicine works and unwanted movements do not bother.
+
+After three months the first group had gained 4.27 good hours. The second group, still switched off, had gained 1.77 [supported]{.evidence key="c23"} ([the trial](https://doi.org/10.1016/S1474-4422(11)70308-8)).
+
+**(a)** How many good hours go with the current? Which share of the first group's gain came without it?
+
+**(b)** Name three things that can explain a gain with the device off.
+
+**(c)** In this trial everybody knew who was in which group. What, besides the current, could explain part of the first group's lead? In another trial, neither the patients nor the assessors knew the setting, and the group with the effective one gained 3.03 more good hours than the other [supported]{.evidence key="c22"} ([the second trial](https://doi.org/10.1016/S1474-4422(20)30108-3)). Does this weaken that explanation?
+
+**(d)** A clinic with no second group writes: "Our patients gained 4.27 good hours: that is what the current does." Judge it.
+
+**(e)** Judge: "The group left switched off gained, so the current does nothing."
+
+**(f)** Which recording would you add to the first trial?
+
+::: {.solucion}
+**Answer:** (a) 2.50 hours; 41%; (b) for example expectation, the operation itself and more care; (c) expectation; yes, it does; (d) too strong; (e) not supported; (f) open.
+
+**(a)** The second group shows the gain without the current:
+
+$$
+\begin{aligned}
+4.27 - 1.77 &= 2.50
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{1.77}{4.27} &\approx 0.41
+\end{aligned}
+$$
+
+So 2.50 good hours a day go with the current. A gain as large as 41% of the first group's came without it.
+
+**(b)** Any three of these:
+
+- expectation: a person who has had an operation may hope for a change;
+- the operation itself, before any current;
+- more care during a trial;
+- entering the trial in a bad phase, and then returning to the usual one.
+
+**(c)** Expectation. Those who knew that the device was on could expect more than those who knew that it was off.
+
+The second trial weakens this explanation. There, neither the patients nor the assessors knew the setting, so expectation was alike in both groups, and the difference stayed.
+
+**(d) Too strong.** The clinic gives the whole change to the current. A version that fits: "They gained 4.27 good hours after the operation; in a trial, a group with the device off gained 1.77."
+
+**(e) Not supported.** The group with the current gained more, 4.27 against 1.77. A gain without the current shows that the current is not the whole of the change, not that it is none of it.
+
+**(f)** Many answers are right. For example: record each person with the device on and off, in an order decided by a draw, and do not tell them which is which. Then each person is their own comparison, as in [section 4 of the concept page](l22_concept_motor_autonomic_movement.qmd#c4-switch).
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+**The limit alone over the line.** A gate has a hold at rest of 10, a limit of 2 and a dopamine of 0.75. Over which ask does a movement start?
+
+$$
+\begin{aligned}
+\text{the ask to pass} &= \frac{2}{2 \cdot 0.75 - 1} = 4 && \text{Incorrect: the limit alone is divided}
+\end{aligned}
+$$
+
+By this, an ask of 5 would start a movement. Its hold shows that it does not, since 7.5 is not under 2:
+
+$$
+\begin{aligned}
+10 - 0.75 \cdot 5 + 0.25 \cdot 5 &= 7.5
+\end{aligned}
+$$
+
+The hold has to fall from 10 to under 2, so what is divided is the hold at rest minus the limit:
+
+$$
+\begin{aligned}
+\text{the ask to pass} &= \frac{10 - 2}{2 \cdot 0.75 - 1} \\[6pt]
+&= 16
+\end{aligned}
+$$
+:::
+
+- **A hold exactly at the limit** does not start the movement: the hold must be under it. In Exercise 3 the ask of 12 gives a hold of 3, and the movement waits.
+- **A dopamine of 0.5, with the stop way whole,** gives the same hold for every ask, as in Exercise 4. The go way takes as much as the stop way adds.
+- **Both pulls lost.** The pupil keeps the size of its base in the light and in the dark, so it does not react to light. Beside the healthy eye of the concept page, with 3 mm in the light and 7 in the dark, it has 4 mm in both. The difference is 1 mm, then 3: it grows in the dark, and the rule of the dark finds only the weak widening pull.
+- **A gain cannot pass the loss,** since no score goes over 66. Who ends at 66 has gained all of the loss.

@@ -1,0 +1,525 @@
+---
+title: "Motor, Autonomic and Movement Disorders: A Way, a Gate and Two Pulls"
+unit: "V"
+lesson: 22
+type: concept
+tags: [hemiparesis, motor neurons, basal ganglia, Parkinson's disease, deep brain stimulation, pupils, Horner syndrome, tics]
+difficulty: introductory
+duration: "75 mins"
+---
+
+This page explains disorders of movement and of the pupils; it diagnoses nobody. Sudden signs of a stroke, or a sudden small or wide pupil with pain or a drooping lid, need emergency help at once. Change no medicine without the doctor who prescribes it.
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** signs of movement: (a) tell apart weakness from the first and from the last nerve cell of the way, parkinsonism, a tic and a tremor in action; (b) separate symptom, syndrome, etiology and mechanism. *(Analyze)*
+- **Compute** with the model of the gate: (a) the hold on a movement, and the ask from which it starts; (b) what less dopamine, a medicine and a cut stop way change. *(Apply)*
+- **Read** unequal pupils: (a) compute both pupils in the light and in the dark with the model; (b) find which pull, of which eye, is weak, or that the difference may be harmless. *(Apply)*
+- **Evaluate** a change after a treatment or a stroke: (a) by recordings with the treatment on and off, person by person, and by a group without it; (b) by asking whether the change only repeats the start. *(Evaluate)*
+- **Evaluate** a claim about a disorder of movement or of the pupils: judge it against its evidence, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 21 followed activity that feeds itself and passes a line. This lesson turns to movement and to the pupils. A movement needs a way and a gate, a pupil two pulls, and each fails with signs of its own. Section 4 asks what a change after a treatment shows.
+
+> **Practice:** [Lab — Motor, Autonomic and Movement Disorders](l22_lab_motor_autonomic_movement.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u05_disorders/l22_lab_motor_autonomic_movement.ipynb) ·
+> [Exercises with solutions](l22_exercises_motor_autonomic_movement.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 5, with the worked runs and part (a) of Steps 1 and 2 of the lab where the page calls for them, and closes with the
+> **Key points**. The parts marked *Read later*, section 6, the closing sections from **To read later** on, the rest of the lab and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: a side, a sign and a cause. Answer before you open the box.
+
+1. From [Lesson 21](l21_concept_epilepsy_neural_dynamics.qmd#c2-kinds): both sides of a body jerk, and nobody saw the start. Was the seizure focal or generalized?
+2. From [Lesson 19](../u04_emotion_behavior/l19_concept_stress_anxiety_trauma_dissociation.qmd#c4-leg): a leg is weak on request and strong by itself. What does this suggest?
+3. From [Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c3-side): the motor pathway is damaged on the left, above its crossing. Which side of the body is weak?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. One cannot tell. A focal seizure can spread to both sides.
+2. A functional weakness: the same movement fails on request and works by itself.
+3. The right side.
+:::
+
+## A finger that nobody moves {#why-this-matters}
+
+A person with Parkinson's disease sits still, and the speed of one finger is recorded. Nobody asked the finger to move, and yet it shakes. The recordings call this person g2 [supported]{.evidence key="c24"} ([Effect of Deep Brain Stimulation on Parkinsonian Tremor](https://physionet.org/content/tremordb/1.0.0/), by Beuter, Titcombe and Glass, Open Data Commons Attribution License 1.0).
+
+One number sums up a recording: the **typical speed**, the standard deviation of the speed ([Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-norms)). It counts every movement of the finger, not only a tremor. For g2 it is 312 mm a second. With a current running in a deep nucleus of the brain, it is 5.0. Both recordings are without medicine.
+
+Commit first, in one line each:
+
+- **What had failed:** the muscle, the way to it, or the gate that lets movements go?
+- **What do two numbers from one person show?**
+
+Section 2 answers the first question, and section 4 the second.
+
+## 1. A way of two cells
+
+### Two cells to a muscle {#c1-way}
+
+A command to move your hand passes through a chain of two nerve cells. The **first nerve cell** (the *upper motor neuron*) goes from the motor cortex down to the cord. The **last nerve cell** (the *lower motor neuron*) goes from the cord to the muscle [established]{.evidence key="c01"} ([OpenStax 14.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses)). For the face, the eyes and the tongue the last cell starts in the brainstem ([Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c3-wires)). This page calls the whole chain **the way**.
+
+```{mermaid}
+%%| label: fig-l22-way
+%%| fig-cap: "The way to a muscle of the arm or leg. The dotted arrow is a stretch of the muscle, which excites the last nerve cell."
+%%| fig-alt: "Six boxes in a row joined by arrows: motor cortex, first nerve cell, crossing, cord, last nerve cell, muscle. A dotted arrow leads from the muscle back to the last nerve cell."
+%%{init: {"flowchart": {"nodeSpacing": 30, "rankSpacing": 30, "padding": 8}}}%%
+flowchart LR
+  A["motor<br>cortex"] --> B["first<br>nerve cell"]
+  B --> X["crossing"]
+  X --> K["cord"]
+  K --> L["last<br>nerve cell"]
+  L --> M["muscle"]
+  M -.-> L
+```
+
+Follow the full arrows of @fig-l22-way from the cortex to the muscle: that is the command. The dotted one is the reflex: a quick stretch of the muscle excites the last cell, and the muscle answers without the cortex.
+
+Damage to either cell makes a movement weak. Tone (how much a muscle resists when someone else moves the limb) and reflexes help to tell which cell it is:
+
+| Sign | First cell damaged | Last cell damaged |
+|---|-----|-----|
+| **Strength** | weak | weak |
+| **Tone** | the muscle can resist a quick stretch: *spasticity* | loose |
+| **Reflexes** | brisk | weak or lost |
+| **Source** | [established]{.evidence key="c02"} ([OpenStax 16.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/16-4-the-sensory-and-motor-exams)) | [established]{.evidence key="c03"} ([OpenStax 16.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/16-4-the-sensory-and-motor-exams)) |
+
+@fig-l22-way shows why. Without the first cell, the last one still answers the signals of the reflex. Without the last one, nothing reaches the muscle, neither a command nor a reflex.
+
+After a stroke the table needs time. Right after it the hand can be loose, though the first cell is damaged. Stiffness can follow, typically after one to three weeks, and not in everybody [supported]{.evidence key="c63"} ([a review of measures of the hand after a stroke](https://doi.org/10.3390/jcm12237497)).
+
+And if the strength is full, but the movement is slow? Then neither cell explains it. Section 2 looks elsewhere.
+
+### Weak on one side {#c1-side}
+
+**Hemiparesis** is weakness of one side of the body. It names a set of signs, not a cause. So ask two questions: *where* is the way damaged, and *why*? The four levels keep them apart.
+
+| Level | In a hemiparesis after a stroke |
+|---|--------|
+| **Symptoms and signs** | A weak face, arm or leg on one side. After some weeks it can show the pattern of the first cell: stiff, with brisk reflexes. |
+| **Syndrome** | Hemiparesis. With no movement left, it is called **hemiplegia**. |
+| **Etiology** | Here a stroke: a blocked vessel in about 65% of new strokes worldwide, else a bleeding [established]{.evidence key="c05"} ([World Stroke Organization, factsheet 2025](https://doi.org/10.1177/17474930241307876)). A tumor or an injury can do the same. |
+| **Mechanism** | Cells without blood die, and the way is cut above its crossing. |
+
+The cut is above the crossing, so the *opposite* side of the body is weak. Nearly always: one hospital counted 2,433 people with a blocked vessel in one half of the brain and a weakness of one side, and 4 of them had it on the stroke's own side [supported]{.evidence key="c04"} ([Stroke-related ipsilateral haemiparesis](https://doi.org/10.1093/esj/aakag071)).
+
+Not every stroke damages the way. In 463 people, about a day after their stroke, 35% had a weak arm [supported]{.evidence key="c06"} ([Prevalence of Arm Weakness](https://doi.org/10.1177/15459683241229676)).
+
+::: {.callout-important title="Face, arm, speech"}
+One side of the face droops, one arm cannot be held up, the speech is slurred: signs that come suddenly need emergency help at once, even if they pass [established]{.evidence key="c07"} ([NHS, Symptoms of a stroke](https://www.nhs.uk/conditions/stroke/symptoms/)).
+:::
+
+## 2. A gate
+
+### A gate that holds {#c2-gate}
+
+The way can be whole and a movement still not start. Deep in the brain, the basal ganglia hold movements back. At rest this gate is shut, and to move is to let one movement go.
+
+Two ways lead through the basal ganglia to the thalamus. The **go way** (the *direct pathway*) frees the thalamus. The **stop way** (the *indirect pathway*) strengthens the hold on it. Dopamine from the substantia nigra drives the first and quiets the second [established]{.evidence key="c08"} ([OpenStax 13.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system)).
+
+```{mermaid}
+%%| label: fig-l22-gate
+%%| fig-cap: "The gate: the go way and the stop way, from the striatum to the output nucleus."
+%%| fig-alt: "Boxes joined by arrows, from the top down. The cortex and the substantia nigra, which sends dopamine, both lead to the striatum. From the striatum two ways lead to the output nucleus, the inner globus pallidus. The go way is direct. The stop way passes the outer globus pallidus and the subthalamic nucleus. The output nucleus holds the thalamus, and the thalamus leads back to the cortex."
+%%{init: {"flowchart": {"nodeSpacing": 45, "rankSpacing": 30, "padding": 8}}}%%
+flowchart TB
+  C["cortex:<br>asks for a movement"]
+  D["substantia nigra: dopamine"] --> S["striatum"]
+  C --> S
+  S --> G(["go way"])
+  S --> W(["stop way"])
+  W --> E["outer globus pallidus"]
+  E --> N["subthalamic nucleus"]
+  N --> O["output nucleus<br>(inner globus pallidus):<br>holds the thalamus"]
+  G --> O
+  O --> T["thalamus"]
+  T --> C
+```
+
+Start at the cortex in @fig-l22-gate. It asks the striatum for a movement, and the request takes both ways. They meet at the output nucleus, which holds the thalamus. When its hold gets small enough, the thalamus can drive the cortex, and the movement starts.
+
+The lesson's model turns this into numbers. They are invented. A movement has an **ask** $a$: how strongly the cortex asks for it. The dopamine $d$ goes from 0 to 1. The go way takes $da$ from the **hold**, and the stop way adds $(1-d)a$. With $R$ for the hold at rest:
+
+$$\text{hold} = R - d\,a + (1 - d)\,a$$
+
+The hold is never under 0: if the formula gives less, it is 0. The movement starts when the hold is **under** a limit $L$. A hold equal to the limit is not enough.
+
+**By hand.** The gate has a hold at rest of $R = 10$ and a limit of $L = 5$. The dopamine is $d = 0.8$. First, an ask of 10:
+
+$$\begin{aligned}
+\text{go} &= 0.8 \times 10 = 8 \\
+\text{stop} &= (1 - 0.8) \times 10 = 2 \\
+\text{hold} &= 10 - 8 + 2 = 4
+\end{aligned}$$
+
+The hold of 4 is under 5: the movement starts. Now a weaker ask, 5:
+
+$$\text{hold} = 10 - 0.8 \times 5 + 0.2 \times 5 = 10 - 4 + 1 = 7$$
+
+The hold of 7 is over 5: the movement does not start.
+
+Where is the border? The hold is $R - (2d - 1)a$, and it has to be under $L$. For $d$ over 0.5 the factor $2d - 1$ is positive, so we can divide by it:
+
+$$a > \frac{R - L}{2d - 1}$$
+
+$$\frac{10 - 5}{2 \times 0.8 - 1} = \frac{5}{0.6} \approx 8.33$$
+
+With this dopamine an ask must be over 8.33.
+
+Is the brain like this? In mice, exciting the cells of the stop way brought slowness and fewer starts, and exciting those of the go way brought more movement [supported]{.evidence key="c09"} ([Regulation of parkinsonian motor behaviours](https://doi.org/10.1038/nature09159)). Yet both ways become more active when a mouse starts an action. So it is disputed that the two only oppose each other [contested]{.evidence key="c10"} ([Concurrent activation of striatal direct and indirect pathways](https://doi.org/10.1038/nature11846)). The model keeps the simple picture.
+
+Run [Step 1 of the lab](l22_lab_motor_autonomic_movement.md#step-1-open-the-gate): you open the gate yourself.
+
+### Parkinson's disease {#c2-parkinson}
+
+In Parkinson's disease the strength is there, and the start is hard. The four levels:
+
+| Level | In Parkinson's disease |
+|---|--------|
+| **Symptoms and signs** | Slow movements, with a tremor at rest or stiffness [established]{.evidence key="c11"} ([MDS clinical diagnostic criteria](https://doi.org/10.1002/mds.26424)). The movements are also small [established]{.evidence key="c65"} ([a review of deep brain stimulation](https://doi.org/10.1111/joim.13541)). The tremor usually comes at rest, and goes when the limb moves [established]{.evidence key="c15"} ([MedlinePlus](https://medlineplus.gov/ency/article/000755.htm)). |
+| **Syndrome** | **Parkinsonism**: slowness of movement with full strength, and with a tremor at rest or stiffness. What causes it is a second question. Some medicines, used for mental disorders or nausea, are one answer [established]{.evidence key="c16"} ([MedlinePlus, Secondary parkinsonism](https://medlineplus.gov/ency/article/000759.htm)). |
+| **Etiology** | **Parkinson's disease**, which 2 to 3% of people of 65 or more have [established]{.evidence key="c12"} ([Parkinson disease](https://doi.org/10.1038/nrdp.2017.13)). Why someone gets it is unclear in most; genes and environment probably act together [established]{.evidence key="c14"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/parkinsons-disease/)). |
+| **Mechanism** | Dopamine cells of the substantia nigra are lost, and the striatum lacks dopamine ([Parkinson disease](https://doi.org/10.1038/nrdp.2017.13), the same review). |
+
+How many of these cells are lost when the signs appear? The estimates run from about 30% to 60 or 70% [contested]{.evidence key="c13"} ([Clinical progression in Parkinson disease](https://doi.org/10.1002/ana.21995)).
+
+Now the first question about the finger. **Not the muscle, nor the way to it: the system of the gate is ill. Our model does not explain the shaking itself.**
+
+Parkinson's disease is more than a disease of movement. Lesson 23 comes back to it.
+
+::::: {#brain-l22-gate .brain-explorer regions="striatum:network globus-pallidus:network STH:network VL:network SN:damaged nigrostriatal:damaged" side=left view=right others=10 zoom=1.5}
+![Places of the gate in the left half of the brain, seen from the middle: in blue the large, curved striatum, the globus pallidus inside it, the motor thalamus and the small subthalamic nucleus; in red the substantia nigra and a short piece of the way of its dopamine.](figures/l22_gate.png)
+
+The left half of the brain seen from the middle, with the front at the right of the picture. Blue marks a *part of the network*, and red a *damaged* place. The striatum, in blue, is large and curved. Inside its curve lies the globus pallidus. Below is the small subthalamic nucleus, and under it, in red, the substantia nigra. Above them is the motor part of the thalamus. The short red piece that starts near the substantia nigra is the way of the dopamine to the striatum; the blue places hide the rest of it. The line of its label ends on that hidden part: the blue in front of it is not damaged. The way is drawn by hand, as a scheme.
+:::::
+
+### Less dopamine, and too much {#c2-less}
+
+Take the same movement to another gate. The hold at rest is 10 and the limit 5, as before, but the dopamine is only 0.4. The ask is 10, the one that started a movement before:
+
+$$\begin{aligned}
+\text{go} &= 0.4 \times 10 = 4 \\
+\text{stop} &= (1 - 0.4) \times 10 = 6 \\
+\text{hold} &= 10 - 4 + 6 = 12
+\end{aligned}$$
+
+The hold is over the hold at rest. The stop way now adds more than the go way takes, so a stronger ask makes it worse. At a dopamine of 0.5 the two are equal, and the hold stays at 10 for every ask. So with a dopamine of 0.5 or less no ask is enough while the stop way is whole. The part [*What helps*](#c2-care) cuts it.
+
+With a little more dopamine, 0.6, a movement can start again, but late:
+
+$$\frac{10 - 5}{2 \times 0.6 - 1} = \frac{5}{0.2} = 25$$
+
+The ask must be over 25, not over 8.33. If the ask grows step by step, it gets there later. This is the model's picture of a slow start.
+
+![The hold against the ask, for four levels of dopamine.](assets/l22_hold.svg){#fig-l22-hold width="100%" fig-alt="Four lines on one plot, with the ask from 0 to 30 and the hold from 0 to 16. All start at a hold of 10. Dopamine 0.4, in red, rises to 16. Dopamine 0.6, in orange, falls slowly and crosses the dashed limit of 5 at an ask of 25. Dopamine 0.8, in blue, crosses it a little after 8. Dopamine 1, in green, crosses it at 5. The blue and the green line reach 0 and stay there."}
+
+In @fig-l22-hold a movement starts where its line is under the dashed limit. The red line moves away from the limit, and the orange one gets there late.
+
+The green line shows the other error, too much dopamine. Take a small ask of 7:
+
+$$\begin{aligned}
+\text{with } d = 0.8: \quad \text{hold} &= 10 - 5.6 + 1.4 = 5.8 \\
+\text{with } d = 1: \quad \text{hold} &= 10 - 7 + 0 = 3
+\end{aligned}$$
+
+At 0.8 this ask was too small. At 1 it passes. Movements that nobody meant now start: this is the model's picture of **dyskinesia**, unwanted movements. They can come with time [established]{.evidence key="c18"} ([Motor Complications in Parkinson's Disease](https://doi.org/10.1007/s13311-020-00889-4)) in people who take **levodopa**, a medicine that nerve cells of the brain turn into dopamine [established]{.evidence key="c62"} ([NHS, Parkinson's disease: treatment](https://www.nhs.uk/conditions/parkinsons-disease/treatment/)).
+
+### What helps {#c2-care}
+
+*Read later.*
+
+There is help for the signs of Parkinson's disease, not yet for its cause.
+
+**Levodopa** is the main treatment of the symptoms. Does it also slow the disease? In a trial with 445 people, one group started it 40 weeks earlier than the other. At the end there was no significant difference: no effect on the course of the disease was found [supported]{.evidence key="c17"} ([Randomized Delayed-Start Trial of Levodopa](https://doi.org/10.1056/NEJMoa1809983)). With time its effect gets shorter, and dyskinesia can come. The dopamine agonists, another group of medicines, have the risk of [Lesson 14](../u04_emotion_behavior/l14_concept_emotion_motivation_reward.qmd#c4-drug): gambling, buying, eating or sex that a person cannot hold back.
+
+**Deep brain stimulation** (DBS) sends electrical pulses to a nucleus of the brain. A generator in the chest makes the current [established]{.evidence key="c20"} ([NHS, Parkinson's disease: treatment](https://www.nhs.uk/conditions/parkinsons-disease/treatment/)). The wire ends in a nucleus such as the subthalamic one or the globus pallidus. Three things to know:
+
+- **It is no cure.** Trouble with speech, or freezing while walking, that no longer answers to levodopa does not answer to it either [established]{.evidence key="c64"} ([Deep brain stimulation for Parkinson's disease](https://doi.org/10.1111/joim.13541)).
+- **It helped in trials, with risks.** In 50 of 78 pairs of people, the one with stimulation and medicines gained more in quality of life than the one with medicines alone. Serious adverse events were more common with it, 13% against 4%, and one was a fatal bleeding [supported]{.evidence key="c21"} ([A randomized trial of deep-brain stimulation](https://doi.org/10.1056/NEJMoa060281)).
+- **The effect does not need people to know the setting.** In another trial neither the patients nor the assessors knew who had the effective setting, and the effect was there too [supported]{.evidence key="c22"} ([the INTREPID study](https://doi.org/10.1016/S1474-4422%2820%2930108-3)).
+
+In the model there is a way to free a movement without more dopamine: cut the stop way. If the part $k$ of it is left, then
+
+$$\text{hold} = R - d\,a + (1 - d)\,k\,a$$
+
+If $d$ is over $(1-d)k$, the go way takes more than the stop way adds, and the ask must be over
+
+$$\frac{R - L}{d - (1 - d)\,k}$$
+
+If not, no ask is enough. With $k = 1$ this is the rule from before.
+
+**By hand.** Take the dopamine of 0.4, with which no ask was enough, and leave half of the stop way: $k = 0.5$. For each unit of the ask, go takes 0.4 and stop adds only $0.6 \times 0.5 = 0.3$:
+
+$$\frac{10 - 5}{0.4 - 0.3} = \frac{5}{0.1} = 50$$
+
+The ask must be over 50. Step 1 of the lab tries it and finds 51, the first whole ask over 50; there `cut` is the part that is gone, so $k$ is 1 minus `cut`. The model's cut is not a picture of what the current does in the brain: it probably acts in several ways [established]{.evidence key="c19"} ([Mechanisms of deep brain stimulation](https://doi.org/10.1152/jn.00281.2015)).
+
+## 3. Two pulls
+
+### A pupil between two pulls {#c3-pulls}
+
+You can move your hand at will, but not your pupil. The **autonomic nervous system** runs the heart, the gut, sweat and the pupils without our will. It has two divisions, and at the pupil they pull opposite ways:
+
+- In low light the **sympathetic** division *widens* the pupil, by way of the upper chest part of the cord and a ganglion of the neck.
+- In strong light the **parasympathetic** division *narrows* it, by way of the oculomotor nerve, the nerve of [Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c3-wires) that also lifts the lid and moves the eye.
+
+Both are [established]{.evidence key="c27"} ([OpenStax 15.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis)).
+
+The lesson's second model adds the two pulls to a base, in mm:
+
+$$\text{pupil} = \text{base} + \text{widening pull} - \text{narrowing pull}$$
+
+The numbers are invented. In a healthy eye the base is 4. The widening pull is 1 in the light and 3 in the dark. The narrowing pull is 2 in the light and 0 in the dark. Damage multiplies one pull by the part that is left.
+
+**By hand.** Both eyes are healthy first. Then the right eye loses its whole widening pull, or its whole narrowing pull:
+
+| The right eye | In the light | In the dark |
+|---|---|---|
+| **healthy** | ${4+1-2=3}$ | ${4+3-0=7}$ |
+| **no widening pull** | ${4+0-2=2}$ | ${4+0-0=4}$ |
+| **no narrowing pull** | ${4+1-0=5}$ | ${4+3-0=7}$ |
+
+The left eye stays healthy, with 3 mm in the light and 7 in the dark. The **difference** is the larger pupil minus the smaller:
+
+- With no widening pull it is $3 - 2 = 1$ mm in the light, then $7 - 4 = 3$ in the dark.
+- With no narrowing pull it is $5 - 3 = 2$ mm in the light, then $7 - 7 = 0$ in the dark.
+
+![Two eyes in the light and in the dark: healthy, and with one pull of the right eye lost. Right and left are the person's.](assets/l22_pupils.svg){#fig-l22-pupils width="100%" fig-alt="Three rows of two pairs of eyes, one pair in the light and one in the dark, each eye a gray disk with a black pupil. The person's right eye is drawn on the left. Healthy: right 3 and left 3 mm in the light, 7 and 7 in the dark. Right widening pull lost: right 2 and left 3 in the light, 4 and 7 in the dark. Right narrowing pull lost: right 5 and left 3 in the light, 7 and 7 in the dark."}
+
+You look at the person in @fig-l22-pupils from the front, so the right eye is on the left. In the second row the difference is larger in the dark, in the third row in the light.
+
+### Which eye is wrong? {#c3-which}
+
+Unequal pupils are called **anisocoria**. Seen once, in the light, they do not tell which eye is ill: a right pupil that is too small looks like a left one that is too large. So look twice. The difference grows where the weak pull should work.
+
+| What the difference does | What it points to |
+|-----|------|
+| **It grows clearly in the dark** | The *smaller* pupil does not widen: its widening pull is weak. |
+| **It grows clearly in the light** | The *larger* pupil does not narrow: its narrowing pull is weak. |
+| **It is small and much the same** | Perhaps nothing: it can be harmless. |
+
+The last row is common. At any one look in dim light, 19% of 128 healthy people had pupils that differed by 0.4 mm or more [supported]{.evidence key="c28"} ([The prevalence of simple anisocoria](https://doi.org/10.1016/0002-9394%2887%2990296-0)).
+
+Mind the word *clearly*. In another study of healthy people such a difference was somewhat rarer in bright light, 8% against 18% in the dark [supported]{.evidence key="c29"} ([Effect of light on simple anisocoria](https://doi.org/10.1016/s0161-6420%2896%2930614-3)). So a slight growth in the dark proves no damage.
+
+Then look around the pupil: for a drooping lid, an eye that moves badly, pain. An old photograph helps too, since it can show that the difference is years old.
+
+Run [Step 2 of the lab](l22_lab_motor_autonomic_movement.md#step-2-two-lights-two-pupils): two lights, two pupils.
+
+### Horner syndrome {#c3-horner}
+
+A weak widening pull has a name of its own. It is a small sign of a long way.
+
+| Level | In Horner syndrome |
+|---|--------|
+| **Symptoms and signs** | One pupil is small and slow to widen in dim light, and its upper lid hangs 1 to 2 mm lower [established]{.evidence key="c30"} ([a study of two tests for Horner syndrome](https://doi.org/10.3389/fneur.2019.00055)). More rarely, that side of the face sweats less [established]{.evidence key="c60"} ([Horner Syndrome: A Clinical Review](https://doi.org/10.1021/acschemneuro.7b00405)). |
+| **Syndrome** | **Horner syndrome**. |
+| **Etiology** | Anything that damages the sympathetic way to the eye, such as a tumor, an injury, or a tear in the wall of the carotid artery [established]{.evidence key="c59"} ([a review of Horner syndrome, in Norwegian](https://doi.org/10.4045/tidsskr.10.0935)). |
+| **Mechanism** | The widening pull of that eye is weak. |
+
+The sympathetic way goes from the brain down the cord, out in the chest, and up the neck to the eye. So a slight sign at the eye can show a serious disease far from it [established]{.evidence key="c31"} ([Horner Syndrome: A Clinical Review](https://doi.org/10.1021/acschemneuro.7b00405)). With a new pain of the head or the neck, think of a tear in an artery of the neck: it is a major cause of stroke in young adults [established]{.evidence key="c32"} ([Cervical-artery dissections](https://doi.org/10.1016/S1474-4422%2809%2970084-5)).
+
+The other pull has its own alarm. A *wide* pupil that hardly narrows, a drooping lid and an eye that moves badly point to the oculomotor nerve. The most dangerous cause is an aneurysm, a bulge of an artery, that presses on it [established]{.evidence key="c33"} ([Oculomotor Nerve Palsy](https://doi.org/10.31083/RN40930)).
+
+::: {.callout-important title="Sudden means now"}
+A Horner syndrome or signs of the oculomotor nerve that come suddenly are emergencies. Get help at once, not tomorrow.
+:::
+
+## 4. What a change shows
+
+### On, off, and off an hour later {#c4-switch}
+
+Back to the finger of the opening. In **deep brain stimulation** a generator in the chest sends a small current through a wire to a nucleus of the brain. It can be switched off, and that makes a person their own comparison.
+
+![The first 4 seconds of two recordings of g2's finger at rest, on one scale.](assets/l22_trace.svg){#fig-l22-trace width="100%" fig-alt="Two panels with 4 seconds each and a speed from minus 400 to 400 mm a second. Stimulator off: a wave that swings to both sides several times a second, up to about 290 and down to about minus 360. Stimulator on: a line close to 0, with one short jump of about 70 after a second and a half."}
+
+In @fig-l22-trace the sign of the speed is its direction. With the stimulator off the finger swings to and fro. With it on the line stays near 0, but for one short jump.
+
+The recordings have a third number, from an hour after the stimulator was stopped. All three recordings are without medicine. The typical speed of g2's finger, in mm a second:
+
+| Stimulator on | Off | Off, an hour after the stop |
+|---|---|---|
+| 5.0 | 312 | 191 |
+
+What does the third number add? With two numbers, the 312 could be a passing burst of tremor. The 191 shows that it was not: an hour after the stop the tremor was large too.
+
+One doubt stays. The quiet recording could be a lucky minute. That is less likely, but not excluded, since g2 has only one recording with the current on and no medicine. The dataset does not tell the order of the recordings, nor whether the person knew the setting.
+
+Two of the dataset's authors published a study that repeats the comparison. In it 16 people went through three settings, twice each. Two days gave the same, and those with little or no tremor showed no change [supported]{.evidence key="c26"} ([Modulation of tremor amplitude during deep brain stimulation](https://doi.org/10.1016/s0278-2626%2803%2900107-6)). Its summary does not say whether they are the people of the dataset.
+
+Who has little of a sign has little to lose. In the dataset, eight people have a small tremor and the stimulator for other signs, such as stiffness [supported]{.evidence key="c25"} ([the dataset's page](https://physionet.org/content/tremordb/1.0.0/)). A finger at rest does not show whether those got better.
+
+A group is a comparison too. In one trial all were operated on, and some were left switched off for three months. These gained as well, though less [supported]{.evidence key="c23"} ([an open-label randomised trial](https://doi.org/10.1016/S1474-4422%2811%2970308-8)). [Exercise 10 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-10-advanced) asks how much of a gain that leaves for the current.
+
+### A gain contains its start {#c4-start}
+
+After a stroke many people regain some movement. A well-known rule says that most regain about 70% of what the stroke took [contested]{.evidence key="c35"} ([Inflated Estimates of Proportional Recovery From Stroke](https://doi.org/10.1161/STROKEAHA.120.033031)). Its usual support is this: who loses more, regains more. Is that a fact about recovery, or about subtraction?
+
+Arm movement gets a score from 0 to 66, and 66 is full movement. The first score is the *start*, and the last one the *end*:
+
+$$\begin{aligned}
+\text{loss} &= 66 - \text{start} \\
+\text{gain} &= \text{end} - \text{start}
+\end{aligned}$$
+
+**By hand.** Four invented people:
+
+| Person | Start | End | Loss | Gain |
+|---|---|---|---|---|
+| **A** | 8 | 54 | 58 | 46 |
+| **B** | 20 | 42 | 46 | 22 |
+| **C** | 36 | 39 | 30 | 3 |
+| **D** | 44 | 57 | 22 | 13 |
+
+A and B had lost more. Compare the mean gain of each pair:
+
+$$\begin{aligned}
+&\text{A and B:} & \frac{46 + 22}{2} &= 34 \\[6pt]
+&\text{C and D:} & \frac{3 + 13}{2} &= 8
+\end{aligned}$$
+
+"Who loses more regains more." Now compare the mean end of each pair:
+
+$$\begin{aligned}
+&\text{A and B:} & \frac{54 + 42}{2} &= 48 \\[6pt]
+&\text{C and D:} & \frac{39 + 57}{2} &= 48
+\end{aligned}$$
+
+Both pairs ended at the same mean. In these four people the start says nothing of the end. The gain still goes with the loss, because the start is inside both: a low start makes the loss large, and it makes the gain large too, since it is subtracted there.
+
+![The same four people twice: the gain against the loss, and the end against the start.](assets/l22_start.svg){#fig-l22-start width="100%" fig-alt="Two panels with four points each, on axes from 0 to 66. Gain against loss: (22, 13), (30, 3), (46, 22) and (58, 46), a rising trend. End against start: (8, 54), (20, 42), (36, 39) and (44, 57), high at both sides and lower between, with no trend."}
+
+The left panel of @fig-l22-start looks like a law of recovery. The right one, with the same people, shows no trend.
+
+Four people could be an accident, but random numbers do it too. Take starts and ends that have no tie and an equal spread. The correlation of loss and gain is then about 0.71 [established]{.evidence key="c37"} ([Addressing Concerns Regarding Mathematical Coupling](https://doi.org/10.1177/15459683231177598)). So the correlation that made the rule known does not prove it.
+
+That does not refute the rule either. Others tested it in ways that avoid the trap, and hold on to it [contested]{.evidence key="c36"} ([Arguments for the proportional recovery rule](https://doi.org/10.7554/eLife.80458)).
+
+::: {.callout-tip title="Set the end against the start"}
+When someone shows you a gain, ask for the ends. Or deal the ends out at random: if the gain goes with the loss just as well, that link is no evidence for a rule, and none against it. To see whether the start says something of the end, set the ends against the starts. [Step 3 of the lab](l22_lab_motor_autonomic_movement.md#step-3-a-recovery-without-a-rule) tries both.
+:::
+
+### Practice after a stroke {#c4-rehab}
+
+*Read later.*
+
+Some ideas sound so right that a comparison seems needless. Two randomized trials made one.
+
+**Practice with the weak hand.** The trial had 222 people, 3 to 9 months after a stroke. One group practiced tasks with the weak hand for two weeks, with the other hand in a mitt. They did better than the group with usual care, up to a year later [supported]{.evidence key="c38"} ([the EXCITE trial](https://doi.org/10.1001/jama.296.17.2095)). The group with usual care got faster too. So the change in the first group, taken alone, would have told too much. Practice may act by changes at synapses ([Lesson 2](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c4-ltp)), but nobody measured that here.
+
+**Out of bed sooner.** This trial had 2,104 people. One group got out of bed sooner and more often in the first 24 hours after the stroke. Fewer of them had a good outcome at three months: 46% against 50% [supported]{.evidence key="c39"} ([the AVERT trial](https://doi.org/10.1016/S0140-6736%2815%2960690-0)). The idea sounded right, and the comparison went against it.
+
+## 5. Three more, side by side {#c5-table}
+
+Three other conditions, with the same four levels in other mixtures.
+
+| Level | Tourette syndrome | Essential tremor | Neurofibromatosis type 1 (NF1) |
+|---|-----|-----|-----|
+| **Signs** | Motor and vocal **tics**: sudden, repeated movements or sounds, often after an urge that builds up; sometimes held back in part [established]{.evidence key="c41"} ([NHS](https://www.nhs.uk/conditions/tics/)) | The hands shake in action, hardly at rest; often no other clear neurological sign, though mild ones, as of balance, can be there [established]{.evidence key="c46"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/essential-tremor/)) | Spots of the skin in nearly everybody [established]{.evidence key="c49"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/neurofibromatosis-type-1/)); in some, tumors of the brain or nerves, or difficulties in learning or attention [established]{.evidence key="c47"} ([review](https://doi.org/10.1038/nrdp.2017.4)) |
+| **Syndrome** | Both kinds of tic for a year or more, begun before 18 [established]{.evidence key="c42"} ([NHS](https://www.nhs.uk/conditions/tourettes-syndrome/)); about 1% of children and adolescents, often less with age [established]{.evidence key="c40"} ([review](https://doi.org/10.1038/nrdp.2016.97)) | Essential tremor: a name for just that | Neurofibromatosis, recognized by a list of criteria [established]{.evidence key="c50"} ([Revised criteria](https://doi.org/10.1038/s41436-021-01170-5)) |
+| **Etiology** | Not settled; genes play a part [supported]{.evidence key="c43"} ([review](https://doi.org/10.1038/s41572-026-00742-6)) | Unknown; it can run in families | A change in one gene, *NF1* ([the same review](https://doi.org/10.1038/nrdp.2017.4)); new in about half of the people, inherited in the others [established]{.evidence key="c48"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/neurofibromatosis-type-1/)) |
+| **Mechanism** | Circuits of cortex, striatum and thalamus are proposed, as in [Lesson 18](../u04_emotion_behavior/l18_concept_obsessions_compulsions_habits.qmd#c4-loop) ([the same review](https://doi.org/10.1038/s41572-026-00742-6)) | Not settled; the cerebellum seems the key region [supported]{.evidence key="c61"} ([review](https://doi.org/10.1016/j.jns.2022.120198)) | A gene that normally holds tumors back is changed ([the same review](https://doi.org/10.1038/nrdp.2017.4)) |
+
+Read the row of the etiology. In one of the three a cause is known, a change in a single gene. And there the signs vary widely from person to person. A known cause does not mean one picture.
+
+Keep two tremors apart. The one of Parkinson's disease usually comes at rest and goes when the limb moves. The one of essential tremor comes in action.
+
+## 6. Two episodes
+
+### Two episodes, three lines {#c6-screen}
+
+*Read later.*
+
+You do not need the episodes of *Perception*. In the first two lines a true fact is followed by a step too far.
+
+Judge each line as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people). It **fits the evidence** if it claims no more than the evidence shows. It is **too strong** if a weaker version of the claim itself fits. It is **not supported** if the evidence goes against it or there is none, and no weaker version fits.
+
+**1. The student with unequal pupils** (*Kilimanjaro*). Daniel Pierce, a professor of neuroscience, sees that a student's pupils are unequal. He asks some questions, among them on headaches (yes) and on a blow to the head (months ago). Then he says: "as I suspected, you have a subdural hematoma" [fictional]{.evidence key="c51"} ([transcript of Kilimanjaro](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s01e08)). That is blood collected between the skull and the brain.
+
+*Too strong.* What fits is: "It is one possible cause." A slow hematoma that came with no blow can, though rarely, harm the oculomotor nerve [supported]{.evidence key="c34"} ([a review of such cases](https://doi.org/10.4103/bc.bc_42_22)). But unequal pupils are common in healthy people, as section 3 showed.
+
+**2. The brown flecks** (*Toxic*). Daniel speaks of Lisch nodules, brown flecks of the iris. He calls them "the only obvious symptom" of neurofibromatosis [fictional]{.evidence key="c52"} ([transcript of Toxic](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e04)).
+
+*Too strong.* What fits is: "They are one of its signs." Nearly everybody with it has spots of the skin. And the nodules are seen with a slit lamp, the microscope of an eye doctor.
+
+**3. The girls of one town** (*Toxic*). Girls of one town develop tics within days of each other. A character says: "Tourette's isn't communicable" [fictional]{.evidence key="c53"} ([transcript of Toxic](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e04)).
+
+*Fits the evidence.* Tourette syndrome begins in childhood, not in a group. Something else can begin in a group. In 2021 eight girls of one small school, each linked to at least one of the others, developed sudden functional tic-like behaviors within weeks [supported]{.evidence key="c44"} ([Rapid onset of functional tic-like behaviors](https://doi.org/10.3389/fneur.2022.1063261)). Such behaviors are not made on purpose [supported]{.evidence key="c45"} ([the same report](https://doi.org/10.3389/fneur.2022.1063261)), like the other functional signs of [Lesson 19](../u04_emotion_behavior/l19_concept_stress_anxiety_trauma_dissociation.qmd#c4-fnd).
+
+## To read later {#to-read-later}
+
+**Capstone: name the comparison before the measurement.** If your question has a "before" and an "after", write down now:
+
+- which group or which state shows the change *without* the cause you study;
+- a plot of the end against the start, beside any plot of the gain.
+
+**For your dossier.** Two questions of this lesson are open, and each has a source on both sides:
+
+- "Do the go way and the stop way only oppose each other?" Compare [the study that excites one way at a time](https://doi.org/10.1038/nature09159) with [the study that records both](https://doi.org/10.1038/nature11846).
+- "Does the 70% rule hold?" Compare [the critics of its usual support](https://doi.org/10.1161/STROKEAHA.120.033031) with [its defenders](https://doi.org/10.7554/eLife.80458).
+
+## Common errors {#common-errors}
+
+- **"A stronger ask always opens the gate."** Not in the model of section 2. With a dopamine of 0.5 or less, and the stop way whole, no ask does: the stop way adds at least as much as the go way takes.
+- **"The larger pupil is the ill one."** One look does not tell. Look in the light and in the dark: a difference that grows clearly in the dark points to the smaller pupil.
+- **"Who loses more regains more, so the start predicts recovery."** The four people of section 4 show the gap in this argument. The pair that had lost more gained more, and yet both pairs ended at the same mean.
+
+## A frequent question {#a-frequent-question}
+
+**"My hands shake. Is it Parkinson's disease?"**
+
+A shaking hand has many causes. A tremor alone is no parkinsonism: slowness of movement is needed. If the hands shake in action, with nothing else, that fits essential tremor better. Much coffee and some medicines can make hands shake too [established]{.evidence key="c58"} ([MedlinePlus, Tremor](https://medlineplus.gov/ency/article/003192.htm)). Stop no medicine by yourself.
+
+## Exercises
+
+- **Analyze signs of movement:** [Exercise 1 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-1-basic), five people; [Exercise 2 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-2-intermediate), one syndrome with two causes, and one cause with two pictures; and [Exercise 9 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-9-advanced), the case file: one pupil in the mirror.
+- **Compute with the model of the gate:** [Exercise 3 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-3-basic), another gate; [Exercise 4 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-4-intermediate), less, more, and cut; and [Step 1 of the lab](l22_lab_motor_autonomic_movement.md#step-1-open-the-gate).
+- **Read unequal pupils:** [Exercise 5 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-5-intermediate), an older pair of eyes; [Exercise 6 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-6-intermediate), three pairs of pupils; [Exercise 9 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-9-advanced), the case file; and [Step 2 of the lab](l22_lab_motor_autonomic_movement.md#step-2-two-lights-two-pupils).
+- **Evaluate a change after a treatment or a stroke:** [Exercise 7 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-7-basic), four switches; [Exercise 8 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-8-intermediate), two clinics; [Exercise 10 of the exercise page](l22_exercises_motor_autonomic_movement.qmd#exercise-10-advanced), operated on and left switched off; [Step 3 of the lab](l22_lab_motor_autonomic_movement.md#step-3-a-recovery-without-a-rule); [Exercise 1 of the lab](l22_lab_motor_autonomic_movement.md#exercise-1-twelve-fingers), twelve fingers; and [Exercise 2 of the lab](l22_lab_motor_autonomic_movement.md#exercise-2-the-larger-the-better), the larger, the better?
+- **Evaluate a claim about a disorder of movement or of the pupils:** Exercises 1, 2, 4, 6, 7, 8, 9 and 10 of the exercise page, and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **First and last nerve cell** | a movement is weak | first: can turn stiff, brisk reflexes; last: loose, weak or lost reflexes |
+| **Hemiparesis, hemiplegia** | one side of the body is weak | a syndrome, not a cause; after a stroke above the crossing, nearly always the opposite side |
+| **Gate, hold** | does a movement start? | hold: $R-da+(1-d)a$, never under 0; it starts when the hold is under $L$ |
+| **Least ask** | dopamine over 0.5, the stop way whole | the ask must be over $\frac{R-L}{2d-1}$; at 0.5 or less, no ask is enough |
+| **Cut stop way** | the part $k$ of it is left | if $d$ is over $(1-d)k$: over $\frac{R-L}{d-(1-d)k}$; if not, no ask is enough |
+| **Parkinsonism, Parkinson's disease** | slow, with full strength | with a tremor at rest or stiffness: a syndrome; Parkinson's disease is one of its causes |
+| **Levodopa, dyskinesia** | dopamine is lacking | helps the signs; no effect found on the course; can bring unwanted movements |
+| **Deep brain stimulation** | signs of Parkinson's disease | helped in trials, with risks and without a cure; probably acts in several ways |
+| **Sympathetic, parasympathetic** | the size of a pupil | $\text{base} + \text{widening pull} - \text{narrowing pull}$ |
+| **Anisocoria** | unequal pupils: look in the light and in the dark | grows clearly in the dark: the smaller one's widening pull is weak; in the light: the larger one's narrowing pull |
+| **Horner syndrome** | a small pupil and a slightly drooping lid on one side | damage on the sympathetic way; sudden and with pain: an emergency |
+| **On and off** | a treatment that can be switched | each person is their own comparison: on, off, and off again |
+| **A change contains its start** | a gain is set against a loss | $\text{gain} = \text{end} - \text{start}$; set the end against the start |
+| **Tic, Tourette syndrome** | sudden, repeated movements or sounds | motor and vocal tics for a year or more, begun before 18 |
+| **Neurofibromatosis type 1** | one etiology, many signs | a change in one gene, *NF1*: inherited in about half, new in the others |
+
+## Key points {#key-points}
+
+- A voluntary movement goes through two nerve cells. Damage to the first tends to leave weak muscles that can turn stiff, with brisk reflexes; damage to the last, weak, loose muscles with weak or lost reflexes. Slowness with full strength, and with a tremor at rest or stiffness, is parkinsonism, a syndrome; Parkinson's disease is one of its causes.
+- In the model of the gate, dopamine strengthens the go way and weakens the stop way, and a movement starts when its hold is under the limit. With less dopamine a stronger ask is needed; with a dopamine of 0.5 or less no ask is enough, unless enough of the stop way is cut; with too much, some asks that were too small before now pass.
+- Read unequal pupils in the light and in the dark. A difference that grows clearly in the dark points to a weak widening pull of the smaller pupil; one that grows clearly in the light, to a weak narrowing pull of the larger. A small, steady one is common in healthy people.
+- A gain is the end minus the start: when the start says nothing of the end and the starts differ, a lower start still goes with a larger gain. Set the end against the start: ends dealt out at random give such a link too, so the link proves no rule.
+- A treatment that can be switched makes each person their own comparison: on, off, and off again. In a trial, the group that was operated on and left switched off shows how much of the gain came without the current.
+- One syndrome can have several causes, and one cause many signs: medicines can bring parkinsonism, and a change in one gene, NF1, shows in skin, eyes, nerves or learning. A treatment that helps the signs need not change the course of the disease.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Signs of a stroke:** [Symptoms of a stroke](https://www.nhs.uk/conditions/stroke/symptoms/), the NHS's page for every reader.
+- **Parkinson's disease:** [Parkinson's disease](https://medlineplus.gov/genetics/condition/parkinsons-disease/), MedlinePlus on its signs and causes.
+- **How the stimulation acts:** [Mechanisms of deep brain stimulation](https://doi.org/10.1152/jn.00281.2015), a review.
+- **Horner syndrome:** [Horner Syndrome: A Clinical Review](https://doi.org/10.1021/acschemneuro.7b00405).
+- **A change and its start:** [Proportional Recovery After Stroke](https://doi.org/10.1177/15459683231177598), the source of the 0.71 of section 4.
