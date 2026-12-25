@@ -1,0 +1,438 @@
+---
+title: "Sleep and Parasomnias: Stages of a Night, and a Brain Half Awake"
+unit: "VI"
+lesson: 25
+type: concept
+tags: [sleep stages, REM sleep, circadian rhythm, sleep pressure, dreams, sleepwalking, REM sleep behavior disorder, sleep laboratory]
+difficulty: introductory
+duration: "75 mins"
+---
+
+This page explains sleep and what can go wrong in it; it diagnoses and advises nobody. The two models and their numbers, the three people of the opening and the suspicion of section 5 are invented. The studies, and the recorded nights of sections 1 and 2, are real.
+
+The key claims carry a label, such as *established* or *supported*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** an event in the night: (a) separate its symptoms, syndrome, etiology and mechanism; (b) weigh the clues that tell a disorder of arousal from dream enactment and from a seizure in sleep, and say which does not decide. *(Analyze)*
+- **Compute** with the pressure model: (a) the pressure hour by hour and the deep sleep each hour of a night buys; (b) what a lost night changes, and where real nights depart from the model. *(Apply)*
+- **Compute** with the parts model: (a) what a person acts, tells and knows in a state; (b) what one switch changes, and why one number for "how awake" does not name a state. *(Apply)*
+- **Evaluate** what a night in the sleep laboratory says: (a) the probability after an episode and after a quiet night, at baseline and after a night without sleep; (b) whether more quiet nights settle it. *(Evaluate)*
+- **Evaluate** a claim about sleep, dreams or a parasomnia, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 24 followed illnesses in which a brain fails within days. In this lesson a healthy brain changes its state several times a night, and sometimes it does not change as a whole.
+
+> **Practice:** [Lab — Sleep and Parasomnias](l25_lab_sleep_parasomnias.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u06_consciousness/l25_lab_sleep_parasomnias.ipynb) ·
+> [Exercises with solutions](l25_exercises_sleep_parasomnias.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 5, with the worked runs and part (a) of Steps 1, 2 and 3 of the lab where the page calls for them, and closes with the
+> **Key points**. Section 6, marked *Read later*, the closing sections from **To read later** on, the rest of the lab and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: what an electrode on the scalp measures, what makes its wave large, and what a negative test is worth. Answer before you open the box.
+
+1. From [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c3-eeg): what does an electrode on the scalp measure?
+2. From [Lesson 21](../u05_disorders/l21_concept_epilepsy_neural_dynamics.qmd#c1-step): what makes a wave at the scalp large and slow?
+3. From [Lesson 24](../u05_disorders/l24_concept_infectious_autoimmune_encephalitis.qmd#c4-early): a test finds half the cases of a condition and is rarely positive in other people. It comes back negative. Does that rule the condition out?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. The summed activity of many neurons under it.
+2. Many cells that rise and fall together, slowly.
+3. No. It roughly halves the odds, by the rule of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes). Evidence moves the odds; it does not switch them off.
+:::
+
+## Three nights {#why-this-matters}
+
+Three invented people, three nights:
+
+- **A man of 40** sits up in the first hour of sleep and walks to the kitchen. He does not answer his wife. In the morning he recalls nothing.
+- **A woman of 66** shouts and punches near morning. She wakes and tells of a dog she fought off.
+- **A student** wakes unable to move for a minute, sure that someone is in the room.
+
+Commit first: write **a name for each night**, in your own words, and which part of the brain's work was awake. Section 4 gives the answers. The way there has two steps. The stage of sleep that an event comes out of gives its *group*, and what is seen gives its *name*. So the stages come first.
+
+## 1. What a night is made of {#c1-stages}
+
+Sleep is not one state, and it is not the same all night. It has two phases, **REM sleep** and **non-REM sleep**. The brain cycles through them: the cycle starts over every 80 to 100 minutes, usually four to six times a night [established]{.evidence key="c01"} ([NHLBI, sleep stages](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)).
+
+**Non-REM sleep** has three stages, told apart by the EEG [established]{.evidence key="c02"} ([the same page](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)):
+
+- stage 1 is the passage from waking into sleep, and stage 2 is sleep. This lesson calls both **light sleep**;
+- stage 3 is **deep sleep**. It is also called *slow-wave sleep*, after the large slow waves of its EEG: many cells rise and fall together. There is more of it early in the night.
+
+**REM sleep** is named after its rapid eye movements. The eyes twitch, and the EEG resembles a waking one. Dreaming usually happens here. Most other muscles go limp, so the dream is not acted out. There is more REM sleep later in the night [established]{.evidence key="c03"} ([the same page](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)). The loss of muscle tone has a name, **atonia**.
+
+A night drawn stage by stage is a **hypnogram**. Here is a real one.
+
+![One recorded night, SC4001EC, of a sleeper of 33: eight hours from falling asleep. The gray lines cut the eight hours in three. Data: [Sleep-EDF Database Expanded 1.0.0](https://doi.org/10.13026/C2X676), PhysioNet, Open Data Commons Attribution License 1.0.](assets/l25_hypnogram.svg){#fig-hypnogram width="100%" fig-alt="A stepped line over eight hours, with four levels: awake at the top, then light, deep and REM at the bottom. The line stays at deep for long runs in the first third, for short ones in the second, and never in the last. Short breaks apart, it goes down to REM four times, the last time after the fifth hour. From hour 6 on it stays at awake."}
+
+Read it from left to right. Deep sleep fills more than half of the first third, falls away in the second and is missing from the last. The line goes down to REM sleep four times, if you ignore breaks of three minutes or less, and the longest run comes last. From hour 6 on this sleeper is awake, although the window of eight hours goes on.
+
+The mix also changes over a life. Deep sleep peaks in early childhood, drops sharply in the teenage years and goes on falling. Older people may have none [established]{.evidence key="c04"} ([NHLBI](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)).
+
+### The clock and the light {#c1-clock}
+
+What says that it is time to sleep? One answer is a clock.
+
+A **circadian rhythm** is a rhythm of about a day that the body keeps on its own. Its master clock is a group of nerve cells in the hypothalamus, the **suprachiasmatic nucleus**. By the light that the eyes receive, it controls the release of **melatonin** [established]{.evidence key="c08"} ([NIGMS, circadian rhythms](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx)). From here on, "the clock" is this nucleus.
+
+Melatonin rises in the evening and peaks in the early morning. Bright light late in the evening can hold it back [established]{.evidence key="c07"} ([NHLBI, sleep and wake](https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle)).
+
+The clock does not need the light to run. In people who lived in carefully controlled light, its own period averaged 24.18 hours [supported]{.evidence key="c09"} ([a study of young and older adults](https://doi.org/10.1126/science.284.5423.2177)). That is a little over a day, so light has to correct it daily.
+
+Sometimes clock and day do not match:
+
+- after a flight across time zones comes **jet lag** [established]{.evidence key="c58"} ([a review](https://doi.org/10.1016/j.tmaid.2009.01.006));
+- a person on **shift work** has to sleep and wake at other hours than the clock's ([NIGMS](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx)).
+
+::::: {#brain-l25-clock .brain-explorer regions="HTHso:network Pin:network PnTg:network" side=left view=right others=12 zoom=1.0}
+![Three small places deep in the brain, in blue: the region of the clock, the pineal gland, and the back part of the pons.](figures/l25_clock.png)
+
+The left half of the brain, seen from its inner side, with the front at the right of the picture. Blue marks a *part of the network*. Each place is where the line of its label ends. The model has no suprachiasmatic nucleus. The small place at the front, labeled *supraoptic region of hypothalamus*, stands for the region where the clock sits. The *pineal body*, behind it, is the pineal gland: it releases the melatonin. The *pontine tegmentum*, the lowest and largest of the three, stands for the part of the pons that is thought to bring on the atonia of REM sleep (section 4).
+:::::
+
+## 2. Two processes
+
+### The pressure that builds {#c2-pressure}
+
+The clock is only half of the answer. Sleep follows two processes at once: one driven by the clock, and one that depends on how long you have been awake [established]{.evidence key="c11"} ([a review of the two-process model](https://doi.org/10.1111/jsr.12371)). The second is a **pressure**. It builds through every hour awake and is worked off in sleep. The clock says *when*, and the pressure *how deeply*.
+
+A substance in the brain follows the pressure. **Adenosine** rises while you are awake, and its level signals the shift toward sleep [established]{.evidence key="c06"} ([NHLBI](https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle)). Caffeine blocks the receptors where adenosine binds [established]{.evidence key="c15"} ([a review](https://doi.org/10.1111/jsr.13597)).
+
+The two processes come apart. Rats whose clock had been destroyed kept no daily rhythm of sleep. Kept awake for six hours, they still answered with more non-REM sleep and a rebound of slow waves [supported]{.evidence key="c12"} ([a study of rats](https://doi.org/10.1016/0006-8993%2892%2991284-l)).
+
+**A model of the pressure.** It is invented, and simple enough for a pencil. $P$ is the pressure, in percent of its top. Each hour awake closes the share $a$ of the gap to 100:
+
+$$P_{\text{next}} = P + a(100 - P)$$
+
+Each hour asleep takes away the share $b$ of what is there:
+
+$$P_{\text{next}} = (1 - b)P$$
+
+What an hour of sleep takes away, $bP$, is the deep sleep it buys, in minutes. So the deep sleep of a night is the pressure it works off. In this lesson $a = 0.1$ and $b = 0.3$.
+
+**An ordinary day.** An invented man wakes with $P = 5$ and stays awake for 16 hours. After the first hour,
+
+$$5 + 0.1(100 - 5) = 14.5$$
+
+Each hour leaves 0.9 of the gap, and the first gap is 95. So at bedtime
+
+$$100 - 95 \times 0.9^{16} \approx 82.4$$
+
+**His night.** He sleeps for 8 hours. These are the first three:
+
+| Hour of sleep | Pressure before it | Deep sleep it buys, $0.3P$ |
+|---|---|---|
+| 1 | $82.4$ | $24.7$ minutes |
+| 2 | $57.7$ | $17.3$ minutes |
+| 3 | $40.4$ | $12.1$ minutes |
+
+In the morning $4.7$ is left. The night bought $77.6$ minutes of deep sleep, most of it early. (Every decimal is kept until the end, so the total is not exactly $82.4 - 4.7$.)
+
+**A night without sleep.** Now he skips the night and goes to bed in the morning, after 24 hours awake. That is $1.5$ times the waking. The pressure is
+
+$$100 - 95 \times 0.9^{24} \approx 92.4$$
+
+This is not half as much again as $82.4$, since each hour closes a share of the gap that is left, and the gap is small by then. Compare the 8 hours of sleep that follow:
+
+| | after 16 hours awake | after 24 hours awake |
+|---|---|---|
+| deep sleep of the first hour | $24.7$ minutes | $27.7$ minutes |
+| deep sleep of the 8 hours | $77.6$ minutes | $87.1$ minutes |
+
+The second night buys $1.12$ times as much deep sleep, for $1.5$ times the waking. In the model a lost night is not paid back hour for hour.
+
+![The pressure over 48 hours, in the model. Under it, the hours asleep, each bar in the color of its line.](assets/l25_pressure.svg){#fig-pressure width="100%" fig-alt="Two lines over 48 hours, from 0 to 100 percent. The blue line, two ordinary days, climbs to 82.4 at hour 16, falls steeply until hour 24, and does the same again on the second day. The red line, a day whose night is skipped, climbs on to 92.4 at hour 24, falls until hour 32 and climbs again until hour 48. Under them, blue bars from hour 16 to 24 and from 40 to 48, and a red bar from hour 24 to 32."}
+
+Both lines rise fast at first and then slowly. The skipped night lifts the red line only 10 points over the top of the blue one. After its eight hours of sleep, it is back down near an ordinary morning.
+
+**What people show.** The shape is there. In eight people the slow waves fell from cycle to cycle over an ordinary night. After 40.5 hours awake they were stronger in the first recovery night [supported]{.evidence key="c59"} ([a study of sleep deprivation](https://doi.org/10.1016/0013-4694%2881%2990225-x)). How much more deep sleep a lost night buys is the model's own result.
+
+**What the model leaves out:**
+
+- the clock, which the two-process model has;
+- the cost of the waking. After 14 nights cut to 4 or 6 hours, deficits in thinking had built up, dose by dose [supported]{.evidence key="c14"} ([an experiment](https://doi.org/10.1093/sleep/26.2.117)).
+
+Run [Step 1 of the lab](l25_lab_sleep_parasomnias.md#step-1-the-pressure-of-a-day).
+
+### What real nights do {#c2-nights}
+
+The model says that deep sleep comes early. Do real nights agree? The lab reads 153 of them, of healthy people of 25 to 101 years who took no sleep medicine and were recorded at home [established]{.evidence key="c53"} ([Sleep-EDF Database Expanded](https://doi.org/10.13026/C2X676)). Take the first 8 hours from falling asleep and cut them in three:
+
+| Third of the 8 hours | Share of all the deep sleep, 153 nights |
+|---|---|
+| first | $55.6$% |
+| second | $29.2$% |
+| last | $15.3$% |
+
+(Rounded, so they add to 100.1.)
+
+In the model, a third is two hours and two thirds of the next one. The first third buys all of hours 1 and 2, and two thirds of the minutes of hour 3, if these are spread evenly. That is $64.5$% of the night's deep sleep. So the model has the right direction and is $8.9$ points too steep.
+
+Part of the fall is just the night ending. The window is fixed at 8 hours, and many of the sleepers are awake when it closes, as the one of @fig-hypnogram was. In the nights of sleepers of 34 and under, $12.4$% of the first third is spent awake, and $28.6$% of the last. A half minute scored as awake cannot also count as deep sleep.
+
+So the shape is real, but it is the shape of many nights together. One night is ragged: some have more deep sleep late than early, and some have none. Run [Exercise 1 of the lab](l25_lab_sleep_parasomnias.md#exercise-1-the-nights-third-by-third-and-age-by-age), which counts them.
+
+## 3. Dreams, and where they are reported {#c3-dreams}
+
+A **dream** is an experience during sleep. Nobody else can see it, so what a study counts is *reports*: it wakes sleepers and asks. Two questions decide the count: when was the report taken, and what was the sleeper asked?
+
+- **"Did you dream?"** The first studies counted vivid recall. They found it after 74 to 80% of the awakenings from REM sleep, and after 7 to 9% of those from non-REM sleep.
+- **"What was going through your mind?"** Asked this, sleepers reported something after 23 to 74% of the awakenings from non-REM sleep, depending on the study. One review gives 50 to 70% for its stages 2 and 3, with few reports early in the night.
+
+Both counts come from the same review [established]{.evidence key="c19"} ([Dreaming and the brain](https://doi.org/10.1016/j.tics.2009.12.001)). So the stage alone does not say whether there was a dream.
+
+What does go with a report? An EEG with many electrodes gave one answer. In REM and in non-REM sleep alike, a report went with a fall of slow activity in a region at the back of the brain. What the dream was about went with the fast activity there [supported]{.evidence key="c17"} ([a study with high-density EEG](https://doi.org/10.1038/nn.4545)).
+
+Damage to the brain points the same way. A person who can no longer perceive faces, or color, can lose them in dreams too. Many patients report no change [supported]{.evidence key="c20"} ([the same review](https://doi.org/10.1016/j.tics.2009.12.001)).
+
+Freud read a dream as a wish in disguise. That is a proposal about what a dream *means*. The evidence here is about *when* a dream is reported and what goes with the report. It does not show a hidden wish.
+
+## 4. When part of the brain wakes
+
+### Out of deep sleep {#c4-arousal}
+
+A **parasomnia** is an unwanted behavior or experience that arises from sleep or its edges. One group comes mostly out of deep sleep, after a partial waking: the **disorders of arousal**. It has three members [established]{.evidence key="c63"} ([a review of the parasomnias](https://doi.org/10.1183/20734735.0067-2022)):
+
+- **Sleepwalking.** The person appears to wake, and sits up or gets out of bed. The eyes are usually open and the face is blank. The person cannot answer normally, and may do routine things or, less often, complex ones. It usually comes early in the night, lasts a few minutes, and is usually not remembered [established]{.evidence key="c25"} ([NHS, Sleepwalking](https://www.nhs.uk/conditions/sleepwalking/)).
+- **Sleep terrors.** The person screams and thrashes about, with open eyes, also early in the night, and rarely remembers it [established]{.evidence key="c28"} ([NHS, Night terrors](https://www.nhs.uk/conditions/night-terrors/)).
+- **Confusional arousals.** The person is disoriented and as a rule stays in bed, sitting up for example [established]{.evidence key="c64"} ([the review](https://doi.org/10.1183/20734735.0067-2022)).
+
+In all three the person is awake enough to act, and not awake enough to answer normally.
+
+**The first night of the opening** fits here. The man got up in the first hour, walked, did not answer and recalled nothing. The first hour of sleep points to deep sleep, and that stage gives the group, a disorder of arousal. What was seen gives the name, sleepwalking.
+
+As in [Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words), four levels keep the description apart from the explanation: what the person notices or an examiner finds, the picture that these form, its cause, and how the cause produces it.
+
+| Level | In a disorder of arousal |
+|---|--------|
+| **Symptoms and signs** | Those of the list above. |
+| **Syndrome** | A disorder of arousal; by what is seen, one of the three. |
+| **Etiology** | Not known exactly. Sleepwalking is linked with too little sleep, a disturbed night, fever, alcohol, stress and some medicines, sleeping pills among them. It is more common in children and where family members sleepwalk [established]{.evidence key="c26"} ([NHS](https://www.nhs.uk/conditions/sleepwalking/)). |
+| **Mechanism** | A partial waking, mostly out of deep sleep: parts of the brain wake while others sleep (next subsection). |
+
+**It runs in families.** Mothers were asked every year until their child was 13. Sleepwalking was reported in 22.5% of the children with no parent who had sleepwalked, and in 61.5% where both had [supported]{.evidence key="c30"} ([a cohort of children](https://doi.org/10.1001/jamapediatrics.2015.127)). Sleep terrors too are more common where family members have them or sleepwalk ([NHS](https://www.nhs.uk/conditions/night-terrors/)).
+
+**A story does not rule it out.** Of 38 adults with severe sleepwalking or sleep terrors, 71% told at least one scene that went with an episode of their life [supported]{.evidence key="c35"} ([a study of their reports](https://doi.org/10.1093/sleep/32.12.1621)).
+
+**A seizure in sleep can look similar** [supported]{.evidence key="c40"} ([a case report](https://doi.org/10.3389/fneur.2023.1280348)). In one patient who had both a parasomnia and epilepsy, three things pointed to a seizure: the same movements each time, four to seven times a night before treatment, and a dystonia, an abnormal muscle contraction, of one leg [supported]{.evidence key="c60"} ([the same report](https://doi.org/10.3389/fneur.2023.1280348)).
+
+**What helps.** Sleepwalking is one of the leading causes of injury in sleep [established]{.evidence key="c31"} ([a review](https://doi.org/10.1016/s1474-4422%2812%2970322-8)), so the first step is to make the place safe. Treatment is not usually needed, and most children grow out of it [established]{.evidence key="c27"} ([NHS](https://www.nhs.uk/conditions/sleepwalking/)). To wake a sleepwalker is not dangerous, although the person may be confused for a short time [established]{.evidence key="c24"} ([MedlinePlus](https://medlineplus.gov/ency/article/000808.htm)).
+
+### Awake and asleep at once {#c4-parts}
+
+How can a person walk and not know the room? Not if the brain has one dial that goes from asleep to awake. Try four switches.
+
+**A model of the parts,** invented too. Four parts carry a state, each at a level from 0 to 100:
+
+- `move`, the drive to move;
+- `brake`, the brake on movement;
+- `story`, an experience at that moment, recalled later or not;
+- `check`, the contact with the room.
+
+All are read against one line, 50. The person
+
+- **acts** if `move` reaches the line and `brake` does not;
+- **tells**, that is, has an experience to tell, if `story` reaches it;
+- **knows** the room if `check` reaches it.
+
+| State | `move` | `brake` | `story` | `check` | acts | tells | knows |
+|---|---|---|---|---|---|---|---|
+| awake | 90 | 0 | 90 | 90 | yes | yes | yes |
+| deep sleep | 10 | 0 | 20 | 10 | no | no | no |
+| REM sleep | 85 | 100 | 80 | 30 | no | yes | no |
+| arousal disorder | 80 | 0 | 60 | 20 | yes | yes | no |
+| dream enactment | 85 | 20 | 80 | 30 | yes | yes | no |
+| sleep paralysis | 70 | 100 | 90 | 90 | no | yes | yes |
+
+Work one row by hand. In the arousal disorder `move` is 80, over the line, and `brake` is 0, under it: the person acts. `story` is 60: there is something to tell. `check` is 20: the person does not know the room. The man of the first night may have had a story too, and not recalled it in the morning.
+
+**One dial does not name a state.** Put "how awake" on one scale, the mean of `move`, `story` and `check`. The brake is no part of it. For REM sleep and for dream enactment it is the same number:
+
+$$\frac{85 + 80 + 30}{3} = 65$$
+
+The two states differ in the brake alone. One person lies still, and the other acts. Now sleep paralysis:
+
+$$\frac{70 + 90 + 90}{3} \approx 83.3$$
+
+Apart from waking itself, this is the highest mean of the table, and yet this person cannot move. **The third night of the opening** is this one: the student knows the room, has an experience, and is held by the brake.
+
+**Inside a real brain.** Electrodes in the brain of one patient recorded a confusional arousal. The hippocampus and the frontal association cortex stayed asleep. At the same moment the motor, cingulate, insular, amygdalar and temporopolar cortices were awake [supported]{.evidence key="c33"} ([a recording inside the brain](https://doi.org/10.1111/j.1365-2869.2012.01003.x)).
+
+So a review writes: "The traditional idea of somnambulism as a disorder of arousal might be too restrictive" ([Somnambulism](https://doi.org/10.1016/s1474-4422%2812%2970322-8)). *Somnambulism* is sleepwalking. In these conditions the EEG shows features of sleep and of waking together [established]{.evidence key="c32"} ([a review of non-REM parasomnias](https://doi.org/10.1038/s41582-018-0030-y)). The four switches are our simplification; the mixture is the finding.
+
+Run [Step 2 of the lab](l25_lab_sleep_parasomnias.md#step-2-which-part-is-awake).
+
+### When the brake fails {#c4-rbd}
+
+A second group of parasomnias arises around REM sleep: dream enactment and, at its edge, sleep paralysis.
+
+**The second night of the opening** came near morning, when there is more REM sleep. The woman acted, and she told a dream that matched. In the model this is dream enactment: REM sleep with the brake gone. If a recording confirms it, the condition is called **REM sleep behavior disorder**.
+
+| Level | In REM sleep behavior disorder |
+|---|--------|
+| **Symptoms and signs** | Movements in REM sleep that seem to match the dream told afterwards [supported]{.evidence key="c57"} ([a review](https://doi.org/10.1016/j.tics.2009.12.001)). |
+| **Syndrome** | REM sleep behavior disorder. A recording has to confirm it, with REM sleep without atonia and with the behavior [established]{.evidence key="c41"} ([a review of its pathophysiology](https://doi.org/10.1093/braincomms/fcag388)). |
+| **Etiology** | Found alone, often a degeneration at its beginning. It also comes with some medicines, with narcolepsy and with lesions of the brainstem ([the same review](https://doi.org/10.1093/braincomms/fcag388)). |
+| **Mechanism** | Areas of the pons are thought to bring on the atonia, through neurons of the medulla and the spinal cord that inhibit the motor neurons. Here the atonia is lost. How damage in the brainstem does that is not yet understood [established]{.evidence key="c16"} ([the same review](https://doi.org/10.1093/braincomms/fcag388)). |
+
+**An early sign.** Found alone, it is a strong early sign of three degenerations: Parkinson's disease, dementia with Lewy bodies ([Lesson 23](../u05_disorders/l23_concept_neurodegeneration_prion.qmd#c3-parkinson)) and multiple system atrophy. A study followed 1,280 patients, 66.3 years old on average. Each year 6.3% of them converted to one of these diseases, and by twelve years 73.5% had [supported]{.evidence key="c45"} ([24 centers](https://doi.org/10.1093/brain/awz030)). These are two estimates, and neither gives the other. Together they say: most do, over years, and not all by twelve years.
+
+**When a medicine is there.** Symptoms are reported in up to 6% of the people who take antidepressants. In some of them the medicine may unmask what had already begun [supported]{.evidence key="c43"} ([the review](https://doi.org/10.1093/braincomms/fcag388)).
+
+**Which clue decides?** Compare how often a clue comes with each condition. Suppose, with invented numbers, that the episodes began after the age of 50 in 70% of the people with dream enactment and in 10% of those with a disorder of arousal. The ratio is
+
+$$\frac{70}{10} = 7.00$$
+
+An onset after 50 multiplies the odds of dream enactment by 7. A scene told afterwards can come after either condition, so by itself it does not tell them apart. **What the person remembers does not tell the stage.**
+
+**Treatment.** No medicine for it has high-level evidence from trials [established]{.evidence key="c44"} ([the review](https://doi.org/10.1093/braincomms/fcag388)).
+
+**The opposite fault.** In **sleep paralysis** the brake outlasts the sleep: the atonia of REM sleep goes on into waking [established]{.evidence key="c61"} ([a review](https://doi.org/10.1007/s13311-020-00966-8)). It is frightening and harmless [established]{.evidence key="c48"} ([NHS, Sleep paralysis](https://www.nhs.uk/conditions/sleep-paralysis/)).
+
+## 5. A night in the laboratory {#c5-night}
+
+A person tells of nights like the first one. The laboratory records one night: the EEG, the eyes, the muscles, and a video. This is a **video-polysomnography**. Nothing happens. Was the history wrong?
+
+First ask how often an episode comes on a night like that. Two series of people who sleepwalk were recorded twice, at **baseline**, on an ordinary night, and after about a day without sleep:
+
+| Series | People | Episode at baseline | Episode after 25 hours awake |
+|---|---|---|---|
+| the larger [supported]{.evidence key="c37"} ([a series of 124](https://doi.org/10.1016/j.sleep.2024.06.016)) | 124 | 48% | 63% |
+| the earlier [supported]{.evidence key="c36"} ([a series of 40](https://doi.org/10.1002/ana.21339)) | 40 | 20 of 40 | 36 of 40, or 90% |
+
+The two agree at baseline: about half. After the night kept awake they do not, and nothing here says why.
+
+Next, how often do people who do *not* sleepwalk have an episode there? Sounds were used to wake 10 control sleepers out of deep sleep, and none had an episode [supported]{.evidence key="c38"} ([a study of forced arousals](https://doi.org/10.1212/01.wnl.0000304082.49839.86)). None in 10 is not proof of never. By [Lesson 16](../u04_emotion_behavior/l16_concept_social_cognition_empathy_creativity.qmd#c2-own)'s rule, the share is
+
+$$f = \frac{0 + 1}{10 + 2} = \frac{1}{12} \approx 8.3\%$$
+
+This share is borrowed, and that is a limit of the estimate: sounds woke the controls, and no sounds are told of for the patients of the larger series.
+
+**Two ratios.** Let $s$ be the share of sleepwalkers who have an episode. An episode has the ratio $\frac{s}{f}$, and a quiet night, one without an episode, has the ratio of the misses:
+
+$$\frac{1 - s}{1 - f}$$
+
+Odds after are odds before times the ratio, with odds $= \frac{P}{1 - P}$. Say that the history left a suspicion of $60.0$%, an invented number. The odds before are $0.6/0.4 = 1.5$.
+
+Take a quiet night after the night kept awake, by the larger series. The ratio is
+
+$$\frac{1 - 0.63}{1 - \frac{1}{12}} \approx 0.40$$
+
+The odds after, with every decimal kept, are $0.605$, and the probability is
+
+$$\frac{0.605}{1 + 0.605} \approx 37.7\%$$
+
+The other results go the same way:
+
+| What the night recorded | Ratio | Left of the 60.0% |
+|---|---|---|
+| an episode after the night kept awake, larger series | $7.56$ | $91.9$% |
+| a quiet night at baseline, larger series | $0.57$ | $46.0$% |
+| a quiet night after the night kept awake, larger series | $0.40$ | $37.7$% |
+| a quiet night after the night kept awake, earlier series | $0.11$ | $14.1$% |
+
+Read the last two rows together. The same quiet night is a weak negative by one series and a much stronger one by the other. **A night that records nothing lowers the odds. It does not refute the history.**
+
+**And a second quiet night?** If each were new evidence, two in a row after a night kept awake would leave $19.6$% by the larger series. But one sleeper in one room is not two independent tests. It may be the same witness twice ([Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-copies)).
+
+Run [Step 3 of the lab](l25_lab_sleep_parasomnias.md#step-3-a-night-that-records-nothing).
+
+## 6. One episode, five lines {#c6-screen}
+
+*Read later.*
+
+You do not need the episode, *Meat*, of the series *Perception*. In it, a man who has sleepwalked since childhood spends a night in a sleep laboratory. This lesson judges what the episode says of the illness. It does not treat the crime of the story, or who is answerable. Lines 1, 2 and 5 below are quoted from the script. The claims judged in 3 and 4 are not the script's: they are conclusions that a viewer could draw from it. Each of the five gets one of the verdicts of [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people):
+
+- it **fits the evidence**: it claims no more than the evidence shows;
+- it is **too strong**: the evidence supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can";
+- it is **not supported**: the evidence goes against it or there is none, and no such version is left.
+
+The laboratory night is well planned. What is then said, or concluded from it, claims too much.
+
+**1. The plan.** "sleep-deprived for the past 25 hours to increase the likelihood that he'll experience a sleepwalking episode. We'll use video-polysomnography" [fictional]{.evidence key="c54"} ([script of Meat](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e12)).
+
+*Fits the evidence.* In both series of section 5 more people had an episode after 25 hours awake than at baseline. The line says "likelihood", and no more.
+
+**2. The missing brake.** In "REM Behavioral Disorder", Dr. Pierce says, "his brain fails to release the chemicals that normally paralyze our muscles when we dream, so he acts out his dreams" [fictional]{.evidence key="c55"} ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e12)).
+
+*Too strong.* Dreams come in non-REM sleep too, and how the atonia fails is not yet understood. A version that holds: "If he has it, the loss of muscle tone in REM sleep fails, and he seems to act out a dream."
+
+**3. The diagnosis.** A viewer may conclude: this man has that disorder.
+
+*Not supported.* He has sleepwalked since childhood. One Christmas he did not remember in the morning what he had done at night [fictional]{.evidence key="c62"} ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e12)). That is the picture of a disorder of arousal. The script tells neither the stage of sleep nor the tone of the muscles, and the diagnosis needs both.
+
+**4. The dream as proof.** After the recorded episode he is asked: "Do you remember your dream?" He tells one [fictional]{.evidence key="c62"} ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e12)). A viewer may conclude: a dream shows that he was in REM sleep.
+
+*Not supported.* A scene can be told after an episode out of deep sleep too: 71% of the 38 adults of section 4 told at least one.
+
+**5. Freud.** "all dreams are attempts by the unconscious to resolve repressed conflicts", says Dr. Pierce of Freud's view [fictional]{.evidence key="c56"} ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e12)).
+
+*Not supported as a finding.* It is a proposal. What is found is when dreams are reported, and what goes with a report (section 3).
+
+## To read later {#to-read-later}
+
+Ask of a negative recording what it was able to catch.
+
+**Capstone: what a quiet recording is worth.** For a recording in your topic, write down:
+
+- what had to happen while it ran;
+- how often that happens;
+- what it would be worth if nothing happened.
+
+**For your dossier.** How would you test whether a region can sleep while the person is awake? Start from two studies: [the recording inside one patient's brain](https://doi.org/10.1111/j.1365-2869.2012.01003.x) of section 4, and rats kept awake for long. In these, cells of one cortical area could go briefly silent, as in sleep, while the animal was active and its EEG was a waking one [supported]{.evidence key="c50"} ([Local sleep in awake rats](https://doi.org/10.1038/nature10009)).
+
+## Common errors {#common-errors}
+
+- **"A night awake doubles the pressure."** Too strong. It raises it: in the example of section 2, to 92.4 in place of 82.4.
+- **"He got up with his eyes open, did not answer, and told a dream, so it was REM sleep."** Not supported. That is how a sleepwalker looks, out of deep sleep, and some of them tell a scene.
+
+## Exercises
+
+- **Analyze an event in the night:** [Exercise 1 of the exercise page](l25_exercises_sleep_parasomnias.qmd#exercise-1-basic), three nights, four levels; [Exercise 2 of the exercise page](l25_exercises_sleep_parasomnias.qmd#exercise-2-intermediate), which clue decides; and [Exercise 9 of the exercise page](l25_exercises_sleep_parasomnias.qmd#exercise-9-advanced), the case file: a new sleeper at 62.
+- **Compute with the pressure model:** [Exercise 3 of the exercise page](l25_exercises_sleep_parasomnias.qmd#exercise-3-basic), another sleeper; [Exercise 4 of the exercise page](l25_exercises_sleep_parasomnias.qmd#exercise-4-intermediate), the nap and the lost night; [Step 1 of the lab](l25_lab_sleep_parasomnias.md#step-1-the-pressure-of-a-day); and [Exercise 1 of the lab](l25_lab_sleep_parasomnias.md#exercise-1-the-nights-third-by-third-and-age-by-age), the real nights.
+- **Compute with the parts model:** [Exercise 5 of the exercise page](l25_exercises_sleep_parasomnias.qmd#exercise-5-basic), a seventh state; [Exercise 6 of the exercise page](l25_exercises_sleep_parasomnias.qmd#exercise-6-intermediate), one switch at a time; [Exercise 10 of the exercise page](l25_exercises_sleep_parasomnias.qmd#exercise-10-advanced), asleep while awake; and [Step 2 of the lab](l25_lab_sleep_parasomnias.md#step-2-which-part-is-awake).
+- **Evaluate a night in the laboratory:** [Exercise 7 of the exercise page](l25_exercises_sleep_parasomnias.qmd#exercise-7-basic), two nights, two results; [Exercise 8 of the exercise page](l25_exercises_sleep_parasomnias.qmd#exercise-8-intermediate), how many quiet nights; and [Step 3 of the lab](l25_lab_sleep_parasomnias.md#step-3-a-night-that-records-nothing).
+- **Evaluate a claim about sleep:** Exercises 1, 2, 4, 6, 8, 9 and 10 of the exercise page, and Step 3 and Exercise 1 of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Sleep stages** | a night, by its EEG | non-REM sleep, light and deep, and REM sleep, in cycles of 80 to 100 minutes |
+| **Deep sleep** | mostly early in the night | large slow waves; shrinks with age |
+| **REM sleep** | more of it later | a waking-like EEG, moving eyes, and atonia: most muscles go limp |
+| **The clock** | says when to sleep | the suprachiasmatic nucleus: about a day, corrected daily by light |
+| **Pressure, an hour awake** | closes the share $a$ of the gap | $P_{\text{next}}=P+a(100-P)$ |
+| **Pressure, an hour asleep** | takes away the share $b$ | $P_{\text{next}}=(1-b)P$; deep sleep bought, in minutes: $bP$ |
+| **A dream report** | after REM and non-REM sleep | the stage alone does not say whether there was a dream |
+| **Parasomnia** | an event out of sleep or its edges | the stage gives the group, what is seen the name |
+| **Disorder of arousal** | mostly out of deep sleep, early | acts, does not answer normally, usually does not remember |
+| **Parts model** | which part is awake, line 50 | *acts*: `move` reaches it, `brake` does not; *tells*: `story` does; *knows*: `check` does |
+| **REM sleep behavior disorder** | REM sleep, mostly late | the atonia fails; alone, a strong early sign of three degenerations |
+| **Sleep paralysis** | at the edge of REM sleep | the atonia goes on into waking |
+| **A night's ratios** | episode in the share $s$ of the ill, $f$ of the others | episode $\frac{s}{f}$, quiet night $\frac{1-s}{1-f}$; odds after = odds before times the ratio |
+| **None among $n$ controls** | $f$ is not zero | $f=\frac{0+1}{n+2}$ |
+
+## Key points {#key-points}
+
+- The stage a parasomnia arises from gives its group: a disorder of arousal out of deep sleep, mostly early in the night, dream enactment out of REM sleep, mostly later; what is seen names it within the group. What the person remembers does not tell the stage, since a scene can be told after either. Deep sleep shrinks with age, and real nights are ragged: 28 of the course's 153 recordings have more deep sleep late than early, and 19 have none.
+- Two processes set sleep: a clock of about a day, pulled into line by light, and a pressure that builds every hour awake and is worked off in sleep. In the model the rise saturates, so 24 hours awake in place of 16 buy more deep sleep in the next 8 hours, but less than half as much again.
+- Parts of a brain can be awake while others sleep. In the model what a person acts, tells and knows comes from the parts one at a time, so two states with the same mean can look nothing alike, and the brake on movement is no part of being awake.
+- A quiet night in the laboratory does not refute a history. About half of the sleepwalkers recorded in two series showed an episode at baseline, and after a night kept awake 63% in one series and 90% in another. So a quiet night lowers the odds by the ratio of the misses, after deprivation much further by the second series.
+- In REM sleep behavior disorder the atonia fails and the dream seems to be acted out. Found on its own it is a strong early sign of Parkinson's disease, dementia with Lewy bodies and multiple system atrophy, over years and not in all by twelve; it comes with antidepressants, narcolepsy and brainstem lesions too.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **The two processes:** [The two-process model of sleep regulation: a reappraisal](https://doi.org/10.1111/jsr.12371), a review.
+- **Dreams:** [The neural correlates of dreaming](https://doi.org/10.1038/nn.4545), the study with high-density EEG.
+- **Sleepwalking:** [Somnambulism: clinical aspects and pathophysiological hypotheses](https://doi.org/10.1016/s1474-4422%2812%2970322-8), a review that also lists the common misconceptions.
+- **REM sleep behavior disorder:** [Pathophysiology of REM sleep behaviour disorder](https://doi.org/10.1093/braincomms/fcag388), a review.

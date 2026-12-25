@@ -1,0 +1,623 @@
+---
+title: "Sleep and Parasomnias: exercises"
+unit: "VI"
+lesson: 25
+type: exercises
+tags: [sleep, rem-sleep, parasomnias, sleepwalking, rem-sleep-behavior-disorder, sleep-pressure, diagnostic-tests]
+difficulty: introductory
+---
+
+# Sleep and Parasomnias: exercises
+
+> **Concept page:** [Sleep and Parasomnias: Stages of a Night, and a Brain Half Awake](l25_concept_sleep_parasomnias.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The two models are invented, and so is every person in Exercises 1 to 8. The woman of Exercise 9 is real and has no name here. Nothing here is a diagnosis or advice about anyone's sleep.
+
+**Four levels.** The **symptoms and signs** are what the person notices and what an examiner finds. The **syndrome** is the picture they make together. The **etiology** is what set it off. The **mechanism** is how it makes the symptoms.
+
+**Pressure** ([section 2 of the concept page](l25_concept_sleep_parasomnias.qmd#c2-pressure)). $P$ is the sleep pressure, in percent of its top. Each hour awake closes the share $a$ of the gap to 100, and each hour asleep takes away the share $b$ of what is there:
+
+$$
+P_{\text{next}} = P + a(100 - P) \quad \text{awake}
+\qquad\qquad
+P_{\text{next}} = (1 - b)P \quad \text{asleep}
+$$
+
+The deep sleep that an hour of sleep buys, in minutes, is the pressure it takes away, $bP$. In the lesson $a = 0.1$ and $b = 0.3$.
+
+**Parts** ([section 4 of the concept page](l25_concept_sleep_parasomnias.qmd#c4-parts)). A state gives four numbers from 0 to 100, read against one line, 50:
+
+- the person *acts* if `move` reaches the line and `brake` does not
+- the person *tells*, that is, has an experience to tell, if `story` reaches the line
+- the person *knows* the room if `check` reaches the line
+
+The mean of `move`, `story` and `check` is "how awake" on one scale. The brake is not in it. `story` is an experience at that moment, whether or not it is recalled in the morning.
+
+**Test** ([section 5 of the concept page](l25_concept_sleep_parasomnias.qmd#c5-night)). $s$ is the share of the ill in whom the test is positive, and $f$ the share of the others. The ratio of a positive result is $\frac{s}{f}$ and the ratio of a negative one is $\frac{1 - s}{1 - f}$. The odds are $\frac{P}{1 - P}$, with $P$ now a probability, and the odds after a result are the odds before times its ratio. When none of $n$ controls is positive, $f$ comes from the rule of [section 2 of the concept page of Lesson 16](../u04_emotion_behavior/l16_concept_social_cognition_empathy_creativity.qmd#c2-own): $\frac{0 + 1}{n + 2}$.
+
+Give the pressure, the minutes and the probabilities in percent with at most one decimal, and a ratio with two.
+
+Some exercises ask you to judge a sentence, with three verdicts, as in Lesson 3:
+
+- **Fits the evidence:** the claim says no more than the evidence shows.
+- **Too strong:** the evidence supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can".
+- **Not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *established* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Three nights
+
+#### Exercise 1 (Basic)
+
+**Three nights, four levels.** All three people are invented.
+
+- **Ana**, 9, sits up screaming forty minutes after she fell asleep. Her eyes are open, and she does not answer her mother. In minutes she is calm, and in the morning she recalls nothing. Her father did the same as a child.
+- **Beto**, 68, shouts and strikes out near morning. He wakes and tells of a man he was pushing away, and he is sure he was awake. A recording shows REM sleep with the muscle tone kept.
+- **Cira**, 34, has four episodes a night, always alike: a stiff left leg and a turn of the trunk, for twenty seconds.
+
+**(a)** Give the four levels for each person, as far as the text tells them.
+
+**(b)** Which stage of sleep does each one's episode arise from?
+
+**(c)** Judge each sentence:
+
+1. "Beto was awake, since he remembers."
+2. "Ana has nightmares."
+
+::: {.solucion}
+**Answer:** (a) Ana: a sleep terror; Beto: REM sleep behavior disorder; Cira: a seizure in sleep, for a recording to settle; (b) Ana most likely deep sleep, Beto REM sleep, Cira's is not told; (c) neither is supported.
+
+**(a)**
+
+| | Ana | Beto | Cira |
+|---|---|---|---|
+| **Symptoms and signs** | screams with her eyes open, does not answer, recalls nothing | shouts, strikes out, tells a scene; muscle tone kept in REM sleep | a stiff left leg and a turn of the trunk, always alike, four times a night |
+| **Syndrome** | a sleep terror, one of the disorders of arousal | REM sleep behavior disorder | a seizure in sleep, for a recording to settle |
+| **Etiology** | not told; a family history, her father's | open | not told |
+| **Mechanism** | a partial waking: `move` over the line, `check` under it | the atonia of REM sleep fails | activity that feeds itself ([section 1 of the concept page of Lesson 21](../u05_disorders/l21_concept_epilepsy_neural_dynamics.qmd#c1-loop)) |
+
+*Ana.* The disorders of arousal are partial wakings, mostly out of deep sleep [established]{.evidence key="c63"} ([a review of the parasomnias](https://doi.org/10.1183/20734735.0067-2022)). A night terror comes early in the night, with the eyes open, it is rarely remembered, and it is more common in people whose relatives have had them [established]{.evidence key="c28"} ([the NHS on night terrors](https://www.nhs.uk/conditions/night-terrors/)).
+
+*Beto.* His recording shows what the diagnosis asks for, REM sleep without its atonia, together with the acts. The condition is called isolated when no other neurological disorder is found, and it is also described with narcolepsy and with lesions of the brainstem [established]{.evidence key="c41"} ([a review of the condition](https://doi.org/10.1093/braincomms/fcag388)). Antidepressants have been linked with its onset too [supported]{.evidence key="c43"} ([the same review](https://doi.org/10.1093/braincomms/fcag388)). The text does not say which of these is his case, so the etiology stays open.
+
+*Cira.* In a published case, an episode was read as a seizure and not as a parasomnia because it was always alike, came four to seven times a night and showed on one side [supported]{.evidence key="c60"} ([the case report](https://doi.org/10.3389/fneur.2023.1280348)). Hers has the same three features. They point to a seizure, and a recording has to settle it.
+
+**(b)** Ana's comes forty minutes after she fell asleep, with the picture of a disorder of arousal: most likely deep sleep. Beto's comes from REM sleep, as recorded. Cira's text gives no stage, and the movements do not tell it.
+
+**(c)**
+
+1. **Not supported.** The recording shows REM sleep. A person can tell a scene after REM sleep and after non-REM sleep [established]{.evidence key="c19"} ([a review of dreaming](https://doi.org/10.1016/j.tics.2009.12.001)), so what Beto remembers tells neither that he was awake nor which stage he was in.
+2. **Not supported.** It was early in the night, her eyes were open and she did not answer: the picture of a sleep terror. A nightmare comes later in the night and wakes the sleeper. That she recalls nothing does not settle it alone.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**Which clue decides.** A man of 30 (invented) has episodes in his sleep. They are a disorder of arousal or dream enactment. Take these numbers, all invented. In particular, this lesson has no count of the scenes told in REM sleep behavior disorder.
+
+| Clue | Disorder of arousal | Dream enactment |
+|---|---|---|
+| The episodes are in the first half of the night | 90% | 20% |
+| A scene is told afterwards | 70% | 75% |
+| The hands fumble at the bedclothes | 84% | 40% |
+
+**(a)** His episodes are in the first half of the night. How many times more frequent is that in a disorder of arousal than in dream enactment?
+
+**(b)** He also tells a scene. What is the ratio of this clue by itself?
+
+**(c)** Which of the three clues decides least? Which test names the condition?
+
+**(d)** Judge: "He is 30, so it cannot be dream enactment."
+
+::: {.solucion}
+**Answer:** (a) 4.50 times; (b) 0.93; (c) the scene; a recording of the night with video and muscle leads; (d) too strong.
+
+**(a)** and **(b)** The ratio divides the share with the first condition by the share with the second:
+
+$$
+\begin{aligned}
+R_{a} &= \frac{90}{20} && \text{first half of the night} \\[6pt]
+&= 4.50 \\[6pt]
+R_{b} &= \frac{70}{75} && \text{a scene told} \\[6pt]
+&\approx 0.93
+\end{aligned}
+$$
+
+**(c)** The hands have the ratio $\frac{84}{40} = 2.10$. The scene decides least. It is a frequent sign, but it is nearly as frequent in one condition as in the other, so its ratio is close to 1 and the odds hardly move.
+
+The test is a recording of the night with video and muscle leads. For REM sleep behavior disorder it must show REM sleep without atonia, together with the acts ([the review of the condition](https://doi.org/10.1093/braincomms/fcag388)).
+
+**(d)** **Too strong.** "It makes it less likely" fits. In a large series of people with the isolated condition the average age was 66.3 years [supported]{.evidence key="c45"} ([the study of 24 centers](https://doi.org/10.1093/brain/awz030)). But the condition also comes with other neurological disorders and with antidepressants ([the review](https://doi.org/10.1093/braincomms/fcag388)), and an average says nothing of the youngest patient.
+:::
+
+## The pressure
+
+#### Exercise 3 (Basic)
+
+**Another sleeper's pressure.** An invented sleeper has a morning pressure of 10. Each hour awake closes the share $a = 0.2$ of the gap to 100, and each hour asleep takes away the share $b = 0.5$ of what is there.
+
+**(a)** What is the pressure after 6 hours awake? And after 12?
+
+**(b)** She falls asleep after those 12 hours. How many minutes of deep sleep does each of the first two hours buy?
+
+**(c)** What is the pressure after 8 hours of that sleep?
+
+::: {.solucion}
+**Answer:** (a) 76.4 and 93.8; (b) 46.9 and 23.5 minutes; (c) 0.4.
+
+**(a)** Go hour by hour. The share is taken of the gap that is left, so take the gap again each time:
+
+$$
+\begin{aligned}
+10 + 0.2(100 - 10) &= 28 && \text{after 1 hour} \\
+28 + 0.2(100 - 28) &= 42.4 && \text{after 2} \\
+42.4 + 0.2(100 - 42.4) &= 53.92 && \text{after 3} \\
+53.92 + 0.2(100 - 53.92) &= 63.136 && \text{after 4} \\
+63.136 + 0.2(100 - 63.136) &= 70.5088 && \text{after 5} \\
+70.5088 + 0.2(100 - 70.5088) &= 76.40704 && \text{after 6}
+\end{aligned}
+$$
+
+With one decimal, 76.4.
+
+There is a shorter way. If an hour closes 0.2 of the gap, it leaves 0.8 of it. The gap starts at $100 - 10 = 90$, and after $n$ hours it is $90 \cdot 0.8^{n}$. Write $P_{n}$ for the pressure after $n$ hours awake:
+
+$$
+\begin{aligned}
+P_{6} &= 100 - 90 \cdot 0.8^{6} \\
+&\approx 76.4 \\
+P_{12} &= 100 - 90 \cdot 0.8^{12} \\
+&\approx 93.82
+\end{aligned}
+$$
+
+With one decimal, 93.8 after 12 hours. The second six hours added far less than the first six, because the gap was already small.
+
+**(b)** The deep sleep of an hour is what the hour takes away, not the pressure itself. Half is taken, and half is left for the next hour. Write $D_{1}$ and $D_{2}$ for the minutes of the two hours:
+
+$$
+\begin{aligned}
+D_{1} &= 0.5 \cdot 93.82 \\
+&= 46.91 \\
+D_{2} &= 0.5 \cdot 46.91 \\
+&\approx 23.5
+\end{aligned}
+$$
+
+**(c)** Each hour leaves 0.5 of the pressure, eight times:
+
+$$
+\begin{aligned}
+P &= 93.82 \cdot 0.5^{8} \\
+&\approx 0.4
+\end{aligned}
+$$
+:::
+
+#### Exercise 4 (Intermediate)
+
+**The nap and the lost night.** Take the lesson's sleeper, invented too: a morning pressure of 5, $a = 0.1$ and $b = 0.3$. The ordinary day has 16 hours awake and ends at a pressure of 82.4. The ordinary night has 8 hours of sleep and leaves 4.7.
+
+**(a)** One day the sleeper takes a nap of one hour after 8 hours awake. What is the pressure just after the nap? And at the ordinary bedtime, 16 hours after getting up? Compare it with the day without the nap.
+
+**(b)** Another day the sleeper stays awake for 24 hours. How many whole hours of sleep bring the pressure under what an ordinary night leaves?
+
+**(c)** A third time the sleeper is awake for 36 hours and then sleeps 8. In percent, how much more deep sleep is that than in an ordinary night? And how much longer was the waking?
+
+**(d)** Judge each sentence, and rewrite what is too strong:
+
+1. "Eight hours lost need eight hours paid back."
+2. "Caffeine takes the pressure away."
+
+::: {.solucion}
+**Answer:** (a) 41.4, then 72, against 82.4; (b) 9 hours; (c) 18.8% more deep sleep, for 125% more waking; (d) 1 is too strong, 2 is not supported.
+
+**(a)** An hour awake leaves 0.9 of the gap, and an hour asleep leaves 0.7 of the pressure. The gap in the morning is $100 - 5 = 95$. After the nap there are $16 - 8 - 1 = 7$ hours awake until the ordinary bedtime. Write $P_{n}$ for the pressure $n$ hours after getting up:
+
+$$
+\begin{aligned}
+P_{8} &= 100 - 95 \cdot 0.9^{8} && \text{before the nap} \\
+&\approx 59.1 \\
+P_{9} &= 0.7 \cdot 59.1 && \text{after the nap} \\
+&\approx 41.4 \\
+P_{16} &= 100 - (100 - 41.4) \cdot 0.9^{7} && \text{at bedtime} \\
+&\approx 72.0
+\end{aligned}
+$$
+
+That is about 10 points under the 82.4 of the day without the nap.
+
+**(b)**
+
+$$
+\begin{aligned}
+P_{24} &= 100 - 95 \cdot 0.9^{24} && \text{after 24 hours awake} \\
+&\approx 92.4 \\
+P_{32} &= 92.4 \cdot 0.7^{8} && \text{after 8 hours of sleep} \\
+&\approx 5.3 \\
+P_{33} &= 92.4 \cdot 0.7^{9} && \text{after 9} \\
+&\approx 3.7
+\end{aligned}
+$$
+
+After 8 hours the pressure is still over 4.7, and after 9 it is under.
+
+**(c)** Eight hours of sleep take away the same share of the pressure, whatever it was at bedtime. So the two nights compare as the two pressures do. Write $R$ for that ratio:
+
+$$
+\begin{aligned}
+P_{36} &= 100 - 95 \cdot 0.9^{36} && \text{after 36 hours awake} \\
+&\approx 97.86 \\
+R &= \frac{97.86}{82.4} && \text{deep sleep} \\[6pt]
+&\approx 1.188
+\end{aligned}
+$$
+
+That is 18.8% more deep sleep. The waking was $\frac{36}{16} = 2.25$ times as long, 125% more.
+
+**(d)**
+
+1. **Too strong.** "They need a little more sleep" fits the model: 9 hours in place of the ordinary 8, one hour more, and not 16. The pressure flattens near its top, and that sleep is deeper: each hour takes its share of a higher pressure. Hours of sleep are not a debt that is counted in hours. [Step 1 of the lab](l25_lab_sleep_parasomnias.md#step-1-the-pressure-of-a-day) runs the same model.
+2. **Not supported.** Adenosine rises in the brain while a person is awake, and caffeine blocks its action [established]{.evidence key="c06"} ([the NHLBI on the sleep/wake cycle](https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle)). It does so at the receptors where adenosine binds [established]{.evidence key="c15"} ([a review of adenosine and caffeine](https://doi.org/10.1111/jsr.13597)). The signal is blocked, and nothing here says that the pressure itself falls.
+:::
+
+## The parts
+
+#### Exercise 5 (Basic)
+
+**A seventh state.** An invented state has `move` 75, `brake` 20, `story` 40 and `check` 55. The line is at 50.
+
+**(a)** Does the person act? Does the person have an experience to tell? Does the person know the room?
+
+**(b)** What is the mean of the three parts that count for "how awake"?
+
+**(c)** Name each number that, changed alone, would make the person lie still. To which side of the line must it go?
+
+::: {.solucion}
+**Answer:** (a) the person acts, has nothing to tell, and knows the room; (b) 56.7; (c) the brake, to the line or over it, and `move`, to under it.
+
+**(a)** `move` is 75, over the line, and `brake` is 20, under it: the person acts. Both are needed, so `move` alone does not decide it. `story` is 40, under the line: nothing to tell. `check` is 55, over it: the person knows the room.
+
+**(b)** The brake is not in the mean $M$:
+
+$$
+\begin{aligned}
+M &= \frac{75 + 40 + 55}{3} \\[6pt]
+&\approx 56.7
+\end{aligned}
+$$
+
+**(c)** There are two. If `brake` goes to 50 or more, it holds. If `move` goes under 50, there is nothing to hold. `story` and `check` are not in the rule for acting, so no change in them makes the person lie still.
+:::
+
+#### Exercise 6 (Intermediate)
+
+**One switch at a time.** These are the six invented states of [section 4 of the concept page](l25_concept_sleep_parasomnias.qmd#c4-parts), read with the line at 50:
+
+| State | `move` | `brake` | `story` | `check` | acts | tells | knows |
+|---|---|---|---|---|---|---|---|
+| Awake | 90 | 0 | 90 | 90 | yes | yes | yes |
+| Deep sleep | 10 | 0 | 20 | 10 | no | no | no |
+| REM sleep | 85 | 100 | 80 | 30 | no | yes | no |
+| Disorder of arousal | 80 | 0 | 60 | 20 | yes | yes | no |
+| Dream enactment | 85 | 20 | 80 | 30 | yes | yes | no |
+| Sleep paralysis | 70 | 100 | 90 | 90 | no | yes | yes |
+
+**(a)** Which states become waking, in all three verdicts, when you change one number? Which number is it, and is it raised or lowered? Work out the means of those states. What do they say of how near waking each one is?
+
+**(b)** The line is put at 25. Which rows change, and in which verdict?
+
+**(c)** Judge each sentence:
+
+1. "A model with four switches explains sleepwalking."
+2. "Apart from waking itself, sleep paralysis has the highest mean, so the person can do what a waking person does."
+
+::: {.solucion}
+**Answer:** (a) a disorder of arousal and dream enactment, with `check` raised, and sleep paralysis, with the brake lowered; the means do not say how near waking a state is; (b) REM sleep and dream enactment, which would now know the room; (c) both are too strong.
+
+**(a)** Look for the verdicts that differ from waking, and for the number behind each one:
+
+- **Disorder of arousal** and **dream enactment:** the person does not know the room. Raise `check` to the line.
+- **Sleep paralysis:** the person does not act. Lower the brake under the line.
+- **REM sleep** needs two changes: the brake lowered and `check` raised.
+- **Deep sleep** needs three: `move`, `story` and `check` raised.
+
+The means of the three states that are one switch away:
+
+$$
+\begin{aligned}
+M_{1} &= \frac{80 + 60 + 20}{3} && \text{disorder of arousal} \\[6pt]
+&\approx 53.3 \\[6pt]
+M_{2} &= \frac{85 + 80 + 30}{3} && \text{dream enactment} \\[6pt]
+&= 65 \\[6pt]
+M_{3} &= \frac{70 + 90 + 90}{3} && \text{sleep paralysis} \\[6pt]
+&\approx 83.3
+\end{aligned}
+$$
+
+They differ widely, although each state is one switch from waking. And REM sleep, two switches away, has the mean of dream enactment, 65. In the model a parasomnia is a pattern over the parts, not a place on one scale. [Step 2 of the lab](l25_lab_sleep_parasomnias.md#step-2-which-part-is-awake) works with the same states.
+
+**(b)** Only a number from 25 to 49 can change sides. There are two, the `check` of REM sleep and the `check` of dream enactment, both 30. In both rows *knows* turns to yes.
+
+**(c)**
+
+1. **Too strong.** "It describes the pattern" fits. The model says nothing on why `move` wakes while `check` sleeps. Such a state has been recorded: in one patient with confusional arousals the motor cortex was awake while frontal association areas slept [supported]{.evidence key="c33"} ([the recording inside the brain](https://doi.org/10.1111/j.1365-2869.2012.01003.x)).
+2. **Too strong.** "In the model the person tells and knows as in waking" fits. The brake still holds, so the person cannot act. In sleep paralysis a person cannot move or speak while waking up or falling asleep [established]{.evidence key="c48"} ([the NHS on sleep paralysis](https://www.nhs.uk/conditions/sleep-paralysis/)), and the atonia of REM sleep goes on into waking [established]{.evidence key="c61"} ([a review of sleep paralysis](https://doi.org/10.1007/s13311-020-00966-8)).
+:::
+
+## A night recorded
+
+#### Exercise 7 (Basic)
+
+**Two nights, two results.** All the numbers are invented. The suspicion of a disorder of arousal is 30%. A night in the laboratory catches an episode in the share 0.5 of the patients and in the share 0.08 of other sleepers.
+
+**(a)** What is the probability after an episode? And after a quiet night?
+
+**(b)** The recording is repeated after a night kept awake, when it catches an episode in 0.75 of the patients. The share of other sleepers stays the same. Answer (a) for that night alone.
+
+**(c)** Which of the two results gained more from the night kept awake, and why?
+
+::: {.solucion}
+**Answer:** (a) 72.8% and 18.9%; (b) 80.1% and 10.4%; (c) the quiet night: its ratio fell to half, since the misses are its numerator, while the ratio of an episode rose 1.5 times.
+
+**(a)** First the odds before the test:
+
+$$
+\begin{aligned}
+\frac{0.3}{1 - 0.3} &= \frac{3}{7}
+\end{aligned}
+$$
+
+An episode has the ratio $\frac{0.5}{0.08} = 6.25$. Multiply the odds by it to get the new odds $O$, and change them back to a probability $P$:
+
+$$
+\begin{aligned}
+O &= \frac{3}{7} \cdot 6.25 && \text{after an episode} \\[6pt]
+&\approx 2.68 \\[6pt]
+P &= \frac{2.68}{1 + 2.68} \\[6pt]
+&\approx 0.728
+\end{aligned}
+$$
+
+A quiet night has the ratio $\frac{1 - 0.5}{1 - 0.08} = \frac{0.5}{0.92}$, about 0.54:
+
+$$
+\begin{aligned}
+O &= \frac{3}{7} \cdot \frac{0.5}{0.92} && \text{after a quiet night} \\[6pt]
+&\approx 0.233 \\[6pt]
+P &= \frac{0.233}{1 + 0.233} \\[6pt]
+&\approx 0.189
+\end{aligned}
+$$
+
+Two errors are common here. The share of misses, 0.5, is not the probability after a quiet night: it says nothing about the suspicion before. And a ratio multiplies the odds, not the probability: 0.3 times 6.25 is over 1, and no probability is.
+
+**(b)** Only $s$ changes. An episode now has the ratio $\frac{0.75}{0.08}$, about 9.38, and a quiet night $\frac{0.25}{0.92}$, about 0.27.
+
+After an episode:
+
+$$
+\begin{aligned}
+O &= \frac{3}{7} \cdot \frac{0.75}{0.08} \\[6pt]
+&\approx 4.02 \\[6pt]
+P &= \frac{4.02}{1 + 4.02} \\[6pt]
+&\approx 0.801
+\end{aligned}
+$$
+
+After a quiet night:
+
+$$
+\begin{aligned}
+O &= \frac{3}{7} \cdot \frac{0.25}{0.92} \\[6pt]
+&\approx 0.1165 \\[6pt]
+P &= \frac{0.1165}{1 + 0.1165} \\[6pt]
+&\approx 0.104
+\end{aligned}
+$$
+
+**(c)** The quiet night. The misses are the numerator of its ratio, and they went from 0.5 to 0.25: the ratio fell 2 times, to half. The numerator of the other ratio is the share caught. It went from 0.5 to 0.75, so that ratio rose only 1.5 times.
+:::
+
+#### Exercise 8 (Intermediate)
+
+**How many quiet nights.** Two published series recorded people who sleepwalk, first on an ordinary night and then after a night kept awake:
+
+| Series | People | Episode on the ordinary night | Episode after the night kept awake |
+|---|---|---|---|
+| The larger, later one [supported]{.evidence key="c37"} ([its report](https://doi.org/10.1016/j.sleep.2024.06.016)) | 124 | 48% | 63% |
+| The earlier one [supported]{.evidence key="c36"} ([its report](https://doi.org/10.1002/ana.21339)) | 40 | 50% | 90% |
+
+In a third study none of 10 control sleepers had an episode when sounds woke them [supported]{.evidence key="c38"} ([its report](https://doi.org/10.1212/01.wnl.0000304082.49839.86)). A man (invented) has a suspicion of sleepwalking of 50%.
+
+**(a)** Take the larger series. What is the probability after one, two and three quiet nights, each after a night kept awake, if each one were new evidence?
+
+**(b)** Take the earlier series. What is the probability after one quiet night after a night kept awake? What may he be told?
+
+**(c)** Judge each sentence:
+
+1. "Three quiet nights rule it out."
+2. "By either series, one quiet night after a night kept awake makes it less likely that he sleepwalks."
+
+::: {.solucion}
+**Answer:** (a) 28.8%, 14.0% and 6.2%; (b) 9.8%: it is less likely, the two series do not agree by how much, and neither figure is zero; (c) 1 is too strong, 2 fits the evidence.
+
+**(a)** None of 10 controls had an episode, so the share of other sleepers comes from the rule of Lesson 16: $\frac{0 + 1}{10 + 2} = \frac{1}{12}$. Then the ratio $R$ of a quiet night:
+
+$$
+\begin{aligned}
+R &= \frac{1 - 0.63}{1 - \frac{1}{12}} \\[6pt]
+&\approx 0.4036
+\end{aligned}
+$$
+
+A suspicion of 50% has odds of 1. Each quiet night multiplies them by the ratio once more. Write $P_{n}$ for the probability after $n$ quiet nights:
+
+$$
+\begin{aligned}
+P_{1} &= \frac{0.4036}{1 + 0.4036} \\[6pt]
+&\approx 0.288 \\[6pt]
+P_{2} &= \frac{0.4036^{2}}{1 + 0.4036^{2}} \\[6pt]
+&\approx 0.140 \\[6pt]
+P_{3} &= \frac{0.4036^{3}}{1 + 0.4036^{3}} \\[6pt]
+&\approx 0.062
+\end{aligned}
+$$
+
+**(b)** Only the share caught changes, from 0.63 to 0.9:
+
+$$
+\begin{aligned}
+R &= \frac{1 - 0.9}{1 - \frac{1}{12}} \\[6pt]
+&\approx 0.1091 \\[6pt]
+P &= \frac{0.1091}{1 + 0.1091} \\[6pt]
+&\approx 0.098
+\end{aligned}
+$$
+
+The larger series gave 28.8% for the same night. He may be told that sleepwalking is now less likely, that the two series do not agree by how much, and that neither figure is zero. The share of other sleepers is borrowed too: it comes from ten controls of another study, woken by sounds.
+
+**(c)**
+
+1. **Too strong.** "They lower it, to about 6.2% here, were the nights independent" fits. The ratios can be multiplied only if each night is new evidence. A sleeper whose episodes are rare, or stay away in a strange room, tends to be quiet each time. Then the second quiet night says less than the first, and the true fall is smaller. [Step 3 of the lab](l25_lab_sleep_parasomnias.md#step-3-a-night-that-records-nothing) works with the same counts.
+2. **Fits the evidence.** One such night takes the suspicion from 50% to 28.8% by the larger series, and to 9.8% by the earlier one. Both are under 50%. The sentence says "less likely" and gives no size, so it claims no more than that.
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**A new sleeper at 62.** This is a published case, retold and shortened from [a case report](https://doi.org/10.3389/fnhum.2025.1614797) by Wang and Wang (2025), CC BY. Parts of the report are left out here. Its title gives the answer away, so open it last.
+
+A woman of 62 was admitted to hospital with five days of slurred speech, a weak left side and, in her sleep, shouting and complex movements. Her spouse knew of no such nights before [supported]{.evidence key="c49"} ([the case report](https://doi.org/10.3389/fnhum.2025.1614797)).
+
+**(1)** What is happening in her nights? Choose one hypothesis in writing, and say what would change it:
+
+- **(i)** dream enactment that announces a degeneration
+- **(ii)** dream enactment from the new lesion
+- **(iii)** a disorder of arousal
+
+Then open the three results one at a time. After each one, decide which hypotheses it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: a scan"}
+The MRI shows an acute infarct of the right side of the pontine tegmentum, the back part of the pons, and of the midbrain [supported]{.evidence key="c51"} ([the same report](https://doi.org/10.3389/fnhum.2025.1614797)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks for (ii). There is a new lesion, and it lies in the pons, where the atonia of REM sleep is thought to be brought on [established]{.evidence key="c16"} ([the review](https://doi.org/10.1093/braincomms/fcag388), [section 4 of the concept page](l25_concept_sleep_parasomnias.qmd#c4-rbd)). It does not say yet from which stage her episodes arise.
+:::
+
+::: {.solucion title="Result 2: a recording of the night"}
+A recording with video catches three episodes in REM sleep. The muscle tone is raised, she makes sounds, and the complex movements last 110 to 240 seconds ([the same report](https://doi.org/10.3389/fnhum.2025.1614797)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It names the syndrome: REM sleep without its atonia, together with the acts, is REM sleep behavior disorder. That speaks against (iii), since a disorder of arousal comes out of non-REM sleep. It does not choose between (i) and (ii): both are dream enactment.
+:::
+
+::: {.solucion title="Result 3: smell and automatic functions"}
+Her sense of smell tests normal, and the tests of the autonomic system show nothing abnormal [supported]{.evidence key="c52"} ([the same report](https://doi.org/10.3389/fnhum.2025.1614797)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks against (i), without excluding it. Among people with the isolated condition, those with a reduced sense of smell went on to a degeneration more often ([the study of 24 centers](https://doi.org/10.1093/brain/awz030)). Hers is normal.
+:::
+
+::: {.solucion title="Questions 2 to 4: open them after the results"}
+**(2)** Give the four levels for this patient.
+
+**(3)** In the terms of the parts model ([section 4 of the concept page](l25_concept_sleep_parasomnias.qmd#c4-parts)), which part changed?
+
+**(4)** Judge: "Her dream enactment means Parkinson's disease is coming."
+:::
+
+::: {.solucion}
+**Answer:** (1) open: the results speak for (ii); (2) REM sleep behavior disorder, from an infarct of the pons and midbrain; (3) the brake alone; (4) not supported.
+
+**(1)** Any of the three was a fair start. What counts is that you wrote down what would change it.
+
+**(2)**
+
+| Level | This patient |
+|---|---|
+| **Symptoms and signs** | slurred speech, a weak left side, shouting and complex movements in sleep |
+| **Syndrome** of her nights | REM sleep behavior disorder |
+| **Etiology** | an infarct of the pons and midbrain |
+| **Mechanism** | the lesion lies in the pons, and areas of the pons are thought to bring on the atonia of REM sleep ([the review of the condition](https://doi.org/10.1093/braincomms/fcag388)) |
+
+**(3)** The brake alone. In the model, REM sleep and dream enactment have the same `move`, `story` and `check`. The brake falls from 100 to 20, and the person acts.
+
+**(4)** **Not supported.** Found alone, REM sleep behavior disorder is a strong early sign of Parkinson's disease and of two other degenerations ([the study of 24 centers](https://doi.org/10.1093/brain/awz030)). Hers was not found alone. It came with a new lesion of the brainstem, and the condition is also described with such lesions ([the review](https://doi.org/10.1093/braincomms/fcag388)). A sign that is strong on its own cannot be read the same way when a cause is in plain sight.
+:::
+
+## Awake and asleep at once
+
+#### Exercise 10 (Advanced)
+
+**Asleep while awake.** In rats kept awake for a long time, groups of neurons of the cortex went briefly offline, as in sleep, with slow waves in the EEG of that place. It often happened in one area and not in another. The animals were active, with a waking EEG, and they grew worse at a task of reaching for food [supported]{.evidence key="c50"} ([the study in rats](https://doi.org/10.1038/nature10009)).
+
+**(a)** Write that state in the parts model: which parts fall on which side of the line? What can the model not hold?
+
+**(b)** Go back to the pressure model, with a morning pressure of 5 and $a = 0.1$. After how many whole hours awake does the pressure pass 90? What does the model say happens then?
+
+**(c)** Judge: "A tired driver who misses a sign was asleep."
+
+::: {.solucion title="Hint"}
+For (a), ask of each part whether one number is enough for the whole brain.
+:::
+
+::: {.solucion}
+**Answer:** (a) `move` is over the line and the brake is off; `check` is under the line for the task of the sleeping patch and over it elsewhere; `story` is not told; the model has one set of parts for the whole brain; (b) 22 hours, and then nothing; (c) too strong.
+
+**(a)** The rats were active, so `move` is over the line and `brake` under it. `check` has no single place: it is under the line for what the offline patch does, and over it for the rest. `story` is not told, since these are rats. The model carries one set of parts for the whole brain. To hold this state it needs one set for each region.
+
+**(b)** The gap in the morning is 95, and each hour awake leaves 0.9 of it. Write $P_{n}$ for the pressure after $n$ hours:
+
+$$
+\begin{aligned}
+P_{21} &= 100 - 95 \cdot 0.9^{21} \\
+&\approx 89.6 \\
+P_{22} &= 100 - 95 \cdot 0.9^{22} \\
+&\approx 90.6
+\end{aligned}
+$$
+
+It passes 90 after 22 hours. In the model nothing happens then. It has one pressure for the whole brain, and no failure in waking: the number goes on rising, more and more slowly.
+
+**(c)** **Too strong.** "Part of the driver's cortex may have gone offline" fits. The rats were active and their EEG was a waking one, so the animal as a whole was awake. And the neurons were measured in rats: a result in rats does not pass to a person unchanged.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+Exercise 3 (a) at 6 hours, with the share taken of 100 each hour:
+
+$$
+\begin{aligned}
+P_{6} &= 10 + 6 \cdot 0.2 \cdot 100 && \text{Incorrect: the share is taken of 100, not of the gap that is left} \\
+&= 130
+\end{aligned}
+$$
+
+A pressure in percent of its top cannot be 130. Each hour closes 0.2 of the gap that is left, so it leaves 0.8 of it:
+
+$$
+\begin{aligned}
+P_{6} &= 100 - 90 \cdot 0.8^{6} \\
+&\approx 76.4
+\end{aligned}
+$$
+:::
+
+**A part exactly at the line.** It reaches the line. With `brake` at 50 the brake holds, and the person does not act. With `move` at 50 and the brake under the line, the person acts.
+
+**A recording that never misses.** With $s = 1$ the ratio of a quiet night is $\frac{1 - 1}{1 - f} = 0$, and one quiet night would rule the condition out. The two series of Exercise 8 are far from that: they caught 63% and 90%.
+
+**No false positive counted.** In Exercise 8 none of the 10 controls had an episode. With $f = 0$ the ratio of an episode, $\frac{s}{f}$, would be infinite, and ten people are too few to say "never". That is what the rule of Lesson 16 is for: $f = \frac{0 + 1}{10 + 2}$, about 0.08.
