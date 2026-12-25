@@ -70,7 +70,7 @@
 - [L19 · Exercises](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l19_exercises_stress_anxiety_trauma_dissociation.md)
 - [L19 · Lab](https://devomh.github.io/neur4001-2027/u04_emotion_behavior/l19_lab_stress_anxiety_trauma_dissociation.md)
 
-## Unit V — Neurological Diseases and Disorders (L21–L22)
+## Unit V — Neurological Diseases and Disorders (L21–L23)
 
 - [L21 · Epilepsy and neural dynamics](https://devomh.github.io/neur4001-2027/u05_disorders/l21_concept_epilepsy_neural_dynamics.md)
 - [L21 · Exercises](https://devomh.github.io/neur4001-2027/u05_disorders/l21_exercises_epilepsy_neural_dynamics.md)
@@ -78,3 +78,6 @@
 - [L22 · Motor and Autonomic Disorders](https://devomh.github.io/neur4001-2027/u05_disorders/l22_concept_motor_autonomic_movement.md)
 - [L22 · Exercises](https://devomh.github.io/neur4001-2027/u05_disorders/l22_exercises_motor_autonomic_movement.md)
 - [L22 · Lab](https://devomh.github.io/neur4001-2027/u05_disorders/l22_lab_motor_autonomic_movement.md)
+- [L23 · Neurodegeneration and prions](https://devomh.github.io/neur4001-2027/u05_disorders/l23_concept_neurodegeneration_prion.md)
+- [L23 · Exercises](https://devomh.github.io/neur4001-2027/u05_disorders/l23_exercises_neurodegeneration_prion.md)
+- [L23 · Lab](https://devomh.github.io/neur4001-2027/u05_disorders/l23_lab_neurodegeneration_prion.md)

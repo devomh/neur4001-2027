@@ -1,0 +1,520 @@
+---
+title: "Neurodegeneration and Prion Disease: Copies, a Reserve and a Line"
+unit: "V"
+lesson: 23
+type: concept
+tags: [neurodegeneration, dementia, Alzheimer's disease, Parkinson's disease, prion disease, kuru, reserve, reliable change]
+difficulty: introductory
+duration: "75 mins"
+---
+
+This page explains diseases in which nerve cells are lost; it diagnoses and advises nobody. The two models and the people A and B are invented. The studies, and the 88 people of section 4, are real.
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** a report of a failing memory: (a) tell apart degeneration, a measured decline, mild cognitive impairment and dementia, and name the evidence each needs; (b) separate symptom, syndrome, etiology and mechanism for a degenerative disease. *(Analyze)*
+- **Compute** with the copy model: (a) the number of misfolded units after a time, and the silent years up to the line; (b) what a larger seed, a slower copy rate and another line change. *(Apply)*
+- **Compute** with the reserve model: (a) the ability year by year and the first year under the line; (b) what another start or another loss changes. *(Apply)*
+- **Evaluate** a measured decline: (a) one person's two visits, against what chance and practice give; (b) groups whose scores overlap, and a line drawn through them. *(Evaluate)*
+- **Evaluate** a claim about a degenerative or prion disease, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 22 followed disorders of movement and of the pupils, and called Parkinson's disease more than a disease of movement. This lesson takes up that disease, Alzheimer's disease and prion disease. A protein that makes copies of itself multiplies silently, so the first signs come late and then fast. What the loss costs depends on where the person started.
+
+> **Practice:** [Lab — Neurodegeneration and Prion Disease](l23_lab_neurodegeneration_prion.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u05_disorders/l23_lab_neurodegeneration_prion.ipynb) ·
+> [Exercises with solutions](l23_exercises_neurodegeneration_prion.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with the worked runs and part (a) of Steps 1, 2 and 3 of the lab where the page calls for them, and closes with the
+> **Key points**. The parts marked *Read later*, section 5, the closing sections from **To read later** on, the rest of the lab and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+>
+> The key claims on this page carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: a syndrome, a test that says little, and a memory that is not all lost at once. Answer before you open the box.
+
+1. From [Lesson 22](l22_concept_motor_autonomic_movement.qmd#c2-parkinson): someone moves slowly with full strength, and has a tremor at rest. What is this called, and is it a cause?
+2. From [Lesson 21](l21_concept_epilepsy_neural_dynamics.qmd#c3-test): an EEG shows no epileptiform discharge. Does it rule epilepsy out?
+3. From [Lesson 10](../u03_memory_language/l10_concept_amnesia_confabulation.qmd#c2-gradient): in a temporal gradient, which memories are kept better?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. Parkinsonism. It is a syndrome with several causes, not a cause.
+2. No.
+3. The older ones. The name fits only if the person's own scores rise toward them.
+:::
+
+## Almost thirty silent years {#why-this-matters}
+
+Imagine one misfolded molecule of a protein. The numbers here are invented. Each year every misfolded one makes one more. After 10 years there are $1024$ of them, after 20 years $1048576$, after 30 years $1073741824$. Let signs begin at $1000000000$. Then nothing is felt for almost thirty years.
+
+Commit first, in one line each:
+
+- **Why do the signs come late and then fast?**
+- **Why does swallowing a thousand of them instead of one bring the signs forward by so little?**
+
+Section 2 works out both answers. Section 1 shows what such silent years hold in real people.
+
+## 1. Three words
+
+### Three words that are not one {#c1-words}
+
+"Her brain is going." What does that say? It can be one of three claims, and each needs its own evidence. Name the claim, then ask for its evidence.
+
+| Claim | What it says | What shows it |
+|--|----|----|
+| **Degeneration** | a progressive loss of neurons | tissue after death, or a *marker*: something measured in the living person that goes with the loss |
+| **Cognitive decline** | a fall of one person's scores | testing the person twice or more |
+| **Dementia** | a syndrome in which memory, thinking and daily activities are affected [established]{.evidence key="c01"} ([WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/dementia)) | what the person can no longer do alone because of memory or thinking |
+
+Dementia is the picture, not the cause. It follows many diseases of the brain. Alzheimer's disease may contribute 60 to 70% of cases [established]{.evidence key="c02"} ([the same fact sheet](https://www.who.int/news-room/fact-sheets/detail/dementia)). One stroke, or many small ones, can give the *vascular* kind [established]{.evidence key="c44"} ([NHS, Vascular dementia](https://www.nhs.uk/conditions/vascular-dementia/)).
+
+Dementia gets worse over time. It is commoner after 65, but it is not an inevitable part of ageing [established]{.evidence key="c04"} ([WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/dementia)). In 2021, 57 million people were living with dementia [established]{.evidence key="c03"} ([the same fact sheet](https://www.who.int/news-room/fact-sheets/detail/dementia)).
+
+Some forgetting belongs to ageing. Between that and dementia lies **mild cognitive impairment** (MCI): more trouble with memory than others of the same age, with the normal daily activities still done alone [established]{.evidence key="c05"} ([MedlinePlus](https://medlineplus.gov/mildcognitiveimpairment.html)). In Parkinson's disease the trouble can also be with planning ([section 3](#c3-parkinson)). So one question parts MCI from dementia: what can the person still do alone?
+
+### A reserve and a line {#c1-reserve}
+
+Two people can lose the same and not show the same. The loss is one thing; where it finds you is another.
+
+The **reserve model**, invented for this lesson, says this with numbers. A person has an **ability**, in points; 30 is the top. The degeneration takes the same **loss** every year. Daily life needs a certain ability, the **line** $L$. After $t$ years:
+
+$$
+\text{ability} = \text{start} - \text{loss} \cdot t
+$$
+
+In the model, dementia begins in the first whole year in which the ability is **under** the line. Exactly at the line is not under it.
+
+Take two invented people, A and B. Both lose 2 points a year, and the line is at $L = 24$. A starts at 30, B at 26. At year 3:
+
+$$
+\begin{aligned}
+\text{A} &= 30 - 2 \cdot 3 = 24 \\
+\text{B} &= 26 - 2 \cdot 3 = 20
+\end{aligned}
+$$
+
+A is exactly at the line, so not yet under it. B is well under. Year by year:
+
+| Year | 0 | 1 | 2 | 3 | 4 |
+|---|--:|--:|--:|--:|--:|
+| **A** | 30 | 28 | 26 | 24 | **22** |
+| **B** | 26 | 24 | **22** | 20 | 18 |
+
+A is first under the line in year 4, and B in year 2. They cross 2 years apart, with the same degeneration.
+
+![The ability of A and B, who lose the same each year. The first year under the line is ringed.](assets/l23_reserve.svg){#fig-l23-reserve width="100%" fig-alt="Two parallel falling lines of dots, with the years from 0 to 8 and the ability from 8 to 31 points. Person A, in blue, falls from 30 to 14. Person B, in orange, falls from 26 to 10. A dashed gray line marks 24. The first dot of each person under it is ringed: year 4 for A and year 2 for B."}
+
+In @fig-l23-reserve the two lines fall side by side. Only their heights differ, and that alone moves the crossing.
+
+::: {.callout-important}
+**Two measurements.** Pathology in the brain and dementia in the life are not the same thing. To know one is not yet to know the other.
+:::
+
+What is behind this model? There does not appear to be a direct relation between how much pathology a brain carries and how much of it shows [supported]{.evidence key="c07"} ([What is cognitive reserve?](https://doi.org/10.1017/s1355617702813248)). And among 872 brain donors, more years of education went with less dementia, but not with less pathology at death [supported]{.evidence key="c06"} ([Education, the brain and dementia](https://doi.org/10.1093/brain/awq185)). A higher start is one way to read that, and the model uses it.
+
+Run [Step 2 of the lab](l23_lab_neurodegeneration_prion.md#step-2-a-reserve-and-a-line) now; predict its (a) first.
+
+### What the silent years hold {#c1-silent}
+
+What happens before daily life changes? One study could look. Some families carry a variant of one gene that brings Alzheimer's disease early (section 3 names the genes). In them the age at which symptoms begin is roughly known beforehand. The study took 128 people from such families, 88 of them carriers of the variant [supported]{.evidence key="c08"} ([Clinical and biomarker changes in dominantly inherited Alzheimer's disease](https://doi.org/10.1056/nejmoa1202753)):
+
+| When, counted from the expected onset | What appeared to change |
+|---|----|
+| 25 years before | amyloid, a protein, in the fluid around the brain |
+| 15 years before | tau, another protein, in that fluid; the brain shrinks |
+| 10 years before | episodic memory |
+| 5 years before | a global score of thinking |
+| about 3 years after | dementia is met |
+
+Read the table from the top. First a protein changes, then the brain shrinks, then scores are lower, and dementia comes last. Over those 25 years much changes in the brain, and daily life has not yet crossed the line of the last section. **The disease is older than the dementia.**
+
+Two limits. This is the inherited form, and the authors say that their results may not apply to the common, sporadic one. They also ask for the same people to be followed over time [supported]{.evidence key="c09"} ([the same study](https://doi.org/10.1056/nejmoa1202753)). So in this study the lower scores are a difference between people, not a decline measured in one person.
+
+## 2. A protein that copies itself
+
+### A protein in the wrong shape {#c2-folds}
+
+A protein works in a certain shape. It can take another one, be **misfolded**, and clump together with its copies. Such a clump is an **aggregate**. The deposits that mark the diseases of this lesson are such clumps:
+
+| Protein | Its deposits | Where they are found |
+|---|----|----|
+| **Amyloid beta** | plaques, outside the cells | Alzheimer's disease [established]{.evidence key="c11"} ([a review of tau](https://doi.org/10.3389/fmolb.2021.671458)) |
+| **Tau** | tangles, inside the neuron | Alzheimer's disease ([the same review](https://doi.org/10.3389/fmolb.2021.671458)); part of frontotemporal dementia [established]{.evidence key="c43"} ([a review of its proteins](https://doi.org/10.3390/cells15050470)) |
+| **Alpha-synuclein** | Lewy bodies | Parkinson's disease and dementia with Lewy bodies [established]{.evidence key="c63"} ([Neuropathology of Lewy body dementia](https://doi.org/10.1186/s13024-025-00900-6)) |
+| **Prion protein** | clumps | prion disease, such as Creutzfeldt-Jakob disease and kuru [established]{.evidence key="c17"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/prion-disease/)) |
+
+Each disease has its deposits, and some deposits are shared by more than one disease. Do they kill the cells? A buildup of amyloid may lead to the death of nerve cells [established]{.evidence key="c10"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/alzheimer-disease/)). For Lewy bodies it is unclear: they may help kill the cells, or be part of the cells' answer to the disease [contested]{.evidence key="c15"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/parkinson-disease/)).
+
+So **a deposit is not yet a cause.** A deposit in a dying cell is an association, until something shows which way it runs ([Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-cause)).
+
+### Copies of a copy {#c2-copies}
+
+Suppose that a misfolded protein makes normal ones take its shape. Then every copy makes copies, and the number multiplies. It stays small for a long time, and then it is suddenly large: **late, and then fast.**
+
+The **copy model**, invented for this lesson, says this with four letters:
+
+- the **seed** $s$ is the number of misfolded units at the start;
+- the **copy rate** $c$ is how many new ones each of them makes in a year;
+- signs begin when the number reaches the line $N$, here $1000000000$ units;
+- the **silent time** $t^{*}$ is the number of years until then.
+
+Each unit stays and adds $c$ new ones, so a year multiplies the number by $1 + c$. After $t$ years there are
+
+$$
+s(1 + c)^t
+$$
+
+units. With one seed and a copy rate of 1, the number doubles every year:
+
+$$
+\begin{aligned}
+2^{10} &= 1024 \\
+2^{20} &= 1048576 \\
+2^{30} &= 1073741824
+\end{aligned}
+$$
+
+The line is passed in the thirtieth year. At this rate 50% of the units present arrived in the last year. That is why the signs come late and then fast: a year before the line, only half of the line is there, and nothing is felt.
+
+When exactly is the line reached? Set the number equal to $N$ and take logarithms. For a seed under the line and a copy rate over 0:
+
+$$
+\begin{aligned}
+s(1 + c)^{t^{*}} &= N \\
+t^{*} \ln(1 + c) &= \ln(N/s) \\
+t^{*} &= \frac{\ln(N/s)}{\ln(1 + c)}
+\end{aligned}
+$$
+
+The logarithms are natural, as `np.log`. With a copy rate of 0 the number never grows, and such a seed never reaches the line. For one seed and a rate of 1, with $\ln 1000000000 \approx 20.723$ and $\ln 2 \approx 0.693$:
+
+$$
+t^{*} = \frac{\ln 1000000000}{\ln 2} \approx 29.9
+$$
+
+years.
+
+**A larger dose.** Start with 1024 units instead of one. The logarithm on top is now about 13.792:
+
+$$
+t^{*} = \frac{\ln(1000000000/1024)}{\ln 2} \approx 19.9
+$$
+
+years.
+
+A thousand times the dose brings the signs forward by only 10.0 years. The reason is that 1024 is ten doublings, and one seed makes ten doublings in ten years. In general, multiplying the seed by $k$ takes
+
+$$
+\frac{\ln k}{\ln(1 + c)}
+$$
+
+years off the silent time. That saving is the same whatever the line, as long as the larger seed is still under it. At a rate of 1, ten times the seed brings the signs forward by 3.3 years, and a line ten times higher adds as many. The dose acts through its logarithm.
+
+**A slower rate.** Take one seed and halve the rate, from 1 to 0.5. Below the bar stands $\ln 1.5 \approx 0.4055$:
+
+$$
+t^{*} = \frac{\ln 1000000000}{\ln 1.5} \approx 51.1
+$$
+
+years, 1.71 times the 29.9 of a rate of 1. The rate divides the whole silence, through $\ln(1 + c)$. Halving a rate lengthens the silence, but by less than double. To make the 29.9 years about twice as long, the rate has to fall further, to 0.41, with $\ln 1.41 \approx 0.3436$:
+
+$$
+t^{*} = \frac{\ln 1000000000}{\ln 1.41} \approx 60.3
+$$
+
+years.
+
+![Copies of a copy: the number of misfolded units, on a scale of powers of ten.](assets/l23_copies.svg){#fig-l23-copies width="100%" fig-alt="Three straight rising lines, with the years from 0 to 70 and the misfolded units from 1 to ten billion, on a scale of powers of ten. A dashed gray line marks one billion units. The green line, 1024 seeds at rate 1, reaches it at about 20 years. The blue line, one seed at rate 1, reaches it at about 30. The orange line, one seed at rate 0.41, rises less steeply and reaches it at about 60."}
+
+On the scale of @fig-l23-copies each step up is a hundred times more, and a number that multiplies draws a straight line. A larger seed (green) starts higher and runs beside the blue line. A slower rate (orange) makes the line less steep.
+
+The model is small. It has no clearance (nothing removes a misfolded unit), no space and no cells, and nothing in it stops the growth.
+
+Run [Step 1 of the lab](l23_lab_neurodegeneration_prion.md#step-1-how-long-is-it-silent) now; predict its (a) first.
+
+### Prion disease and kuru {#c2-prion}
+
+In **prion disease** the model's first idea is real: a protein that serves as the template of its own copies. The normal form is called PrP-C, and the misfolded one PrP-Sc.
+
+```{mermaid}
+%%| label: fig-l23-prion
+%%| fig-cap: "One misfolded copy makes a second."
+%%| fig-alt: "Boxes joined by arrows, from left to right. At the left stand normal PrP-C and, below it, misfolded PrP-Sc, and both lead to bound. Bound leads to two PrP-Sc. From there one arrow, labelled each binds another, returns to misfolded PrP-Sc at the left, and another goes on to clumps and then to neurons lost."
+%%{init: {"flowchart": {"nodeSpacing": 45, "rankSpacing": 45, "padding": 8}}}%%
+flowchart LR
+  S["misfolded<br>PrP-Sc"]
+  C["normal<br>PrP-C"] --> B["bound"]
+  S --> B
+  B --> T["two<br>PrP-Sc"]
+  T -->|"each binds another"| S
+  T --> K["clumps"]
+  K --> L["neurons<br>lost"]
+```
+
+Follow @fig-l23-prion from the left. A misfolded copy binds a normal one and promotes its transformation, so there are two misfolded copies. Each of them binds another.
+
+The agent is a protein. It carries no nucleic acid, the material of genes, so it has no genes of its own [established]{.evidence key="c71"} ([Prions](https://doi.org/10.1073/pnas.95.23.13363)). The normal protein that it converts is made from the person's own gene, *PRNP*: the agent brings no gene with it.
+
+The four levels:
+
+| Level | In prion disease |
+|---|--------|
+| **Symptoms and signs** | A fast failure of thinking, with jerks and unsteadiness. Most people with Creutzfeldt-Jakob disease die within a year of the first symptom [established]{.evidence key="c21"} ([NHS](https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/)). |
+| **Syndrome** | A rapidly progressive dementia with jerks and unsteadiness. For kuru, which is always fatal, an unsteadiness [established]{.evidence key="c70"} ([a review of kuru](https://doi.org/10.3390/v11030232)) in three stages: walking, sitting, bedbound [established]{.evidence key="c27"} ([the same review](https://doi.org/10.3390/v11030232)). |
+| **Etiology** | Creutzfeldt-Jakob disease, sporadic, inherited or acquired; or kuru, acquired. |
+| **Mechanism** | PrP-Sc binds PrP-C and promotes its transformation. The clumps damage or destroy neurons, and the loss of neurons leaves holes, as in a sponge ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/prion-disease/)). |
+
+The disease comes in three ways:
+
+- **Inherited.** 10 to 15% of prion disease comes from a variant of the gene *PRNP* [established]{.evidence key="c18"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/prion-disease/)). It is inherited in an autosomal dominant pattern: one changed copy of the gene is enough [established]{.evidence key="c62"} ([the same page](https://medlineplus.gov/genetics/condition/prion-disease/)). The other 85 to 90% is sporadic or acquired.
+- **Sporadic.** The normal protein turns, for unknown reasons. Sporadic Creutzfeldt-Jakob disease strikes 1 or 2 people in every million a year in the United Kingdom, mostly between 45 and 75 [established]{.evidence key="c20"} ([NHS](https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/)).
+- **Acquired.** The misfolded protein comes from outside: in kuru at mourning rituals, and in variant Creutzfeldt-Jakob disease from the beef of cattle with a prion disease, "mad cow disease" [established]{.evidence key="c19"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/prion-disease/)). It has also been passed on by medical treatment, which is now very rare [established]{.evidence key="c61"} ([NHS](https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/)).
+
+**Kuru** was an epidemic among the South Fore of Papua New Guinea. In the Fore language the word means to tremble from fever or cold [established]{.evidence key="c25"} ([Kuru, the First Human Prion Disease](https://doi.org/10.3390/v11030232)). At their mourning rituals dead relatives were eaten. That practice ceased in the 1950s, and the incidence of kuru has fallen steadily since [established]{.evidence key="c30"} ([Kuru in the 21st century](https://doi.org/10.1016/s0140-6736%2806%2968930-7)).
+
+Some people fell ill decades later. For 11 people seen from 1996 to 2004, the shortest possible incubations were 34 to 41 years, and the likely ones in men 39 to 56 [supported]{.evidence key="c28"} ([the same study](https://doi.org/10.1016/s0140-6736%2806%2968930-7)). So the silent time of a real prion disease can exceed 50 years [supported]{.evidence key="c29"} ([the same study](https://doi.org/10.1016/s0140-6736%2806%2968930-7)).
+
+### Does it spread like that in the others? {#c2-spread}
+
+*Read later.*
+
+The tangles of Alzheimer's disease appear in a consistent order. They begin in the cortex beside the hippocampus, go on to the limbic regions, and reach the neocortex last [established]{.evidence key="c12"} ([a review of tau](https://doi.org/10.3389/fmolb.2021.671458)). Is that a prion's way through the brain? **An order is not yet a mechanism.**
+
+- **For tau.** One of the leading hypotheses is the prion model: each misfolded molecule converts the next, from cell to cell [contested]{.evidence key="c13"} ([the same review](https://doi.org/10.3389/fmolb.2021.671458)). A critical review answers that tau has not been shown to do all that a prion does. Some neurons may simply be more vulnerable than others, and that too could give an order [contested]{.evidence key="c65"} ([What is the evidence that tau pathology spreads through prion-like propagation?](https://doi.org/10.1186/s40478-017-0488-7)).
+- **For alpha-synuclein.** The conversion is clear in cells. The findings in animals and in brains after death have other explanations [contested]{.evidence key="c14"} ([a review of the question](https://doi.org/10.1186/alzrt151)).
+- **From person to person?** Amyloid was passed on by an old treatment, growth hormone taken from dead bodies. Nothing suggests that it passes between people in daily life [supported]{.evidence key="c64"} ([Iatrogenic Alzheimer's disease](https://doi.org/10.1038/s41591-023-02729-2)).
+
+So the spread of tau and of alpha-synuclein as prions do is contested.
+
+## 3. Three degenerations
+
+### Alzheimer's disease {#c3-alzheimer}
+
+Memory first, a long prologue, and a risk that is not a verdict. The four levels:
+
+| Level | In Alzheimer's disease |
+|---|--------|
+| **Symptoms and signs** | First lapses of recent memory: forgotten conversations, names of places and objects [established]{.evidence key="c31"} ([NHS](https://www.nhs.uk/conditions/alzheimers-disease/symptoms/)). |
+| **Syndrome** | Dementia, once daily activities need help. |
+| **Etiology** | Alzheimer's disease, with its variants and risks (below). |
+| **Mechanism** | Plaques and tangles, the tangles first in the cortex beside the hippocampus and last in the neocortex ([a review of tau](https://doi.org/10.3389/fmolb.2021.671458)). The brain shrinks; in the inherited form, section 1 dates this to about 15 years before the expected onset. |
+
+**Is it inherited?** That depends on the form.
+
+- **Early onset,** from the thirties to the mid-sixties, is under 10% of cases. Some of it is familial, from a variant of *APP*, *PSEN1* or *PSEN2* passed on by a parent [established]{.evidence key="c32"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/alzheimer-disease/)).
+- **Late onset** is the common form. In it the *APOE* e4 allele raises the risk. A person inherits the risk, not the disease: not everyone with the disease has the allele, and not everyone with the allele falls ill [established]{.evidence key="c33"} ([the same page](https://medlineplus.gov/genetics/condition/alzheimer-disease/)).
+
+Genetic, inherited and fixed are three questions, as in [Lesson 12](../u03_memory_language/l12_concept_neurodevelopment_intelligence.qmd#c4-words).
+
+::::: {#brain-l23-alzheimer .brain-explorer regions="hippocampus:damaged parahippocampal:damaged temporal-lobe:network frontal-lobe:network" side=left view=right others=15 zoom=1.4}
+![The left half of the brain, seen from its inner side, with the front at the right. The temporal lobe and the frontal lobe are blue. On the inner side of the temporal lobe lie two red strips: the upper one is the hippocampus, and the band under it, longer, is the parahippocampal gyrus.](figures/l23_alzheimer.png)
+
+The left half of the brain, seen from its inner side, with the front at the right of the picture. Red marks a *damaged* place, and blue a *part of the network*. The hippocampus lies curled inside the temporal lobe, with the parahippocampal gyrus, the cortex beside it. Both are red, one above the other. The upper strip, from the small tip at the back, is the hippocampus. The band under it, along its whole length and past its front end, is the parahippocampal gyrus. The differences of shade come from the pale tissue in front and mean nothing. The temporal and the frontal lobe are blue. The label lines cross other places on their way: a red place is where its line ends, and the temporal lobe is the blue around the red. The tangles come early in the red places and late in the blue ones. The picture says this by its colors alone: it shows no tangles and no times.
+:::::
+
+### Parkinson's disease beyond movement {#c3-parkinson}
+
+The movement is the best-known part, not the whole disease. The four levels:
+
+| Level | In Parkinson's disease and dementia with Lewy bodies |
+|---|--------|
+| **Symptoms and signs** | Those of [Lesson 22](l22_concept_motor_autonomic_movement.qmd#c2-parkinson), and also: a loss of smell, sometimes years earlier, constipation, broken sleep, depression and anxiety, trouble with memory or planning [established]{.evidence key="c38"} ([NHS](https://www.nhs.uk/conditions/parkinsons-disease/symptoms/)). |
+| **Syndrome** | Parkinsonism; mild cognitive impairment or dementia, when they come [established]{.evidence key="c38"} ([the same page](https://www.nhs.uk/conditions/parkinsons-disease/symptoms/)). |
+| **Etiology** | Parkinson's disease, its cause unclear in most [established]{.evidence key="c69"} ([MedlinePlus Genetics](https://medlineplus.gov/genetics/condition/parkinson-disease/)), or dementia with Lewy bodies: two names, by the timing of the signs. |
+| **Mechanism** | For the movement: dopamine cells of the substantia nigra die or fail [established]{.evidence key="c16"} ([the same page](https://medlineplus.gov/genetics/condition/parkinson-disease/)). In most cases such cells hold Lewy bodies, whose part is unclear. |
+
+**How often does dementia come?** One study followed 224 patients of one Norwegian county, chosen with no cognitive impairment at the onset. The eight-year prevalence of dementia was 78.2% [supported]{.evidence key="c39"} ([an 8-year prospective study](https://doi.org/10.1001/archneur.60.3.387)). Two later cohorts suggest that it comes less often, or later [supported]{.evidence key="c68"} ([Long-Term Dementia Risk in Parkinson Disease](https://doi.org/10.1212/wnl.0000000000209699)).
+
+**One border, drawn by agreement.** When the dementia comes before the motor signs, or within a year of them, the name is **dementia with Lewy bodies**. The group of experts that keeps this cutoff calls it arbitrary, and useful in practice [supported]{.evidence key="c40"} ([the fourth consensus report](https://doi.org/10.1212/wnl.0000000000004058)). It is no boundary in nature. The marks of this disease are recurrent, detailed visual hallucinations, in up to 80% of patients, and fluctuations of attention and arousal [established]{.evidence key="c41"} ([the same report](https://doi.org/10.1212/wnl.0000000000004058)).
+
+### What the treatments do {#c3-treat}
+
+Help for the symptoms, little for the course, a cure for none.
+
+**For the symptoms.** There is no cure for Alzheimer's disease. Medicines called acetylcholinesterase inhibitors can be prescribed in the early to middle stages, and temporarily reduce some symptoms [established]{.evidence key="c34"} ([NHS](https://www.nhs.uk/conditions/alzheimers-disease/treatment/)). For Creutzfeldt-Jakob disease there is no cure either, and treatment relieves symptoms ([NHS](https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/)). In Parkinson's disease levodopa helps the signs, and no effect on the course of the disease was found ([section 2 of Lesson 22's concept page](l22_concept_motor_autonomic_movement.qmd#c2-care)).
+
+**Against the protein.** Lecanemab is a medicine that reduces amyloid. A trial followed 1,795 people with early Alzheimer's disease for 18 months. It used a score of impairment on 18 points, where higher is worse:
+
+| Group | Rise of the score in 18 months |
+|---|--:|
+| **Lecanemab** | 1.21 |
+| **Placebo** | 1.66 |
+
+Both groups got worse, the one with the medicine by less [supported]{.evidence key="c35"} ([Lecanemab in Early Alzheimer's Disease](https://doi.org/10.1056/nejmoa2212948)). Amyloid fell. Infusion reactions came in 26.4% of those who got the medicine, and swelling or effusions on brain images in 12.6% [supported]{.evidence key="c36"} ([the same trial](https://doi.org/10.1056/nejmoa2212948)). In the placebo group they came in about 7% and about 2% [supported]{.evidence key="c72"} ([the medicine's label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761269Orig1s001lbl.pdf)).
+
+What does that difference mean to a person? The authors call it moderately less decline, and ask for longer trials [contested]{.evidence key="c37"} ([the same trial](https://doi.org/10.1056/nejmoa2212948)). A review of 17 trials of such antibodies calls their effect trivial on cognitive function and dementia severity, and small at best on functional ability [contested]{.evidence key="c66"} ([the Cochrane review](https://doi.org/10.1002/14651858.cd016297)). So the size of the help is contested. [Exercise 10 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-10-advanced) works with these numbers.
+
+**A sentence to judge.** On this page a claim gets one of the three verdicts of [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people):
+
+- it **fits the evidence**: the claim says no more than the evidence shows;
+- it is **too strong**: the evidence supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can";
+- it is **not supported**: the evidence goes against it, or there is none, and no such version is left.
+
+In the series *Perception*, the father of Daniel Pierce, a professor of neuroscience, has Alzheimer's disease. He says: "There's nothing anyone can do for me" [fictional]{.evidence key="c55"} ([transcript of Shiver](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e03)). *Too strong*: nothing cures the disease, but medicines can ease some symptoms for a time. What fits is: "Nobody can cure me yet."
+
+## 4. Reading a decline
+
+### Two visits {#c4-change}
+
+Someone scores 2 points less than a year ago. Is that a decline? A score carries an error ([Lesson 12](../u03_memory_language/l12_concept_neurodevelopment_intelligence.qmd#c1-error)), so **a difference carries the error of both scores.**
+
+Let SD be the spread of the scores among healthy people, and $r$ the reliability of the test. Then
+
+$$
+\begin{aligned}
+\text{error of one score} &= \text{SD}\sqrt{1 - r} \\
+\text{error of a difference} &= \text{SD}\sqrt{2(1 - r)}
+\end{aligned}
+$$
+
+The 2 stands for the two scores, each with an error of its own. Independent errors add as squares, so the error of a difference is $\sqrt{2}$ times that of one score. How large must a change be before chance is a poor explanation? This lesson uses the 90% line of a **reliable change**:
+
+$$
+\text{line} = z \cdot \text{SD}\sqrt{2(1 - r)}, \qquad z = z_{0.95} = 1.645
+$$
+
+Here $z_{0.95}$ is the point of the bell curve that has 0.95 of it below, as in [Lesson 7](../u02_perception/l07_concept_attention_bottlenecks.qmd#c4-watch). If the errors follow a bell curve, 5% of unchanged people have a larger fall than this line, and 5% a larger rise.
+
+An invented test has a spread of $\text{SD} = 2.5$ points and a reliability of $r = 0.8$:
+
+$$
+\begin{aligned}
+\text{error of one score} &= 2.5\sqrt{0.2} \approx 1.12 \\
+\text{error of a difference} &= 2.5\sqrt{0.4} \approx 1.58 \\
+\text{line} &= 1.645 \cdot 2.5\sqrt{0.4} \approx 2.60
+\end{aligned}
+$$
+
+An invented person is seen twice. A fall of 2 points is within chance. A fall of 3 is not. But "within chance" is not "no decline": a fall under the line does not show a decline, nor that there is none.
+
+Real retests agree. They used the Mini-Mental State Examination. That test goes from 0 to 30, and lower is worse [supported]{.evidence key="c47"} ([README of the dataset of the next section](https://raw.githubusercontent.com/OpenNeuroDatasets/ds004504/1.0.9/README)). In 119 healthy people of 75 and over, tested every 18 months, a change of 2 to 4 points of the test was needed. Smaller changes may come from measurement error, regression to the mean or practice [supported]{.evidence key="c45"} ([Measuring cognitive change in older adults](https://doi.org/10.1136/jnnp.2006.109074)). In 197 healthy volunteers tested yearly the line was 3 points [supported]{.evidence key="c46"} ([reliable change indices in healthy older adults](https://doi.org/10.1002/gps.4539)).
+
+Two of those reasons have a direction:
+
+- **Practice** usually pushes a second visit up, so it does not explain a fall.
+- **Regression to the mean** pulls a high first score down, so it can explain one. Among people picked for a high score, the error of that score was on average a lucky one, and the next error need not be.
+
+For the mean difference of a group of $n$ people, divide the line by $\sqrt{n}$: in a mean, the errors of different people partly cancel. So a group's mean can show a change that is too small to read in one person.
+
+Run [Step 3 of the lab](l23_lab_neurodegeneration_prion.md#step-3-two-visits-and-a-thousand-of-them) now; predict its (a) first.
+
+### Groups that overlap {#c4-groups}
+
+Another 88 people, not the carriers of section 1. They were seen at one hospital's department of neurology [supported]{.evidence key="c48"} ([README of the dataset](https://raw.githubusercontent.com/OpenNeuroDatasets/ds004504/1.0.9/README)), and each took the Mini-Mental State Examination of the last section, with its scores from 0 to 30. The table is part of [A dataset of EEG recordings from Alzheimer's disease, frontotemporal dementia and healthy subjects](https://openneuro.org/datasets/ds004504/versions/1.0.9), by Miltiadous and others (CC0).
+
+One group is new. In **frontotemporal dementia** behavior or language changes first, and memory later. Most diagnoses come between 45 and 65, and its proteins build up in the frontal and temporal lobes [established]{.evidence key="c42"} ([NHS](https://www.nhs.uk/conditions/frontotemporal-dementia/)). The protein is tau or TDP-43 [established]{.evidence key="c43"} ([a review of its proteins](https://doi.org/10.3390/cells15050470)).
+
+| Group | People | Scores | Mean |
+|---|--:|:-:|--:|
+| **Alzheimer's disease** | 36 | 4 to 23 | 17.75 |
+| **Frontotemporal dementia** | 23 | 18 to 27 | 22.17 |
+| **Healthy** | 29 | 30 to 30 | 30.00 |
+
+The means differ. Does a score then tell which disease a person has?
+
+![The scores of the 88 people, by group. Each dot is a person; dots with the same score stand side by side in a small block.](assets/l23_scores.svg){#fig-l23-scores width="100%" fig-alt="Three rows of dots along a score from 0 to 31; people with the same score form a small block, up to three dots wide. Alzheimer's disease, in blue: most dots lie between 14 and 23, and three lower, at 4, 6 and 9. Frontotemporal dementia, in orange: from 18 to 27. Healthy, in green: one tall block at 30, with all 29 people. A dashed gray line marks 24: all the blue dots are to its left, the orange ones on both sides and on the line, and the green ones to its right."}
+
+Look at the blue and the orange dots of @fig-l23-scores. Both groups of patients reach the band from 18 to 23. In it lie 23 of the people with Alzheimer's disease and 14 of those with frontotemporal dementia. **A mean describes a group; a score in the shared band names no disease.**
+
+The dashed line of @fig-l23-scores is the line of section 1, at 24; the people of the block that it crosses scored exactly 24. [Exercise 2 of the lab](l23_lab_neurodegeneration_prion.md#exercise-2-a-line-through-them) tests it on these people. [Lesson 11](../u03_memory_language/l11_concept_language_aphasia_dyslexia.qmd#c4-line) drew such a line through the reading scores of children. Such a line is chosen. What it catches and what it misses is counted in the groups one has. These are patients of one department of neurology and healthy people, not the people walking into a clinic.
+
+## 5. Two episodes
+
+### Two episodes, four lines {#c6-screen}
+
+*Read later.*
+
+You do not need the episodes of *Perception*. In some of these lines a true fact is followed by a step too far. The verdicts are those of [section 3](#c3-treat).
+
+**1. What kuru is** (*Shiver*). A man says that he has kuru. Daniel calls it "a prion disease, like mad cow", untreatable, fatal, got from eating human flesh [fictional]{.evidence key="c51"} ([transcript of Shiver](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e03)).
+
+*Too strong* as a line about prion disease, by one word: "untreatable". "No cure" would fit Creutzfeldt-Jakob disease, a prion disease too, whose symptoms can still be treated. The rest, "fatal" included, fits, as section 2 showed.
+
+Whose flesh? In the scene it is that of a warrior of the Fore killed in battle [fictional]{.evidence key="c52"} ([the same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e03)). In the record it is that of relatives, at mourning rituals [established]{.evidence key="c26"} ([Kuru, the First Human Prion Disease](https://doi.org/10.3390/v11030232)).
+
+**2. How one knows** (*Shiver*). Two sentences: "It can take decades to incubate", and "The only way to know for sure is an autopsy" [fictional]{.evidence key="c53"} ([the same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e03)).
+
+The first *fits the evidence*: in section 2 an incubation could exceed 50 years. The second, as a line about prion disease, is *too strong*. What fits is narrower: "For Creutzfeldt-Jakob disease, only brain tissue confirms it, by a biopsy or, more often, after death; a test of the fluid finds the seeding activity in most patients while they live." For kuru our sources do not say. The sources of the sentence, part by part:
+
+- the confirmation by tissue [established]{.evidence key="c22"} ([NHS](https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/diagnosis/));
+- the tests of the living, a scan and the fluid [established]{.evidence key="c23"} ([the same page](https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/diagnosis/));
+- the seeding activity, that is, whether the fluid makes the normal protein misfold in the laboratory [supported]{.evidence key="c24"} ([a study of three such tests](https://doi.org/10.1002/ana.78162)).
+
+The man turns out to have Lyme disease with encephalitis, not kuru.
+
+**3. One concussion** (*Shiver*). The closing words: "A single concussion can have long-term effects that show up decades later as major diseases like Parkinson's" [fictional]{.evidence key="c54"} ([the same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e03)).
+
+*Too strong.* What fits is an association, and a contested one. Some studies, mostly case-control, link a concussion to a higher chance of the disease, with an odds ratio of 1.57 [contested]{.evidence key="c50"} ([Head injury and risk of Parkinson disease](https://doi.org/10.1002/mds.25458)). A case-control study compares people who have the disease with people who do not, and looks back. An odds ratio compares odds, not risks: here they are about one and a half times as high. A 2018 meta-analysis finds no evidence of a raised risk after traumatic brain injury, and later ones find an association again [contested]{.evidence key="c67"} ([the 2018 one](https://doi.org/10.1186/s12883-018-1187-0), [a later one](https://doi.org/10.3390/life14010032)).
+
+**4. The woman who saw a mobster** (*Dirty*). A woman with Alzheimer's disease says that she has found a mobster whom the FBI has sought for 20 years. Daniel will not look into it. His father says that he wrote her off as a crazy old lady, and tells him to go and look [fictional]{.evidence key="c56"} ([transcript of Dirty](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e10)). The sentence to judge: "Her account can be right although she has Alzheimer's disease."
+
+*Fits the evidence.* A report is weighed by what supports it, not by its author's diagnosis. And old memories can be kept better than recent ones ([Lesson 10](../u03_memory_language/l10_concept_amnesia_confabulation.qmd#c2-gradient)). The episode never says whether she was right.
+
+## To read later {#to-read-later}
+
+**Capstone: say which measurement your claim is about.** For any claim about a brain disease, write down:
+
+- which of the three it is: degeneration, decline or dementia;
+- which measurement would show it.
+
+**For your dossier.** Two questions of this lesson are open, and each has sources that disagree:
+
+- "Does the pathology spread as a prion does?" Compare [the review that presents the prion model of tau](https://doi.org/10.3389/fmolb.2021.671458) with [its critic](https://doi.org/10.1186/s40478-017-0488-7), and read [the review on alpha-synuclein](https://doi.org/10.1186/alzrt151).
+- "What does the difference between 1.21 and 1.66 mean to a person?" Compare [the authors of the trial](https://doi.org/10.1056/nejmoa2212948) with [the review of 17 trials](https://doi.org/10.1002/14651858.cd016297).
+
+## Common errors {#common-errors}
+
+- **"A thousand times the dose makes it start a thousand times sooner."** Not in the model of section 2. A thousand times the seed brings the signs forward by about ten doublings: with a rate of 1, from 29.9 years to 19.9.
+- **"She crossed the line later, so her degeneration is slower."** A and B of section 1 lose the same and cross 2 years apart. A later crossing can come from a higher start.
+
+## Exercises
+
+- **Analyze a report of a failing memory:** [Exercise 1 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-1-basic), five reports; [Exercise 2 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-2-intermediate), one syndrome, two diseases; and [Exercise 9 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-9-advanced), the case file: a few months.
+- **Compute with the copy model:** [Exercise 3 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-3-basic), another protein; [Exercise 4 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-4-intermediate), slower, and with more; [Exercise 10 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-10-advanced), lowering the protein; and [Step 1 of the lab](l23_lab_neurodegeneration_prion.md#step-1-how-long-is-it-silent).
+- **Compute with the reserve model:** [Exercise 5 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-5-basic), two more lives; [Exercise 6 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-6-intermediate), the same year, another disease; and [Step 2 of the lab](l23_lab_neurodegeneration_prion.md#step-2-a-reserve-and-a-line).
+- **Evaluate a measured decline:** [Exercise 7 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-7-basic), a fall of three points; [Exercise 8 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-8-intermediate), two diseases, one scale; [Exercise 9 of the exercise page](l23_exercises_neurodegeneration_prion.qmd#exercise-9-advanced), the case file; [Step 3 of the lab](l23_lab_neurodegeneration_prion.md#step-3-two-visits-and-a-thousand-of-them); [Exercise 1 of the lab](l23_lab_neurodegeneration_prion.md#exercise-1-eighty-eight-people), eighty-eight people; and [Exercise 2 of the lab](l23_lab_neurodegeneration_prion.md#exercise-2-a-line-through-them), a line through them.
+- **Evaluate a claim about a degenerative or prion disease:** Exercises 1, 2, 4, 6, 8, 9 and 10 of the exercise page, and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Degeneration** | neurons are lost progressively | shown in tissue or by a marker |
+| **Cognitive decline** | one person's scores fall | shown by repeated testing |
+| **Dementia** | memory, thinking and daily activities are affected | a syndrome: what the person can no longer do alone because of memory or thinking |
+| **Mild cognitive impairment** | more trouble than others of the same age | daily activities still done alone: decline without dementia |
+| **Reserve, the line of daily life** | the same loss, another start | $\text{start}-\text{loss}\cdot t$; dementia begins in the first whole year under $L$ |
+| **Misfolded protein, aggregate** | plaques, tangles, Lewy bodies, prion protein | a deposit is not yet a cause |
+| **Seed, copy rate** | every copy makes copies | $s(1+c)^t$ units after $t$ years |
+| **Silent time** | a seed under the line, a rate over 0 | $\frac{\ln(N/s)}{\ln(1+c)}$ years |
+| **A seed $k$ times larger** | still under the line | $\frac{\ln k}{\ln(1+c)}$ years earlier, whatever the line |
+| **Prion disease** | PrP-Sc binds PrP-C and promotes its transformation | sporadic, inherited or acquired |
+| **Kuru** | acquired at mourning rituals | an incubation can exceed 50 years |
+| **Prion-like spread** | tau, alpha-synuclein | contested: an order is not yet a mechanism |
+| **Alzheimer's disease** | first lapses of recent memory | plaques and tangles; in the inherited form, markers change years before the dementia |
+| **Parkinson's disease beyond movement** | smell, sleep, mood, thinking | dementia before the motor signs or within a year of them: dementia with Lewy bodies |
+| **Reliable change** | two visits of one person | 90% line: $1.645\,\text{SD}\sqrt{2(1-r)}$; for the mean of $n$ people, divided by $\sqrt{n}$ |
+| **Overlapping groups** | a score that both groups reach | it names no disease; a line through them is chosen |
+
+## Key points {#key-points}
+
+- Degeneration, decline and dementia are three claims with three kinds of evidence: cells lost, scores that fall over time, daily activities a person can no longer do alone because of memory or thinking. Dementia is a syndrome, not a disease; more trouble than one's age-mates, with daily life still one's own, is mild cognitive impairment.
+- In the copy model each misfolded unit makes the normal protein take its shape, so the number multiplies and the silent time goes with the logarithm of the dose: a thousandfold seed brings the signs forward by about ten doublings, and halving the copy rate lengthens the silence by less than double.
+- The same yearly loss can cross the line of daily life years apart in two people who started at different heights: pathology in the brain and dementia in the life are two measurements, and more education went with less dementia, not with less pathology at death.
+- Read a fall between two visits against the error of a difference and the practice of a second visit; read a line through groups against the groups themselves, since a score in the band that both groups of patients reach names no disease.
+- A prion disease is carried by a protein with no genes of its own and comes sporadically, by inheritance or from outside; Creutzfeldt-Jakob disease has no cure; kuru, always fatal, came from mourning rituals in which dead relatives were eaten, and could stay silent over 50 years.
+- A treatment can reduce the protein and still change the course only a little, how little being disputed: read the change against the group that got none, against the harms, and against what a point of the scale means.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Dementia:** [Dementia](https://www.who.int/news-room/fact-sheets/detail/dementia), the fact sheet of the World Health Organization.
+- **The prion protein:** [Prion disease](https://medlineplus.gov/genetics/condition/prion-disease/), MedlinePlus Genetics on its forms and its gene.
+- **Kuru:** [Kuru, the First Human Prion Disease](https://doi.org/10.3390/v11030232), a review.
+- **The trial:** [Lecanemab in Early Alzheimer's Disease](https://doi.org/10.1056/nejmoa2212948).
+- **A reliable change:** [Measuring cognitive change in older adults](https://doi.org/10.1136/jnnp.2006.109074), on the test of section 4.

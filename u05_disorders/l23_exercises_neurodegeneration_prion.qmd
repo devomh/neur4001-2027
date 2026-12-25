@@ -1,0 +1,679 @@
+---
+title: "Neurodegeneration and Prion Disease: exercises"
+unit: "V"
+lesson: 23
+type: exercises
+tags: [dementia, mild-cognitive-impairment, alzheimers-disease, parkinsons-disease, prion-disease, reliable-change]
+difficulty: introductory
+---
+
+# Neurodegeneration and Prion Disease: exercises
+
+> **Concept page:** [Neurodegeneration and Prion Disease: Copies, a Reserve and a Line](l23_concept_neurodegeneration_prion.qmd). Read it first.
+
+Do the exercises by hand, with a calculator that has $\ln$, and try each one before you open its solution. The two models and every person with a name or a letter are invented. The man of Exercise 9 is real and has no name here, and the trial of Exercise 10 is real too. Nothing here is a diagnosis or advice about a treatment.
+
+**Copies** ([section 2 of the concept page](l23_concept_neurodegeneration_prion.qmd#c2-copies)). The **seed** $s$ is the number of misfolded units at the start. The **copy rate** $c$ is how many new units each of them makes in a year. After $t$ years there are
+
+$$
+s(1 + c)^{t}
+$$
+
+units, and signs begin when that number reaches the **line** $N$. The years until then are the **silent time**, with natural logarithms:
+
+$$
+t^{*} = \frac{\ln(N/s)}{\ln(1 + c)}
+$$
+
+Multiply the seed by $k$, with the larger seed still under the line, and the silent time gets shorter by $\frac{\ln k}{\ln(1 + c)}$ years, whatever the line. The line of the concept page is 1000000000 units. The exercises give their own.
+
+**Reserve** ([section 1 of the concept page](l23_concept_neurodegeneration_prion.qmd#c1-reserve)). The **ability** of a person is counted in points, up to 30:
+
+$$
+\text{ability} = \text{start} - \text{loss} \cdot \text{years}
+$$
+
+Dementia begins in the first whole year in which the ability is **under** the line $L$. Exactly at the line is not under it. The concept page has $L = 24$. The exercises give their own.
+
+**Two visits** ([section 4 of the concept page](l23_concept_neurodegeneration_prion.qmd#c4-change)). The scores of healthy people have a spread $\text{SD}$, and the test has a reliability $r$:
+
+$$
+\text{error of one score} = \text{SD}\sqrt{1 - r}
+\qquad
+\text{error of a difference} = \text{SD}\sqrt{2(1 - r)}
+$$
+
+The 90% line of a reliable change is $z = 1.645$ times the error of a difference. For the mean change of $n$ people, divide that line by $\sqrt{n}$.
+
+Give silent times, errors, lines of change and means with two decimals. Counts, abilities and scores are whole.
+
+Some exercises ask you to judge a sentence, with three verdicts:
+
+- **Fits the evidence:** the claim says no more than the evidence shows.
+- **Too strong:** the evidence supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can".
+- **Not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *established* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Three words
+
+#### Exercise 1 (Basic)
+
+**Five reports.** All five are invented.
+
+- **A.** A brain examined after death has plaques, tangles and many neurons lost in the hippocampus. The woman lived alone and worked to her last year.
+- **B.** Ravi, 71, scored 28 three years ago and 21 today on the same test. He needs help with his bank and his pills.
+- **C.** Mira, 68, scored 29 and 24 two years apart. The second score is under the scores of people her age. She runs her house and her accounts.
+- **D.** A scan is read as shrinkage of the temporal lobes in a man of 60 with no complaint.
+- **E.** Tom, 80, forgets names and finds them later. His one score matches people of his age.
+
+**(a)** For each report, which of these fits, as far as told: a degeneration, a cognitive decline, mild cognitive impairment, dementia, or usual ageing? More than one can fit.
+
+**(b)** What evidence on the other claims is missing in A and in D?
+
+**(c)** Judge: "A's brain had plaques, so she had dementia."
+
+::: {.solucion}
+**Answer:** (a) A: a degeneration only; B: a decline, and dementia; C: a decline, and mild cognitive impairment; D: a degeneration, as far as told; E: usual ageing, with no decline shown; (b) A: her scores over time; D: what he can do alone, and his scores over time; (c) not supported.
+
+**(a)** Ask of each report which kind of evidence it holds ([section 1 of the concept page](l23_concept_neurodegeneration_prion.qmd#c1-words)): tissue or a marker, repeated scores, or daily life.
+
+| Report | What it holds | What fits, as far as told |
+|--|------|------|
+| A | tissue: plaques, tangles, neurons lost | a degeneration only |
+| B | two scores, 28 and 21, and help with bank and pills | a decline, and dementia |
+| C | two scores, 29 and 24, and a daily life without help | a decline, and mild cognitive impairment |
+| D | a marker: shrinkage on a scan | a degeneration |
+| E | one score like that of his age-mates | usual ageing |
+
+B and C both have a fall between two scores. Daily life separates them: Ravi needs help, and Mira does not. For E no decline is shown: one score is not a fall, and his matches the scores of his age-mates.
+
+**(b)** For A nobody tells us her scores over time, so we cannot say whether her thinking had declined. For D we do not know what he can do alone, and there is no score at all. A decline needs a first score and a second one.
+
+**(c)** **Not supported.** What we know of her life goes against it: she lived alone and worked to her last year. Plaques are a finding in tissue, and dementia shows in daily life.
+
+Others are like her. Almost all older people have some pathology in the brain at death, and not all of them died with dementia [supported]{.evidence key="c06"} ([a study of 872 brain donors](https://doi.org/10.1093/brain/awq185)). There does not appear to be a direct relationship between how much pathology a brain has and the clinical signs of it [supported]{.evidence key="c07"} ([a review of cognitive reserve](https://doi.org/10.1017/s1355617702813248)).
+:::
+
+#### Exercise 2 (Intermediate)
+
+**One syndrome, two diseases.** Both people are invented.
+
+- **Lena,** 74, has forgotten conversations for two years, then names and places. She needs help with her pills. Her sister had the same at 76.
+- **Omar,** 63, has in four months become unsteady, jerky and so confused that he cannot dress himself. He has no family history of it.
+
+**(a)** Give the four levels for each, as far as told: the symptoms and signs, the *syndrome* (the picture they make together), the *etiology* (the disease, with its way of arising) and the *mechanism* (how it does its harm). Where do the two part, and where are they the same?
+
+**(b)** What makes the speed of Omar's course the key fact?
+
+**(c)** Judge each sentence:
+
+- **(1)** "Lena's disease is inherited, since her sister had it."
+- **(2)** "Both have dementia, so both have the same disease."
+
+::: {.solucion}
+**Answer:** (a) the same syndrome, dementia, which in Omar is rapidly progressive; they part at etiology and mechanism; (b) months, not years: prion disease is worth considering, and the treatable imitators worth excluding; (c) (1) too strong; (2) not supported.
+
+**(a)**
+
+| Level | Lena | Omar |
+|---|---|---|
+| Symptoms and signs | conversations, names and places forgotten, over two years | unsteady, jerky, confused, in four months |
+| Syndrome | dementia | dementia, rapidly progressive |
+| Etiology | probably Alzheimer's disease, for a doctor to say | not known; prion disease is among the possibilities |
+| Mechanism | amyloid plaques and tau tangles | if it is a prion disease, a protein that templates itself |
+
+- **The same syndrome.** Dementia is a condition that affects memory, thinking and the ability to perform daily activities [established]{.evidence key="c01"} ([World Health Organization](https://www.who.int/news-room/fact-sheets/detail/dementia)). Lena needs help with her pills, and Omar cannot dress himself.
+- **Lena's etiology.** Lapses of memory, such as forgetting recent conversations and the names of places, are the main symptom of early Alzheimer's disease [established]{.evidence key="c31"} ([NHS](https://www.nhs.uk/conditions/alzheimers-disease/symptoms/)).
+- **Lena's mechanism, if it is that disease.** The amyloid beta peptide builds up into plaques, and this may lead to the death of nerve cells [established]{.evidence key="c10"} ([MedlinePlus](https://medlineplus.gov/genetics/condition/alzheimer-disease/)). The plaques are outside the cells. The tangles, mostly of the tau protein, are inside neurons [established]{.evidence key="c11"} ([a review of tau](https://doi.org/10.3389/fmolb.2021.671458)).
+- **Omar's mechanism, if it is a prion disease.** The misfolded prion protein binds the normal one and promotes its change into the misfolded shape. The clumps damage or destroy neurons [established]{.evidence key="c17"} ([MedlinePlus](https://medlineplus.gov/genetics/condition/prion-disease/)).
+
+They part at etiology and mechanism. The word "dementia" fits both, and it does not tell the two diseases apart.
+
+**(b)** Lena's story runs over years, and Omar's over months. Such a speed makes prion disease worth considering: most people with Creutzfeldt-Jakob disease, a prion disease, die within a year of the first symptoms [established]{.evidence key="c21"} ([NHS](https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/)). Some imitators of a fast degeneration can be treated, so they are worth excluding too. Lesson 24 is about them.
+
+**(c)**
+
+- **(1) Too strong.** Rewritten: "She may have inherited a higher risk." The form that begins late in life does not clearly run in families, though clusters of cases have been reported in some. And a person who inherits a higher risk has not inherited the disease itself [established]{.evidence key="c33"} ([MedlinePlus](https://medlineplus.gov/genetics/condition/alzheimer-disease/)). One sister with the same disease does not show a dominant gene.
+- **(2) Not supported.** Dementia is a syndrome with many etiologies. Alzheimer's disease is the most common form and may contribute to 60-70% of the cases [established]{.evidence key="c02"} ([World Health Organization](https://www.who.int/news-room/fact-sheets/detail/dementia)), which leaves room for others. The same syndrome does not show the same disease.
+:::
+
+## Copies
+
+#### Exercise 3 (Basic)
+
+**Another protein.** In an invented protein, each misfolded unit makes 2 new ones a year, so $c = 2$. Signs begin at a line of $N = 1000000$ units.
+
+**(a)** From one seed, how many units are there after 3 years, and after 6?
+
+**(b)** How long is the silent time from one seed?
+
+**(c)** How long is it from 100 seeds, and how many years earlier do the signs begin than from one?
+
+::: {.solucion}
+**Answer:** (a) $27$ units and $729$ units; (b) $12.58$ years; (c) $8.38$ years, which is $4.19$ years earlier ($4.20$, from the two rounded times, is right too).
+
+**(a)** Each unit stays and makes 2 new ones, so the number is multiplied by $1 + 2 = 3$ every year.
+
+$$
+\begin{aligned}
+1 \cdot (1 + 2)^{3} &= 3^{3} \\
+&= 27
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+1 \cdot (1 + 2)^{6} &= 3^{6} \\
+&= 729
+\end{aligned}
+$$
+
+**(b)** Put $N = 1000000$, $s = 1$ and $c = 2$ in the formula of the silent time.
+
+$$
+\begin{aligned}
+t^{*} &= \frac{\ln(1000000/1)}{\ln(1 + 2)} \\[6pt]
+&= \frac{\ln 1000000}{\ln 3} \\[6pt]
+&\approx 12.58
+\end{aligned}
+$$
+
+**(c)** Now $s = 100$, and the rest is the same.
+
+$$
+\begin{aligned}
+t^{*} &= \frac{\ln(1000000/100)}{\ln(1 + 2)} \\[6pt]
+&= \frac{\ln 10000}{\ln 3} \\[6pt]
+&\approx 8.38
+\end{aligned}
+$$
+
+The seed was multiplied by $k = 100$, so the years saved are
+
+$$
+\begin{aligned}
+\frac{\ln 100}{\ln(1 + 2)} &= \frac{\ln 100}{\ln 3} \\[6pt]
+&\approx 4.19
+\end{aligned}
+$$
+
+A hundred times the seed takes away a third of the silent time.
+:::
+
+#### Exercise 4 (Intermediate)
+
+**Slower, and with more.** Take the protein of Exercise 3: a copy rate of 2, and a line of 1000000 units.
+
+**(a)** Its copy rate is halved. How long is the silent time from one seed now, and by what was it multiplied?
+
+**(b)** At the halved rate, which seed, to a whole number, gives the silent time of Exercise 3 (b) back?
+
+**(c)** At the first rate, how many years does a line ten times higher add, from one seed?
+
+**(d)** Judge each sentence, and rewrite what is too strong:
+
+- **(1)** "A dose ten times larger makes the disease start ten times sooner."
+- **(2)** "Halving the copy rate doubles the silent time."
+- **(3)** "Since misfolded alpha-synuclein converts the normal one in a dish, that spread explains Parkinson's disease."
+
+::: {.solucion}
+**Answer:** (a) $19.93$ years, multiplied by $1.58$; (b) $164$ seeds (163, from the rounded 12.58 years, is right too); (c) $2.10$ years; (d) all three are too strong.
+
+**(a)** The halved rate is $c = 1$.
+
+$$
+\begin{aligned}
+\frac{\ln 1000000}{\ln(1 + 1)} &= \frac{\ln 1000000}{\ln 2} \\[6pt]
+&\approx 19.93
+\end{aligned}
+$$
+
+Divide it by the silent time of Exercise 3. The logarithm of the line cancels:
+
+$$
+\begin{aligned}
+\frac{\ln 1000000}{\ln 2} \cdot \frac{\ln 3}{\ln 1000000} &= \frac{\ln 3}{\ln 2} \\[6pt]
+&\approx 1.58
+\end{aligned}
+$$
+
+**(b)** The number doubles every year now, and it must reach the line in the old silent time, which is 12.5754 years with more decimals. So $s \cdot 2^{12.5754}$ has to be the line of 1000000 units, and the seed $s$ is
+
+$$
+\begin{aligned}
+\frac{1000000}{2^{12.5754}} &\approx 164
+\end{aligned}
+$$
+
+**(c)** A line ten times higher puts a 10 inside the logarithm, and $\ln(10N) = \ln 10 + \ln N$. So the years added are the same whatever the first line was:
+
+$$
+\begin{aligned}
+\frac{\ln 10}{\ln(1 + 2)} &= \frac{\ln 10}{\ln 3} \\[6pt]
+&\approx 2.10
+\end{aligned}
+$$
+
+**(d)**
+
+- **(1) Too strong.** Rewritten: "In the model, a dose ten times larger makes it start sooner, by $\frac{\ln 10}{\ln(1 + c)}$ years." Here that is the same $2.10$ years as in (c), out of $12.58$.
+- **(2) Too strong.** Rewritten: "Halving the copy rate lengthens the silent time, by less than double." Here it became $1.58$ times as long. The time is divided by $\ln(1 + c)$, not by $c$.
+- **(3) Too strong.** Rewritten: "For alpha-synuclein the conversion is clear in cells, and it may play a part in Parkinson's disease." The findings in animals and in brains after death, taken to show such a spread in people, have other possible explanations [contested]{.evidence key="c14"} ([a review of alpha-synuclein](https://doi.org/10.1186/alzrt151)). See [section 2 of the concept page](l23_concept_neurodegeneration_prion.qmd#c2-spread).
+:::
+
+## A reserve
+
+#### Exercise 5 (Basic)
+
+**Two more lives.** In the reserve model, two invented people lose 3 points a year. The line is at 22 points. C starts at 29 points, and D at 25.
+
+**(a)** What is the ability of each at years 1 and 2?
+
+**(b)** For each, which is the first whole year under the line?
+
+**(c)** Why is D's answer not year 1?
+
+::: {.solucion}
+**Answer:** (a) C: $26, 23$; D: $22, 19$; (b) C: year $3$; D: year $2$; (c) at year 1 D is exactly at the line, and that is not under it.
+
+**(a)** Take away 3 points for each year that has passed. For C:
+
+$$
+\begin{aligned}
+29 - 3 \cdot 1 &= 26 \\
+29 - 3 \cdot 2 &= 23
+\end{aligned}
+$$
+
+For D:
+
+$$
+\begin{aligned}
+25 - 3 \cdot 1 &= 22 \\
+25 - 3 \cdot 2 &= 19
+\end{aligned}
+$$
+
+**(b)** Compare each ability with 22. C has 23 at year 2, still over the line, so take one more year:
+
+$$
+\begin{aligned}
+29 - 3 \cdot 3 &= 20
+\end{aligned}
+$$
+
+Now $20 < 22$, so C is under the line for the first time at year 3. D is under it at year 2, since $19 < 22$.
+
+**(c)** At year 1 D has 22 points, the line itself. The model counts the first year **under** the line, and $22 < 22$ is false.
+:::
+
+#### Exercise 6 (Intermediate)
+
+**The same year, another disease.** Two more invented people, with a line of 18 points. E starts at 27 points and loses 4 a year. F starts at 22 and loses 2 a year.
+
+**(a)** In which year is each under the line for the first time?
+
+**(b)** What are their abilities at year 5?
+
+**(c)** What would you measure to tell the two degenerations apart?
+
+**(d)** Judge each sentence:
+
+- **(1)** "They crossed in the same year, so their diseases are equally severe."
+- **(2)** "F started lower, so F's degeneration began earlier."
+
+::: {.solucion}
+**Answer:** (a) both in year $3$; (b) E and F: 7, 12 points; (c) repeated scores, and a marker of the loss itself; (d) neither is supported.
+
+**(a)**
+
+| Year | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| E | 27 | 23 | 19 | 15 |
+| F | 22 | 20 | 18 | 16 |
+
+At year 2 F is exactly at the line of 18, which is not under it. At year 3 both are under.
+
+**(b)**
+
+$$
+\begin{aligned}
+27 - 4 \cdot 5 &= 7
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+22 - 2 \cdot 5 &= 12
+\end{aligned}
+$$
+
+**(c)** The rate of loss, not the year of the crossing. Two things can show it:
+
+- **Repeated scores** of each person, read with their error ([section 4 of the concept page](l23_concept_neurodegeneration_prion.qmd#c4-change)).
+- **A marker of the loss itself**, measured more than once ([section 1 of the concept page](l23_concept_neurodegeneration_prion.qmd#c1-silent)).
+
+**(d)**
+
+- **(1) Not supported.** E loses twice as much each year as F, and by year 5 they are at 7 and 12. The year of the crossing mixes the start and the loss, so it cannot stand for the loss alone.
+- **(2) Not supported.** A lower start may be where F always was. Nothing in the report dates the beginning of a degeneration.
+:::
+
+## A decline measured
+
+#### Exercise 7 (Basic)
+
+**A fall of three points.** On an invented test, the scores of healthy people have a spread of $\text{SD} = 3$ points, and the reliability is $r = 0.75$.
+
+**(a)** Compute the error of one score, the error of a difference, and the 90% line of a reliable change.
+
+**(b)** A man falls 3 points between two visits. Does that show a decline?
+
+**(c)** The mean of $n = 100$ patients falls by 1 point. What is the line for a mean of that many people, and what does it say?
+
+::: {.solucion}
+**Answer:** (a) $1.50$, $2.12$ and $3.49$ points; (b) not shown, and a decline is not ruled out either; (c) $0.35$ points: a mean fall of 1 point is beyond chance for the group, although 3 points is not for the man.
+
+**(a)** The error of one score:
+
+$$
+\begin{aligned}
+3\sqrt{1 - 0.75} &= 3\sqrt{0.25} \\
+&= 1.50
+\end{aligned}
+$$
+
+A difference carries the error of both scores, so there is a 2 under the root:
+
+$$
+\begin{aligned}
+3\sqrt{2(1 - 0.75)} &= 3\sqrt{0.5} \\
+&\approx 2.12
+\end{aligned}
+$$
+
+The line is 1.645 times the error of a difference:
+
+$$
+\begin{aligned}
+1.645 \cdot 3\sqrt{0.5} &\approx 3.49
+\end{aligned}
+$$
+
+**(b)** It is not shown. His fall of 3 points is under the line of 3.49, so chance alone could give it. But a decline is not ruled out either. Practice usually raises a second score, so it may have hidden part of a fall ([section 4 of the concept page](l23_concept_neurodegeneration_prion.qmd#c4-change)).
+
+**(c)** Divide the line by $\sqrt{100} = 10$:
+
+$$
+\begin{aligned}
+\frac{1.645 \cdot 3\sqrt{0.5}}{\sqrt{100}} &\approx 0.35
+\end{aligned}
+$$
+
+The mean fall of 1 point is over 0.35, so it is beyond chance for a group of this size. It does not say which of the 100 patients declined.
+:::
+
+::: {.error-comun}
+**Incorrect:** "The error of a score is 1.50, so the man's line is 1.645 times 1.50, and his 3 points are over it."
+
+He was tested twice, and both scores carry an error. The line needs the error of the **difference**, 2.12. With it the line is 3.49, and his 3 points are under it.
+:::
+
+#### Exercise 8 (Intermediate)
+
+**Two diseases, one scale.** All twelve people are invented. The test goes from 0 to 30, and higher is better.
+
+| Disease | Scores |
+|---|---|
+| X | 16, 18, 20, 21, 23, 25 |
+| Y | 19, 22, 24, 26, 27, 29 |
+
+**(a)** With a line of 24, how many people of each group are under it?
+
+**(b)** Which band of scores do both groups reach?
+
+**(c)** What are the two means?
+
+**(d)** Judge each sentence:
+
+- **(1)** "The means differ, so the test tells X from Y."
+- **(2)** "A person scoring 23 probably has X."
+- **(3)** "Raise the line to 26 and the test catches every patient."
+
+::: {.solucion}
+**Answer:** (a) $5$ of X and $2$ of Y; (b) 19 to 25; (c) $20.50$ for X and $24.50$ for Y; (d) all three are too strong.
+
+**(a)** Under 24 are 16, 18, 20, 21 and 23 in X, and 19 and 22 in Y. The person of Y with exactly 24 is not under the line.
+
+**(b)** The band starts at the lowest score of Y, 19, and ends at the highest score of X, 25.
+
+**(c)** For X, and then for Y:
+
+$$
+\begin{aligned}
+\frac{16 + 18 + 20 + 21 + 23 + 25}{6} &= \frac{123}{6} \\[6pt]
+&= 20.50
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{19 + 22 + 24 + 26 + 27 + 29}{6} &= \frac{147}{6} \\[6pt]
+&= 24.50
+\end{aligned}
+$$
+
+**(d)**
+
+- **(1) Too strong.** Rewritten: "The group means differ by 4.00 points." That does not separate the people: the scores of the two groups overlap from 19 to 25.
+- **(2) Too strong.** Rewritten: "A person scoring 23 can have X." The score is in the band that both groups reach. And nothing here says how common X and Y are among the people who take the test, the base rate of [section 5 of the concept page of Lesson 18](../u04_emotion_behavior/l18_concept_obsessions_compulsions_habits.qmd#c5-score).
+- **(3) Too strong.** Rewritten: "It catches more of them." Under 26 are 9 of the twelve, instead of 7 under 24. The other three, with 26, 27 and 29, are still missed. And nobody counted the healthy people whom the higher line would catch.
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**A few months.** This is a published case, retold and shortened from [a case report](https://doi.org/10.1080/19336896.2026.2729488) by Hulej and others (2026), CC BY-NC. The title of the report gives the answer away, so open it last.
+
+A man of 63, with no neurological disease in his family, speaks ever less clearly, and other muscles of the mouth and throat give him trouble too. His doctors suspect a disease of the neuromuscular junction, the synapse between nerve and muscle ([section 3 of the concept page of Lesson 2](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c3-fault)). The medicine for it does not help [supported]{.evidence key="c57"} ([the case report](https://doi.org/10.1080/19336896.2026.2729488)).
+
+**(1)** What is wrong? Commit to one hypothesis in writing, and say what would change it:
+
+- **(i)** a disease of that junction
+- **(ii)** an immune disease of the brain
+- **(iii)** a degeneration that templates itself: a misfolded protein turns the normal one into its own shape
+
+Then open the four results one at a time. After each of the first three, decide which hypotheses it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: more signs"}
+He becomes unsteady, more on the right. His movements are jerky, and he is stiff in places. His thinking and his behavior change ([the same report](https://doi.org/10.1080/19336896.2026.2729488)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks against (i): a disease of the junction between nerve and muscle does not touch thinking.
+
+It speaks for (ii) and for (iii). Both can reach many parts of the brain.
+:::
+
+::: {.solucion title="Result 2: a long search"}
+A work-up for immune, infectious, metabolic and neuromuscular causes finds nothing, and steroids do not help. Two marks that doctors look for in prion disease are missing: the sharp waves in the EEG, and the usual protein in the fluid around the brain. His gene *PRNP* has no disease-causing variant [supported]{.evidence key="c58"} ([the same report](https://doi.org/10.1080/19336896.2026.2729488)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It speaks against (ii): the search finds no immune cause, and steroids, which calm the immune system, do not help.
+
+The two missing marks weaken (iii) a little, without excluding it. The authors write that a fast course, no support for another diagnosis, a typical MRI and a positive seeding test should raise prion disease even when the usual marks do not settle it [supported]{.evidence key="c60"} ([the same report](https://doi.org/10.1080/19336896.2026.2729488)). So the next result matters.
+:::
+
+::: {.solucion title="Result 3: a scan and a seeding test"}
+The MRI shows bright cortex and bright basal ganglia. The seeding test of the fluid, which looks for a protein that makes others misfold, is positive [supported]{.evidence key="c59"} ([the same report](https://doi.org/10.1080/19336896.2026.2729488)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks for (iii). An MRI scan can show abnormalities particular to Creutzfeldt-Jakob disease [established]{.evidence key="c23"} ([NHS](https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/diagnosis/)). Tests of prion seeding in the fluid have advanced the diagnosis of prion diseases before death [supported]{.evidence key="c24"} ([a study of such a test](https://doi.org/10.1002/ana.78162)).
+:::
+
+::: {.solucion title="Result 4: the end of the case"}
+He dies 3 to 4 months after the first symptom. His brain has sponge-like holes, lost neurons and deposits of abnormal prion protein ([the same report](https://doi.org/10.1080/19336896.2026.2729488)).
+
+Question 3 asks what this result adds.
+:::
+
+::: {.solucion title="Questions 2 to 5: open them after the results"}
+**(2)** Give the four levels: symptoms and signs, syndrome, etiology, mechanism. Which way did the disease come: sporadic, inherited or acquired?
+
+**(3)** What did the autopsy add?
+
+**(4)** Suppose two visits some weeks apart showed a fall of ten points. Why would that not be this case's hard part?
+
+**(5)** Judge each sentence:
+
+- **(a)** "The negative EEG and protein made prion disease unlikely."
+- **(b)** "The positive seeding test proves it."
+- **(c)** "A dementia that kills within months must be a prion disease."
+:::
+
+::: {.solucion}
+**Answer:** (1) open: the first story does not settle it, and the results speak for (iii); (2) a rapidly progressive dementia, from Creutzfeldt-Jakob disease, sporadic by the article's diagnosis; (3) confirmation; (4) such a fall is over the line at once, and the work was to find the cause; (5) all three are too strong.
+
+**(1)** Your first choice is not what counts here. What counts is that you said what would change it, and that you changed it when the results asked for it.
+
+**(2)**
+
+| Level | In this case |
+|---|---|
+| Symptoms and signs | unclear speech, unsteadiness, jerks, stiffness in places, changed thinking and behavior |
+| Syndrome | a rapidly progressive dementia |
+| Etiology | Creutzfeldt-Jakob disease, a prion disease, sporadic |
+| Mechanism | the misfolded prion protein templates the normal one; neurons are lost and holes are left |
+
+*Sporadic* is the article's diagnosis. Two facts fit it: he has no family history and no disease-causing variant of *PRNP*, so nothing points to the inherited way. An exposure, which would point to the acquired way, is not mentioned.
+
+**(3)** Confirmation. The scan and the seeding test pointed to prion disease while he was alive. But the only way to confirm Creutzfeldt-Jakob disease is to examine brain tissue [established]{.evidence key="c22"} ([NHS](https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/diagnosis/)).
+
+**(4)** Ten points are over the line of Exercise 7 and over the one in [section 4 of the concept page](l23_concept_neurodegeneration_prion.qmd#c4-change), so a decline would be shown at once. But a fall names no cause. The hard part was to find the cause, and to exclude the ones that could be treated.
+
+**(5)**
+
+- **(a) Too strong.** Rewritten: "They made it a little less likely." Both marks can be absent in a proven case, and this is one.
+- **(b) Too strong.** Rewritten: "It raises its probability strongly." In one cohort of sporadic and inherited prion disease, a modified test found 96.6% of the cases, with no false positive among 35 controls. The standard test found 87.1% ([the study of the test](https://doi.org/10.1002/ana.78162)). That is strong evidence, and it is still tissue that confirms.
+- **(c) Too strong.** Rewritten: "A dementia that kills within months can be a prion disease." Some of the treatable imitators of Lesson 24 run fast too. The speed belongs to the syndrome, and it names no single etiology.
+:::
+
+## A medicine against the protein
+
+#### Exercise 10 (Advanced)
+
+**Lowering the protein.** Lecanemab is an antibody against amyloid. A trial compared it with placebo in 1,795 people with early Alzheimer's disease. The score of impairment goes from 0 to 18 points, and **higher is worse**. Over 18 months it rose in both groups [supported]{.evidence key="c35"} ([the trial](https://doi.org/10.1056/nejmoa2212948)):
+
+| Group | Mean rise of the score |
+|---|---|
+| medicine | 1.21 points |
+| placebo | 1.66 points |
+
+With the medicine the amyloid in the brain fell. Reactions to the infusion came in 26.4% of the people who had it, and swelling or effusions on brain imaging in 12.6% [supported]{.evidence key="c36"} ([the same trial](https://doi.org/10.1056/nejmoa2212948)). In the placebo group they came in about 7% and about 2% [supported]{.evidence key="c72"} ([the medicine's label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761269Orig1s001lbl.pdf)).
+
+**(a)** What is the difference between the two rises, and what share of the placebo group's rise is it?
+
+**(b)** In the copy model, a medicine divides the number of units by $k$ and leaves the copy rate alone. How many years does it buy if it is given early, and if it is given late but before the line? What can the model not say?
+
+**(c)** What would you need to know to call the difference meaningful to a person?
+
+**(d)** Judge: "The medicine stops the disease."
+
+**(e)** Judge: "Amyloid fell and the score rose anyway, so amyloid is not the cause."
+
+::: {.solucion}
+**Answer:** (a) $0.45$ points, 27% of the placebo group's rise; (b) $\frac{\ln k}{\ln(1 + c)}$ years, the same early or late, while a unit is left; the model cannot say that earlier is better, and it does not hold the harms; (c) what a point costs in a day, how long the difference lasts, how it weighs against the harms, and in whom it was measured; (d) too strong; (e) not supported.
+
+**(a)**
+
+$$
+\begin{aligned}
+1.66 - 1.21 &= 0.45
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{0.45}{1.66} &\approx 0.27
+\end{aligned}
+$$
+
+**(b)** Call $n$ the number of units on the day of the medicine. Without it, the time left to the line is $\frac{\ln(N/n)}{\ln(1 + c)}$. With it there are $n/k$ units, and the time left is $\frac{\ln(kN/n)}{\ln(1 + c)}$. Since $\ln(kN/n) = \ln k + \ln(N/n)$, the years bought are
+
+$$
+\begin{aligned}
+\frac{\ln(kN/n)}{\ln(1 + c)} - \frac{\ln(N/n)}{\ln(1 + c)} &= \frac{\ln k}{\ln(1 + c)}
+\end{aligned}
+$$
+
+There is no $n$ in the result, so in the model early and late buy the same, as long as the line has not been reached and at least one unit is left.
+
+The model leaves two things out:
+
+- **The cells already lost.** So it cannot say that an earlier treatment is better. That needs a trial.
+- **The harms** of the medicine.
+
+**(c)** At least four things:
+
+- What a point costs in a day: which activities it takes away.
+- How long the difference lasts after the 18 months.
+- How it weighs against the harms, both of which came more often with the medicine than with placebo.
+- In whom it was measured: here, people with *early* Alzheimer's disease.
+
+**(d)** **Too strong.** Rewritten: "The measured decline was slower over 18 months." With the medicine the score still rose, by 1.21 points. How much the difference is worth is disputed:
+
+- The trial's authors write of moderately less decline than with placebo [contested]{.evidence key="c37"} ([the trial](https://doi.org/10.1056/nejmoa2212948)).
+- A later review of 17 trials of antibodies against amyloid calls their effect trivial on cognitive function and dementia severity, and small at best on functional ability [contested]{.evidence key="c66"} ([the Cochrane review](https://doi.org/10.1002/14651858.cd016297)).
+
+See [section 3 of the concept page](l23_concept_neurodegeneration_prion.qmd#c3-treat).
+
+**(e)** **Not supported.** A cause can be real while removing it late helps little, since the harm already done may remain. And the trial compared a medicine with placebo. It was not built to tell what causes the disease.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+The silent time of Exercise 3 (b), divided by the wrong number:
+
+$$
+\begin{aligned}
+t^{*} &= \frac{\ln 1000000}{2} && \text{Incorrect: the logarithm is divided by the rate} \\[6pt]
+&\approx 6.91
+\end{aligned}
+$$
+
+Each unit stays and makes 2 more, so the number is multiplied by $1 + c = 3$ every year. Divide by the logarithm of that multiplier:
+
+$$
+\begin{aligned}
+\frac{\ln 1000000}{\ln(1 + 2)} &= \frac{\ln 1000000}{\ln 3} \\[6pt]
+&\approx 12.58
+\end{aligned}
+$$
+:::
+
+**Copies**
+
+- **A seed at the line or over it.** The formula gives 0 or a negative number. There is no silent time: the line is reached already.
+
+**Reserve**
+
+- **A start already under the line.** The first year under it is year 0, and the function `crosses` of [Step 2 of the lab](l23_lab_neurodegeneration_prion.md#step-2-a-reserve-and-a-line) gives 0.
+- **A loss of 0.** From a start at the line or over it, the line is never crossed.
+- **An ability under 0.** With enough years of loss the model's ability falls under 0. A real score cannot.
+
+**Two visits**
+
+- **A reliability of 1.** The errors are 0 and so is the line: any fall, however small, would count as a decline. No real test allows that.
