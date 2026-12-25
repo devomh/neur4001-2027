@@ -1,0 +1,702 @@
+---
+title: "Infectious and Autoimmune Encephalitis: exercises"
+unit: "V"
+lesson: 24
+type: exercises
+tags: [encephalitis, herpes-simplex, nmda-receptor, autoimmune, diagnostic-tests, lyme-neuroborreliosis]
+difficulty: introductory
+---
+
+# Infectious and Autoimmune Encephalitis: exercises
+
+> **Concept page:** [Infectious and Autoimmune Encephalitis: Cells That Die, Receptors That Return](l24_concept_infectious_autoimmune_encephalitis.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The two models, the costs of a line and every person with a name or an age in Exercises 1 to 8 are invented. The man of Exercise 9 is real and has no name here. Nothing here is a diagnosis or advice about a treatment.
+
+**Four levels** ([section 2 of the concept page](l24_concept_infectious_autoimmune_encephalitis.qmd#c2-herpes)). The **symptoms and signs** are what the person notices and what an examiner finds. The **syndrome** is the picture they make together. The **etiology** is what set it off. The **mechanism** is how it makes the symptoms.
+
+**Spread** ([section 2 of the concept page](l24_concept_infectious_autoimmune_encephalitis.qmd#c2-spread)). $L_0$ is the percent of a region's cells lost on day 0, and $m$ is the number that multiplies the loss each day. If the treatment starts on day $d$, the loss is
+
+$$
+L = L_0 m^{d}
+$$
+
+and at most 100. What is left is $100 - L$. The concept page has $L_0 = 1$ and $m = 2$. The exercises give their own numbers.
+
+**Balance** ([section 3 of the concept page](l24_concept_infectious_autoimmune_encephalitis.qmd#c3-balance)). $R$ is the number of receptors on the cell's surface, in percent of the usual number. Each day the cell puts in $p$ and takes back the share $k$ of those there. Antibodies add a share $x$:
+
+$$
+R_{\text{next}} = R + p - (k + x)R
+\qquad
+R^{*} = \frac{p}{k + x}
+$$
+
+$R^{*}$ is the number at which $R$ settles. While $k + x$ is at most 1, each day leaves the share $1 - k - x$ of the gap to $R^{*}$; the concept page shows why. So, from $R_0$ receptors on day 0, after $n$ days there are
+
+$$
+R_n = R^{*} + (R_0 - R^{*})(1 - k - x)^{n}
+$$
+
+The concept page has $p = 20$ and $k = 0.2$, so $R^{*}$ is 100 without antibodies.
+
+**Test** ([section 4 of the concept page](l24_concept_infectious_autoimmune_encephalitis.qmd#c4-early)). The **sensitivity** $s$ is the share of the ill who test positive. The **specificity** $c$ is the share of the others who test negative. Each result has a ratio:
+
+$$
+\text{ratio of a positive} = \frac{s}{1 - c}
+\qquad
+\text{ratio of a negative} = \frac{1 - s}{c}
+$$
+
+The odds after a result are the odds before, times its ratio. To change a probability $P$ into odds and back:
+
+$$
+\text{odds} = \frac{P}{1 - P}
+\qquad
+P = \frac{\text{odds}}{1 + \text{odds}}
+$$
+
+**Line of treatment** ([section 4 of the concept page](l24_concept_infectious_autoimmune_encephalitis.qmd#c4-line)):
+
+$$
+\text{line} = \frac{\text{cost of the treatment}}{\text{harm it prevents}}
+$$
+
+The cost is paid by all who get the treatment, and the harm is prevented in the ill. Treat while the probability is over the line.
+
+Give receptors and cells in percent, whole when they are whole, else with one decimal. Give a probability after a test in percent with one decimal, and a ratio with two decimals.
+
+Some exercises ask you to judge a sentence, with three verdicts, as in Lesson 3:
+
+- **Fits the evidence:** the claim says no more than the evidence shows.
+- **Too strong:** the evidence supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can".
+- **Not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *established* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## One picture, many causes
+
+#### Exercise 1 (Basic)
+
+**Three people, four levels.** All three are invented.
+
+- **A.** Nora, 24, has a week of headache and fever. Then she goes a week without sleep, sure that God speaks to her on television. She has a seizure, makes chewing movements, and no longer answers. Her spinal fluid holds white cells and antibodies against the NMDA receptor. A scan shows a teratoma of the left ovary, a tumor that can contain several tissues, nervous tissue too.
+- **B.** Hugo, 60, has two days of fever, words that will not come, confusion, and a seizure. The scan is bright in the left temporal lobe. The test for herpes simplex virus in the fluid is positive.
+- **C.** Petra, 45, had a tick bite in June. In August she has a burning back pain at night and a weak left face, and her thinking is clear. The fluid holds white cells, and antibodies against the bacterium Borrelia that were made there.
+
+**(a)** Give the four levels for each person, as far as the text tells them.
+
+**(b)** Who has an encephalitis?
+
+**(c)** Judge each sentence:
+
+1. "Nora has schizophrenia: she hears God."
+2. "The teratoma is Nora's syndrome."
+
+::: {.solucion}
+**Answer:** (a) the table below; (b) A and B; (c) both are not supported.
+
+**(a)** Ask four questions of each text. What does the person notice, and what do others find? What picture do these make together? What set it off? How does that make the symptoms?
+
+| Level | A: Nora | B: Hugo | C: Petra |
+|--|-----|-----|-----|
+| Symptoms and signs | headache, fever, no sleep, a belief that God speaks to her, a seizure, chewing movements, no answer | fever, missing words, confusion, a seizure | burning back pain at night, a weak left face |
+| Syndrome | an encephalitis; its first days looked like a psychosis | an encephalitis | an inflammation of nerve roots with a weak face |
+| Etiology | antibodies against the NMDA receptor, probably set off by the teratoma | herpes simplex virus | the bacterium of Lyme disease |
+| Mechanism | receptors are taken from the surface of neurons | tissue is killed | an inflammation; the text tells no more |
+
+What stands behind three of these cells:
+
+- **Nora's etiology.** Of 577 patients with this disease, 38% had a tumor, and 94% of the tumors were ovarian teratomas [supported]{.evidence key="c21"} ([a study of 577 patients](https://doi.org/10.1016/s1474-4422(12)70310-1)). In an earlier series of 100 patients the teratomas contained nervous tissue, and the 25 examined for NMDA receptors had them [supported]{.evidence key="c25"} ([the series](https://doi.org/10.1016/s1474-4422(08)70224-2)). The text does not prove it for her, so we write "probably".
+- **The two mechanisms.** The antibodies make neurons take the receptors in, and the loss is reversible [established]{.evidence key="c26"} ([a study of the mechanism](https://doi.org/10.1523/jneurosci.0167-10.2010)). In acute herpes simplex encephalitis the inflammation mostly kills tissue [established]{.evidence key="c11"} ([a review](https://doi.org/10.1093/brain/awad419)).
+- **Petra's syndrome.** Painful nerve roots with a weak face, weeks to months after a tick bite, are the typical picture of early Lyme neuroborreliosis [established]{.evidence key="c58"} ([a guideline](https://doi.org/10.3205/000279)).
+
+**(b)** Nora and Hugo. In both, the brain itself works badly, with confusion or no answer, and seizures. Petra's thinking is clear, and what she has fits nerve roots and a nerve of the face.
+
+**(c)**
+
+1. **Not supported.** What she believes is a sign of a psychosis, and a psychosis has many causes ([section 1 of the concept page of Lesson 17](../u04_emotion_behavior/l17_concept_psychosis_hallucinations_belief.qmd#c1-levels)). Here one was found: the antibodies.
+2. **Not supported.** The teratoma belongs to the etiology. Her syndrome is the encephalitis. A virus or a tumor belongs to what set the picture off, not to the picture.
+:::
+
+#### Exercise 2 (Intermediate)
+
+**How much is a clue worth?** A woman of 22, invented, has an encephalitis. It comes from herpes simplex virus or from antibodies against the NMDA receptor. Take these numbers:
+
+| Clue | With herpes simplex | With the antibodies |
+|---|---|---|
+| The scan is normal | 10% | 67% |
+| The EEG is abnormal | 85% | 90% |
+
+With herpes simplex, 0 to 20% of the scans are normal [established]{.evidence key="c10"} ([a review](https://doi.org/10.1093/brain/awad419)), and we take 10%. The 85% is invented. The two numbers for the antibodies come from first scans and first EEGs [supported]{.evidence key="c22"} ([the study of 577 patients](https://doi.org/10.1016/s1474-4422(12)70310-1)).
+
+**(a)** Her scan is normal. How many times more frequent is that with the antibodies than with the virus?
+
+**(b)** Her EEG is abnormal. What is the ratio now?
+
+**(c)** Which of the two clues would you leave out? And which test names each cause?
+
+**(d)** Judge each sentence:
+
+1. "Her scan is normal, so her brain is healthy."
+2. "She is 22 and a woman, so it is the antibodies."
+3. "Another woman, of 20, has a first psychosis and nothing else, so the antibodies need not be sought."
+
+::: {.solucion}
+**Answer:** (a) 6.70 times; (b) 1.06; (c) leave out the EEG; the virus is named by a test of the fluid for the virus, the antibodies by a test of the fluid for them; (d) 1: not supported; 2 and 3: too strong.
+
+**(a)** and **(b)** Divide the share with the antibodies by the share with the virus:
+
+$$
+\begin{aligned}
+\frac{67}{10} &= 6.70 && \text{a normal scan} \\[6pt]
+\frac{90}{85} &= \frac{18}{17} && \text{an abnormal EEG} \\[6pt]
+&\approx 1.06
+\end{aligned}
+$$
+
+**(c)** Leave out the EEG. An abnormal one is frequent, but nearly as frequent with one cause as with the other, so it moves the odds very little. A frequent sign is not yet a sign that decides.
+
+Two tests of the fluid can name the cause:
+
+- **The virus.** A search for its DNA (PCR) was positive in 53 of 54 patients with proven herpes simplex encephalitis [supported]{.evidence key="c15"} ([a study of the test](https://doi.org/10.1093/infdis/171.4.857)).
+- **The antibodies.** All of 250 patients had them in the fluid, and only 214 had them in the blood [supported]{.evidence key="c31"} ([a study of 250 patients](https://doi.org/10.1016/s1474-4422(13)70282-5)). So a test of the blood can miss them.
+
+**(d)**
+
+1. **Not supported.** With the antibodies, two first scans in three are normal, and receptors are missing all the same. A scan of this kind does not show them.
+2. **Too strong.** Rewritten: "It makes the antibodies more likely." Of the 577 patients 81% were female, and the median age was 21. But herpes simplex encephalitis strikes at all ages [established]{.evidence key="c64"} ([the review](https://doi.org/10.1093/brain/awad419)), and only a test names the cause.
+3. **Too strong.** Rewritten: "It makes them less likely." The disease can begin with a psychosis alone, but rarely: 5 of 571 patients began so [supported]{.evidence key="c30"} ([a study of such episodes](https://doi.org/10.1001/jamaneurol.2013.3216)). Within the first month 87% had symptoms of four or more kinds [supported]{.evidence key="c20"} ([the study of 577 patients](https://doi.org/10.1016/s1474-4422(12)70310-1)). So watch for a seizure, strange movements or trouble with memory.
+:::
+
+## A spread
+
+#### Exercise 3 (Basic)
+
+**A faster virus.** An invented virus has cost 0.5% of a region's cells on day 0. It multiplies the loss by 3 each day, until the treatment starts.
+
+**(a)** What percent is lost if the treatment starts on day 2? And on day 4?
+
+**(b)** What percent is left in each case?
+
+**(c)** The treatment started on day 4. What percent is left a month later, in the model?
+
+::: {.solucion}
+**Answer:** (a) 4.5% and 40.5%; (b) 95.5% and 59.5%; (c) 59.5%, as on day 4.
+
+**(a)** Here $L_0 = 0.5$ and $m = 3$. Put the day in the power:
+
+$$
+\begin{aligned}
+L &= 0.5 \cdot 3^{2} && \text{day 2} \\
+&= 0.5 \cdot 9 \\
+&= 4.5
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+L &= 0.5 \cdot 3^{4} && \text{day 4} \\
+&= 0.5 \cdot 81 \\
+&= 40.5
+\end{aligned}
+$$
+
+The loss is multiplied by 3 once a day, so four days multiply it by $3 \cdot 3 \cdot 3 \cdot 3 = 81$. Four times 3 is 12, and that is another thing.
+
+**(b)** What is left is 100 minus the loss:
+
+$$
+\begin{aligned}
+100 - 4.5 &= 95.5 && \text{day 2} \\
+100 - 40.5 &= 59.5 && \text{day 4}
+\end{aligned}
+$$
+
+**(c)** Still 59.5%. In the model the treatment stops the spread, and it brings no cell back ([section 2 of the concept page](l24_concept_infectious_autoimmune_encephalitis.qmd#c2-spread)). A month changes nothing.
+:::
+
+#### Exercise 4 (Intermediate)
+
+**The last day.** Take the virus of Exercise 3: a loss of 0.5% on day 0, multiplied by 3 each day.
+
+**(a)** What does a delay from day 2 to day 3 cost, in points? And one from day 3 to day 4?
+
+**(b)** On which whole day at the latest must the treatment start, to keep at least 80% of the cells?
+
+**(c)** Answer (b) for a virus that starts from the same 0.5% and multiplies the loss by 2 each day.
+
+**(d)** Judge each sentence, and rewrite what is too strong:
+
+1. "With aciclovir, herpes simplex encephalitis is cured."
+2. "In the study of 93 adults, waiting over two days caused the poor outcomes."
+3. "Since the model's cells do not come back, a person cannot improve after the treatment."
+
+The study of sentence 2 looked back at 93 adults treated with aciclovir. A delay of more than two days between the admission and the first dose went with a poor outcome [supported]{.evidence key="c13"} ([the study](https://doi.org/10.1086/341405)).
+
+::: {.solucion}
+**Answer:** (a) 9 points, then 27; (b) day 3, with 13.5% lost; (c) day 5, with 16% lost; (d) 1 and 2: too strong; 3: not supported.
+
+**(a)** The loss is 4.5 on day 2 and 40.5 on day 4 (Exercise 3). On day 3 it is $0.5 \cdot 3^{3} = 13.5$. Subtract:
+
+$$
+\begin{aligned}
+13.5 - 4.5 &= 9 && \text{day 2 to day 3} \\
+40.5 - 13.5 &= 27 && \text{day 3 to day 4}
+\end{aligned}
+$$
+
+The same delay of one day costs three times as much one day later.
+
+**(b)** To keep at least 80% is to lose at most 20%. On day 3 the loss is 13.5%, and on day 4 it is 40.5%. So day 3 is the last one.
+
+**(c)** With $m = 2$, look at the days around the limit:
+
+$$
+\begin{aligned}
+0.5 \cdot 2^{5} &= 16 && \text{day 5} \\
+0.5 \cdot 2^{6} &= 32 && \text{day 6}
+\end{aligned}
+$$
+
+Day 5 is the last one. The slower virus gives two days more.
+
+**(d)**
+
+1. **Too strong.** Rewritten: "It lowers the deaths from 70% to between 10 and 25%." About half of the survivors keep a significant disability [established]{.evidence key="c06"} ([the review](https://doi.org/10.1093/brain/awad419)).
+2. **Too strong.** Rewritten: "A longer delay went with them." Nobody chose by lot who waited. An unusual case can be recognized late and also be hard to treat, and then the delay and the outcome go together without one causing the other ([section 4 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-cause)).
+3. **Not supported.** The model counts cells. It does not count what a person can do. Some people make a full recovery from an encephalitis, and many never do [established]{.evidence key="c56"} ([NHS](https://www.nhs.uk/conditions/encephalitis/)). And a person can relearn with practice after cells have died ([section 4 of the concept page of Lesson 22](l22_concept_motor_autonomic_movement.qmd#c4-rehab)).
+:::
+
+## A balance
+
+#### Exercise 5 (Basic)
+
+**Another receptor.** An invented cell puts in 10 receptors a day, in percent of the usual number, and takes back a share of 0.1 of those there.
+
+**(a)** At what number does it settle without antibodies?
+
+**(b)** Antibodies add a share of 0.4. Start from the number of (a). How many receptors are there after 1, 2 and 3 days?
+
+**(c)** At what number do they settle now?
+
+::: {.solucion}
+**Answer:** (a) 100; (b) 60, 40 and 30; (c) 20.
+
+**(a)** Here $p = 10$, $k = 0.1$ and $x = 0$:
+
+$$
+\begin{aligned}
+R^{*} &= \frac{10}{0.1} \\[6pt]
+&= 100
+\end{aligned}
+$$
+
+**(b)** Now $k + x = 0.1 + 0.4 = 0.5$. Each day, add the 10 that the cell puts in, and take away half of what is there on that day:
+
+$$
+\begin{aligned}
+100 + 10 - 0.5 \cdot 100 &= 60 && \text{after 1 day} \\
+60 + 10 - 0.5 \cdot 60 &= 40 && \text{after 2 days} \\
+40 + 10 - 0.5 \cdot 40 &= 30 && \text{after 3 days}
+\end{aligned}
+$$
+
+The share is taken from what is there, not from 100 every day.
+
+**(c)** Divide what comes in by both shares:
+
+$$
+\begin{aligned}
+R^{*} &= \frac{10}{0.1 + 0.4} \\[6pt]
+&= 20
+\end{aligned}
+$$
+
+Check it: at 20 receptors, half of them is 10, and 10 come in. As many come as go.
+:::
+
+#### Exercise 6 (Intermediate)
+
+**The way back.** Take the cell of Exercise 5, settled at its number with antibodies.
+
+**(a)** The antibodies are gone at once. How many receptors are there after 1 day and after 2 days? Which is the first whole day with 90 or more?
+
+**(b)** Suppose instead that a quarter of the antibodies stays, a share of 0.1. At what number does the cell settle?
+
+**(c)** In another person a virus, now stopped, has left 20% of a region's cells. What do the two models give for each person on the day you found in (a)?
+
+**(d)** Judge each sentence, and rewrite what is too strong:
+
+1. "A quarter of the antibodies is left, so a quarter of the loss is left."
+2. "The antibodies are gone, so she is well today."
+3. "This disease is reversible, so waiting costs nothing."
+
+::: {.solucion}
+**Answer:** (a) 28 and 35.2; day 20; (b) 50; (c) 90.3% of the receptors, and still 20% of the cells; (d) 1 and 2: too strong; 3: not supported.
+
+**(a)** The cell starts at 20, and only its own share of 0.1 is left:
+
+$$
+\begin{aligned}
+20 + 10 - 0.1 \cdot 20 &= 28 && \text{after 1 day} \\
+28 + 10 - 0.1 \cdot 28 &= 35.2 && \text{after 2 days}
+\end{aligned}
+$$
+
+For a later day use the formula for $R_n$ at the top of this page. The number goes back to 100, so the gap is 80 at the start, and each day leaves 0.9 of it. After $n$ days there are $100 - 80 \cdot 0.9^{n}$ receptors:
+
+$$
+\begin{aligned}
+R &= 100 - 80 \cdot 0.9^{19} && \text{day 19} \\
+&\approx 89.2
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+R &= 100 - 80 \cdot 0.9^{20} && \text{day 20} \\
+&\approx 90.3
+\end{aligned}
+$$
+
+**(b)** The shares are now 0.1 and 0.1:
+
+$$
+\begin{aligned}
+R^{*} &= \frac{10}{0.1 + 0.1} \\[6pt]
+&= 50
+\end{aligned}
+$$
+
+**(c)** On day 20 the first person has 90.3% of the receptors. The second still has 20% of the cells, since the model's dead cells do not return. Both began at 20%, and only the course tells them apart ([section 3 of the concept page](l24_concept_infectious_autoimmune_encephalitis.qmd#c3-two)).
+
+**(d)**
+
+1. **Too strong.** Rewritten: "The loss falls, by less than three quarters." With all the antibodies 80 were lost, and with a quarter of them 50 are lost. A quarter of the loss would be 20. The loss is not proportional to the antibodies, because the cell's own share $k$ stays in $\frac{p}{k + x}$.
+2. **Too strong.** Rewritten: "Her receptors begin to return." In the model there are 28 the next day. Many patients improve under treatment, over weeks to months: 53% within four weeks, and a good outcome after a median of 6 months [supported]{.evidence key="c23"} ([the study of 577 patients](https://doi.org/10.1016/s1474-4422(12)70310-1)).
+3. **Not supported.** In the same study early treatment went with a better outcome [supported]{.evidence key="c24"} ([the study](https://doi.org/10.1016/s1474-4422(12)70310-1)), and 30 of 501 people died. The model leaves out seizures and damaged axons. A marker of damaged axons was raised in patients with such antibodies [supported]{.evidence key="c28"} ([a study of 45 patients](https://doi.org/10.1212/wnl.0000000000011937)).
+:::
+
+## A test and a line
+
+#### Exercise 7 (Basic)
+
+**Two results, two days.** All the numbers are invented. The suspicion of a disease is 40%. A test for it has a sensitivity of 0.95 and a specificity of 0.9.
+
+**(a)** What is the probability of the disease after a positive result? And after a negative one?
+
+**(b)** On the first day of the illness the sensitivity is only 0.7. Answer (a) for a test done that day.
+
+**(c)** Which of the two results lost more of its force on the first day, and why?
+
+::: {.solucion}
+**Answer:** (a) 86.4% and 3.6%; (b) 82.4% and 18.2%; (c) the negative one: its ratio is 6 times larger, since the misses are its numerator.
+
+**(a)** First the odds before the test:
+
+$$
+\begin{aligned}
+\frac{0.4}{1 - 0.4} &= \frac{2}{3}
+\end{aligned}
+$$
+
+A positive result has the ratio $\frac{0.95}{1 - 0.9} = 9.5$. Multiply the odds by it, and change the odds back:
+
+$$
+\begin{aligned}
+\frac{2}{3} \cdot 9.5 &= \frac{19}{3} && \text{odds after a positive} \\[6pt]
+&\approx 6.33 \\[6pt]
+P &= \frac{6.33}{1 + 6.33} && \text{probability} \\[6pt]
+&\approx 0.864
+\end{aligned}
+$$
+
+A negative result has the ratio $\frac{1 - 0.95}{0.9} = \frac{0.05}{0.9}$, about 0.06:
+
+$$
+\begin{aligned}
+\frac{2}{3} \cdot \frac{0.05}{0.9} &= \frac{1}{27} && \text{odds after a negative} \\[6pt]
+&\approx 0.037 \\[6pt]
+P &= \frac{0.037}{1 + 0.037} && \text{probability} \\[6pt]
+&\approx 0.036
+\end{aligned}
+$$
+
+Two shortcuts fail here. The share of misses, $1 - s = 0.05$, is not the probability after a negative: it says nothing about the suspicion before. And the ratio multiplies the odds, not the probability: 0.4 times 9.5 is 3.8, and no probability is over 1.
+
+**(b)** Only $s$ changes. The ratios are $\frac{0.7}{0.1} = 7$ and $\frac{0.3}{0.9} \approx 0.33$:
+
+$$
+\begin{aligned}
+\frac{2}{3} \cdot 7 &= \frac{14}{3} && \text{odds after a positive} \\[6pt]
+&\approx 4.67 \\[6pt]
+P &= \frac{4.67}{1 + 4.67} && \text{probability} \\[6pt]
+&\approx 0.824
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{2}{3} \cdot \frac{0.3}{0.9} &= \frac{2}{9} && \text{odds after a negative} \\[6pt]
+&\approx 0.222 \\[6pt]
+P &= \frac{0.222}{1 + 0.222} && \text{probability} \\[6pt]
+&\approx 0.182
+\end{aligned}
+$$
+
+**(c)** The negative one. A ratio far from 1 moves the odds much, and a ratio near 1 moves them little.
+
+| Result | Ratio, later test | Ratio, first day | Change |
+|---|---|---|---|
+| positive | 9.50 | 7.00 | smaller by about a quarter |
+| negative | 0.06 | 0.33 | 6 times larger |
+
+The misses are the numerator of the negative's ratio, and they went from 0.05 to 0.3, which is 6 times as many. The numerator of the positive's ratio is the share found, and it went only from 0.95 to 0.7. [Step 3 of the lab](l24_lab_infectious_autoimmune_encephalitis.md#step-3-a-negative-on-day-two) does the same with published counts.
+:::
+
+#### Exercise 8 (Intermediate)
+
+**Start or wait.** Take the test of Exercise 7, with the same suspicion. A treatment, invented too, costs 1, paid by all who get it. The harm that it prevents in the ill is 20.
+
+**(a)** Where is the line? Do you treat after the first day's negative? And after the later one?
+
+**(b)** Suppose worse side effects, a cost of 5. Where is the line, and what are the same two decisions?
+
+**(c)** Go back to the cost of 1. The treatment now prevents only half of the harm. Where is the line, and why does it rise?
+
+**(d)** Judge each sentence, and rewrite what is too strong:
+
+1. "Everybody with a fever and a headache should get aciclovir, since the line is low."
+2. "Wait for the result: a treatment without a diagnosis is a gamble."
+
+::: {.solucion}
+**Answer:** (a) 5%: yes after the first day's negative, no after the later one; (b) 25%: no in both cases; (c) 10%, because the harm that the treatment prevents is smaller; (d) 1: not supported; 2: too strong.
+
+**(a)** to **(c)** Divide the cost by the harm prevented:
+
+$$
+\begin{aligned}
+\frac{1}{20} &= 0.05 && \text{(a)} \\[6pt]
+\frac{5}{20} &= 0.25 && \text{(b)} \\[6pt]
+\frac{1}{10} &= 0.10 && \text{(c), half of 20}
+\end{aligned}
+$$
+
+Then compare the probabilities of Exercise 7 with each line:
+
+| Line | First day's negative, 18.2% | Later negative, 3.6% |
+|---|---|---|
+| (a) 5% | over: treat | under: do not treat |
+| (b) 25% | under: do not treat | under: do not treat |
+
+The line is not the probability of the disease. It is how probable the disease must be for the treatment to pay, on average.
+
+In (c) the cost is the same and it buys less, so the disease must be more probable before the treatment pays.
+
+**(d)**
+
+1. **Not supported.** Herpes simplex encephalitis is rare: about one new case a year for every 250,000 to 500,000 people [established]{.evidence key="c63"} ([the review](https://doi.org/10.1093/brain/awad419)). Suppose that only one person in a thousand had a fever with a headache in a year (invented, and surely too few). Even if every case had both, at most $\frac{1/250000}{1/1000} = 0.004$ of these people, 0.4%, would have the disease. That is far under the line of 5%. A low line still has to be passed.
+2. **Too strong.** Rewritten: "It is a gamble, and so is waiting." While the probability is over the line, waiting costs more than treating, on average.
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**A year later.** This is a published case, retold and shortened from [a case report](https://doi.org/10.3389/fneur.2020.00038) by Dorcet and others (2020), CC BY. Parts of the report are left out here. Its title gives the answer away, so open it last.
+
+A man of 71 had a herpes simplex encephalitis, with fever, no movement or speech, and seizures. After three weeks of aciclovir and a stay in a rehabilitation centre he went home. He was partly apathetic, but he managed his everyday tasks alone [supported]{.evidence key="c42"} ([the case report](https://doi.org/10.3389/fneur.2020.00038)).
+
+A year later, within two weeks, three things appear. He has aggressive episodes. He believes that impostors have replaced his wife and his daughter, the delusion of [section 4 of the concept page of Lesson 6](../u02_perception/l06_concept_recognition_prosopagnosia_capgras.qmd#c4-capgras). And he has a severe amnesia for what is new [supported]{.evidence key="c43"} ([the same report](https://doi.org/10.3389/fneur.2020.00038)).
+
+**(1)** What is wrong now? Choose one hypothesis in writing, and say what would change it:
+
+- **(i)** the virus again
+- **(ii)** seizures from the scar
+- **(iii)** antibodies against his own brain
+
+Then open the four results one at a time. After each of the first three, decide which hypotheses it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: a scan and an EEG"}
+The scan shows the scars of the first illness and nothing new. The EEG shows no epileptic activity [supported]{.evidence key="c44"} ([the same report](https://doi.org/10.3389/fneur.2020.00038)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+The EEG speaks against (ii), without excluding it: a normal EEG between seizures lowers the probability of epilepsy, and no more ([section 3 of the concept page of Lesson 21](l21_concept_epilepsy_neural_dynamics.qmd#c3-test)).
+
+The scan with nothing new speaks against (i), without excluding it either: in herpes simplex encephalitis the scan is abnormal in about 80 to 100%, so not always ([section 1 of the concept page](l24_concept_infectious_autoimmune_encephalitis.qmd#c1-clues)).
+:::
+
+::: {.solucion title="Result 2: the spinal fluid"}
+The tests for viruses are negative. The white cells in the fluid are slightly over the normal number ([the same report](https://doi.org/10.3389/fneur.2020.00038)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+The negative tests speak against (i). The white cells point to an inflammation and do not name its cause: the fluid is abnormal in most patients with either illness ([section 1 of the concept page](l24_concept_infectious_autoimmune_encephalitis.qmd#c1-clues)).
+:::
+
+::: {.solucion title="Result 3: antibodies"}
+Antibodies against the NMDA receptor are found in the fluid, and not in the blood. The scans of the body find no tumor ([the same report](https://doi.org/10.3389/fneur.2020.00038)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It speaks for (iii). The antibodies are in the fluid around the brain, and they are against a receptor whose loss can bring on a psychosis and trouble with memory ([section 3 of the concept page](l24_concept_infectious_autoimmune_encephalitis.qmd#c3-nmda)).
+:::
+
+::: {.solucion title="Result 4: the treatment"}
+Antibodies from donors and steroids do not improve his thinking, his delirium and his behavior. Then he gets rituximab, a second-line immunotherapy. His thinking slowly recovers, he goes home, and he is stable a year later [supported]{.evidence key="c45"} ([the same report](https://doi.org/10.3389/fneur.2020.00038)).
+
+Question 5 uses this result.
+:::
+
+::: {.solucion title="Questions 2 to 5: open them after the results"}
+**(2)** Give the four levels of the second illness.
+
+**(3)** After both illnesses, what could come back, and what not?
+
+**(4)** What would have happened with a test of his blood only?
+
+**(5)** Judge each sentence, and rewrite what is too strong:
+
+- **(a)** "The virus caused the antibodies."
+- **(b)** "The negative test excluded the virus."
+- **(c)** "Rituximab cured him."
+:::
+
+::: {.solucion}
+**Answer:** (1) open: the story does not settle it, and the results speak for (iii); (2) an encephalitis again, from antibodies, after a herpes encephalitis; (3) the receptors could come back, the tissue of the scars not; (4) it would have missed the antibodies; (5) all three are too strong.
+
+**(1)** Your first choice is not what counts here. What counts is that you said what would change it. "The virus again" was a reasonable first thought, and a return of symptoms does not have to have the same cause.
+
+**(2)**
+
+| Level | In the second illness |
+|--|------|
+| Symptoms and signs | aggressive episodes, a belief in impostors, a severe amnesia for what is new |
+| Syndrome | an encephalitis again, with a psychosis and an amnesia |
+| Etiology | antibodies against the NMDA receptor, after a herpes simplex encephalitis |
+| Mechanism | receptors are taken from the surface of neurons |
+
+**(3)** The receptors could come back, once the antibodies are fewer. The tissue of the scars could not: the first illness killed it, and no treatment of the second one brings it back.
+
+**(4)** It would have missed them. In him the antibodies were in the fluid alone. That is not very rare: of 250 patients, 36 had them in the fluid and not in the blood, about one in seven ([the study of 250 patients](https://doi.org/10.1016/s1474-4422(13)70282-5)).
+
+**(5)**
+
+- **(a) Too strong.** Rewritten: "The antibodies were found after it, and the autoimmune illness came after it, as in about a quarter of the patients in one study." In that study 14 of 51 people developed an autoimmune encephalitis after a herpes simplex one [supported]{.evidence key="c32"} ([the study](https://doi.org/10.1016/s1474-4422(18)30244-8)). The authors of this case say that the start by the virus cannot be formally demonstrated in it, after so long a delay [supported]{.evidence key="c46"} ([the case report](https://doi.org/10.3389/fneur.2020.00038)).
+- **(b) Too strong.** Rewritten: "It made the virus much less likely." A test can miss. Here the scan agreed with it, since it showed nothing new.
+- **(c) Too strong.** Rewritten: "He recovered after it." This is one person, with nobody to compare him with. The earlier treatments may also have acted late.
+:::
+
+## Another synapse
+
+#### Exercise 10 (Advanced)
+
+**The balance at a muscle.** In myasthenia gravis, antibodies act at the synapse between a motor neuron and a muscle ([section 3 of the concept page of Lesson 2](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c3-fault)). In cultured muscle, patients' antibodies made the receptors for acetylcholine break down three times faster [supported]{.evidence key="c52"} ([a study in cultures](https://doi.org/10.1056/nejm197805182982004)).
+
+**(a)** Put this in the balance model: $k + x = 3k$, and $p$ is unchanged. What percent of the usual receptors is left, whatever $p$ and $k$ are?
+
+**(b)** Four impulses in a row release 60, 48, 38 and 30 packets, the numbers of Lesson 2. Each packet is worth 1 mV with all its receptors, and the fiber needs 15 mV. With the receptors of (a), which impulses fail? What would the person notice?
+
+**(c)** The antibodies are gone, and the gap halves every 10 days. That is about the normal half-life of the receptors in mice. What percent of the receptors is there after 10 days, and after 20 days?
+
+**(d)** The antibodies also activate complement, a part of the immune system that damages the muscle's membrane at the synapse [established]{.evidence key="c53"} ([a review, for the mice too](https://doi.org/10.12688/f1000research.8206.1)). What does this add to the balance model?
+
+**(e)** Judge each sentence, and rewrite what is too strong:
+
+1. "An antibody disease leaves the tissue whole, so it always reverses."
+2. "Breakdown is three times faster, so a patient's junction has a third of the receptors."
+
+::: {.solucion}
+**Answer:** (a) 33.3%; (b) the third and the fourth; a strength that fades with use and comes back with rest; (c) 66.7% and 83.3%; (d) a second kind of loss, which the model does not have; (e) both are too strong.
+
+**(a)** The receptors settle at $\frac{p}{3k}$ with the antibodies and at $\frac{p}{k}$ without them. Divide:
+
+$$
+\begin{aligned}
+\frac{p}{3k} \cdot \frac{k}{p} &= \frac{1}{3} \\[6pt]
+&\approx 0.333
+\end{aligned}
+$$
+
+Both $p$ and $k$ cancel, so the answer does not depend on them.
+
+**(b)** With a third of the receptors, each packet is worth a third of 1 mV:
+
+| Impulse | Packets | mV with a third of the receptors | Over 15 mV? |
+|---|---|---|---|
+| 1 | 60 | 20 | yes |
+| 2 | 48 | 16 | yes |
+| 3 | 38 | 12.7 | no |
+| 4 | 30 | 10 | no |
+
+The third and the fourth impulses fail. With all the receptors, even the fourth gave 30 mV. The person would notice a strength that fades with use and comes back with rest.
+
+**(c)** At the start the gap is two thirds of 100. It halves once in 10 days and twice in 20:
+
+$$
+\begin{aligned}
+R &= 100 - \frac{200}{3} \cdot \frac{1}{2} && \text{after 10 days} \\[6pt]
+&\approx 66.7
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+R &= 100 - \frac{200}{3} \cdot \frac{1}{4} && \text{after 20 days} \\[6pt]
+&\approx 83.3
+\end{aligned}
+$$
+
+These are the receptors that are there, not the ones that are missing.
+
+**(d)** A second kind of loss at the same synapse. The model's curve of (c) counts receptors that are taken in and replaced. A damaged membrane must first be repaired, and no term of the model does that. So the real return can be slower than the curve, or incomplete.
+
+**(e)**
+
+1. **Too strong.** Rewritten: "Some antibody diseases leave the cells alive, and can reverse." In cultures the antibodies against the NMDA receptor did not change the survival of the cells ([the study of the mechanism](https://doi.org/10.1523/jneurosci.0167-10.2010)). Here the antibodies also damage the membrane.
+2. **Too strong.** Rewritten: "In the model it would have a third." The threefold comes from cultures. In a person the damage to the membrane adds to the loss, and the cell may put in more receptors than before. A model's number is not a measurement.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+The first day of Exercise 5 (b), with one part left out:
+
+$$
+\begin{aligned}
+100 + 10 - 0.5 \cdot 100 &= 100 - 0.5 \cdot 100 && \text{Incorrect: the 10 that the cell puts in are left out} \\
+&= 50
+\end{aligned}
+$$
+
+The cell puts in receptors every day, with antibodies or without:
+
+$$
+\begin{aligned}
+100 + 10 - 0.5 \cdot 100 &= 60 && \text{after 1 day}
+\end{aligned}
+$$
+:::
+
+**Spread**
+
+- **A loss that passes 100.** The formula can give more than 100, and then the loss is 100: no cell is left to lose.
+
+**Balance**
+
+- **No antibodies.** With $x = 0$ a cell that has $\frac{p}{k}$ receptors stays there: as many come as go.
+- **Shares that add up to more than 1.** Start the number anywhere but at $R^{*}$. With $k + x$ between 1 and 2 it jumps past $R^{*}$ every day, by less each time, and settles there. At exactly 2 it swings for ever between two values. Over 2 it runs away from $R^{*}$. This comes from the model, not from the cell: a step of a whole day is too coarse for such shares.
+
+**Test**
+
+- **A sensitivity of 1.** The ratio of a negative is then 0, and a negative result would exclude the disease.
+- **53 of 54 is not 1.** The search for the DNA of herpes simplex virus missed one of 54 proven cases ([the study of the test](https://doi.org/10.1093/infdis/171.4.857)). Its negative lowers the probability very much, and not to 0.

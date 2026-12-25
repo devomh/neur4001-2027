@@ -1,0 +1,517 @@
+---
+title: "Infectious and Autoimmune Encephalitis: Cells That Die, Receptors That Return"
+unit: "V"
+lesson: 24
+type: concept
+tags: [encephalitis, herpes simplex, anti-NMDA receptor encephalitis, teratoma, antibodies, Lyme neuroborreliosis, early test, treatment]
+difficulty: introductory
+duration: "75 mins"
+---
+
+This page explains illnesses in which the brain fails within days; it diagnoses and advises nobody. The two models, their numbers and the costs of section 4 are invented. The studies, and the 303 people of section 4, are real.
+
+The key claims carry a label, such as *established* or *supported*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+**Sudden confusion, a first seizure or a sudden change of behavior needs a hospital at once** [established]{.evidence key="c02"} ([NHS, Encephalitis](https://www.nhs.uk/conditions/encephalitis/)). The earlier the treatment of an encephalitis starts, the more successful it is likely to be [established]{.evidence key="c56"} ([the same page](https://www.nhs.uk/conditions/encephalitis/)).
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** an encephalitis: (a) separate its symptoms, syndrome, etiology and mechanism; (b) weigh the clues for an infection and for antibodies, and say which clue does not decide. *(Analyze)*
+- **Compute** with the spread model: (a) the cells lost by the day the treatment starts; (b) what a day of delay costs, and what another virus changes. *(Apply)*
+- **Compute** with the balance model: (a) the receptors day by day and the number at which they settle; (b) what fewer antibodies change, and what returns once they are gone, beside cells that died. *(Apply)*
+- **Evaluate** a test for the cause of an encephalitis: (a) what a result says, given the suspicion, the day and the people tested; (b) whether to treat before the cause is known. *(Evaluate)*
+- **Evaluate** a claim about an infectious or autoimmune disease of the brain, and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** Lesson 23 followed diseases that take years. In this lesson the brain fails within days. It can have lost cells to a virus, or receptors to antibodies. The receptors can come back and the cells do not, and the treatment starts before the tests can say which loss it is.
+
+> **Practice:** [Lab — Infectious and Autoimmune Encephalitis](l24_lab_infectious_autoimmune_encephalitis.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u05_disorders/l24_lab_infectious_autoimmune_encephalitis.ipynb) ·
+> [Exercises with solutions](l24_exercises_infectious_autoimmune_encephalitis.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with the worked runs and part (a) of Steps 1, 2 and 3 of the lab where the page calls for them, and closes with the
+> **Key points**. The parts marked *Read later*, section 5, the closing sections from **To read later** on, the rest of the lab and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+
+## Before you start {#before-you-start}
+
+This lesson needs three ideas from earlier ones: a syndrome, an experience with a neurological cause, and a synapse that fails. Answer before you open the box.
+
+1. From [Lesson 23](l23_concept_neurodegeneration_prion.qmd#c1-words): a person's thinking fails within months, and someone says "dementia". Is that the cause?
+2. From [Lesson 21](l21_concept_epilepsy_neural_dynamics.qmd#c2-felt): a sudden fear comes for a minute, again and again. Can it be a seizure?
+3. From [Lesson 2](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c3-fault): where does the signal from nerve to muscle fail in myasthenia gravis?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. No. Dementia is a syndrome with many causes.
+2. Yes, a focal seizure of the temporal lobe. The fear alone does not tell.
+3. At the muscle's receptors: antibodies attack them.
+:::
+
+## Three weeks later {#why-this-matters}
+
+Two invented people fall ill within days: confusion, seizures, a memory that keeps nothing. On the day the treatment works, one has $40$ of every $100$ working parts left in a region of the brain. The other has $36$.
+
+Three weeks later the first has $99.4$. The second still has $36$.
+
+Commit first, in one line: **what did each of them lose?** Section 3 gives the answer.
+
+## 1. One picture, many causes {#c1-words}
+
+It usually starts like a flu. Then, over hours, days or weeks, come more serious symptoms: confusion, seizures, a changed personality, trouble speaking, weakness, loss of consciousness ([NHS](https://www.nhs.uk/conditions/encephalitis/)).
+
+This picture is an **encephalitis**, an inflammation of the brain [established]{.evidence key="c01"} ([MedlinePlus](https://medlineplus.gov/encephalitis.html)). The word names a syndrome. It does not say what set the inflammation off. So name the syndrome, and then ask for its cause.
+
+There are two main types ([the same page](https://medlineplus.gov/encephalitis.html)):
+
+- **infectious**, usually from a virus;
+- **autoimmune**, in which the immune system attacks healthy brain cells by mistake.
+
+Often no cause is found. These are the causes in 203 patients in England [supported]{.evidence key="c03"} ([a study of 24 hospitals](https://doi.org/10.1016/s1473-3099%2810%2970222-x)):
+
+| Cause found | Share of the patients |
+|----|---|
+| an infection | 42% (herpes simplex alone, 19%) |
+| an immune cause | 21% |
+| none | 37% |
+
+In a county of Minnesota both types were about as frequent [supported]{.evidence key="c04"} ([a study of its records](https://doi.org/10.1002/ana.25131)).
+
+This lesson follows three causes. The first is the virus herpes simplex. The second is antibodies against the NMDA receptor. An **antibody** is a protein of the immune system that binds to one target, usually a part of a germ; here the target is the person's own receptor. The third is the bacterium of Lyme disease, spread by ticks. It reaches the nervous system in 3 to 15% of infections: the nerve roots or the meninges (the brain's covers), and rarely the brain [established]{.evidence key="c33"} ([German guideline](https://doi.org/10.3205/000279)).
+
+### Clues that overlap {#c1-clues}
+
+A fever, a seizure, strange behavior: which cause do they point to? A clue helps only if it is more frequent with one cause than with the other. So ask of each clue: how much more often with this cause than with that one?
+
+| Clue | Herpes simplex encephalitis | Anti-NMDA receptor encephalitis |
+|--|-----|-----|
+| **Who** | all ages, about half over 50 [established]{.evidence key="c64"} ([a review](https://doi.org/10.1093/brain/awad419)) | mostly children and young adults [established]{.evidence key="c18"} ([a review](https://doi.org/10.1016/s1474-4422%2810%2970253-2)) |
+| **Symptoms** | fever, headache, changed behavior, seizures ([the same review](https://doi.org/10.1093/brain/awad419)) | often psychiatric symptoms; in about 70%, some days like a flu come first [established]{.evidence key="c19"} ([the same review](https://doi.org/10.1016/s1474-4422%2810%2970253-2)) |
+| **Scan** (MRI) | abnormal in about 80 to 100% [established]{.evidence key="c10"} ([the same review](https://doi.org/10.1093/brain/awad419)) | abnormal in 33% [supported]{.evidence key="c22"} ([a study of 577 patients](https://doi.org/10.1016/s1474-4422%2812%2970310-1)) |
+| **Spinal fluid** | abnormal in about 90%, typically with more white cells ([the same review](https://doi.org/10.1093/brain/awad419)) | abnormal in 79% ([the same study](https://doi.org/10.1016/s1474-4422%2812%2970310-1)) |
+| **What names it** | the virus, found in the fluid [supported]{.evidence key="c15"} ([a study of the test](https://doi.org/10.1093/infdis/171.4.857)) | the antibodies: in the fluid of all 250 patients of a study, in the blood of only 214 [supported]{.evidence key="c31"} ([the study](https://doi.org/10.1016/s1474-4422%2813%2970282-5)) |
+
+The **ratio of a clue** puts the question in one number. It is the likelihood ratio of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes):
+
+$$\text{ratio of a clue}=\frac{\text{share with the clue among those with the first cause}}{\text{share with the clue among those with the second}}$$
+
+Over 1, the clue speaks for the first cause. Under 1, it speaks for the second. At 1 it says nothing.
+
+Take herpes as the first cause, with 90% for its abnormal scans, the middle of the range. Then
+
+$$\text{scan: }\frac{90}{33}\approx 2.73\qquad\qquad \text{fluid: }\frac{90}{79}\approx 1.14$$
+
+An abnormal scan speaks for herpes. An abnormal fluid says almost nothing about which of the two it is, since it is about as frequent in both. A fever, a seizure or a psychosis does not decide either: the symptoms of the two overlap.
+
+## 2. A virus that kills cells
+
+### Herpes simplex encephalitis {#c2-herpes}
+
+The virus is common, the disease is rare, and it prefers a place. An estimated 80 to 85% of young adults carry antibodies to herpes simplex virus type 1 [established]{.evidence key="c08"} ([a review](https://doi.org/10.1093/brain/awad419)). The encephalitis strikes about one person in 250,000 to 500,000 a year [established]{.evidence key="c63"} ([the same review](https://doi.org/10.1093/brain/awad419)).
+
+The four levels are those of [Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words). Beside the symptoms and signs, the *syndrome* is the picture, the *etiology* is what set it off, and the *mechanism* is how it makes the symptoms:
+
+| Level | In herpes simplex encephalitis |
+|---|--------|
+| **Symptoms and signs** | Those of section 1: fever and headache, then confusion, changed behavior, seizures. |
+| **Syndrome** | An encephalitis. |
+| **Etiology** | Herpes simplex virus: in over 90% of adult cases type 1, while type 2 is found more in newborns [established]{.evidence key="c07"} ([a review of its genetics](https://doi.org/10.3390/biology15181648)). In adults a latent virus wakes more often than a first infection strikes ([a review](https://doi.org/10.1093/brain/awad419)). How it enters the brain is uncertain [supported]{.evidence key="c09"} ([the same review](https://doi.org/10.1093/brain/awad419)). |
+| **Mechanism** | An inflammation that kills tissue [established]{.evidence key="c11"} ([the same review](https://doi.org/10.1093/brain/awad419)). On the scan it shows in one or more of four places: the inner temporal lobe, the insula, the cingulate and the orbitofrontal cortex. |
+
+::::: {#brain-l24-herpes .brain-explorer regions="hippocampus:damaged amygdala:damaged parahippocampal:damaged orbitofrontal:damaged cingulate:damaged" side=left view=right others=15 zoom=1.4}
+![Places where herpes simplex encephalitis is often seen on the scan, in red.](figures/l24_herpes.png)
+
+The left half of the brain, seen from its inner side, with the front at the right of the picture. Red marks the *damaged* places: here, where the scan is often bright. Each place is where the line of its label ends; differences of shade mean nothing. Low, in the inner temporal lobe, lies the hippocampus, with the amygdala in front of it. The band under these two is the parahippocampal gyrus. Low at the front lies the orbitofrontal cortex, labelled *orbital gyri*. The cingulate is the long red arch above them, and the cut in it is just a border of the model. The insula is often bright too, but it is not marked here. One person need not have all of them. The picture shows the left side only; it does not say which side is struck.
+:::::
+
+The place explains the picture. The inner temporal lobe is needed for new memories of events ([Lesson 9](../u03_memory_language/l09_concept_memory_systems_implicit_learning.qmd#c1-map)), so memory goes with it. After damage on both sides the Klüver-Bucy syndrome can come ([Lesson 15](../u04_emotion_behavior/l15_concept_executive_function_personality.qmd#c5-kluver)).
+
+**Treatment.** The medicine is *aciclovir*. Without treatment 70% die; with aciclovir, by one review's range, 10 to 25% [established]{.evidence key="c06"} ([the review](https://doi.org/10.1093/brain/awad419)). In one trial 28% died with aciclovir, a little over that range, but of only 32 people. With another antiviral it was 54% [supported]{.evidence key="c14"} ([the trial](https://doi.org/10.1056/nejm198601163140303)).
+
+**Afterwards.** The survivors of one group were examined months to years later. 69% had trouble with memory, 45% changes of personality or behavior, and 24% epilepsy [supported]{.evidence key="c12"} ([a follow-up study](https://doi.org/10.1136/jnnp.63.3.321)).
+
+### What a day costs {#c2-spread}
+
+A virus makes copies, and each copy makes more. So the damage does not grow by the same amount each day: it is multiplied each day. And when the treatment stops it, nothing is given back.
+
+The **spread model**, invented for this lesson, says this with three letters. $L_0$ is the percent of a region's cells lost on day 0, and $m$ is the number that multiplies the loss each day. If the treatment starts on day $d$, the loss is
+
+$$L = L_0\,m^d,\ \text{at most } 100,$$
+
+and $100-L$ is left for good. In the model the treatment stops the spread and brings no cell back.
+
+Take $L_0=1$ and $m=2$: 1% lost on day 0, and twice as many each day.
+
+| Treatment starts on | Lost, in percent | Left, in percent |
+|---|---|---|
+| day 3 | $1\cdot 2^3=8$ | $100-8=92$ |
+| day 5 | $1\cdot 2^5=32$ | $100-32=68$ |
+| day 6 | $1\cdot 2^6=64$ | $100-64=36$ |
+
+From day 3 to day 5, two days cost $32-8=24$ points, and the loss is four times as large.
+
+**Another virus** multiplies the loss by $4$ each day. By day 3 it has taken $1\cdot 4^3=64$ percent: what the first virus takes in six days.
+
+![Cells left, for three days of treatment. The three lines share one path until the treatment starts.](assets/l24_spread.svg){#fig-l24-spread width="100%" fig-alt="Cells left, from 0 to 100 percent, against days, from 0 to 10. Three lines start together at 99 and fall together, faster each day. The green line turns flat on day 3, at 92. The orange line turns flat on day 5, at 68. The red line turns flat on day 6, at 36. Each stays flat to the end."}
+
+In @fig-l24-spread the lines fall together, a little at first and then steeply. Each turns flat on its day of treatment, and none rises again.
+
+**In patients.** In one study a delay of over two days from admission to aciclovir went with a poor outcome [supported]{.evidence key="c13"} ([a study of 93 adults](https://doi.org/10.1086/341405)). That is as in the model. But unusual cases may be treated later, and may do worse for that other reason. So the study does not show that the delay is the cause.
+
+The model leaves out the body's defence, and the relearning that can come after a loss.
+
+Run [Step 1 of the lab](l24_lab_infectious_autoimmune_encephalitis.md#step-1-the-day-the-treatment-starts) now; predict its (a) first.
+
+## 3. An antibody that takes receptors away
+
+### Anti-NMDA receptor encephalitis {#c3-nmda}
+
+This one can begin in a psychiatrist's office. The first days can look like a psychosis, and a psychosis is a syndrome with many causes ([Lesson 17](../u04_emotion_behavior/l17_concept_psychosis_hallucinations_belief.qmd#c1-levels)). This is one of them.
+
+Its target is a receptor for glutamate, the **NMDA receptor**. It has a key part in the changes of synapses that are thought to underlie memory [supported]{.evidence key="c54"} ([a study of 100 patients](https://doi.org/10.1016/s1474-4422%2808%2970224-2); [Lesson 2](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c4-ltp)).
+
+| Level | In anti-NMDA receptor encephalitis |
+|---|--------|
+| **Symptoms and signs** | In about 70%, first some days like a flu. Then, usually in less than two weeks, psychosis, fear, religious or grand delusions; a failing memory, seizures, broken language. Then no response, a fixed posture, abnormal movements, unstable breathing ([a review](https://doi.org/10.1016/s1474-4422%2810%2970253-2)). |
+| **Syndrome** | An encephalitis. By its first days alone, a psychosis, which is a syndrome too. |
+| **Etiology** | Antibodies against the receptor. In some people a tumor sets them off ([MedlinePlus](https://medlineplus.gov/encephalitis.html)). |
+| **Mechanism** | Fewer receptors at the synapse [established]{.evidence key="c26"} ([a study of cultured neurons](https://doi.org/10.1523/jneurosci.0167-10.2010)). |
+
+**Who.** In a study of 577 patients the median age was 21, and 81% were female. 38% had a tumor, and 94% of the tumors were ovarian teratomas [supported]{.evidence key="c21"} ([the study](https://doi.org/10.1016/s1474-4422%2812%2970310-1)). A **teratoma** is a tumor, here usually of the ovary, that can contain several tissues, nervous tissue too. The teratomas examined in another study all contained nervous tissue, and those tested for NMDA receptors had them [supported]{.evidence key="c25"} ([the study](https://doi.org/10.1016/s1474-4422%2808%2970224-2)). So the immune response may start there, outside the brain [supported]{.evidence key="c65"} ([a review](https://doi.org/10.1016/s1474-4422%2810%2970253-2)).
+
+**Only psychiatric?** Two counts, of two different things:
+
+- Within a month of the start, 87% of 571 patients had four or more of eight kinds of symptoms, and 1% only one kind [supported]{.evidence key="c20"} ([the same study of 577](https://doi.org/10.1016/s1474-4422%2812%2970310-1)).
+- In some episode, mostly a relapse, 4% had psychiatric symptoms alone [supported]{.evidence key="c30"} ([a study of such episodes](https://doi.org/10.1001/jamaneurol.2013.3216)).
+
+```{mermaid}
+%%| label: fig-l24-road
+%%| fig-cap: "Three starts, one road."
+%%| fig-alt: "Boxes joined by arrows, from left to right. At the left stand three starts, one above the other: teratoma with nervous tissue, herpes encephalitis, and unknown. All three lead to antibodies against the NMDA receptor. From there one road leads on: receptors joined together, taken into the cell, fewer at the synapse, and last: memory, thinking and movement suffer."
+%%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 28, "padding": 8}}}%%
+flowchart LR
+  T["teratoma<br>with nervous<br>tissue"] --> A["antibodies<br>against the<br>NMDA receptor"]
+  H["herpes<br>encephalitis"] --> A
+  U["unknown"] --> A
+  A --> P["receptors<br>joined<br>together"]
+  P --> I["taken<br>into<br>the cell"]
+  I --> F["fewer<br>at the<br>synapse"]
+  F --> M["memory,<br>thinking and<br>movement<br>suffer"]
+```
+
+Follow @fig-l24-road from the left: three starts, one road. The antibodies join receptors together, and the cell takes them in. Fewer are left at the synapse, and memory, thinking and movement suffer.
+
+In some people a herpes encephalitis comes first. [A later part of this section](#c3-after), to read after class, has the evidence.
+
+**Treatment** calms the immune system: steroids, antibodies from donors or a plasma exchange. If there is a tumor, it is removed [established]{.evidence key="c55"} ([a review](https://doi.org/10.1016/s1474-4422%2810%2970253-2)). Most patients reach a good outcome, over months [supported]{.evidence key="c23"} ([the study of 577](https://doi.org/10.1016/s1474-4422%2812%2970310-1)).
+
+### As many come as go {#c3-balance}
+
+If antibodies take receptors away day after day, why are any left? Because the cell goes on putting in new ones. The number falls until as many come as go. There it settles; it does not run out.
+
+The **balance model**, invented too, counts the receptors $R$ on a cell's surface, in percent of the usual number. Each day the cell puts in $p$ and takes back the share $k$ of those that are there. Antibodies add a share $x$:
+
+$$R_{\text{next}} = R + p - (k+x)\,R$$
+
+The number stays the same when what comes, $p$, equals what goes, $(k+x)R$. So it settles at
+
+$$R^{*}=\frac{p}{k+x}$$
+
+How fast does it get there? Follow the gap, $R-R^{*}$. Since $p=(k+x)R^{*}$, the daily rule gives
+
+$$\begin{aligned}
+R_{\text{next}}-R^{*} &= R-R^{*}+(k+x)R^{*}-(k+x)R\\[6pt]
+&= (1-k-x)(R-R^{*})
+\end{aligned}$$
+
+So, while $k+x$ is at most 1, each day leaves the share $1-k-x$ of the gap to $R^{*}$.
+
+**Without antibodies.** Take $p=20$ and $k=0.2$. At $R=100$ the cell puts in $20$ and takes back $0.2\cdot 100=20$: as many come as go.
+
+**With antibodies** that add $x=0.3$, the share is $k+x=0.5$. From 100:
+
+$$\begin{aligned}
+R_1 &= 100+20-0.5\cdot 100 = 70\\[6pt]
+R_2 &= 70+20-0.5\cdot 70 = 55\\[6pt]
+R_3 &= 55+20-0.5\cdot 55 = 47.5
+\end{aligned}$$
+
+and on toward
+
+$$R^{*}=\frac{20}{0.5}=40$$
+
+where it stays.
+
+**Half the antibodies**, $x=0.15$, settle at
+
+$$R^{*}=\frac{20}{0.2+0.15}=\frac{20}{0.35}\approx 57.1$$
+
+That is more receptors, but not twice as many. The cell's own share $k$ is still there: only a part of what goes was halved.
+
+**Antibodies gone.** Now $x=0$, and from 40:
+
+$$\begin{aligned}
+R_1 &= 40+20-0.2\cdot 40 = 52\\[6pt]
+R_2 &= 52+20-0.2\cdot 52 = 61.6\\[6pt]
+R_3 &= 61.6+20-0.2\cdot 61.6 \approx 69.3
+\end{aligned}$$
+
+Each day closes a fifth of the gap to 100, so the first days bring the most. The gap is 60 at the start, and each day leaves $1-0.2=0.8$ of it. So after $n$ days without antibodies it is $60\cdot 0.8^n$.
+
+![Receptors with antibodies on days 0 to 10, and without them afterwards.](assets/l24_balance.svg){#fig-l24-balance width="100%" fig-alt="Receptors, in percent, against days, from 0 to 30, with a dot at each whole day. A pale gray band over days 0 to 10 is labelled antibodies present. Two lines start at 100. In the band the blue one, share 0.3, falls quickly and then flattens at a dashed line at 40. The cyan one, share 0.15, flattens near a dashed line at 57.1. After day 10 both rise, fast at first and then slowly, and meet near a third dashed line at 100."}
+
+In @fig-l24-balance both lines fall fast and then flatten at their settled number, blue at 40 and cyan near 57.1. After the gray band they rise, fast at first, and both end near 100.
+
+In patients the antibodies do not go in a day. In the model, antibodies that fade slowly make the return slower.
+
+Run [Step 2 of the lab](l24_lab_infectious_autoimmune_encephalitis.md#step-2-receptors-that-come-and-go) now; predict its (a) first.
+
+### Two kinds of loss {#c3-two}
+
+Back to the two people of the opening. The first lost receptors to antibodies: the balance model, at its settled number, has 40 of 100. The second lost cells to a virus: the spread model, treated on day 6, has 36 of 100. On that day the two look nearly the same. Then the cause is removed in both.
+
+| | Lost | On the day the treatment works | 21 days later |
+|--|--|---|---|
+| **First person** | receptors | 40 | 99.4 |
+| **Second person** | cells | 36 | 36 |
+
+The first person's 99.4 comes from the gap, which was 60 and has had 21 days to close:
+
+$$100-60\cdot 0.8^{21}\approx 99.4$$
+
+The second person's 36 stays, since the model brings no cell back.
+
+::: {.callout-important title="One day does not name the loss"}
+In the model one day's measurement does not say whether receptors are missing or cells are dead. The course after the cause is removed does.
+:::
+
+In a person the course is a strong clue, and no proof. It can mislead in both directions:
+
+- **Function can come back after cells have died.** Some people recover fully from an encephalitis, and relearning can help, as after a stroke ([Lesson 22](l22_concept_motor_autonomic_movement.qmd#c4-rehab)).
+- **Receptors that could return do not always bring the person back.** With these antibodies about a quarter stay severely disabled or die [supported]{.evidence key="c68"} ([a review](https://doi.org/10.1016/s1474-4422%2810%2970253-2)).
+
+Early treatment went with a better outcome here too [supported]{.evidence key="c24"} ([the study of 577](https://doi.org/10.1016/s1474-4422%2812%2970310-1)).
+
+### What the mechanism rests on {#c3-evidence}
+
+*Read later.*
+
+The antibodies are found together with the disease. That alone would not show that they cause it ([Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-cause)). Here the step from "found together" to "causes" rests on three kinds of evidence:
+
+1. **Cells.** In cultured neurons the patients' antibodies take NMDA receptors off the surface, the more the higher their level. The loss is reversible. The number of synapses and the survival of the cells do not change ([the study](https://doi.org/10.1523/jneurosci.0167-10.2010)).
+2. **Mice.** Mice were given patients' spinal fluid for 14 days. Their memory worsened until day 18 and recovered over the next week, and the receptors fell and came back too. With control fluid this did not happen [supported]{.evidence key="c27"} ([the study](https://doi.org/10.1093/brain/awu310)).
+3. **Patients.** Most reach a good outcome, as you saw. In detail: in the study of 577 patients, 53% improved within four weeks of the first treatment. Half of those with a good outcome had it by month 6, and outcomes went on improving up to month 18 ([the study](https://doi.org/10.1016/s1474-4422%2812%2970310-1)). This suggests neurons that work badly, not dead ones [supported]{.evidence key="c57"} ([a review](https://doi.org/10.1016/s1474-4422%2810%2970253-2)).
+
+Is nothing damaged, then? That says too much. With such antibodies a marker of damaged *axons* is raised in the fluid at the diagnosis, though markers of the neurons themselves are not [supported]{.evidence key="c28"} ([a study of 45 patients](https://doi.org/10.1212/wnl.0000000000011937)).
+
+### First the virus, then the antibodies {#c3-after}
+
+*Read later.*
+
+One of the three starts in @fig-l24-road is a herpes encephalitis. Here is the evidence for it, and what it means for a patient.
+
+A person recovers from herpes simplex encephalitis, and weeks later new symptoms come. Is it the virus again? Not always. **A relapse is a question, not an answer.**
+
+Of 51 patients followed after herpes simplex encephalitis, 14 (27%) developed an autoimmune one. In 9 of them the antibodies were against the NMDA receptor. It came usually within two months of the treatment [supported]{.evidence key="c32"} ([the study](https://doi.org/10.1016/s1474-4422%2818%2930244-8)).
+
+The difference matters, since the second illness asks for another treatment: calming the immune system, not stopping a virus. Why it follows the first is not settled. The likeliest proposal is that dying tissue sets free proteins that the immune system does not usually meet [supported]{.evidence key="c61"} ([a review](https://doi.org/10.1093/brain/awad419)).
+
+In [Exercise 9 of the exercise page](l24_exercises_infectious_autoimmune_encephalitis.qmd#exercise-9-advanced) a man falls ill again a year after a herpes encephalitis. Decide there what it is, from the results.
+
+## 4. Before the cause is known
+
+### A test and its day {#c4-early}
+
+A test for the virus comes back negative. How much does that say? As much as the test is worth *on that day*.
+
+[Lesson 21](l21_concept_epilepsy_neural_dynamics.qmd#c3-test) had the rule. Let $s$ be the share of the ill who test positive (sensitivity), and $c$ the share of the others who test negative (specificity). A result multiplies the odds by its ratio:
+
+$$\text{positive: }\frac{s}{1-c}\qquad\qquad\text{negative: }\frac{1-s}{c}$$
+
+with odds $=\frac{P}{1-P}$. The ratio of a negative is the share of misses divided by the share of true negatives. While that ratio is under 1, the more the test misses, the closer to 1 the ratio comes, and the less a negative lowers the suspicion.
+
+**Before the test.** Of 208 people presumed to have herpes simplex encephalitis, 69 had it ([the trial of section 2](https://doi.org/10.1056/nejm198601163140303)):
+
+$$P=\frac{69}{208}\approx 0.332\qquad\qquad \text{odds}=\frac{69}{139}\approx 0.496$$
+
+So the suspicion starts at 33.2%.
+
+**A late negative.** The test looks for the virus's DNA in the spinal fluid (PCR). It was positive in 53 of 54 people with the disease, and in 3 of 47 whose tissue gave no virus in culture ([the study of the test](https://doi.org/10.1093/infdis/171.4.857)). So it missed 1 of 54, and 44 of 47 were true negatives. No day is given for these samples; this lesson takes them as late ones.
+
+$$\begin{aligned}
+\text{ratio}&=\frac{1/54}{44/47}\approx 0.02\\[6pt]
+\text{odds after}&\approx 0.496\cdot 0.02\approx 0.01\\[6pt]
+P&\approx\frac{0.01}{1.01}\approx 0.010
+\end{aligned}$$
+
+The suspicion falls from 33.2% to 1.0%.
+
+**An early negative.** Of the samples taken from children with the disease before day 3, 8 of 33 missed it [supported]{.evidence key="c16"} ([a study of early diagnosis](https://doi.org/10.1086/374839)). Keep the true negatives of the study of the test:
+
+$$\begin{aligned}
+\text{ratio}&=\frac{8/33}{44/47}\approx 0.26\\[6pt]
+\text{odds after}&\approx 0.496\cdot 0.26\approx 0.129\\[6pt]
+P&\approx\frac{0.129}{1.129}\approx 0.114
+\end{aligned}$$
+
+The suspicion falls only to 11.4%. These are children, other people than the first: take the number as a guide, no more.
+
+So an early negative is repeated if the suspicion stays high [established]{.evidence key="c17"} ([a review by experts](https://doi.org/10.1016/s1474-4422%2815%2900401-9)).
+
+Run [Step 3 of the lab](l24_lab_infectious_autoimmune_encephalitis.md#step-3-a-negative-on-day-two) now; predict its (a) first.
+
+### Treat first, know later {#c4-line}
+
+Is 11.4% high or low? The test cannot say. That depends on what the treatment costs, and on what waiting can cost. [Lesson 19](../u04_emotion_behavior/l19_concept_stress_anxiety_trauma_dissociation.qmd#c1-alarm) drew such a line for an alarm. Here it is for a treatment:
+
+$$\text{line of treatment}=\frac{\text{cost of the treatment}}{\text{harm it prevents}}$$
+
+Everybody who is treated pays the cost. Only those who have the disease are spared the harm. So, on average, treating pays while the probability of the disease is over the line.
+
+Let the treatment cost $1$, and let it prevent a harm of $50$ in a person who has the disease (invented numbers):
+
+$$\frac{1}{50}=0.02$$
+
+The line is 2%. A cheap treatment against a great harm puts it low. Now read the results of the last section against it:
+
+| When | Probability | Against the line of 2% |
+|---|---|----|
+| before any test | 33.2% | over: treat |
+| after an early negative | 11.4% | still over: go on, and test again |
+| after a late negative | 1.0% | under: stop |
+
+Doctors weigh more than two numbers. The table shows only why a negative test does not always stop a treatment.
+
+**With antibodies it is the same.** Their test can take weeks. For the typical picture experts advise immunotherapy before the result, once herpes and other diseases are excluded [established]{.evidence key="c62"} ([a review by experts](https://doi.org/10.1016/s1474-4422%2815%2900401-9)).
+
+### A positive test in the blood {#c4-blood}
+
+In an episode of [Lesson 23](l23_concept_neurodegeneration_prion.qmd#c6-screen) a man had Lyme disease with encephalitis. The disease of the nervous system is **Lyme neuroborreliosis**. Typically it is a painful inflammation of nerve roots with a weak face, weeks to months after a tick bite [established]{.evidence key="c58"} ([German guideline](https://doi.org/10.3205/000279)). It is rarely one of the brain.
+
+A blood test finds antibodies against its bacterium. Is that the answer? Three facts stand against it:
+
+- In Germany and Austria 5 to 20% of healthy people have such antibodies [established]{.evidence key="c34"} ([the same guideline](https://doi.org/10.3205/000279)).
+- They can stay for years after a cure [established]{.evidence key="c35"} ([the same guideline](https://doi.org/10.3205/000279)).
+- A positive IgM, one of the two kinds that the test looks for (the other is IgG), can be false, or a reaction to something else [supported]{.evidence key="c67"} ([a study of blood donors](https://doi.org/10.1186/s13071-021-05099-1)).
+
+**Alone, antibodies show at most that the body has probably met the germ, or something like it.** They do not say when, and they do not say that the germ causes today's symptoms.
+
+**Three hundred and three people.** They were sent to one centre in Romania with neurological symptoms and positive blood tests [supported]{.evidence key="c39"} ([the centre's study](https://doi.org/10.3390/microorganisms14020264)). The tests were for IgM or IgG, and borderline results counted [supported]{.evidence key="c66"} ([the same study](https://doi.org/10.3390/microorganisms14020264)). The table of these people is open [supported]{.evidence key="c60"} ([LNB on Zenodo, CC BY 4.0](https://doi.org/10.5281/zenodo.17732813)). The centre sorted them by a definition with three criteria [supported]{.evidence key="c40"} ([the same study](https://doi.org/10.3390/microorganisms14020264)). The result:
+
+- In 88 of the 303 (29%) a neuroborreliosis was definite or possible.
+- In the other 215 it was excluded.
+
+So most of these people, all with positive tests, did not have the disease. Do the symptoms tell the two groups apart? Take headache, among those with a record of it:
+
+$$\frac{38}{85}\approx 0.45\qquad\qquad\frac{90}{208}\approx 0.43\qquad\qquad\frac{38/85}{90/208}\approx 1.03$$
+
+That is 45% against 43%, a ratio of 1.03. The ratio comes from the counts, not from the rounded percents. A headache says almost nothing here.
+
+![Four symptoms in the two groups: the percent of each group who have them.](assets/l24_table.svg){#fig-l24-table width="100%" fig-alt="Four rows, with the percent of each group from 0 to 60, and two dots a row joined by a thin line: red for definite or possible, gray for excluded. Headache: red 45, gray 43. Tingling: red 45, gray 47. Vertigo: red 31, gray 37. Weakness: red 18, gray 20. In every row the two dots lie close together."}
+
+@fig-l24-table shows four symptoms, among 85 people of the first group and 208 of the second. The two groups are alike: headache 45% and 43%, tingling 45% and 47%, vertigo 31% and 37%, weakness 18% and 20%. In whole percents, the groups are at most 6 points apart in these four.
+
+In the whole study no neurological symptom differed significantly. A diagnosis did: meningitis, encephalitis or myelitis (an inflammation of the spinal cord) was made in 18% of the first group and in 4% of the second [supported]{.evidence key="c41"} ([the centre's study](https://doi.org/10.3390/microorganisms14020264)).
+
+**A trap.** An invented example: people are sorted into "flu" and "no flu", partly by their fever. Then fever is more frequent in the "flu" group by the sorting itself. This is **circular evidence**: a sign that helped to form the groups cannot also show that the groups differ. So ask of each sign whether it helped to form the groups. [Exercise 2 of the lab](l24_lab_infectious_autoimmune_encephalitis.md#exercise-2-a-sign-that-made-the-groups) asks it of a sign in the table of these 303 people.
+
+**Treatment and afterwards.** The disease is treated with 14 to 21 days of antibiotics [established]{.evidence key="c36"} ([German guideline](https://doi.org/10.3205/000279)). Some people keep pain, fatigue or trouble thinking for months, and why is not known [established]{.evidence key="c38"} ([MedlinePlus, Lyme disease](https://medlineplus.gov/lymedisease.html)). Longer antibiotics did no better than placebo [established]{.evidence key="c37"} ([a trial](https://doi.org/10.1056/nejmoa1505425)). That says something about the antibiotics. It does not say that the complaints are not real: they are.
+
+## 5. Three episodes
+
+### Three episodes, five lines {#c6-screen}
+
+*Read later.*
+
+You do not need the episodes of *Perception*. They are often right about the illness and wrong about its clock. Each line gets one of the verdicts of [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people):
+
+- it **fits the evidence**: it claims no more than the evidence shows;
+- it is **too strong**: the evidence supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can";
+- it is **not supported**: the evidence goes against it or there is none, and no such version is left.
+
+In *Possession* a woman was first diagnosed with schizophrenia. She has a teratoma and an encephalitis.
+
+**1. The cause.** "If it's ovarian, it can cause a kind of encephalitis" [fictional]{.evidence key="c47"} ([transcript of Possession](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e04)).
+
+*Fits the evidence.* Section 3 showed how often the patients have an ovarian teratoma, and what the tumor contains. The line says "can", and no more.
+
+**2. The next morning.** The morning after the operation she is "the same woman she was before she got sick" [fictional]{.evidence key="c48"} ([the same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e04)).
+
+*Too strong.* What fits is: "Many improve after treatment, over weeks and months." The balance model says why a night is too short. Even if the antibodies were gone overnight, one day would bring the receptors from 40 to 52, not to 100.
+
+**3. The memory.** "Teratoma patients almost always have some form of amnesia." So, the episode concludes, her detailed memory of a day shows that she was not psychotic on it [fictional]{.evidence key="c49"} ([the same transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e04)).
+
+*Too strong.* What fits is: "People who recover from this encephalitis characteristically do not remember the illness" [supported]{.evidence key="c29"} ([the study of 100 patients](https://doi.org/10.1016/s1474-4422%2808%2970224-2)). The encephalitis does this, not the tumor. It is an amnesia for one stretch of time, as in [Lesson 10](../u03_memory_language/l10_concept_amnesia_confabulation.qmd#c1-line).
+
+**4. Type 2** (*Wounded*). A warning: this episode tells of a rape. A man is told that his wife's encephalitis comes from "the herpes virus, type 2", and that "there are treatments" [fictional]{.evidence key="c50"} ([transcript of Wounded](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e09)).
+
+The herpes virus and the treatments *fit the evidence*, as section 2 showed. "Type 2" is *too strong*. What fits is: "Herpes simplex, in adults usually type 1."
+
+**5. A simple course** (*Shiver*). A man has Lyme disease with a mild encephalitis. What he needs is "a simple course of antibiotics" [fictional]{.evidence key="c51"} ([transcript of Shiver](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e03)).
+
+The course of antibiotics *fits the evidence* of section 4. "Simple" is *too strong*. What fits is: "After antibiotics most have no lasting symptoms, and some do." Across studies, 28% had some [supported]{.evidence key="c59"} ([German guideline](https://doi.org/10.3205/000279)).
+
+## To read later {#to-read-later}
+
+Ask of a test what it was compared with, and on which day.
+
+**Capstone: look behind a test.** For a test in your topic, write down:
+
+- who was tested;
+- when, counted from the start of the illness;
+- how the groups were formed.
+
+**For your dossier.** What else would show that an antibody causes a disease? Start from the three studies of section 3: [the cultured neurons](https://doi.org/10.1523/jneurosci.0167-10.2010), [the mice](https://doi.org/10.1093/brain/awu310) and [the markers of damage](https://doi.org/10.1212/wnl.0000000000011937). Say what each leaves open.
+
+## Common errors {#common-errors}
+
+- **"Half the antibodies, half the loss."** Not in the balance model. The loss falls from 60 to 42.9, not to 30, because the settled number divides by $k+x$, and only $x$ was halved.
+- **"The test was negative, so it is not herpes."** That depends on the day. After an early negative, 11.4% is left in the example of section 4, and that is over the line at which treating pays.
+
+## Exercises
+
+- **Analyze an encephalitis:** [Exercise 1 of the exercise page](l24_exercises_infectious_autoimmune_encephalitis.qmd#exercise-1-basic), three people, four levels; [Exercise 2 of the exercise page](l24_exercises_infectious_autoimmune_encephalitis.qmd#exercise-2-intermediate), how much a clue is worth; and [Exercise 9 of the exercise page](l24_exercises_infectious_autoimmune_encephalitis.qmd#exercise-9-advanced), the case file: a year later.
+- **Compute with the spread model:** [Exercise 3 of the exercise page](l24_exercises_infectious_autoimmune_encephalitis.qmd#exercise-3-basic), a faster virus; [Exercise 4 of the exercise page](l24_exercises_infectious_autoimmune_encephalitis.qmd#exercise-4-intermediate), the last day; and [Step 1 of the lab](l24_lab_infectious_autoimmune_encephalitis.md#step-1-the-day-the-treatment-starts).
+- **Compute with the balance model:** [Exercise 5 of the exercise page](l24_exercises_infectious_autoimmune_encephalitis.qmd#exercise-5-basic), another receptor; [Exercise 6 of the exercise page](l24_exercises_infectious_autoimmune_encephalitis.qmd#exercise-6-intermediate), the way back; [Exercise 10 of the exercise page](l24_exercises_infectious_autoimmune_encephalitis.qmd#exercise-10-advanced), another synapse; and [Step 2 of the lab](l24_lab_infectious_autoimmune_encephalitis.md#step-2-receptors-that-come-and-go).
+- **Evaluate a test for the cause:** [Exercise 7 of the exercise page](l24_exercises_infectious_autoimmune_encephalitis.qmd#exercise-7-basic), two results, two days; [Exercise 8 of the exercise page](l24_exercises_infectious_autoimmune_encephalitis.qmd#exercise-8-intermediate), start or wait; [Step 3 of the lab](l24_lab_infectious_autoimmune_encephalitis.md#step-3-a-negative-on-day-two); [Exercise 1 of the lab](l24_lab_infectious_autoimmune_encephalitis.md#exercise-1-three-hundred-and-three-people), three hundred and three people; and [Exercise 2 of the lab](l24_lab_infectious_autoimmune_encephalitis.md#exercise-2-a-sign-that-made-the-groups), a sign that made the groups.
+- **Evaluate a claim about such a disease:** Exercises 1, 2, 4, 6, 8, 9 and 10 of the exercise page, and both exercises of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Encephalitis** | the brain fails within hours, days or weeks | a syndrome, an inflamed brain: ask for its cause |
+| **Ratio of a clue** | two causes, one clue | its share with the first cause over its share with the second; 1 says nothing |
+| **Herpes simplex encephalitis** | in adults mostly type 1 | kills tissue, above all in the inner temporal lobe; aciclovir |
+| **Spread, day of treatment** | the loss is multiplied by $m$ each day | $L=L_0m^d$, at most 100; $100-L$ is left for good |
+| **Anti-NMDA receptor encephalitis** | often first a psychosis, mostly in the young | fewer receptors at the synapse; in some a teratoma or herpes before it |
+| **Balance of receptors** | $p$ come, the share $k+x$ goes | $R_{\text{next}}=R+p-(k+x)R$ |
+| **Settled number** | as many come as go | $R^{*}=\frac{p}{k+x}$; without antibodies $\frac{p}{k}$; while $k+x$ is at most 1, each day leaves the share $1-k-x$ of the gap to $R^{*}$ |
+| **Two kinds of loss** | the cause is removed | in the model receptors return and cells do not; in a person a strong clue |
+| **Evidence for an antibody's mechanism** | from "found together" to "causes" | cells, mice, the course of patients |
+| **Autoimmune encephalitis after herpes** | new symptoms after a recovery | not always the virus again |
+| **A test's ratios** | sensitivity $s$, specificity $c$ | positive $\frac{s}{1-c}$, negative $\frac{1-s}{c}$; odds after = odds before times the ratio |
+| **Early negative test** | the test misses more | lowers the suspicion less: repeat it while the suspicion is high |
+| **Line of treatment** | the cause is not yet known | $\frac{\text{cost}}{\text{harm prevented}}$; treat while the probability is over it |
+| **Antibodies in the blood** | suspected Lyme neuroborreliosis | alone, at most a probable meeting with the germ or something like it |
+| **Circular evidence** | a sign helped to form the groups | it cannot also show that the groups differ |
+
+## Key points {#key-points}
+
+- Encephalitis is a syndrome, an inflamed brain that fails within hours, days or weeks. A virus or the person's own antibodies can cause it, both can begin with a change of behavior, and a clue tells them apart only as far as it is more frequent with one than with the other.
+- Herpes simplex encephalitis kills tissue, above all in the inner temporal lobe. In the lesson's model the loss is multiplied each day until the treatment starts and no cell comes back, so a day of delay costs more the later it comes, until few cells are left to lose.
+- In the lesson's model antibodies take receptors away while the cell goes on putting in new ones: the number settles where as many come as go, and returns once the antibodies are gone. On one day the two kinds of loss can look the same; in the model the course tells them apart, and in a person it is a strong clue.
+- A negative test lowers a suspicion only as far as the test finds the disease on that day. An early negative can leave the probability over the line at which treating pays: treat, and test again.
+- Anti-NMDA receptor encephalitis often begins like a psychiatric illness, mostly in young people and more often in women. An ovarian teratoma or a herpes encephalitis can come before it, and under treatment most people reach a good outcome, over months rather than overnight.
+- Antibodies in the blood do not show by themselves that a germ causes today's symptoms: at most, that the body has probably met it or something like it. At one centre most people with positive blood tests and neurological symptoms did not have Lyme neuroborreliosis, and the common symptoms of the two groups were alike.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Encephalitis:** [Encephalitis](https://medlineplus.gov/encephalitis.html), MedlinePlus, for everybody.
+- **Herpes simplex encephalitis,** the leading cause of non-epidemic encephalitis in the developed world [established]{.evidence key="c05"}: [The immunobiology of herpes simplex virus encephalitis and post-viral autoimmunity](https://doi.org/10.1093/brain/awad419), a review.
+- **Anti-NMDA receptor encephalitis:** [Clinical experience and laboratory investigations in patients with anti-NMDAR encephalitis](https://doi.org/10.1016/s1474-4422%2810%2970253-2), a review.
+- **Which test, and when:** [A clinical approach to diagnosis of autoimmune encephalitis](https://doi.org/10.1016/s1474-4422%2815%2900401-9), by a group of experts.
+- **Lyme neuroborreliosis:** [Guidelines for diagnosis and treatment in neurology](https://doi.org/10.3205/000279).

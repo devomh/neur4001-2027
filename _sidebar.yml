@@ -120,7 +120,7 @@ website:
         href: u04_emotion_behavior/l19_exercises_stress_anxiety_trauma_dissociation.qmd
       - text: <span class="nav-lnum">L19 · </span>Lab
         href: u04_emotion_behavior/l19_lab_stress_anxiety_trauma_dissociation.md
-    - section: Unit V — Neurological Diseases and Disorders (L21–L23)
+    - section: Unit V — Neurological Diseases and Disorders (L21–L24)
       contents:
       - text: L21 · Epilepsy and neural dynamics
         href: u05_disorders/l21_concept_epilepsy_neural_dynamics.qmd
@@ -140,3 +140,9 @@ website:
         href: u05_disorders/l23_exercises_neurodegeneration_prion.qmd
       - text: <span class="nav-lnum">L23 · </span>Lab
         href: u05_disorders/l23_lab_neurodegeneration_prion.md
+      - text: 'L24 · Encephalitis: virus and antibody'
+        href: u05_disorders/l24_concept_infectious_autoimmune_encephalitis.qmd
+      - text: <span class="nav-lnum">L24 · </span>Exercises
+        href: u05_disorders/l24_exercises_infectious_autoimmune_encephalitis.qmd
+      - text: <span class="nav-lnum">L24 · </span>Lab
+        href: u05_disorders/l24_lab_infectious_autoimmune_encephalitis.md
