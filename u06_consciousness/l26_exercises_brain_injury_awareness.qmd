@@ -1,0 +1,733 @@
+---
+title: "Brain Injury and Altered Awareness: exercises"
+unit: "VI"
+lesson: 26
+type: exercises
+tags: [traumatic-brain-injury, coma, disorders-of-consciousness, locked-in-syndrome, intracranial-pressure, hidden-awareness, prognosis]
+difficulty: introductory
+---
+
+# Brain Injury and Altered Awareness: exercises
+
+> **Concept page:** [Brain Injury and Altered Awareness: a Closed Skull, and a Person Who Does Not Answer](l26_concept_brain_injury_awareness.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The two models are invented, and so are the suspicions and everyone in Exercises 1 to 6 and 9. Exercises 7, 8 and 11 use published counts. The patient of Exercise 10 is real and has no name here. Nothing here is a diagnosis or advice about anyone's care.
+
+**Four levels.** The **symptoms and signs** are what the person notices and what an examiner finds. The **syndrome** is the picture they make together. The **etiology** is what set it off. The **mechanism** is how it makes the symptoms.
+
+**Two short names.** UWS is the unresponsive wakefulness syndrome, and MCS the minimally conscious state ([section 1 of the concept page](l26_concept_brain_injury_awareness.qmd#c1-two)).
+
+**Skull** ([section 2 of the concept page](l26_concept_brain_injury_awareness.qmd#c2-skull)). $v$ is the volume added inside the skull, in mL. Up to the reserve $v_0$, the pressure inside (the intracranial pressure) stays at its resting value $P_0$. Past it, each further $d$ mL doubles it:
+
+$$
+P_{\text{in}} = P_0 \cdot 2^{(v - v_0)/d} \quad \text{for } v > v_0
+$$
+
+An opening that gives $m$ mL of room acts as a larger reserve, $v_0 + m$. The perfusion (the cerebral perfusion pressure) is $P_{\text{blood}} - P_{\text{in}}$, with $P_{\text{blood}}$ the mean pressure of the blood. All pressures are in mmHg. In this lesson, a perfusion under 60 counts as too low.
+
+**Examination** ([section 3 of the concept page](l26_concept_brain_injury_awareness.qmd#c3-bedside)). A state gives four numbers from 0 to 100, `wake`, `aware`, `limbs` and `eyes`, read against one line, 50:
+
+- with `wake` under the line, the examiner sees *eyes closed*
+- otherwise the person *responds* if `aware` reaches the line and so does a part that was asked for
+- if not, the examiner sees *no response*
+
+**Repeats** ([section 3 of the concept page](l26_concept_brain_injury_awareness.qmd#c3-again)). If a person shows a sign in a share $q$ of examinations, each a separate chance, $n$ of them all miss it with probability $(1 - q)^n$.
+
+**Test** ([section 3 of the concept page](l26_concept_brain_injury_awareness.qmd#c3-hidden)). An *answer* and a *silence* are the two results of a test in a scanner or an EEG. $s$ is the share of aware people who answer, and $f$ the share of the others who seem to. The ratio of an answer is $\frac{s}{f}$ and the ratio of a silence is $\frac{1 - s}{1 - f}$. The odds are $\frac{P}{1 - P}$, and the odds after a result are the odds before times its ratio.
+
+**Forecast** ([section 4 of the concept page](l26_concept_brain_injury_awareness.qmd#c4-forecast)). Suppose that a share $g$ would wake with care, and that care is stopped in a share $w$ of them all, chosen without knowing who would wake. The records then show $g(1 - w)$ waking.
+
+Give pressures and percents with at most one decimal, and ratios with two.
+
+Some exercises ask you to judge a sentence, with three verdicts, as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd):
+
+- **Fits the evidence:** the claim says no more than the evidence shows.
+- **Too strong:** the evidence supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can".
+- **Not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *established* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Four people
+
+#### Exercise 1 (Basic)
+
+**Four people.** All four are invented.
+
+- **(A) Alma**, 24, was in a car crash. For five days her eyes have been closed, and nothing wakes her. Her CT scan shows little.
+- **(B) Bruno**, 58, had a heart that stopped for many minutes. Two months later his eyes open by day and he startles. In many examinations he has followed nothing, with his eyes or otherwise.
+- **(C) Celia**, 47, had a stroke in the front of the pons. Her eyes are open and no limb moves. Asked to look up for yes, she does it each time.
+- **(D) Dario**, 30, had a fall two months ago. In three of five examinations his eyes followed a mirror.
+
+**(a)** Give the four levels for each person, as far as the text tells them.
+
+**(b)** Is each one awake? Are there signs of awareness? Is each one able to answer, and how?
+
+**(c)** Judge each sentence:
+
+1. "Celia is in a coma, since she does not move."
+2. "Bruno sleeps and wakes, so he is aware."
+3. "In the other two examinations Dario was not conscious."
+
+::: {.solucion}
+**Answer:** (a) Alma: coma; Bruno: UWS; Celia: the locked-in syndrome; Dario: MCS. (b) Alma is not awake; the other three are. Celia's signs are clear and Dario's come and go, and Celia alone is known to answer, with her eyes. (c) (1) and (2) are not supported; (3) is too strong.
+
+**(a)** Start from what each text tells, and add what the sources say about such a picture:
+
+- **Alma.** Damaged axons can show at once as a loss of consciousness and persist as coma [established]{.evidence key="c12"} ([a review of axonal injury](https://doi.org/10.1016/j.expneurol.2012.01.013)). A CT scan has a limited sensitivity for them [established]{.evidence key="c13"} ([a review of recovery](https://doi.org/10.1038/s41582-020-00428-x)), so a scan that shows little does not exclude them.
+- **Bruno.** Wide damage to both hemispheres is one of the causes of coma [established]{.evidence key="c08"} ([the same review](https://doi.org/10.1038/s41582-020-00428-x)). After many minutes without oxygen it is the probable mechanism here too.
+- **Celia.** In the locked-in syndrome the tracts for movement are damaged where they run, in the front of the pons, and the vertical movements of the eyes are kept [established]{.evidence key="c31"} ([a review of the syndrome](https://doi.org/10.1177/17562864231160873)).
+- **Dario.** Small signs of awareness that are inconsistent but definite are what defines MCS [established]{.evidence key="c03"} ([a review of recovery after acute injury](https://doi.org/10.1186/s40560-024-00749-9)).
+
+| | Symptoms and signs | Syndrome | Etiology | Mechanism |
+|--|--------|----|----|--------|
+| **Alma** | eyes closed, nothing wakes her | coma | a traumatic injury | probably damaged axons |
+| **Bruno** | eyes open by day, a startle, nothing followed | UWS | a lack of oxygen | probably wide damage to both hemispheres |
+| **Celia** | eyes open, no limb moves, she looks up for yes | locked-in syndrome | a stroke | the tracts for movement damaged in the pons |
+| **Dario** | his eyes followed a mirror, three times in five | MCS | a traumatic injury | not told |
+
+A common slip is to write the cause in the place of the syndrome. "A stroke" is Celia's etiology. Another person with a stroke may have none of her signs.
+
+**(b)**
+
+| | Awake? | Signs of awareness? | Able to answer? |
+|---|---|---|---|
+| **Alma** | no | none | no |
+| **Bruno** | yes | none seen | none seen |
+| **Celia** | yes | yes, clear | yes, with her eyes |
+| **Dario** | yes | yes, some | no answer told |
+
+For Bruno the words are "none seen": the examiner sees signs, and not awareness itself.
+
+**(c)**
+
+1. **Not supported.** In coma the eyes are closed. Hers are open, and she answers each time.
+2. **Not supported.** Sleep and waking show that he is awake by day. They are not signs of awareness, and neither is the startle [established]{.evidence key="c02"} ([the review of recovery after acute injury](https://doi.org/10.1186/s40560-024-00749-9)).
+3. **Too strong.** Rewritten: "In the other two examinations Dario showed no sign of awareness." In MCS the signs are inconsistent, so a missing sign does not say that awareness was missing.
+:::
+
+## The closed skull
+
+#### Exercise 2 (Basic)
+
+**Another skull.** An invented skull has a pressure of 8 mmHg at rest and a reserve of 20 mL. Past the reserve, its pressure doubles with each further 8 mL. The mean pressure of the blood is 85 mmHg.
+
+**(a)** Find the pressure inside and the perfusion with 15, 28, 36 and 44 mL added.
+
+**(b)** At 36 mL a drug lowers the pressure inside to 26 mmHg, and the pressure of the blood to 65 mmHg. What is the perfusion now?
+
+**(c)** Judge: "A drug that lowers the pressure inside the skull raises the perfusion."
+
+::: {.solucion}
+**Answer:** (a) inside 8, 16, 32 and 64 mmHg; perfusion 77, 69, 53 and 21 mmHg; (b) 39 mmHg, less than before the drug; (c) too strong.
+
+**(a)** With 15 mL the reserve of 20 mL is not used up, so the pressure inside is still 8 mmHg. For the other three, count the mL past the reserve:
+
+$$
+\begin{aligned}
+8 \cdot 2^{(28 - 20)/8} &= 8 \cdot 2^{1} && \text{28 mL: one doubling} \\
+&= 16
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+8 \cdot 2^{(36 - 20)/8} &= 8 \cdot 2^{2} && \text{36 mL: two doublings} \\
+&= 32
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+8 \cdot 2^{(44 - 20)/8} &= 8 \cdot 2^{3} && \text{44 mL: three doublings} \\
+&= 64
+\end{aligned}
+$$
+
+The perfusion is the pressure of the blood minus the pressure inside:
+
+$$
+\begin{aligned}
+85 - 8 &= 77 && \text{15 mL} \\
+85 - 16 &= 69 && \text{28 mL} \\
+85 - 32 &= 53 && \text{36 mL} \\
+85 - 64 &= 21 && \text{44 mL}
+\end{aligned}
+$$
+
+At 36 mL the perfusion is already under 60, the lesson's line.
+
+Two slips are common here. One is to add the same number of mmHg at each step: the steps are $8$, $16$ and $32$ mmHg, each twice the one before. The other is to count the doublings from zero mL: the first 20 mL cost nothing.
+
+**(b)**
+
+$$
+\begin{aligned}
+65 - 26 &= 39 && \text{with the drug}
+\end{aligned}
+$$
+
+Before the drug it was 53 mmHg. The pressure inside fell by 6 mmHg and the pressure of the blood by 20, so the perfusion fell.
+
+**(c)** **Too strong.** Rewritten: "A drug that lowers the pressure inside the skull raises the perfusion if the blood's pressure holds." In (b) it did not hold. This happens with real drugs: barbiturates lower the blood pressure in one patient in four, which offsets the gain [established]{.evidence key="c23"} ([a review of the trials](https://doi.org/10.1002/14651858.CD000033.pub2)).
+:::
+
+#### Exercise 3 (Intermediate)
+
+**The same room, early and late.** Take the lesson's skull: 10 mmHg at rest, a reserve of 30 mL, a pressure that doubles with each further 10 mL, and blood at 90 mmHg. It bleeds 10 mL an hour. Here an opening gives 15 mL of room.
+
+**(a)** How many mmHg does the opening take away with 30 mL inside, with 40 mL and with 55 mL?
+
+**(b)** Without the opening and with it, at which volume does the perfusion fall to 60 mmHg? How many hours apart are the two? The pressure inside is then 30 mmHg, and $\log_{2} 3 \approx 1.58$.
+
+**(c)** Judge: "In the model, the same room takes away more pressure late than early."
+
+::: {.solucion}
+**Answer:** (a) 0, 10 and 36.6 mmHg; (b) 45.8 mL without the opening and 60.8 mL with it, 1.5 hours apart; (c) it fits the evidence.
+
+**(a)** The opening acts as a larger reserve, $30 + 15 = 45$ mL. With 55 mL inside:
+
+$$
+\begin{aligned}
+10 \cdot 2^{(55 - 30)/10} &= 10 \cdot 2^{2.5} && \text{closed} \\
+&\approx 56.6
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+10 \cdot 2^{(55 - 45)/10} &= 10 \cdot 2^{1} && \text{opened} \\
+&= 20
+\end{aligned}
+$$
+
+| Volume inside | Closed | Opened | Taken away |
+|---|---|---|---|
+| 30 mL | 10 | 10 | 0 |
+| 40 mL | 20 | 10 | 10 |
+| 55 mL | 56.6 | 20 | 36.6 |
+
+Do not subtract the 15 mL of room from the pressure. The room is a volume, in mL, and it changes where the doubling starts.
+
+**(b)** The pressure inside is $90 - 60 = 30$ mmHg, three times the resting value. Let $x$ be the number of doublings:
+
+$$
+\begin{aligned}
+10 \cdot 2^{x} &= 30 \\
+2^{x} &= 3 \\
+x &= \log_{2} 3 \\
+x &\approx 1.58
+\end{aligned}
+$$
+
+Each doubling takes 10 mL past the reserve:
+
+$$
+\begin{aligned}
+30 + 10 \cdot 1.58 &= 45.8 && \text{closed, in mL} \\
+45 + 10 \cdot 1.58 &= 60.8 && \text{opened, in mL}
+\end{aligned}
+$$
+
+The two volumes are 15 mL apart, the room. At 10 mL an hour that is
+
+$$
+\begin{aligned}
+\frac{15}{10} &= 1.5 && \text{hours}
+\end{aligned}
+$$
+
+**(c)** **Fits the evidence.** The same 15 mL take away 36.6 mmHg at 55 mL and 0 at 30 mL.
+
+It is no reason to wait. The limit moves by the same 15 mL whenever the opening is made, and the time already spent under the line is lost.
+:::
+
+## The bedside
+
+#### Exercise 4 (Basic)
+
+**A seventh state.** These are the six states of the examination model, all invented:
+
+| State | `wake` | `aware` | `limbs` | `eyes` |
+|---|---|---|---|---|
+| coma | 10 | 5 | 30 | 10 |
+| unresponsive wakefulness | 80 | 10 | 60 | 60 |
+| minimally conscious, a good hour | 75 | 60 | 55 | 60 |
+| minimally conscious, a poor hour | 70 | 30 | 55 | 60 |
+| locked-in | 95 | 95 | 0 | 85 |
+| hidden awareness | 80 | 80 | 20 | 30 |
+
+A seventh, also invented, has `wake` 70, `aware` 90, `limbs` 10 and `eyes` 40. The line is 50.
+
+**(a)** What does an examiner see who asks for a hand? And one who asks for the eyes too?
+
+**(b)** Is the person aware, in the model? Which of the six states is this one nearest to?
+
+**(c)** Name each number that, changed alone, would make the examiner write something else. Say to which side of the line it has to go, and what would be written.
+
+::: {.solucion}
+**Answer:** (a) no response, both times; (b) yes, and it is nearest to hidden awareness; (c) `limbs` or `eyes` to the line or over it, "responds"; `wake` to under it, "eyes closed".
+
+**(a)** Read the rules in order. `wake` is 70, so the eyes are open. `aware` is 90, over the line. The hand needs `limbs`, and 10 is under the line, so there is no response. The eyes need `eyes`, and 40 is under it too, so asking for them changes nothing.
+
+**(b)** Yes: `aware` is 90. In the hidden awareness of the table, `wake` and `aware` are over the line and `limbs` and `eyes` under it, as here. The locked-in state differs in `eyes`, which is 85 there, so that person answers when the eyes are asked for.
+
+**(c)**
+
+| Number changed alone | To | The examiner writes |
+|---|---|---|
+| `limbs` | 50 or more | responds, if a hand is asked for |
+| `eyes` | 50 or more | responds, if the eyes are asked for |
+| `wake` | under 50 | eyes closed |
+
+`aware` changed alone alters nothing that is seen. With `limbs` and `eyes` both under the line, the examiner writes "no response" whether `aware` is 90 or 0. That is why awareness cannot be read off a missing response.
+:::
+
+#### Exercise 5 (Intermediate)
+
+**How many examinations.** An invented person shows a sign in 0.25 of examinations, each a separate chance.
+
+**(a)** How often do one, three and five examinations all miss the sign?
+
+**(b)** What is the smallest number of examinations that miss it 5% of the time or less?
+
+**(c)** Now take an invented group. Half of the people show the sign in 0.5 of examinations, and half never do, so the mean share is 0.25 again. What share of the group do five examinations miss?
+
+**(d)** Judge each sentence:
+
+1. "Five examinations miss 23.7% of any group whose mean share is 0.25."
+2. "A sign seen once in five is a mistake."
+
+::: {.solucion}
+**Answer:** (a) 75%, 42.2% and 23.7%; (b) 11; (c) 51.6%; (d) (1) is too strong and (2) is not supported.
+
+**(a)** One examination misses the sign with probability $1 - 0.25 = 0.75$. Three examinations all have to miss it, so multiply:
+
+$$
+\begin{aligned}
+(1 - 0.25)^{3} &\approx 0.422
+\end{aligned}
+$$
+
+And five:
+
+$$
+\begin{aligned}
+(1 - 0.25)^{5} &\approx 0.237
+\end{aligned}
+$$
+
+Adding the shares, five times 0.25, gives 1.25, and no probability is over 1.
+
+**(b)** Each further examination multiplies the chance by 0.75. Go on until it is 0.05 or less. Ten are not enough:
+
+$$
+\begin{aligned}
+0.75^{10} &\approx 0.056
+\end{aligned}
+$$
+
+Eleven are:
+
+$$
+\begin{aligned}
+0.75^{11} &\approx 0.042
+\end{aligned}
+$$
+
+**(c)** Take the two halves apart. In the first half five examinations miss $(1 - 0.5)^{5}$, and in the second they miss everyone:
+
+$$
+\begin{aligned}
+0.5 \cdot (1 - 0.5)^{5} + 0.5 \cdot 1 &\approx 0.516
+\end{aligned}
+$$
+
+**(d)**
+
+1. **Too strong.** Rewritten: "Five examinations miss 23.7% of a group whose members all show the sign in a share of 0.25." The group of (c) has the same mean share, and five examinations miss 51.6% of it. The mean hides the people who never show the sign.
+2. **Not supported.** Inconsistent signs are part of what defines MCS ([the review of recovery after acute injury](https://doi.org/10.1186/s40560-024-00749-9)). A sign that is seen once in five is what a small share $q$ looks like.
+:::
+
+## The scanner
+
+#### Exercise 6 (Basic)
+
+**An answer, a silence.** All numbers are invented. Before a test for hidden awareness, the suspicion that a person is aware is 25%. In this test, 0.55 of the patients who follow commands answer, and 0.04 of the people who are not aware seem to.
+
+**(a)** Find the probability that the person is aware after an answer, and after a silence.
+
+**(b)** A report uses healthy volunteers in place of the patients. Of them, 0.95 answer. What is the probability after a silence now?
+
+**(c)** Which of the two figures for a silence is the fairer one, and why?
+
+::: {.solucion}
+**Answer:** (a) 82.1% after an answer and 13.5% after a silence; (b) 1.7%; (c) the first, 13.5%.
+
+**(a)** The odds before are
+
+$$
+\begin{aligned}
+\frac{0.25}{1 - 0.25} &= \frac{1}{3}
+\end{aligned}
+$$
+
+After an answer, the ratio is $\frac{0.55}{0.04} = 13.75$. The odds after it, and then the probability, are
+
+$$
+\begin{aligned}
+\frac{1}{3} \cdot 13.75 &\approx 4.58
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{4.58}{1 + 4.58} &\approx 0.821
+\end{aligned}
+$$
+
+After a silence, the ratio is $\frac{0.45}{0.96} \approx 0.47$. In the same order:
+
+$$
+\begin{aligned}
+\frac{1}{3} \cdot \frac{0.45}{0.96} &\approx 0.156
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{0.156}{1 + 0.156} &\approx 0.135
+\end{aligned}
+$$
+
+The share of misses, 0.45, is not the probability after a silence. It says how often aware people are silent, and not how often silent people are aware.
+
+**(b)** With healthy volunteers the share of misses is $1 - 0.95 = 0.05$, and the ratio is $\frac{0.05}{0.96} \approx 0.05$. The odds after a silence, and then the probability, are
+
+$$
+\begin{aligned}
+\frac{1}{3} \cdot \frac{0.05}{0.96} &\approx 0.0174
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{0.0174}{1 + 0.0174} &\approx 0.0171
+\end{aligned}
+$$
+
+That is 1.7%.
+
+**(c)** The first. Patients who follow commands also have an injured brain, so they are nearer to the person tested than healthy volunteers are. Even 13.5% may be too low: someone who cannot answer at the bedside may be silent in the scanner more often still, and then a silence says less.
+:::
+
+#### Exercise 7 (Intermediate)
+
+**How many are aware?** In a published study, 60 of 241 participants with no observable response to commands answered in a scanner or an EEG. So did 43 of 112 who did follow commands at the bedside [supported]{.evidence key="c27"} ([the study](https://doi.org/10.1056/NEJMoa2400645)).
+
+**(a)** What share of those who do follow commands were silent in the test?
+
+**(b)** Suppose that people who are aware and do not respond answer as often as those who follow commands, and that nobody who is not aware ever seems to. How many of the 241 would be aware, and what share is that? Compute the share before you round the count.
+
+**(c)** Is the figure of (b) too high or too low if they answer less often than those who follow commands? And if some people who are not aware seem to answer?
+
+**(d)** Judge: "One in four people who do not respond after a brain injury are aware."
+
+::: {.solucion}
+**Answer:** (a) 61.6%; (b) 156 people, 64.8%; (c) too low in the first case, too high in the second; (d) too strong.
+
+**(a)**
+
+$$
+\begin{aligned}
+\frac{112 - 43}{112} &= \frac{69}{112} \\[6pt]
+&\approx 0.616
+\end{aligned}
+$$
+
+**(b)** If $x$ people are aware, $\frac{43}{112}$ of them answer, and those are the 60:
+
+$$
+\begin{aligned}
+\frac{43}{112} x &= 60 \\[6pt]
+x &= 60 \cdot \frac{112}{43} \\[6pt]
+x &\approx 156.3
+\end{aligned}
+$$
+
+That is 156 people. The share, from the count before it is rounded:
+
+$$
+\begin{aligned}
+\frac{60}{241} \cdot \frac{112}{43} &\approx 0.648
+\end{aligned}
+$$
+
+**(c)** If they answer less often, the same 60 answers stand for more aware people, so the figure of (b) is **too low**. If some of the 60 are not aware, fewer answers are left to stand for aware people, so it is **too high**.
+
+**(d)** **Too strong.** Rewritten: "In this sample, about one in four people who did not respond answered in the test, and so may be aware." The 60 of 241 are the share who *answered*, and not the share who *are aware*: some who are aware stay silent, as in (a). The people were also a convenience sample from six centers ([the study](https://doi.org/10.1056/NEJMoa2400645)), so the share need not hold for everyone with a brain injury.
+:::
+
+## Outcomes
+
+#### Exercise 8 (Intermediate)
+
+**A year later.** This is the trial of [section 4 of the concept page](l26_concept_brain_injury_awareness.qmd#c4-operation) at 12 months. Patients whose high pressure resisted treatment were assigned by lot to surgery or to medical care. The table gives the percent of each group, as drawn by lot [supported]{.evidence key="c20"} ([the trial](https://doi.org/10.1056/NEJMoa1605215)). The names of the states are the trial's.
+
+| At 12 months | Assigned to surgery | Assigned to medical care |
+|---|---|---|
+| dead | 30.4 | 52.0 |
+| vegetative state | 6.2 | 1.7 |
+| dependent on others | 18.0 | 14.0 |
+| independent at home | 13.4 | 3.9 |
+| moderate disability | 22.2 | 20.1 |
+| good recovery | 9.8 | 8.4 |
+
+**(a)** Per 100 people, how many fewer are dead in the group assigned to surgery? How many more are independent at home or better?
+
+**(b)** Find the share who are independent at home or better among the survivors of each group only. The survivors are 100 minus the dead.
+
+**(c)** Why do (a) and (b) seem to disagree, and which one compares like with like?
+
+**(d)** Judge each sentence:
+
+1. "In patients like these the operation saves lives."
+2. "Survivors in the surgery group do no better than the others, so the operation helps nobody."
+3. "The trial shows that a patient like these should be operated on."
+
+::: {.solucion}
+**Answer:** (a) 21.6 fewer dead and 13.0 more independent at home or better; (b) 65.2% with surgery and 67.5% with medical care; (c) (a) compares like with like; (d) (1) fits the evidence, and (2) and (3) are not supported.
+
+**(a)** "Independent at home or better" is the last three rows:
+
+$$
+\begin{aligned}
+52.0 - 30.4 &= 21.6 && \text{fewer dead} \\
+13.4 + 22.2 + 9.8 &= 45.4 && \text{surgery} \\
+3.9 + 20.1 + 8.4 &= 32.4 && \text{medical care} \\
+45.4 - 32.4 &= 13.0 && \text{more}
+\end{aligned}
+$$
+
+**(b)** Among the survivors of the group assigned to surgery:
+
+$$
+\begin{aligned}
+\frac{45.4}{100 - 30.4} &\approx 0.652
+\end{aligned}
+$$
+
+Among those of the group assigned to medical care:
+
+$$
+\begin{aligned}
+\frac{32.4}{100 - 52.0} &= 0.675
+\end{aligned}
+$$
+
+**(c)** The lot made the two whole groups alike. It did not make their survivors alike. The operation keeps alive people who would have died, and many of them have a disability. They are among the survivors of the surgery group, and their like in the other group are among the dead. So (a), which counts everyone the lot assigned, compares like with like, and (b) does not.
+
+**(d)**
+
+1. **Fits the evidence.** Per 100 patients, 21.6 fewer are dead in the group assigned to surgery, and the lot made the groups alike.
+2. **Not supported.** It compares survivors with survivors, as if the lot had been drawn among them. Per 100 people assigned, 13.0 more live at least independently at home.
+3. **Not supported.** The trial counts outcomes. No count says how this person would weigh a life with a disability against death.
+:::
+
+#### Exercise 9 (Intermediate)
+
+**The sign that was always right.** All numbers are invented. Three hospitals see people with the same sign of a poor outcome. Each hospital stops care in some of these people because of the sign, and chooses them without knowing who would wake. Hospitals A and B see people alike: 25% of them would wake if care went on. A stops care in 20% of them, and B in 90%.
+
+**(a)** What share wakes in the records of each hospital?
+
+**(b)** At the third hospital 80% have their care stopped, and 6% are recorded as waking. What share would wake with care for all?
+
+**(c)** Judge each sentence:
+
+1. "At B the sign is almost never wrong, so it is a better sign there."
+2. "People treated at A wake more often than at B, in part because care goes on."
+
+::: {.solucion}
+**Answer:** (a) 20% at A and 2.5% at B; (b) 30%; (c) (1) is not supported and (2) fits the evidence.
+
+**(a)** The records show $g(1 - w)$ waking, with $g = 0.25$:
+
+$$
+\begin{aligned}
+0.25 \cdot (1 - 0.2) &= 0.2 && \text{hospital A} \\
+0.25 \cdot (1 - 0.9) &= 0.025 && \text{hospital B}
+\end{aligned}
+$$
+
+**(b)** Now the recorded share is known and $g$ is not. Care went on in $1 - 0.8 = 0.2$ of the people:
+
+$$
+\begin{aligned}
+g \cdot 0.2 &= 0.06 \\
+g &= 0.3
+\end{aligned}
+$$
+
+Divide by $1 - w$, the share in whom care went on, and not by $w$. Those who are recorded as waking are among the people whose care went on.
+
+**(c)**
+
+1. **Not supported.** The sign is the same and so are the people: 25% would wake at both. Stopping care in 90% of them makes the sign look right.
+2. **Fits the evidence** given here. The two hospitals see people alike and differ in how often care is stopped, and in nothing else that is told.
+
+To judge a sign from such a record, one must know in how many people care was stopped, and that they were chosen without regard to who would wake. Best is a record in which care went on for all.
+:::
+
+## Case file
+
+#### Exercise 10 (Advanced)
+
+**Case file: forty-four days.** This is a published case, retold and shortened from [a case report](https://doi.org/10.3390/brainsci12020157) by Jöhr and others (2022), CC BY. Parts of the report are left out here. Its title gives part of the answer away, so open it last.
+
+A patient of 53 is in a car accident, with a score of 3 on the Glasgow Coma Scale. After 48 hours the pressure inside his skull resists treatment. A piece of the skull is removed, and the pressure is normal again [supported]{.evidence key="c44"} ([the case report](https://doi.org/10.3390/brainsci12020157)).
+
+The sedation is stopped. In two examinations his eyes are closed. Then they open. He startles at a noise, and he does nothing he is asked [supported]{.evidence key="c45"} ([the same report](https://doi.org/10.3390/brainsci12020157)).
+
+**(1)** Name his state before and after his eyes opened. Then commit, in writing: why does he not respond? Say what would change your choice.
+
+- **(i)** he is not aware
+- **(ii)** he is aware and cannot show it
+- **(iii)** both, by turns
+
+Then open the three results one at a time. After each one, decide which hypotheses it speaks for and against, and only then open the reply to it.
+
+::: {.solucion title="Result 1: day 24"}
+On day 24 the standardized scale ([section 3 of the concept page](l26_concept_brain_injury_awareness.qmd#c3-bedside)) still gives UWS. He draws a limb away from a painful touch, in a way that a second tool counts as intended, and he grimaces [supported]{.evidence key="c46"} ([the same report](https://doi.org/10.3390/brainsci12020157)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 1"}
+It speaks weakly for (ii) or (iii). A withdrawal that is intended would be a sign of awareness, but the two tools disagree about what they saw, and a limb can also draw away by reflex.
+:::
+
+::: {.solucion title="Result 2: images, and the nerves of the limbs"}
+The report describes a paralysis of his four limbs. Images suggest damaged axons. Tests of the nerves of the limbs are compatible with a mild disease that does not account for all of that paralysis [supported]{.evidence key="c47"} ([the same report](https://doi.org/10.3390/brainsci12020157)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 2"}
+It gives a reason why he might not show his awareness, if he has it: the paralysis of his limbs. That makes (ii) easier to believe. It does not show that he is aware, and damaged axons fit (i) too.
+:::
+
+::: {.solucion title="Result 3: day 44, and after"}
+On day 44 his eyes follow ([the same report](https://doi.org/10.3390/brainsci12020157)). He goes on to answer simple questions, and he leaves the unit with severe disability [supported]{.evidence key="c48"} ([the same report](https://doi.org/10.3390/brainsci12020157)).
+
+**For which hypotheses does it speak, and against which?** Decide before you open the reply.
+:::
+
+::: {.solucion title="Reply to result 3"}
+It shows awareness on day 44. It does not show when that awareness began, so it leaves all three open for the days before.
+:::
+
+::: {.solucion title="Questions 2 to 4: open them after the results"}
+**(2)** Give the four levels for this patient on day 24.
+
+**(3)** In the terms of the examination model ([section 3 of the concept page](l26_concept_brain_injury_awareness.qmd#c3-bedside)), which parts may be low?
+
+**(4)** Judge each sentence:
+
+- **(a)** "He was aware on day 24."
+- **(b)** "On day 24 the standardized scale made a mistake."
+:::
+
+::: {.solucion}
+**Answer:** (1) coma, then UWS; the reason stays open; (2) UWS by the scale, after a traumatic injury, probably with damaged axons; (3) `aware`, or else both `limbs` and `eyes`; (4) (a) is too strong and (b) is not supported.
+
+**(1)** With his eyes closed, coma. With his eyes open, a startle and no sign of awareness, UWS. Any of the three hypotheses was a fair start. What counts is that you wrote down what would change it.
+
+**(2)**
+
+| Level | This patient, on day 24 |
+|---|------|
+| **Symptoms and signs** | eyes open, a startle, a withdrawal that may be intended |
+| **Syndrome** | UWS, by the standardized scale |
+| **Etiology** | a traumatic injury |
+| **Mechanism** | probably damaged axons, among others |
+
+**(3)** His eyes are open, so `wake` is over the line. "No response" then has two possible sources in the model. Either `aware` is low, or both `limbs` and `eyes` are. Result 2 gives a reason for low `limbs`, and his eyes did not follow yet.
+
+**(4)**
+
+- **(a)** **Too strong.** Rewritten: "He may have been aware on day 24." No task in a scanner was done ([the same report](https://doi.org/10.3390/brainsci12020157)), and a later recovery does not date the awareness. Do not read a good ending back into the days before it.
+- **(b)** **Not supported.** The scale records what is seen. It does not deny what it does not see.
+:::
+
+## Under anesthesia
+
+#### Exercise 11 (Advanced)
+
+**A hand that answers under anesthesia.** During general anesthesia, people were told to move the hand of an arm that a tourniquet had isolated [supported]{.evidence key="c50"} ([the study](https://doi.org/10.1097/ALN.0000000000001479)). The tourniquet keeps out of that arm the drug that stops the muscles, so the hand can still move [supported]{.evidence key="c59"} ([a trial that describes the technique](https://doi.org/10.1186/s12871-021-01421-7)). In the first study, 12 of 260 people moved the hand when told to, after the breathing tube was placed. None of the 253 who were questioned afterwards recalled the operation [supported]{.evidence key="c49"} ([the first study](https://doi.org/10.1097/ALN.0000000000001479)).
+
+**(a)** What does the examination model ([section 3 of the concept page](l26_concept_brain_injury_awareness.qmd#c3-bedside)) print for a person with closed eyes, and with `aware` and `limbs` over the line? What is wrong with its first rule?
+
+**(b)** What share moved the hand, in percent? By the rule of [section 2 of the concept page of Lesson 16](../u04_emotion_behavior/l16_concept_social_cognition_empathy_creativity.qmd#c2-own), $\frac{k + 1}{n + 2}$ for $k$ of $n$, what is the estimated share who would recall the operation?
+
+**(c)** Judge each sentence:
+
+1. "Nobody remembered anything, so nobody was aware."
+2. "The people who did not move were not aware."
+
+**(d)** What does this say about the question put to a silent person?
+
+::: {.solucion}
+**Answer:** (a) "eyes closed": the first rule stops at `wake`; (b) 4.6% moved, and an estimated 0.4% would recall; (c) (1) is not supported and (2) is too strong; (d) ask at the time, and by a way that is still open.
+
+**(a)** The model prints "eyes closed". Its first rule stops at `wake` and never reads `aware` or `limbs`. So it cannot hold a person who follows a command with the eyes closed, and 12 people here did follow one under anesthesia.
+
+**(b)** The share who moved the hand:
+
+$$
+\begin{aligned}
+\frac{12}{260} &\approx 0.046
+\end{aligned}
+$$
+
+None of those questioned recalled the operation, so $k = 0$ and $n = 253$. The estimated share who would is
+
+$$
+\begin{aligned}
+\frac{0 + 1}{253 + 2} &\approx 0.004
+\end{aligned}
+$$
+
+**(c)**
+
+1. **Not supported.** Of the 260, 12 moved the hand on command. What is not remembered may still have been lived: a person with amnesia lives a day and cannot tell of it later ([the concept page of Lesson 10](../u03_memory_language/l10_concept_amnesia_confabulation.qmd#c1-line)). No memory is not the same as no experience.
+2. **Too strong.** Rewritten: "The people who did not move gave no sign of awareness." It is a silence, as in [section 3 of the concept page](l26_concept_brain_injury_awareness.qmd#c3-hidden), and a silence lowers the probability of awareness without ruling it out.
+
+**(d)** Ask at the time, since the memory may be gone later. And ask by a way that is still open to the person: here a hand, in the locked-in syndrome the eyes, and in hidden awareness something imagined.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+The skull of [Exercise 2](#exercise-2-basic) with 36 mL inside, two steps of 8 mL past the reserve:
+
+$$
+\begin{aligned}
+8 \cdot 2^{2} &= 24 && \text{Incorrect: } 8 + 2 \cdot 8 \text{ adds the resting pressure once a step}
+\end{aligned}
+$$
+
+Each step doubles the pressure that is there:
+
+$$
+\begin{aligned}
+8 \cdot 2^{2} &= 32 && \text{in mmHg}
+\end{aligned}
+$$
+:::
+
+Three special cases:
+
+- **A volume equal to the reserve costs nothing.** With $v = v_0$ the pressure inside is still $P_0$. A person can seem well with the whole reserve used up.
+- **A sign that is never shown.** With $q = 0$ the chance of missing it is $(1 - 0)^n = 1$ for each $n$, so no number of examinations finds the sign.
+- **A control group in which everyone answers.** Then $s = 1$ and the ratio of a silence is $\frac{1 - 1}{1 - f} = 0$. The test seems to rule awareness out after a silence. With patients as the control group, as in [Exercise 6](#exercise-6-basic), it does not.

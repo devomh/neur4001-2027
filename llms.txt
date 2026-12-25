@@ -85,8 +85,11 @@
 - [L24 · Exercises](https://devomh.github.io/neur4001-2027/u05_disorders/l24_exercises_infectious_autoimmune_encephalitis.md)
 - [L24 · Lab](https://devomh.github.io/neur4001-2027/u05_disorders/l24_lab_infectious_autoimmune_encephalitis.md)
 
-## Unit VI — Sleep, Consciousness, and Intervention (L25)
+## Unit VI — Sleep, Consciousness, and Intervention (L25–L26)
 
 - [L25 · Sleep and parasomnias](https://devomh.github.io/neur4001-2027/u06_consciousness/l25_concept_sleep_parasomnias.md)
 - [L25 · Exercises](https://devomh.github.io/neur4001-2027/u06_consciousness/l25_exercises_sleep_parasomnias.md)
 - [L25 · Lab](https://devomh.github.io/neur4001-2027/u06_consciousness/l25_lab_sleep_parasomnias.md)
+- [L26 · Brain injury and awareness](https://devomh.github.io/neur4001-2027/u06_consciousness/l26_concept_brain_injury_awareness.md)
+- [L26 · Exercises](https://devomh.github.io/neur4001-2027/u06_consciousness/l26_exercises_brain_injury_awareness.md)
+- [L26 · Lab](https://devomh.github.io/neur4001-2027/u06_consciousness/l26_lab_brain_injury_awareness.md)

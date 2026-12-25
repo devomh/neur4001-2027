@@ -1,0 +1,491 @@
+---
+title: "Brain Injury and Altered Awareness: a Closed Skull, and a Person Who Does Not Answer"
+unit: "VI"
+lesson: 26
+type: concept
+tags: [traumatic brain injury, coma, unresponsive wakefulness syndrome, minimally conscious state, locked-in syndrome, pressure inside the skull, hidden awareness, decompressive craniectomy, prognosis]
+difficulty: introductory
+duration: "75 mins"
+---
+
+This page explains what an injury can do to being awake and aware. It diagnoses and advises nobody, and it judges nobody's decision about care. The models and their numbers, the three people of the opening, the suspicion of section 3 and the forecast of section 4 are invented. The studies, and the ratings drawn in section 3, are real.
+
+The key claims carry a label, such as *established* or *supported*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** a person's state after a brain injury: (a) separate its symptoms and signs, syndrome, etiology and mechanism; (b) tell coma, unresponsive wakefulness, the minimally conscious state and the locked-in syndrome apart by whether the person is awake, aware and able to answer. *(Analyze)*
+- **Compute** with the skull model: (a) the pressure inside the skull and the perfusion as volume is added; (b) what the room made by an operation buys, early and late. *(Apply)*
+- **Compute** with the model of an examination: (a) what the bedside shows for a state, and what one changed part would show; (b) the chance that repeated examinations miss a sign, and where real ratings depart from it. *(Apply)*
+- **Evaluate** a test for hidden awareness: (a) the probability after an answer and after a silence; (b) what its misses in people who do follow commands say about a silence. *(Evaluate)*
+- **Evaluate** claims about brain injury and recovery: (a) judge a claim and rewrite it when it claims too much; (b) say what the outcomes of an operation, and of a forecast that decided the care, do and do not show. *(Evaluate)*
+
+> **Where this sits:** in Lesson 25 a healthy brain left waking every night and came back by itself. In this lesson an injury takes waking, awareness or the power to answer away, and someone at the bedside has to find out which.
+
+> **Practice:** [Lab — Brain Injury and Altered Awareness](l26_lab_brain_injury_awareness.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u06_consciousness/l26_lab_brain_injury_awareness.ipynb) ·
+> [Exercises with solutions](l26_exercises_brain_injury_awareness.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 4, with the worked runs and part (a) of Steps 1, 2 and 3 of the lab where the page calls for them, and closes with the
+> **Key points**. Section 5, marked *Read later*, the closing sections from **To read later** on, the rest of the lab and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+
+## Before you start {#before-you-start}
+
+What a person shows and what a person has can come apart. You have met this three times. Answer before you open the box.
+
+1. From [Lesson 25](l25_concept_sleep_parasomnias.qmd#c4-parts): in the parts model, REM sleep and dream enactment differ in one number. Which one?
+2. From [Lesson 22](../u05_disorders/l22_concept_motor_autonomic_movement.qmd#c1-way): what do the first nerve cells, from the motor cortex down, let us do?
+3. From [Lesson 6](../u02_perception/l06_concept_recognition_prosopagnosia_capgras.qmd#c3-hidden): a woman says that she knows none of the faces, and her skin answers to the known ones. What is that called?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. The brake on movement. One sleeper lies still, the other acts.
+2. Move at will. If they are cut on both sides, no limb does what is asked.
+3. Hidden recognition.
+:::
+
+## Three people {#why-this-matters}
+
+Three invented people:
+
+- **Rosa**, 31, falls from a bicycle. She gets up, and talks and laughs for four hours. In the fifth she is drowsy, and by the sixth she cannot be woken.
+- **Omar**, 45, was hurt in a crash. Six weeks later his eyes are open, and he does nothing he is asked.
+- **Iris**, 52, had a stroke. Her eyes are open, and she does nothing she is asked with her hands.
+
+Commit first. For each of them, write down: **is anyone there, and how would you find out?** Not answering is not one thing. Rosa returns in section 2, and Omar and Iris in section 3.
+
+## 1. Awake and aware
+
+### Two questions, and a third {#c1-two}
+
+Ask three things of a person who lies still:
+
+- Is the person **awake**? Here that means that the eyes open.
+- Is the person **aware**, of oneself or of what is around?
+- Is the person **able to answer**, with any part of the body?
+
+An injury can take these apart. This lesson needs four names.
+
+| State | Awake | Signs of awareness | Able to answer | What one sees |
+|---|--|---|---|-------|
+| **Coma** | no | none | no | the eyes stay closed [established]{.evidence key="c01"} ([a review of recovery after brain injury](https://doi.org/10.1186/s40560-024-00749-9)) |
+| **Unresponsive wakefulness syndrome (UWS)** | yes | none | none seen | open eyes, sleep and waking, blinking, startle; none of these shows awareness [established]{.evidence key="c02"} ([the same review](https://doi.org/10.1186/s40560-024-00749-9)) |
+| **Minimally conscious state (MCS)** | yes | small, inconsistent, definite | at times | following with the eyes, sometimes a command or a word [established]{.evidence key="c03"} ([the same review](https://doi.org/10.1186/s40560-024-00749-9)) |
+| **Locked-in syndrome** | yes | clear, once the eyes are asked | only with the eyes | no limb moves [established]{.evidence key="c31"} ([a review of the locked-in syndrome](https://doi.org/10.1177/17562864231160873)) |
+
+The first three are called **disorders of consciousness**. In the locked-in syndrome it is the movement that is lost.
+
+**How long they last.** Coma lasts days or weeks at most. UWS can pass, or last for years [established]{.evidence key="c04"} ([the paper that proposed the name UWS](https://doi.org/10.1186/1741-7015-8-68)). MCS often passes, and it can be permanent [established]{.evidence key="c56"} ([the paper that defined the state](https://doi.org/10.1212/wnl.58.3.349)).
+
+**A name that was changed.** The older name of UWS is "vegetative state". It was heard as "vegetable-like". The new name describes only signs: eyes that open, and no response [established]{.evidence key="c05"} ([the same proposal](https://doi.org/10.1186/1741-7015-8-68)).
+
+All four names are syndromes: they say what is seen, not why. The four levels of [Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words) keep the two apart.
+
+| Level | In the unresponsive wakefulness syndrome |
+|---|--------|
+| **Symptoms and signs** | Open eyes, sleep and waking, blinking, startle, and no sign of awareness. |
+| **Syndrome** | UWS. |
+| **Etiology** | For example a blow, a lack of oxygen, a stroke or an infection. |
+| **Mechanism** | How that cause produces the state. The next part answers this for coma. |
+
+### What keeps a brain awake {#c1-network}
+
+Damage to one small place, or wide damage to both hemispheres: either can take wakefulness away.
+
+**The small place.** The core of the brainstem holds a net of cells, the *reticular formation*. When it was stimulated, in experiments of 1949, the waves in step of the EEG gave way to fast, low ones [supported]{.evidence key="c10"} ([Brain stem reticular formation and activation of the EEG](https://doi.org/10.1016/0013-4694%2849%2990219-9)). As in [Lesson 21](../u05_disorders/l21_concept_epilepsy_neural_dynamics.qmd#c1-step), large waves mean many cells in step.
+
+Today one speaks of an **ascending arousal network**. It rises from the brainstem to the central thalamus and on to the cortex, and the return of consciousness depends on it [established]{.evidence key="c07"} ([a review of the mechanisms of recovery](https://doi.org/10.1038/s41582-020-00428-x)).
+
+**The lesion's view, with its control.** Many brainstem lesions do not cause coma. So one study compared 12 that did with 24 that did not, place by place, as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-map). Damage to a small region of the upper pontine **tegmentum**, the back part of the pons, went with coma [supported]{.evidence key="c06"} ([A human brain network derived from coma-causing brainstem lesions](https://doi.org/10.1212/WNL.0000000000003404)).
+
+**The wide damage.** Coma also comes from wide damage to both hemispheres, and from poisons or a disturbed metabolism [established]{.evidence key="c08"} ([the review of mechanisms](https://doi.org/10.1038/s41582-020-00428-x)). What the causes share is that the cortex loses much of its excitation [established]{.evidence key="c09"} ([the same review](https://doi.org/10.1038/s41582-020-00428-x)).
+
+::::: {#brain-l26-network .brain-explorer regions="PnTg:damaged MTg:network thalamus:network PnBa" side=left view=right others=12 zoom=1.0}
+![The brainstem and the thalamus from the inner side: in red the back of the pons, in purple its front, in blue the midbrain tegmentum and the thalamus.](figures/l26_network.png)
+
+The left half of the brain, seen from its inner side, with the front at the right of the picture. Red marks a *damaged* place, blue a *part of the network*. The red place is the *pontine tegmentum*, the back part of the pons: lesions there can cause coma. The region that the study found is a small, upper part of what is marked. The purple place is the *basilar part of pons*, its front: a lesion there can leave a person locked in (section 3). The two blue places are on the way up: the *midbrain tegmentum* and, above it, the *thalamus*.
+:::::
+
+## 2. An injury in a closed box
+
+### The blow, and the days after {#c2-injury}
+
+Part of the damage of a **traumatic brain injury** is done at once, and part can still be prevented.
+
+- The **primary injury** is what the impact does as it moves the brain within the skull.
+- The **secondary injury** is damage that builds up afterwards [established]{.evidence key="c11"} ([The pathophysiology of traumatic brain injury at a glance](https://doi.org/10.1242/dmm.011585)). What a rising pressure does is an example, and the next part computes it.
+
+One primary injury is easy to miss. The blow can damage axons across the white matter: **diffuse axonal injury**. It has been found in every severity, from a concussion to a coma [established]{.evidence key="c12"} ([Axonal pathology in traumatic brain injury](https://doi.org/10.1016/j.expneurol.2012.01.013)). A CT scan often does not show it [established]{.evidence key="c13"} ([the review of mechanisms](https://doi.org/10.1038/s41582-020-00428-x)).
+
+How severe an injury is gets a number at the bedside. The **Glasgow Coma Scale** gives points for opening the eyes, for speech and for movement. A total of 13 to 15 is called mild, and 3 to 8 severe [established]{.evidence key="c14"} ([a review of the scale and its limits](https://doi.org/10.7759/cureus.78900)).
+
+### A closed box {#c2-skull}
+
+Rosa was well for hours. That is what a reserve looks like from outside while it is being used up.
+
+Brain, blood and cerebrospinal fluid fill the skull. A volume that is added, such as a bleeding, pushes fluid and venous blood out [established]{.evidence key="c15"} ([a review of monitoring the pressure](https://doi.org/10.3389/fneur.2014.00121)). When no more can leave, the pressure climbs exponentially [established]{.evidence key="c16"} ([the same review](https://doi.org/10.3389/fneur.2014.00121)).
+
+Two quantities matter [established]{.evidence key="c17"} ([the same review](https://doi.org/10.3389/fneur.2014.00121)):
+
+- **the pressure inside** (the *intracranial pressure*). In healthy adults it is usually 5 to 15 mmHg, and over 20 after an injury is too high;
+- **the perfusion** (the *cerebral perfusion pressure*). It is what the pressure of the blood has left over to push blood through the brain: the mean pressure of the blood minus the pressure inside.
+
+**The skull model,** invented for this lesson. Let $v$ be the volume added, in mL. Up to a reserve $v_0$ the pressure inside stays at its resting value $P_0$. Past the reserve, each further $d$ mL doubles it:
+
+$$
+P_{\text{in}} = P_0 \cdot 2^{(v - v_0)/d} \quad \text{for } v > v_0,
+\qquad
+\text{perfusion} = P_{\text{blood}} - P_{\text{in}} .
+$$
+
+The lesson's skull has $P_0 = 10$ mmHg, $v_0 = 30$ mL and $d = 10$ mL, with the blood at $P_{\text{blood}} = 90$ mmHg. A perfusion under 60 mmHg counts as too low in the lesson.
+
+**Rosa** bleeds 10 mL an hour. For three hours the volume is within the reserve, and the pressure inside stays at 10. By hour four 40 mL have been added:
+
+$$
+\begin{aligned}
+P_{\text{in}} &= 10 \cdot 2^{(40 - 30)/10} = 10 \cdot 2 = 20 \\
+\text{perfusion} &= 90 - 20 = 70
+\end{aligned}
+$$
+
+Each further hour doubles the pressure inside:
+
+| Hour | Volume added | Pressure inside | Perfusion |
+|---|---|---|---|
+| 1 to 3 | up to 30 mL | 10 mmHg | 80 mmHg |
+| 4 | 40 mL | 20 mmHg | 70 mmHg |
+| 5 | 50 mL | 40 mmHg | 50 mmHg |
+| 6 | 60 mL | 80 mmHg | 10 mmHg |
+
+The bleeding never changed its pace. The first three hours cost nothing, and the last one costs 40 mmHg.
+
+**The operation.** In a **decompressive craniectomy** a piece of the skull is taken out for a time, which makes room. In the model, $m$ mL of room act as a larger reserve, $v_0 + m$. Take $m = 20$, so the reserve becomes 50\ mL. At hour six:
+
+$$
+P_{\text{in}} = 10 \cdot 2^{(60 - 50)/10} = 10 \cdot 2 = 20
+$$
+
+So the opening takes the pressure inside from 80 down to 20 at hour six. At hour four it takes it from 20 to 10. At hour three it takes nothing away.
+
+Is it better, then, to wait? No. Late, the opening takes away more only because there is more to take away. What it moves is the *limit*, the volume at which the perfusion reaches 60, and it moves it by the same 20 mL whenever it is made. At 10 mL an hour that is 2 hours. Made before the perfusion reaches 60, early or late, it puts that moment off by 2 hours. Made after it, as at hour six, it does not give back the time already spent under the line. In the model, waiting gains nothing. And the bleeding goes on: room is time, not a cure.
+
+![The skull model: the pressure inside, in red, and the perfusion, in blue, as volume is added.](assets/l26_skull.svg){#fig-l26-skull width="100%" fig-alt="Four curves against the volume added, from 0 to 60 mL, on a scale from 0 to 100 mmHg. Skull closed, full lines: the pressure inside, in red, is flat at 10 up to 30 mL and then climbs faster and faster to 80; the perfusion, in blue, is flat at 80 and then falls to 10. Skull opened, dashed lines: both stay flat up to 50 mL, and at 60 mL the pressure inside is 20 and the perfusion 70. A gray vertical line marks the reserve at 30 mL, and a gray horizontal line the perfusion of 60 under which it is too low."}
+
+Read the figure from left to right. Up to the gray vertical line, at 30 mL, nothing seems to happen, and the dashed lines lie on the full ones, so no dashes are seen there. After it the full lines bend, the red one up and the blue one down through 60. The dashed lines have the same shape, 20 mL further to the right.
+
+**In real people** the picture is known. Of 838 people with a severe head injury about a quarter had talked before the coma. Four in five of those had a mass, such as a bleeding, that might need surgery [supported]{.evidence key="c18"} ([Head-injured patients who talk and deteriorate into coma](https://doi.org/10.3171/jns.1991.75.2.0256)).
+
+::: {.callout-important title="One line for real life"}
+Someone who is less and less awake after a blow to the head needs emergency help [established]{.evidence key="c57"} ([MedlinePlus, Decreased alertness](https://medlineplus.gov/ency/article/003202.htm)).
+:::
+
+**What the model leaves out.** It has one pressure for the whole skull, and a steady one for the blood. It does not give the moment when someone stops waking. The operation has no risk of its own in it.
+
+Run [Step 1 of the lab](l26_lab_brain_injury_awareness.md#step-1-a-closed-box): it computes the pressure inside and the perfusion for other volumes, with the skull closed and opened.
+
+## 3. Is anyone there?
+
+### What the examiner sees {#c3-bedside}
+
+"Eyes open, no response" is one line on a chart. Four different people can stand behind it.
+
+**The model of an examination,** invented too. A state gives four numbers from 0 to 100: `wake`, `aware`, `limbs` and `eyes`. The last two say how well those parts can be moved at will. All are read against one line, 50, as in the parts model of [Lesson 25](l25_concept_sleep_parasomnias.qmd#c4-parts).
+
+- With `wake` under the line, the examiner sees *eyes closed*.
+- Otherwise the eyes are open. The person *responds* if `aware` reaches the line and so does a part that was asked for.
+- If not, the examiner sees *no response*.
+
+Here are six states. The last three columns are worked out from the four numbers.
+
+| State | `wake` | `aware` | `limbs` | `eyes` | A hand is asked for | The eyes too | Aware? |
+|----|--|--|--|--|---|---|--|
+| Coma | 10 | 5 | 30 | 10 | eyes closed | eyes closed | no |
+| UWS | 80 | 10 | 60 | 60 | **no response** | no response | no |
+| MCS, a good hour | 75 | 60 | 55 | 60 | responds | responds | yes |
+| MCS, a poor hour | 70 | 30 | 55 | 60 | **no response** | no response | no |
+| Locked-in | 95 | 95 | 0 | 85 | **no response** | responds | yes |
+| Hidden awareness | 80 | 80 | 20 | 30 | **no response** | no response | yes |
+
+Work out one row. In the locked-in state `wake` is 95, so the eyes are open, and `aware` is 95. Asked for a hand, `limbs` is 0: no response. Asked for the eyes, `eyes` is 85: the person responds.
+
+Now read down the column "A hand is asked for". Four of the six states give *eyes open, no response*, and two of these four are aware.
+
+**Iris** is one of the two. Asking for the eyes finds her. In the **locked-in syndrome** the tracts for movement are damaged in the front of the pons, while awareness and the up-and-down movement of the eyes remain ([the review of the syndrome](https://doi.org/10.1177/17562864231160873)). Without a careful examination it can be taken for UWS [established]{.evidence key="c32"} ([the same review](https://doi.org/10.1177/17562864231160873)).
+
+**Hidden awareness** stays hidden from both questions: that person cannot move a hand or the eyes when asked. **Omar** could be any of the people who give this line, and the bedside does not say which.
+
+**One changed part.** Compare the two hours of MCS. One number crosses the line, `aware`, from 60 to 30, and the response goes. The examiner of the poor hour writes the same words as for UWS.
+
+How the examination is done matters. Of 44 people whom a team's consensus had called vegetative, 18 were minimally conscious on a standardized scale. It tests hearing, sight, speech, movement, communication and arousal [supported]{.evidence key="c24"} ([a comparison of consensus and scale](https://doi.org/10.1186/1471-2377-9-35)).
+
+Run [Step 2 of the lab](l26_lab_brain_injury_awareness.md#step-2-what-the-bedside-shows): it examines these states, and asks what one changed part would show.
+
+### Ask again {#c3-again}
+
+In MCS the signs are inconsistent by definition. So one examination can fall on a poor hour. Repeats find the people whose signs come and go. They do not find those who hardly ever show one.
+
+**The calculation.** If a person shows a sign in a share $q$ of examinations, each a separate chance, then $n$ of them all miss it with probability
+
+$$
+(1 - q)^n .
+$$
+
+An invented example has $q = 0.4$. One examination misses the sign 60% of the time. Five miss it far less often:
+
+$$
+(1 - 0.4)^5 = 0.6^5 \approx 0.078,
+$$
+
+which is 7.8%.
+
+**In real patients** 123 people were examined at least six times. A single examination gave 36% of misdiagnoses against the best of six, and the authors ask for five or more [supported]{.evidence key="c25"} ([The repetition of behavioral assessments](https://doi.org/10.1002/ana.24962)).
+
+**Real ratings.** In one hospital, nurses and nursing assistants gave 692 ratings of 47 patients, 20 in UWS and 27 in MCS [supported]{.evidence key="c41"} ([Wisdom of the caregivers](https://doi.org/10.1136/bmjopen-2018-026211)). Each was given at the end of a shift, on a line from 0 to 100, for the best level of consciousness seen [supported]{.evidence key="c42"} ([the same study](https://doi.org/10.1136/bmjopen-2018-026211)). The diagnosis is that of experts, who took the best of several examinations [supported]{.evidence key="c43"} ([the same study](https://doi.org/10.1136/bmjopen-2018-026211)). The staff who rated did not know the experts' result ([the same study](https://doi.org/10.1136/bmjopen-2018-026211)). To count, this lesson puts a line at 50. The line is ours, not the study's.
+
+![Every rating of 47 patients. A row is a person, a dot a rating, a short black bar the person's median. The vertical line is at 50. Data: [Hermann and others](https://doi.org/10.5061/dryad.1m03145), Dryad, CC0.](assets/l26_ratings.svg){#fig-l26-ratings width="100%" fig-alt="Rows of dots on a scale from 0 to 100, one row a person, sorted by median within each group. Above, in gray, 20 people in UWS: all medians are under 25, and a few single dots lie over the line at 50. Below, in blue, 27 people in MCS: the medians run from near 0 to near 100, and most rows have dots on both sides of the line."}
+
+In UWS nearly all dots are left of the line. In MCS most rows lie on both sides of the line. Some never reach it, and some always do. In numbers:
+
+- of the ratings of people in MCS, 43.2% are under the line;
+- of the ratings of people in UWS, 5.9% reach it.
+
+Would three ratings be enough? Take each person's own share of ratings that reach the line. The mean of these shares over the people in MCS is 54.5%. If all of them were like that, three ratings would miss
+
+$$
+(1 - 0.545)^3 \approx 0.094,
+$$
+
+which is 9.4%. But they are not all alike. With each person's own share in the formula, and then the mean over the people, three ratings miss 26.3%. Most of that comes from the few people who hardly ever reach the line, or never do.
+
+Even this is a calculation. The ratings of one person are not separate chances, since one state of the person can stand behind several of them. [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-copies) showed what copies are worth.
+
+Run [Exercise 1 of the lab](l26_lab_brain_injury_awareness.md#exercise-1-many-eyes-on-one-person) after class: it reads these ratings person by person.
+
+### Answers without a movement {#c3-hidden}
+
+Before you read a silence, ask how often people who are aware stay silent.
+
+**An answer.** A woman met the criteria for a vegetative state. In a scanner, with [functional MRI](../u01_foundations/l03_concept_brain_networks_methods.qmd#c3-fmri), she was asked to imagine playing tennis, or walking through her home. The areas expected for each answered as in healthy people [supported]{.evidence key="c26"} ([Detecting awareness in the vegetative state](https://doi.org/10.1126/science.1130197)). She was told what to imagine, and when. So this is more than a guess from a lit place alone, the reverse inference of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c3-reverse).
+
+Such **hidden awareness** is also called *cognitive motor dissociation*: the person follows a command in thought, and not with a movement.
+
+**How often?** In a study at six centers, 60 of 241 people with no observable response to commands answered in the scanner or the EEG, about one in four [supported]{.evidence key="c27"} ([Cognitive Motor Dissociation in Disorders of Consciousness](https://doi.org/10.1056/NEJMoa2400645)). Now the control. The same test was given to 112 people who *do* follow commands at the bedside. Only 43 of them, 38%, answered in it.
+
+**What is an answer worth, and what a silence?** Let $s$ be the share of aware people who answer, and $f$ the share of the others who seem to. By the rule of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes), odds after = odds before times the ratio:
+
+$$
+\text{ratio of an answer} = \frac{s}{f},
+\qquad
+\text{ratio of a silence} = \frac{1 - s}{1 - f},
+\qquad
+\text{odds} = \frac{P}{1 - P} .
+$$
+
+Take $s = 0.38$ from the study. Two numbers are invented: a suspicion of $P = 0.30$ that a patient is aware, and $f = 0.05$. After an answer:
+
+$$
+\begin{aligned}
+\text{ratio} &= \frac{0.38}{0.05} = 7.6 \\[6pt]
+\text{odds after} &= \frac{0.30}{0.70} \cdot 7.6 \approx 3.257 \\[6pt]
+P &= \frac{3.257}{1 + 3.257} \approx 0.765
+\end{aligned}
+$$
+
+After a silence:
+
+$$
+\begin{aligned}
+\text{ratio} &= \frac{1 - 0.38}{1 - 0.05} = \frac{0.62}{0.95} \approx 0.65 \\[6pt]
+\text{odds after} &= \frac{0.30}{0.70} \cdot \frac{0.62}{0.95} \approx 0.280 \\[6pt]
+P &= \frac{0.280}{1 + 0.280} \approx 0.219
+\end{aligned}
+$$
+
+An answer lifts 30% to 76.5%. A silence lowers it only to 21.9%.
+
+**The wrong control group.** Healthy people answer more often: 70 to 100% of those tested at these centers [supported]{.evidence key="c28"} ([the same study](https://doi.org/10.1056/NEJMoa2400645)). Take $s = 0.90$, inside that range, and read the same silence again:
+
+$$
+\begin{aligned}
+\text{ratio} &= \frac{1 - 0.90}{1 - 0.05} = \frac{0.10}{0.95} \approx 0.11 \\[6pt]
+\text{odds after} &= \frac{0.30}{0.70} \cdot \frac{0.10}{0.95} \approx 0.0451 \\[6pt]
+P &= \frac{0.0451}{1 + 0.0451} \approx 0.043
+\end{aligned}
+$$
+
+Now the silence leaves 4.3%. The patient and the silence are the same. The wrong control group has turned a weak negative into a strong one. The people to compare with have an injured brain and are known to be aware.
+
+Why so many misses? Perhaps in part because the analysis is built to avoid false alarms [supported]{.evidence key="c29"} ([the same study's discussion](https://doi.org/10.1056/NEJMoa2400645)).
+
+An answer also goes with a better outcome later. In another study, 7 of 16 people with one could look after themselves for 8 hours at 12 months, against 12 of 84 without [supported]{.evidence key="c30"} ([Detection of Brain Activation in Unresponsive Patients](https://doi.org/10.1056/NEJMoa1812757)).
+
+Run [Step 3 of the lab](l26_lab_brain_injury_awareness.md#step-3-an-answer-and-a-silence): it works out what an answer and a silence leave, with these counts.
+
+## 4. What comes after
+
+### Lives, and states {#c4-operation}
+
+"It works" needs a "for what". Take the operation of section 2. It was tested in patients with a brain injury whose high pressure had resisted treatment. They were assigned by lot, as in [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-designs), to surgery or to medical care. Six months later [supported]{.evidence key="c19"} ([Trial of Decompressive Craniectomy for Traumatic Intracranial Hypertension](https://doi.org/10.1056/NEJMoa1605215)):
+
+| People per 100, at 6 months | Assigned to surgery | Assigned to medical care | Difference |
+|-----|---|---|---|
+| dead | 26.9 | 48.9 | 22.0 fewer |
+| unresponsive (the trial's "vegetative state") | 8.5 | 2.1 | 6.4 more |
+| dependent on others | 21.9 | 14.4 | 7.5 more |
+| independent at home | 15.4 | 8.0 | 7.4 more |
+| moderate disability or good recovery | 27.4 | 26.6 | 0.8 more |
+
+The pressure did fall, with more complications [supported]{.evidence key="c21"} ([the same trial](https://doi.org/10.1056/NEJMoa1605215)).
+
+![The same table as two bars, each part with its number.](assets/l26_operation.svg){#fig-l26-operation width="100%" fig-alt="Two stacked horizontal bars of 100 people each, at 6 months. Assigned to surgery: 26.9 dead, 8.5 unresponsive, 21.9 dependent on others, 15.4 independent at home, 27.4 with moderate disability or good recovery. Assigned to medical care: 48.9, 2.1, 14.4, 8.0 and 26.6. The gray part, the dead, is much shorter for surgery; the green part, the best two outcomes, is about equal."}
+
+Against medical care, the gray part of the surgery bar is smaller, and its green part is hardly larger. Per 100 assigned to surgery 22.0 fewer are dead, and they are spread over the rows below: 6.4 more unresponsive, 7.5 more dependent, 7.4 more independent at home and 0.8 more in the best two. (The parts are rounded, so they add to 22.1.)
+
+So "is it better?" has an answer only once a line is drawn:
+
+- count from "independent at home" up, and it is 42.8 against 34.6, a difference that could be chance [supported]{.evidence key="c58"} ([a review of this decision](https://doi.org/10.3389/fneur.2020.00908));
+- count the best two alone, and they are about equal.
+
+Where the line goes is for the person to say. Count all the people drawn by lot, the dead included, and not only the survivors. Surgery keeps alive people who would otherwise have died, so its survivors are another mix of people than the survivors of medical care.
+
+Two limits. More than a third of the medical group was operated on later ([the same review](https://doi.org/10.3389/fneur.2020.00908)). So the trial compares two plans: surgery now, against medical care with surgery later if needed. And the time matters. In another trial the operation was done early, in diffuse injuries. It lowered the pressure and went with worse outcomes [supported]{.evidence key="c22"} ([Decompressive craniectomy in diffuse traumatic brain injury](https://doi.org/10.1056/NEJMoa1102077)).
+
+### A forecast that makes itself true {#c4-forecast}
+
+When a forecast looks right, ask what was done because of it.
+
+An invented example. A sign is thought to mean a poor outcome, and 100 people have it. With care for all, a share $g = 0.30$ of them would wake: 30 people. But because of the sign care is stopped in a share $w = 0.60$, chosen without knowing who would wake. The records then show
+
+$$
+100 \cdot g(1 - w) = 100 \cdot 0.30 \cdot (1 - 0.60) = 12
+$$
+
+people waking.
+
+- **By the records,** 12 of 100 woke, so the sign looks right 88 times in 100.
+- **With care for all,** 30 of 100 would have woken, so it would have been right 70 times.
+
+The people whose care was stopped, and who would have woken, are counted as proof of the sign. This is the circle of [Lesson 24](../u05_disorders/l24_concept_infectious_autoimmune_encephalitis.qmd#c4-blood) again: the sign helped to make the outcome it is judged by. The trap has a name, a **self-fulfilling prophecy** [established]{.evidence key="c34"} ([Can we learn from hidden mistakes?](https://doi.org/10.1136/medethics-2020-106636)).
+
+**In real life,** in six Canadian centers, 70.2% of the deaths in hospital after a severe traumatic injury were associated with the withdrawal of life-sustaining treatment [supported]{.evidence key="c33"} ([a study of six trauma centers](https://doi.org/10.1503/cmaj.101786)). This does not show that a forecast there made itself true.
+
+And an early state need not be the last one. In one study 79 people were in a vegetative state two weeks after a moderate or severe traumatic injury. Within the year 62 of them regained consciousness [supported]{.evidence key="c35"} ([Functional Outcomes Over the First Year](https://doi.org/10.1001/jamaneurol.2021.2043)).
+
+None of this says that stopping care is wrong. It says that such a record is weak evidence for the forecast.
+
+### What comes back {#c4-recovery}
+
+Some of what is silent can be excited again.
+
+**First,** cells that had lost their input are excited again, across cortex, thalamus and striatum ([the review of mechanisms](https://doi.org/10.1038/s41582-020-00428-x)). They were silent, not dead, and their activity returns.
+
+**Then,** perhaps, plasticity, as in [Lesson 2](../u01_foundations/l02_concept_neurons_synapses_plasticity.qmd#c4-rule). Here the connections themselves change. Recovery needs changes in function and in structure [established]{.evidence key="c36"} ([The role of plasticity in the recovery of consciousness](https://doi.org/10.1016/b978-0-12-819410-2.00020-5)). Axons can send out new branches [supported]{.evidence key="c37"} ([a review of plasticity after brain injury](https://doi.org/10.7759/cureus.45873)).
+
+One person spoke again after 19 years in a minimally conscious state. That axons regrew is what the authors propose from images, not what they saw [contested]{.evidence key="c38"} ([Possible axonal regrowth in late recovery](https://doi.org/10.1172/JCI27021)).
+
+**Who does better?** In adults, a traumatic cause and MCS go with better outcomes than other causes and UWS [established]{.evidence key="c40"} ([a practice guideline](https://doi.org/10.1212/WNL.0000000000005926)).
+
+**Does anything help?** A medicine, amantadine, made recovery faster than placebo for four weeks. Two weeks after it ended both groups had improved about as much [supported]{.evidence key="c39"} ([Placebo-controlled trial of amantadine](https://doi.org/10.1056/NEJMoa1102609)). Faster is shown there, and further is not.
+
+## 5. Two episodes
+
+*Read later.*
+
+### Two episodes, five lines {#c5-screen}
+
+You do not need the episodes, *Brainstorm* and *Warriors*, of the series *Perception*. In *Brainstorm* Dr. Pierce is the patient: he has a bleeding under the skull, and his brain swells. Each line gets one of the verdicts of [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people):
+
+- it **fits the evidence**: it claims no more than the evidence shows;
+- it is **too strong**: the evidence supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can";
+- it is **not supported**: the evidence goes against it or there is none, and no such version is left.
+
+The operation is well told. What it is best *for* is left out.
+
+**1. The scan.** "concussive damage doesn't always show up in a scan" [fictional]{.evidence key="c51"} ([script of Brainstorm](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e11)).
+
+*Fits the evidence.* Damaged axons are found in concussions too, and a CT scan often does not show them (section 2).
+
+**2. The plan.** "We temporarily remove a piece of Daniel's skull to relieve some pressure" [fictional]{.evidence key="c52"} ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e11)).
+
+*Fits the evidence.* In the trial of section 4 the pressure did fall.
+
+**3. The promise.** "I think surgery gives him the best chance" ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e11)).
+
+*Too strong.* A chance of what? A version that holds: "If his pressure resists treatment, it gives him a better chance to live and, a year later, to be at least independent at home." In the trial fewer were dead at 6 months and at 12, and at 12 months more were at least independent at home [supported]{.evidence key="c20"} ([the trial at 12 months](https://doi.org/10.1056/NEJMoa1605215)). At 6 months that second difference could be chance, and the best two outcomes were about equal.
+
+A friend answers that he would not want to live without his work [fictional]{.evidence key="c53"} ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e11)). That is no error of fact. It says where one person's line would go.
+
+**4. The word.** "I was in a, um, coma", he says later of nearly two weeks [fictional]{.evidence key="c54"} ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e11)).
+
+*Too strong.* A version that holds: "I may have been in a coma for part of it." He is silent after the operation. But coma is closed eyes and no arousal, and the script does not tell whether his eyes were open.
+
+**5. The side.** In *Warriors* he tells a woman: "The droop on the left side of your face tells me that the left hemisphere of your brain has been injured" [fictional]{.evidence key="c55"} ([script of Warriors](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e10)).
+
+*Not supported.* The tracts for movement cross ([Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c3-wires), [Lesson 22](../u05_disorders/l22_concept_motor_autonomic_movement.qmd#c1-side)). So a weak left side points to the right hemisphere.
+
+## To read later {#to-read-later}
+
+Try a test first on people whose answer you know.
+
+**Capstone: the group with a known answer.** For a test or a measure in your topic, write down:
+
+- the group of people in which its answer is known;
+- whether that group is like the one you want to use it on.
+
+In section 3, skipping the second question turned 21.9% into 4.3%.
+
+**For your dossier.** Take a prognosis in your topic. Could what is done because of it make it true? Start from [Can we learn from hidden mistakes?](https://doi.org/10.1136/medethics-2020-106636), on the forecasts of section 4.
+
+## Common errors {#common-errors}
+
+- **"Each 10 mL adds 10 mmHg."** In the model this is true of the first step past the reserve, from 10 to 20, and wrong of the next. Each step *doubles* the pressure inside: 20, 40, 80 at 40, 50 and 60 mL.
+- **"His eyes are open, so he knows that we are here."** Not supported. Open eyes show that he is awake. Awareness is the second question.
+
+## Exercises
+
+- **Analyze a person's state:** [Exercise 1 of the exercise page](l26_exercises_brain_injury_awareness.qmd#exercise-1-basic), four people, four levels; and [Exercise 10 of the exercise page](l26_exercises_brain_injury_awareness.qmd#exercise-10-advanced), the case file: forty-four days.
+- **Compute with the skull model:** [Exercise 2 of the exercise page](l26_exercises_brain_injury_awareness.qmd#exercise-2-basic), another skull; [Exercise 3 of the exercise page](l26_exercises_brain_injury_awareness.qmd#exercise-3-intermediate), the same room early and late; and [Step 1 of the lab](l26_lab_brain_injury_awareness.md#step-1-a-closed-box).
+- **Compute with the model of an examination:** [Exercise 4 of the exercise page](l26_exercises_brain_injury_awareness.qmd#exercise-4-basic), a seventh state; [Exercise 5 of the exercise page](l26_exercises_brain_injury_awareness.qmd#exercise-5-intermediate), how many examinations; [Exercise 11 of the exercise page](l26_exercises_brain_injury_awareness.qmd#exercise-11-advanced), a hand that answers under anesthesia; [Step 2 of the lab](l26_lab_brain_injury_awareness.md#step-2-what-the-bedside-shows); and [Exercise 1 of the lab](l26_lab_brain_injury_awareness.md#exercise-1-many-eyes-on-one-person), the real ratings.
+- **Evaluate a test for hidden awareness:** [Exercise 6 of the exercise page](l26_exercises_brain_injury_awareness.qmd#exercise-6-basic), an answer and a silence; [Exercise 7 of the exercise page](l26_exercises_brain_injury_awareness.qmd#exercise-7-intermediate), how many are aware; and [Step 3 of the lab](l26_lab_brain_injury_awareness.md#step-3-an-answer-and-a-silence).
+- **Evaluate claims about injury and recovery:** [Exercise 8 of the exercise page](l26_exercises_brain_injury_awareness.qmd#exercise-8-intermediate), the trial a year later; [Exercise 9 of the exercise page](l26_exercises_brain_injury_awareness.qmd#exercise-9-intermediate), the sign that was always right; and a claim to judge in most of the other exercises and in every step of the lab.
+
+## Summary
+
+| Concept | When | Rule or formula |
+|---|---|------|
+| **Coma** | days or weeks at most | not awake: the eyes stay closed |
+| **UWS** | can pass or last | awake, with no sign of awareness |
+| **MCS** | often passes, can last | awake, with small signs that come and go |
+| **Locked-in syndrome** | damage to the front of the pons | awake and aware; answers only with the eyes |
+| **Arousal network** | keeps the brain awake | upper pons and midbrain, thalamus, cortex |
+| **Primary, secondary injury** | at the blow, and after it | the second can still be prevented in part |
+| **Pressure inside** | past the reserve, $v>v_0$ | $P_{\text{in}}=P_0\cdot2^{(v-v_0)/d}$; up to $v_0$ it stays at $P_0$ |
+| **Perfusion** | too low under 60 mmHg in the lesson | $P_{\text{blood}}-P_{\text{in}}$ |
+| **An opening** | gives $m$ mL of room | the reserve becomes $v_0+m$ |
+| **Examination model** | all read against 50 | *eyes closed*: `wake` under it; *responds*: `aware` reaches it, and so does a part that was asked for |
+| **Repeats** | a sign shown in a share $q$, each a separate chance | $n$ examinations miss it with probability $(1-q)^n$ |
+| **A test's ratios** | $s$ of the aware answer, $f$ of the others seem to | answer $\frac{s}{f}$, silence $\frac{1-s}{1-f}$; odds after = odds before times the ratio |
+| **Outcomes by lot** | an operation that saves lives | compare all who were assigned; say from which outcome up you count |
+| **A forecast that stops care** | in a share $w$, chosen without knowing who would wake | the records show $g(1-w)$ waking, not $g$ |
+| **Recovery** | in many people within a year; in one, after 19 years | some cells that had lost their input are active again; plasticity may add to it |
+
+## Key points {#key-points}
+
+- Awake, aware and able to answer are three questions. In coma the eyes are closed; in the unresponsive wakefulness syndrome they are open with no sign of awareness; in the minimally conscious state small signs come and go; in the locked-in syndrome the person is aware and cannot move, but for the eyes. Each is a syndrome, with more than one cause.
+- A skull is a closed box. In the model the first 30 mL cost nothing, and then the pressure inside doubles with each further 10 mL, so the perfusion of the brain can fall within hours in someone who seemed well. Opening the skull makes room: in the model it moves the limit by the same volume whenever it is made; it takes away more pressure late than early, once the reserve is used up, and the time already spent with too low a perfusion is not given back.
+- "Eyes open, no response" is what an examiner saw, not a state of mind: a person who is not aware, one who was asked for the wrong movement and one who cannot move can all give it. Repeating the examination helps, but less than a calculation with one shared chance says, because some people hardly ever show a sign.
+- In a test for hidden awareness an answer says much and a silence little. Of patients who do follow commands at the bedside, only 38% answered in the scanner or the EEG, so a silence is common in people who are aware.
+- Outcomes need a second look. In the trial the group assigned to surgery had fewer dead and more people alive with disability, some of them unresponsive; whether that is better depends on what the person would want. The fair comparison is of all the people drawn by lot, not of the survivors. A forecast that stops the care can make itself true: to judge it from its record, one must know in how many care was stopped, and that they were chosen without regard to who would wake.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Mechanisms and recovery:** [Recovery from disorders of consciousness: mechanisms, prognosis and emerging therapies](https://doi.org/10.1038/s41582-020-00428-x), a review.
+- **Damaged axons:** [Axonal pathology in traumatic brain injury](https://doi.org/10.1016/j.expneurol.2012.01.013), a review from the concussion to the coma.
+- **Locked in:** [Locked-in syndrome revisited](https://doi.org/10.1177/17562864231160873), a review.
+- **Forecasts:** [Can we learn from hidden mistakes? Self-fulfilling prophecy and responsible neuroprognostic innovation](https://doi.org/10.1136/medethics-2020-106636), on what a record can hide.
