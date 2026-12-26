@@ -1,0 +1,579 @@
+---
+title: "Intervention, Neurotechnology and Research Ethics: exercises"
+unit: "VI"
+lesson: 28
+type: exercises
+tags: [treatment, placebo, regression-to-the-mean, blinded-trial, number-needed-to-treat, brain-computer-interface, research-ethics]
+difficulty: intermediate
+---
+
+# Intervention, Neurotechnology and Research Ethics: exercises
+
+> **Concept page:** [Intervention, Neurotechnology and Research Ethics: Better Than What?](l28_concept_intervention_neurotech_ethics.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The models are invented, and so are the people and the results of every exercise except 6, 9 and 10. Exercise 6 uses a published count, Exercise 9 a published case and Exercise 10 a published test. Nothing here is advice about a treatment: whether to start, stop or change one is decided with the professional who prescribes it.
+
+**A month that swings** ([section 2 of the concept page](l28_concept_intervention_neurotech_ethics.qmd#c2-worst)). Each person has a usual number of days, and a month is the usual number plus a swing. The swings are equally likely and average 0, so the next month is, on average, the usual one. Exercise 2 has weeks and points in place of months and days.
+
+**Parts of an improvement** ([section 2 of the concept page](l28_concept_intervention_neurotech_ethics.qmd#c2-parts)). In the model,
+
+$$
+\text{improvement} = c + b\,e + t
+$$
+
+- $c$ is the **course**, the change that comes with nothing done.
+- $b$, from 0 to 1, is the **belief** of being treated. In a group it is the mean belief.
+- $e$ is what the **expectation** gives when the belief is 1.
+- $t$ is the treatment's own **effect**. It is added if the treatment is given, and left out if it is not.
+
+**Number needed to treat** ([section 3 of the concept page](l28_concept_intervention_neurotech_ethics.qmd#c3-trial)). With $p_1$ and $p_0$ the shares who respond with and without the treatment,
+
+$$
+\text{number needed to treat} = \frac{1}{p_1 - p_0}
+$$
+
+When what is counted is bad (a stroke, a death), take the difference the other way, $p_0 - p_1$. The number is then of people treated for one fewer.
+
+**Deals** ([section 3 of the concept page](l28_concept_intervention_neurotech_ethics.qmd#c3-deal)). The groups were made by lot, and every deal was equally likely. The results stay as they are, as if the treatment did nothing, and the names of the groups are dealt again in every way. Count the share of the deals in which the treated have a sum at least as large as the real one. *Rare* is 5% of the deals or fewer.
+
+**Decoder** ([section 4 of the concept page](l28_concept_intervention_neurotech_ethics.qmd#c4-decoder)). A brain-computer interface turns a recording of the brain into a command without the muscles. The lesson's decoder has four cells, `right`, `left`, `up` and `down`, each with a rest of $r$ spikes a second. For an attempted movement $(x, y)$, each number from $-1$ to $1$, their rates are
+
+| Cell | `right` | `left` | `up` | `down` |
+|---|---|---|---|---|
+| **Rate** | $r+kx$ | $r-kx$ | $r+ky$ | $r-ky$ |
+
+Here $k$ is what a full attempt in a cell's own direction adds to its rest, in spikes a second; one in the opposite direction takes $k$ away.
+
+From the rates $R$ and $L$ of `right` and `left` it reads
+
+$$
+x = \frac{(R - r) - (L - r)}{2k}
+$$
+
+and it reads $y$ in the same way from the rates $U$ and $D$ of `up` and `down`. A **silent** cell has a rate of 0, whatever is attempted. When `right` is silent, the **new weights** are $x = -\frac{L - r}{k}$, from `left` alone.
+
+Give means, percents and numbers needed to treat with at most one decimal, and a difference between two percents in points.
+
+Some exercises ask you to judge a sentence, with three verdicts, as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people):
+
+- **Fits the evidence:** the claim says no more than the evidence shows.
+- **Too strong:** the evidence supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can".
+- **Not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *contested* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Where it acts
+
+#### Exercise 1 (Basic)
+
+**Where does it act?** Four treatments:
+
+- **A.** An antibiotic against the bacterium of Lyme neuroborreliosis.
+- **B.** Taking out a piece of the skull for a time, when the pressure inside is too high after a blow.
+- **C.** A painkiller for the headache after a blow.
+- **D.** A program that reads the text aloud, for a man with alexia after a stroke.
+
+**(a)** Does each one act on the etiology, on the mechanism or on the symptoms and signs, or does it go round the loss?
+
+**(b)** Judge each sentence:
+
+1. "The painkiller takes the headache away, so a lack of painkiller caused it."
+2. "The program does nothing for him: he has alexia as before."
+
+::: {.solucion}
+**Answer:** (a) A, the etiology; B, the mechanism; C, a symptom; D, round the loss. (b) (1) not supported; (2) too strong.
+
+**(a)** Ask what each treatment changes:
+
+| Treatment | What it changes | Where it acts |
+|--|------|-----|
+| **A** | the bacterium that causes the disease | on the etiology |
+| **B** | the pressure inside, which leaves less to push blood through the brain; the blow stays done | on the mechanism |
+| **C** | the pain that the person notices | on a symptom |
+| **D** | the way the text arrives: by ear | round the loss, which stays |
+
+B and C both come after a blow. The etiology is the same, and neither treatment acts on it: B acts on the mechanism, C on a symptom.
+
+The pressure and the operation are in [section 2 of the concept page of Lesson 26](l26_concept_brain_injury_awareness.qmd#c2-skull). The places where a treatment can act are in [section 1 of the concept page](l28_concept_intervention_neurotech_ethics.qmd#c1-where).
+
+**(b)**
+
+1. **Not supported.** That a treatment helps does not show what caused the condition. Here the headache came after a blow, and the painkiller acts on the pain.
+2. **Too strong.** A version that fits: "It does nothing for the alexia." The loss stays, and he gets the text by ear.
+
+The common slip is to read "it helps" as "it acts on the cause". All four can help, and only A acts on the etiology.
+:::
+
+## Better than what?
+
+#### Exercise 2 (Basic)
+
+**A bracelet for the worst weeks.** Three people have usual scores of 26, 28 and 42 points of anxiety in a week (more is worse). A week swings by $-6$, $-2$, $+2$ or $+6$ points, equally often. A bracelet is offered to whoever scores 32 or more.
+
+**(a)** Which first weeks are enrolled? What is their mean?
+
+**(b)** What mean is expected the next week, if the bracelet does nothing? Count each enrolled week once, with its person's usual score.
+
+**(c)** The maker believes in the bracelet, and you believe in the swing. Name a comparison that tells the two apart, and say what would count against each.
+
+**(d)** Judge: "Users fell by 2 points in a week, so the bracelet takes 2 points away."
+
+::: {.solucion}
+**Answer:** (a) the weeks of 32, 34, 36, 40, 44 and 48, with a mean of 39; (b) 37, a fall of 2 points; (c) two groups made by lot, one with a bracelet that looks the same and does nothing; (d) not supported.
+
+**(a)** Add each swing to each usual score, and keep the weeks of 32 or more:
+
+| Usual score | Its four weeks | Enrolled |
+|---|---|---|
+| 26 | 20, 24, 28, 32 | 32 |
+| 28 | 22, 26, 30, 34 | 34 |
+| 42 | 36, 40, 44, 48 | 36, 40, 44, 48 |
+
+$$
+\begin{aligned}
+\frac{32 + 34 + 36 + 40 + 44 + 48}{6} &= 39 && \text{mean of the enrolled weeks}
+\end{aligned}
+$$
+
+**(b)** The swings average 0, so the next week is, on average, the person's usual one. The usual scores beside the six enrolled weeks are 26, 28, 42, 42, 42 and 42:
+
+$$
+\begin{aligned}
+\frac{26 + 28 + 42 + 42 + 42 + 42}{6} &= 37 && \text{expected the next week} \\[6pt]
+39 - 37 &= 2 && \text{the fall, with nothing done}
+\end{aligned}
+$$
+
+The next week is not expected to be another 39. The first two people are enrolled only in their highest week, 6 points over their usual score. The third is enrolled in every week, and her four swings cancel.
+
+**(c)** Enroll people in the same way and split them by lot. Half get the bracelet, and half get one that looks the same and does nothing.
+
+- **Against the maker:** both groups fall by about the same.
+- **Against the swing alone:** the group with the real bracelet falls clearly more.
+
+**(d) Not supported.** The swing alone is expected to give all 2 points, so nothing is left over for the bracelet to explain.
+:::
+
+#### Exercise 3 (Intermediate)
+
+**Parts that do not add.** Four large groups are made by lot. Their mean improvements, in points of relief:
+
+| Group | Belief $b$ | Improvement |
+|---|---|---|
+| given nothing | 0 | 3 |
+| a placebo | 1 | 8 |
+| the medicine, without knowing it | 0 | 7 |
+| the medicine, and knowing it | 1 | 14 |
+
+**(a)** From the first three groups, find the course, what the expectation gives, and the medicine's own effect.
+
+**(b)** What does the model expect for the fourth group? What does the difference mean?
+
+**(c)** Judge: "The placebo group gained 8 points, so a placebo gives 8 points."
+
+::: {.solucion}
+**Answer:** (a) $c = 3$, $e = 5$ and $t = 4$; (b) 12 points, and 2 more came: here the parts do not add; (c) too strong.
+
+**(a)** The group given nothing shows the course alone, $c = 3$. Take it away from the next two:
+
+$$
+\begin{aligned}
+8 - 3 &= 5 && \text{what the expectation gives} \\
+7 - 3 &= 4 && \text{the medicine's own effect}
+\end{aligned}
+$$
+
+**(b)** The fourth group has all three parts:
+
+$$
+\begin{aligned}
+3 + 1 \cdot 5 + 4 &= 12 && \text{expected by the model} \\
+14 - 12 &= 2 && \text{more than expected}
+\end{aligned}
+$$
+
+Here the parts do not add. Knowing that one takes the medicine may make it act more, and the model has no term for that.
+
+**(c) Too strong.** A version that fits: "In this trial a placebo gives 5 points more than nothing does." The other 3 points came by themselves. The 8 points are the placebo *response*, and the 5 are the placebo *effect* ([section 2 of the concept page](l28_concept_intervention_neurotech_ethics.qmd#c2-parts)).
+:::
+
+## A trial's numbers
+
+#### Exercise 4 (Basic)
+
+**Two medicines, two numbers.** Two trials:
+
+| Medicine | What is counted | With the medicine | With placebo |
+|---|---|---|---|
+| **A** | people who respond | 50 of 200 | 40 of 200 |
+| **B** | people with a stroke within a year | 10 of 1000 | 20 of 1000 |
+
+**(a)** For each medicine, give the difference in points and the number needed to treat. Mind the order: a stroke is bad.
+
+**(b)** Judge: "B halves the risk, so half of the people who take it are saved from a stroke."
+
+::: {.solucion}
+**Answer:** (a) A: 5 points, and 20 people; B: 1 point, and 100 people. (b) Too strong.
+
+**(a)** For A, a response is good, so the difference is $p_1 - p_0$:
+
+$$
+\begin{aligned}
+\frac{50}{200} &= 0.25 && \text{with A: 25 percent} \\[6pt]
+\frac{40}{200} &= 0.20 && \text{with placebo: 20 percent} \\[6pt]
+0.25 - 0.20 &= 0.05 && \text{5 points} \\[6pt]
+\frac{1}{0.05} &= 20 && \text{people treated for one more response}
+\end{aligned}
+$$
+
+For B, a stroke is bad, so the difference is $p_0 - p_1$:
+
+$$
+\begin{aligned}
+\frac{20}{1000} &= 0.02 && \text{with placebo: 2 percent} \\[6pt]
+\frac{10}{1000} &= 0.01 && \text{with B: 1 percent} \\[6pt]
+0.02 - 0.01 &= 0.01 && \text{1 point} \\[6pt]
+\frac{1}{0.01} &= 100 && \text{people treated for one stroke fewer}
+\end{aligned}
+$$
+
+The ratio of the shares is another number. For A it is $\frac{0.25}{0.20} = 1.25$, which is not the difference. Keep the units apart too: the difference is in points, and the number needed to treat is in people.
+
+**(b) Too strong.** B does halve the risk, from 2% to 1%. A version that fits: "Of 1000 people who take it, 10 are saved from a stroke within the year." The risk was small to begin with: with placebo, 980 of the 1000 had no stroke either.
+:::
+
+#### Exercise 5 (Intermediate)
+
+**Fifteen deals.** By lot, two people get a medicine and gain 9 and 7 points. Four people do not get it, and gain 8, 5, 4 and 3 points.
+
+**(a)** Find the two means.
+
+**(b)** List the ways to choose two of the six results. In how many is the sum at least as large as the real one? What share of the deals is that?
+
+**(c)** Judge: "The share is 13.3%, so the medicine works with a probability of 86.7%."
+
+::: {.solucion}
+**Answer:** (a) 8 and 5 points; (b) 2 of the 15 deals, 13.3%; (c) not supported.
+
+**(a)**
+
+$$
+\begin{aligned}
+\frac{9 + 7}{2} &= 8 && \text{with the medicine} \\[6pt]
+\frac{8 + 5 + 4 + 3}{4} &= 5 && \text{without it}
+\end{aligned}
+$$
+
+**(b)** The real sum is $9 + 7 = 16$. All the pairs, by their larger number:
+
+| Larger number | The pairs and their sums |
+|---|------|
+| **9** | 9 and 8: **17**; 9 and 7: **16**; 9 and 5: 14; 9 and 4: 13; 9 and 3: 12 |
+| **8** | 8 and 7: 15; 8 and 5: 13; 8 and 4: 12; 8 and 3: 11 |
+| **7** | 7 and 5: 12; 7 and 4: 11; 7 and 3: 10 |
+| **5** | 5 and 4: 9; 5 and 3: 8 |
+| **4** | 4 and 3: 7 |
+
+That is $5 + 4 + 3 + 2 + 1 = 15$ pairs. Two of them have a sum of 16 or more: 9 with 8, and 9 with 7.
+
+$$
+\begin{aligned}
+\frac{2}{15} &\approx 0.133 && \text{13.3 percent of the deals}
+\end{aligned}
+$$
+
+The pair 9 and 7 is the real deal, and it counts too. A share of 13.3% is over 5%, so this result is not rare.
+
+**(c) Not supported.** The share is worked out as if the medicine did nothing. It says how often the lot alone gives a sum as large. It is no probability that the medicine does nothing, so what is left of 100% is no probability that it works.
+:::
+
+## What was left untold
+
+#### Exercise 6 (Intermediate)
+
+**Seventy-four trials.** This is a real count. In the United States, 74 trials of antidepressants were registered with the agency that approves medicines. It judged 38 of them positive and 36 not. Then came the journals:
+
+- Of the 38 positive trials, 37 were published.
+- Of the 36 others, 3 were published as what they were, 11 were published so that they read as positive, and 22 were not published at all.
+
+The counts are from [a study of these trials](https://doi.org/10.1056/NEJMsa065779) [supported]{.evidence key="c23"}.
+
+**(a)** What is the share of positive trials by the agency? And by what one could read?
+
+**(b)** Judge each sentence:
+
+1. "94% of the trials of these medicines were positive."
+2. "So the medicines do nothing."
+
+::: {.solucion}
+**Answer:** (a) 38 of 74, 51%, by the agency; 48 of 51, 94%, by what one could read. (b) (1) too strong; (2) not supported.
+
+**(a)** One could read 37 positive trials, 11 more that read as positive, and 3 published as what they were:
+
+$$
+\begin{aligned}
+\frac{38}{74} &\approx 0.514 && \text{by the agency} \\[6pt]
+37 + 11 &= 48 && \text{read as positive} \\[6pt]
+37 + 11 + 3 &= 51 && \text{published} \\[6pt]
+\frac{48}{51} &\approx 0.941 && \text{by what one could read}
+\end{aligned}
+$$
+
+**(b)**
+
+1. **Too strong.** A version that fits: "Of the published trials of these medicines, 94% were positive, as they read." By the agency, 51% of all 74 were.
+2. **Not supported.** A later analysis also took in unpublished trials. In adults with major depressive disorder, it found all 21 medicines better than placebo, by a small difference [established]{.evidence key="c02"} ([the analysis](https://doi.org/10.1016/S0140-6736(17)32802-7)).
+
+These are shares of *trials*. They do not say what share of the *people* respond to a medicine. More on trials that nobody could read is in [section 3 of the concept page](l28_concept_intervention_neurotech_ethics.qmd#c3-untold).
+:::
+
+## A decoder
+
+#### Exercise 7 (Intermediate)
+
+**A decoder by hand.** Take the lesson's decoder with a rest of $r = 20$ spikes a second and $k = 12$.
+
+**(a)** A person attempts the movement $(0.5, -1)$. Find the four rates, and read them back.
+
+**(b)** The cell `down` falls silent. With the old weights, what is $y$ at rest? And when the person attempts down, $(0, -1)$?
+
+**(c)** Give new weights for $y$, and check them on both.
+
+::: {.solucion}
+**Answer:** (a) `right` 26, `left` 14, `up` 8 and `down` 32, read back as $(0.5, -1)$; (b) about 0.83 and about 0.33, up both times; (c) $y = \frac{U - 20}{12}$, which gives 0 and $-1$.
+
+**(a)** The rates:
+
+$$
+\begin{aligned}
+20 + 12 \cdot 0.5 &= 26 && \text{right} \\
+20 - 12 \cdot 0.5 &= 14 && \text{left} \\
+20 + 12 \cdot (-1) &= 8 && \text{up} \\
+20 - 12 \cdot (-1) &= 32 && \text{down}
+\end{aligned}
+$$
+
+The reading, first $x$ and then $y$:
+
+$$
+\begin{aligned}
+\frac{(26 - 20) - (14 - 20)}{2 \cdot 12} &= 0.5 && \text{from right and left} \\[6pt]
+\frac{(8 - 20) - (32 - 20)}{2 \cdot 12} &= -1 && \text{from up and down}
+\end{aligned}
+$$
+
+**(b)** `down` now has a rate of 0. At rest `up` has its 20, and when the person attempts down it has 8:
+
+$$
+\begin{aligned}
+\frac{(20 - 20) - (0 - 20)}{2 \cdot 12} &\approx 0.83 && \text{at rest} \\[6pt]
+\frac{(8 - 20) - (0 - 20)}{2 \cdot 12} &\approx 0.33 && \text{when down is attempted}
+\end{aligned}
+$$
+
+The decoder reads *up* both times. A silent cell is not a cell at rest: its rate is 0 and not 20, so the old weights read it as 20 spikes below its rest.
+
+**(c)** Read $y$ from `up` alone. Its rate is $U = 20 + 12y$, so $y = \frac{U - 20}{12}$:
+
+$$
+\begin{aligned}
+\frac{20 - 20}{12} &= 0 && \text{at rest} \\[6pt]
+\frac{8 - 20}{12} &= -1 && \text{when down is attempted}
+\end{aligned}
+$$
+
+You break and mend a decoder in [Step 3 of the lab](l28_lab_intervention_neurotech_ethics.md#step-3-read-break-mend).
+:::
+
+## What is owed
+
+#### Exercise 8 (Intermediate)
+
+**A plan with five clauses.** A firm plans a trial of a stimulator in the brain, for depression that no treatment has helped enough. The plan says:
+
+- **A.** All are implanted. By lot, half get no current for six months, and then all get it. The consent says so.
+- **B.** Whoever has a medicine that helps a little must stop it.
+- **C.** People are recruited only in a country where the firm will not sell the stimulator.
+- **D.** "The firm may use the data." It plans to sell the recordings.
+- **E.** After a year each person pays for new batteries. The consent does not say it.
+
+**(a)** For each clause: which principle does it break, if any, and what would you change?
+
+**(b)** Judge each sentence:
+
+1. "They signed, so the plan is right."
+2. "A trial with a sham operation is never right."
+
+::: {.solucion}
+**Answer:** (a) A, none by itself; B, beneficence; C, justice; D, respect for persons; E, respect for persons and beneficence. (b) (1) not supported; (2) too strong.
+
+**(a)** The three principles are in [section 5 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c5-judge).
+
+- **A. None by itself.** There is a reason for the comparison, people are told, and the current comes later. Whether an operation with no benefit for six months is right is disputed: [a review](https://doi.org/10.3233/jpd-191577) of sham operations in Parkinson's disease argues that they are not necessary, and therefore unethical [contested]{.evidence key="c17"}.
+- **B. Beneficence.** To stop a medicine that helps is a needless harm. Let both groups keep it.
+- **C. Justice.** Those who bear the risk would not gain from it. Recruit where the stimulator will be sold, or sell it there.
+- **D. Respect for persons.** The sale is not told. Recordings of the brain are what a proposed right to mental privacy would protect [supported]{.evidence key="c35"} ([the proposal](https://doi.org/10.1186/s40504-017-0050-1)). This lesson's own verdict: ask for a clear yes or no to each use.
+- **E. Respect for persons and beneficence.** The cost is not told, and whoever cannot pay is left with a stimulator that stops. Arrange the upkeep beforehand, and tell it. By the Declaration of Helsinki, what people still need after a trial is arranged before it begins, if the trial found it beneficial and reasonably safe [established]{.evidence key="c20"} ([its 2024 revision, in a table](https://doi.org/10.3346/jkms.2025.40.e99)).
+
+**(b)**
+
+1. **Not supported.** Consent answers to one of the three principles, and B and C break the other two. Besides, the sale in D and the cost in E were not told, so a signature is no informed consent to them.
+2. **Too strong.** A version that fits: "A trial with a sham operation is not right where another comparison would answer the question." Beyond that it is disputed, as in A.
+
+On the concept page, section 5 has [a real trial with a sham operation](l28_concept_intervention_neurotech_ethics.qmd#c5-sham) and [what is owed when a trial ends](l28_concept_intervention_neurotech_ethics.qmd#c5-device).
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**Case file: nearly ten years.** This is a published case, retold and shortened from [a case report](https://doi.org/10.3389/fpsyt.2020.572059) by Maatoug and others (2020), CC BY. A part of his history is left out here, and some of it could speak for a recovery of its own. The report's title gives the results away, so open it last.
+
+A middle-aged man has had obsessive-compulsive disorder (OCD) for nearly ten years, since an accident at work: washing, checking, a fear of contamination. Medicines, therapy and magnetic stimulation have not helped. His score stays between 21 and 28 of 40, where more is worse [supported]{.evidence key="c38"} ([the case report](https://doi.org/10.3389/fpsyt.2020.572059)).
+
+In a blinded trial a stimulator is implanted, with electrodes in the brain. His medicines stay the same [supported]{.evidence key="c39"} ([the same report](https://doi.org/10.3389/fpsyt.2020.572059)). The trial compares two places in the brain. The article does not say whether he was told, or could notice, when the current started [supported]{.evidence key="c50"} ([the same report](https://doi.org/10.3389/fpsyt.2020.572059)).
+
+**(1)** Give the four levels for this man: symptoms and signs, syndrome, etiology and mechanism. Then commit, in writing: if he gets better, what will it be?
+
+- **(i)** the current
+- **(ii)** the belief of being treated
+- **(iii)** his own course
+
+Then open the four results one at a time. After each one, decide which of the three explanations it counts against, if any.
+
+::: {.solucion title="Result 1: three months, no current"}
+The electrodes are in, and for three months there is no current. His score is then 22 ([the case report](https://doi.org/10.3389/fpsyt.2020.572059)).
+
+**Which explanations does it count against?** Decide before you go on.
+:::
+
+::: {.solucion title="Result 2: three months after the start"}
+The current is started. Three months later his score is 3 ([the case report](https://doi.org/10.3389/fpsyt.2020.572059)).
+
+**Which explanations does it count against?** Decide before you go on.
+:::
+
+::: {.solucion title="Result 3: three months later"}
+His score is still 3. A routine check finds that the battery had run out completely long before. How long could not be determined [supported]{.evidence key="c40"} ([the case report](https://doi.org/10.3389/fpsyt.2020.572059)).
+
+**Which explanations does it count against?** Decide before you go on.
+:::
+
+::: {.solucion title="Result 4: twelve months later"}
+The battery is not replaced, and he knows it. Twelve months later his score is 7 ([the case report](https://doi.org/10.3389/fpsyt.2020.572059)).
+
+**Which explanations does it count against?** Decide before you go on.
+:::
+
+::: {.solucion title="Questions 2 to 4: open them after the results"}
+**(2)** Which explanations does each result count against, and why?
+
+**(3)** Name two observations that would have told the explanations apart, and what each would count against.
+
+**(4)** Judge: "The stimulator cured him."
+:::
+
+::: {.solucion}
+**Answer:** (1) OCD, of unknown etiology, and any of the three explanations was a fair start; (2) Result 1 counts against (ii), Result 2 against (iii), Result 3 against (i), and Result 4 against (ii) and (i); all but Result 2 only under a condition, and no result settles it; (3) for example, a record of when the battery stopped, and a hidden start drawn by lot; (4) not supported.
+
+**(1)**
+
+| Level | This man |
+|---|------|
+| **Symptoms and signs** | washing, checking, a fear of contamination |
+| **Syndrome** | OCD |
+| **Etiology** | not known; it began after an accident |
+| **Mechanism** | proposed: loops of cortex and striatum |
+
+The loops are in [section 4 of the concept page of Lesson 18](../u04_emotion_behavior/l18_concept_obsessions_compulsions_habits.qmd#c4-loop).
+
+**(2)**
+
+- **Result 1, a score of 22 with no current.** Against (ii), if the operation alone brings the belief. Not against (i), since no current ran, nor against (iii).
+- **Result 2, a score of 3 with the current.** Against (iii): the score fell by $22 - 3 = 19$ points in months, after years without change. Not against (i). Not against (ii) either, if he knew or noticed that the current had started, which the article does not say.
+- **Result 3, still 3 with an empty battery.** There was no current for long; for how long is not known. Against (i), if the current must go on, but not if it left something behind. Not against (ii), since nobody knew that it was off, nor against (iii).
+- **Result 4, a score of 7 a year later.** He knew, and he stayed well. Against (ii), if the belief must go on, and again against (i), if the current must. Not against (iii).
+
+No result settles it.
+
+**(3)** Two examples:
+
+- **A record in the device of when it stopped.** If the battery was empty before he got better, that counts against (i).
+- **A hidden start.** First come months without a current, then months with it. The day of the change is drawn by lot and hidden from him. A fall before that day counts against (i). A fall only after it counts against (ii) and (iii).
+
+**(4) Not supported.** The current is one of the explanations left. The authors name several, among them a placebo effect and a late recovery of its own, and they cannot rule any out [supported]{.evidence key="c41"} ([the discussion of the report](https://doi.org/10.3389/fpsyt.2020.572059)). That he got better *after* the current started does not show that he got better *from* it.
+:::
+
+## Who is writing?
+
+#### Exercise 10 (Advanced)
+
+**Who is writing?** In *facilitated communication* a helper gives physical support to a person with a disability who has trouble communicating, while the person, it is said, types on a keyboard ([a systematic review](https://doi.org/10.3109/07434618.2014.971490)). Long, tender messages appear. There are two explanations:
+
+- **(i)** the person writes
+- **(ii)** the helper does, without knowing it
+
+**(a)** Why do more messages, or more touching ones, not tell (i) from (ii)?
+
+**(b)** Design a test with pictures of common things. Who sees what, who knows what, and what is counted? What would count against (i), and what against (ii)?
+
+**(c)** Write your test down, then open the result of a published one. What does it say?
+
+::: {.solucion title="The result: open it after (b)"}
+Twelve people and their 9 helpers took part. When the two had seen different pictures, the only right names typed were of the picture that the helper saw [supported]{.evidence key="c37"} ([the study](https://pubmed.ncbi.nlm.nih.gov/8441353/)).
+:::
+
+**(d)** A brain-computer interface types what a person attempts to say, and a language model corrects it ([section 4 of the concept page](l28_concept_intervention_neurotech_ethics.qmd#c4-people)). What do you carry over from the test? What would count against "the person is the author"?
+
+**(e)** Judge: "These people have nothing to say."
+
+::: {.solucion}
+**Answer:** (a) both explanations expect them; (b) two pictures, sometimes different, and neither knows what the other saw; (c) it counts against (i) and for (ii); (d) ask what only the person knows, and count the raw text; (e) not supported.
+
+**(a)** Both explanations expect long and tender messages. The ratio of the two probabilities is about 1, so the odds hardly move ([section 4 of the concept page of Lesson 27](l27_concept_consciousness_identity_ai.qmd#c4-contest)). A true message is no proof of its author either: the helper may know the same thing.
+
+**(b)** Each of the two sees one picture, sometimes the same one and sometimes another. Neither knows what the other saw. Someone who does not know either counts the typed names.
+
+| The two pictures | (i) expects the name of | (ii) expects the name of |
+|---|---|---|
+| the same | that picture | that picture |
+| different | the person's picture | the helper's picture |
+
+The different pictures tell the two explanations apart. Against (i): the names follow the helper's picture. Against (ii): they follow the person's.
+
+**(c)** It counts against (i) and for (ii). Its authors conclude that the helpers did it without knowing ([the study](https://pubmed.ncbi.nlm.nih.gov/8441353/)). A systematic review of such tests found that the helpers are the authors [established]{.evidence key="c36"} ([the review](https://doi.org/10.3109/07434618.2014.971490)).
+
+**(d)** Carry over the case on which the two explanations expect different words. Ask a question whose answer only the person knows, or have the person attempt words chosen by lot that the corrector cannot guess. Count the raw text, before the correction. Against the person as the author: right sentences that come as well when the signals of another moment are fed in.
+
+**(e) Not supported.** The test is about this method, and not about the people. They are owed a way of communicating that they control themselves.
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+The number needed to treat for medicine A of [Exercise 4](#exercise-4-basic), where 25% respond with the medicine and 20% with placebo:
+
+$$
+\begin{aligned}
+\text{number needed to treat} = \frac{1}{0.25} &= 4 && \text{Incorrect: the share who respond with placebo is left out}
+\end{aligned}
+$$
+
+Divide by the difference between the two shares:
+
+$$
+\begin{aligned}
+\frac{1}{0.25 - 0.20} &= 20
+\end{aligned}
+$$
+
+:::
+
+Four special cases:
+
+- **Equal shares have no number needed to treat.** The difference is 0, and one cannot divide by it.
+- **A treatment that does worse gives a negative number.** Read it without its sign: it is the people treated for one response fewer or, with a bad outcome, for one more person harmed.
+- **The share of the deals is never 0.** The real deal is one of the deals, and it always counts.
+- **A silent cell is not a cell at rest.** The first has a rate of 0, and the second a rate of $r$.

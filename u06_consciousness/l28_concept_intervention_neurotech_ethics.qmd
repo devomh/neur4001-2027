@@ -1,0 +1,486 @@
+---
+title: "Intervention, Neurotechnology and Research Ethics: Better Than What?"
+unit: "VI"
+lesson: 28
+type: concept
+tags: [treatment effect, regression to the mean, placebo, sham, blinding, number needed to treat, randomization test, brain-computer interface, neural data, research ethics]
+difficulty: introductory
+duration: "75 mins"
+---
+
+This page asks what a treatment did, how a device reads an attempted movement, and what is owed to the people who test them. The person of the opening, the models of sections 2 and 4 and their numbers, the six results that are dealt again and the ten trials of section 3 are invented. The studies are real. Nothing here is advice: whether to start, stop or change a treatment is decided with the professional who prescribes it.
+
+The key claims carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** an improvement after a treatment: (a) say whether the treatment acts on the etiology, the mechanism, the symptoms and signs, or goes round the loss; (b) split the improvement into its own course, what comes with the belief of being treated, and the treatment's own effect. *(Analyze)*
+- **Compute** from the results of a trial: (a) the difference between the groups and the number needed to treat; (b) how often the lot alone gives a difference as large. *(Apply)*
+- **Compute** with the decoder of a brain-computer interface: (a) the movement that it reads from the cells' rates; (b) what a silent cell does to the reading, and what new weights can and cannot mend. *(Apply)*
+- **Evaluate** a claim about a treatment or a device: (a) judge it by its comparison, by who was counted and by what was left untold, and rewrite it when it claims too much; (b) design a test of two explanations, and say what would count against each. *(Evaluate)*
+- **Evaluate** by three principles what is asked of people: (a) in a trial with a placebo or a sham; (b) by a device that stays in the body and records the brain. *(Evaluate)*
+
+> **Where this sits:** in Lesson 27 two theories were put on trial by one experiment. This lesson, the last one, does the same with a treatment: what else could explain that someone got better?
+
+> **Practice:** [Lab — Intervention, Neurotechnology and Research Ethics](l28_lab_intervention_neurotech_ethics.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u06_consciousness/l28_lab_intervention_neurotech_ethics.ipynb) ·
+> [Exercises with solutions](l28_exercises_intervention_neurotech_ethics.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 5, with the worked runs and part (a) of Steps 1, 2 and 3 of the lab where the page calls for them, and closes with the
+> **Key points**. The parts marked *Read later*, the closing sections from **To read later** on, the rest of the lab and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+
+## Before you start {#before-you-start}
+
+What happened next is not yet what did it. Answer before you open the box.
+
+1. From [Lesson 27](l27_concept_consciousness_identity_ai.qmd#c4-contest): two theories gave a result the same probability, and the result came. What does it do to the odds between them?
+2. From [Lesson 24](../u05_disorders/l24_concept_infectious_autoimmune_encephalitis.qmd#c4-blood): a sign was used to form two groups. Can it then show that the groups differ?
+3. From [Lesson 18](../u04_emotion_behavior/l18_concept_obsessions_compulsions_habits.qmd#c2-keeps): after each check of the door nothing bad happens, and the check gets all the credit. What does the fear do?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. Nothing. The ratio of the two probabilities is 1, so the odds stay as they were.
+2. No. That is circular evidence: the groups differ in the sign because they were formed with it.
+3. It stays. Nothing bad would have happened without the check either, but the person never finds that out.
+:::
+
+## Six days fewer {#why-this-matters}
+
+Ada, 41, an invented person, has migraine. In the worst month she remembers she buys a headband that sends a weak current through the skin of the forehead. The next month she has six headache days fewer. "It works", she writes in a review.
+
+Commit first. Did the headband do it: **yes, no, or cannot tell?** Then write down one thing that would settle it.
+
+"It got better" is half a sentence. The other half is a question: better than what? Ada returns in sections 2 and 3.
+
+## 1. Where a treatment acts {#c1-where}
+
+A treatment can help and leave the cause as it was. So first ask what it acts on. [Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-words) told four levels apart: symptoms and signs, syndrome, etiology and mechanism. A treatment can act on the etiology, on the mechanism, or on the symptoms and signs. Or it can **go round the loss**: the loss stays, and the person does the thing by another way.
+
+In the table, "treatment" covers a medicine, a talking therapy, rehabilitation, stimulation and an interface. "Proposed" means that how it works is not settled.
+
+| Treatment | What it acts on | What trials and records show |
+|---|---|-----|
+| **Aciclovir** in herpes simplex encephalitis | the etiology: a virus | deaths fall from 70% to between 10 and 25% [established]{.evidence key="c01"} ([a review](https://doi.org/10.1093/brain/awad419)) |
+| **An antidepressant** | a proposed mechanism: it is thought to change the activity of transmitters [established]{.evidence key="c52"} ([NHS](https://www.nhs.uk/medicines/antidepressants/)) | better than placebo, by a small difference, 0.30 standard deviations (SD) [established]{.evidence key="c02"} ([522 trials](https://doi.org/10.1016/S0140-6736%2817%2932802-7)) |
+| **Cognitive behavior therapy** for depression | a proposed mechanism: how the person thinks and acts [established]{.evidence key="c51"} ([NHS](https://www.nhs.uk/tests-and-treatments/cognitive-behavioural-therapy-cbt/)) | moderate to large effects against usual care or a waiting list [established]{.evidence key="c03"} ([409 trials](https://doi.org/10.1002/wps.21069)) |
+| **Magnetic stimulation** for depression | a proposed mechanism: the activity of a part of the frontal lobe [established]{.evidence key="c48"} ([113 trials](https://doi.org/10.1136/bmj.l1079)) | at a high frequency on the left side, more responses than a sham, in trials of mostly low or unclear risk of bias [established]{.evidence key="c04"} ([the same review](https://doi.org/10.1136/bmj.l1079)) |
+| **Deep brain stimulation** in Parkinson's disease ([Lesson 22](../u05_disorders/l22_concept_motor_autonomic_movement.qmd#c2-care)) | the signs | it can ease them for some people; it is no cure [established]{.evidence key="c05"} ([NHS](https://www.nhs.uk/conditions/parkinsons-disease/treatment/)) |
+| **Rehabilitation** | the signs, such as a weak arm, by practice | [the trial in section 3](#c3-trial) gave it to both groups, so it tests what was added, pulses to a nerve, and not the practice itself |
+| **A brain-computer interface** | none of the four levels: it goes round the loss | [two men in section 4](#c4-people) |
+
+Do not read the table backwards, from what helps to what caused it. Levodopa helps with the signs of Parkinson's disease, and that does not show what killed the cells ([Lesson 22](../u05_disorders/l22_concept_motor_autonomic_movement.qmd#c2-care)). **That a treatment helps does not show what caused the condition.**
+
+Three of the devices act or listen at places that you can see here:
+
+::::: {#brain-l28-places .brain-explorer regions="MFG:network PrCG:network STH:network" side=left view=left others=12 zoom=1.0}
+![The left side of the brain, with its front at the left. Three places are in one color, each marked as part of the network: the middle frontal gyrus, a long strip at the front; the precentral gyrus behind it, which runs from the top down; and the subthalamic nucleus, small, deep inside and paler because it is seen through the brain.](figures/l28_places.png)
+
+This is the left side, with the front at the left. All three places have the color of *part of the network*. Magnetic stimulation for depression is typically aimed at the upper outer part of the frontal lobe ([the review of 113 trials](https://doi.org/10.1136/bmj.l1079)); the *middle frontal gyrus* is colored to stand for it. The electrodes of one speech decoder listened in the *precentral gyrus* [supported]{.evidence key="c30"} ([a speech neuroprosthesis](https://doi.org/10.1056/NEJMoa2314132)); section 4 tells of it. The *subthalamic nucleus* is small, deep inside and paler because it is seen through the brain. It is one place for the wire of [Lesson 22](../u05_disorders/l22_concept_motor_autonomic_movement.qmd#c2-care).
+:::::
+
+## 2. Better than what?
+
+### Enrolled in the worst month {#c2-worst}
+
+A person may buy a headband, or join a study, just when things are at their worst. If months swing, that alone makes the next month look better.
+
+Say that each person has a *usual month*, and that a month is
+
+$$\text{headache days} = \text{usual month} + \text{swing}$$
+
+The swings are equally likely and their average is 0. So, whatever this month was, the next one is *on average* the usual one.
+
+**By hand.** Four invented people have 14, 16, 18 and 20 headache days in their usual month. A month swings by $-4$, 0 or $+4$ days, equally often. That makes 12 possible first months. A study enrolls whoever has 20 days or more; those months are in bold:
+
+| Usual month | Swing $-4$ | Swing 0 | Swing $+4$ |
+|---|---|---|---|
+| 14 | 10 | 14 | 18 |
+| 16 | 12 | 16 | **20** |
+| 18 | 14 | 18 | **22** |
+| 20 | 16 | **20** | **24** |
+
+Four months reach the line: 20, 20, 22 and 24 days. Their mean is
+
+$$\frac{20 + 20 + 22 + 24}{4} = 21.5$$
+
+Now put beside each one its person's usual month: 16, 20, 18 and 20. The person with 20 counts twice, because two of that person's months reach the line. Their mean is what the next month gives on average:
+
+$$\frac{16 + 20 + 18 + 20}{4} = 18.5$$
+
+That is $21.5 - 18.5 = 3$ days fewer, and nobody did anything. Enroll everybody instead, and the first month has 17 days on average, and the next one 17 too. The fall came from choosing people at their worst.
+
+This is **regression to the mean**: an unusually high or low measurement tends to be followed by one nearer the mean [established]{.evidence key="c10"} ([Regression to the mean](https://doi.org/10.1093/ije/dyh299)). You met it in [Lesson 11](../u03_memory_language/l11_concept_language_aphasia_dyslexia.qmd#c4-line), with children who were chosen for low reading scores: as a group they went up with no teaching.
+
+A condition can also heal, or come in waves, by itself. That and regression to the mean are the **own course**: the change that comes with nothing done.
+
+So what about Ada? She bought the band in her worst month. Some or all of her six days may be her own course. A before and an after, alone, cannot say.
+
+### Three parts of an improvement {#c2-parts}
+
+The own course is one part of an improvement. A second part can come with the belief of being treated. Only the third is what the treatment itself does. In the lesson's model they add:
+
+$$\text{improvement} = c + b\,e + t$$
+
+- $c$ is the **course**: what comes with nothing done.
+- $b$, from 0 to 1, is the **belief** of being treated; in a group, its mean. $e$ is what the **expectation** gives when the belief is 1.
+- $t$ is the treatment's own **effect**. It is there only if the treatment is given.
+
+**By hand.** Invented numbers, in points of relief: $c = 4$, $e = 5$ and $t = 3$. Four groups:
+
+- **Nothing:** $4$.
+- **A placebo that they believe in:** $4 + 1 \cdot 5 = 9$.
+- **The medicine, without knowing it:** $4 + 0 \cdot 5 + 3 = 7$.
+- **The medicine, and knowing it:** $4 + 1 \cdot 5 + 3 = 12$.
+
+![Four groups in the lesson's model, and the parts of their improvement.](assets/l28_parts.svg){#fig-l28-parts width="100%" fig-alt="Four stacked bars, on an axis of points from 0 to 13. Nothing: course 4. Placebo, believed in: course 4 and expectation 5. Medicine, without knowing it: course 4 and effect 3. Medicine, knowing it: course 4, expectation 5 and effect 3. The course is gray, the expectation orange and the effect blue."}
+
+In @fig-l28-parts, look for two bars that differ in one color only. Their difference is that part:
+
+- The **placebo response** is all the change in the placebo group, 9 points. The course is in it.
+- The **placebo effect** is what that group gains over the group given nothing: $9 - 4 = 5$.
+- The treatment's **own effect** is $7 - 4 = 3$, or $12 - 9 = 3$. But $12 - 4 = 8$ is not: there the belief changed too.
+
+::: {.callout-important title="Change one part, keep the others the same"}
+In the model, the difference between a group given the treatment and one not given it is the treatment's effect alone when the course and the belief are the same in both. Otherwise it can hold more, or less.
+:::
+
+How do you keep the belief the same? In a **blinded** trial the people who take part, treat or measure do not know who is in which group. That needs a placebo that looks, tastes and feels like the medicine. For a device or an operation it is a **sham**: the same steps without the active part.
+
+If the blind holds, both groups believe equally, say $b = 0.5$:
+
+$$(4 + 0.5 \cdot 5 + 3) - (4 + 0.5 \cdot 5) = 3$$
+
+Now the blind breaks, for instance because a side effect tells. The belief is 0.9 with the medicine and 0.5 with the placebo:
+
+$$(4 + 0.9 \cdot 5 + 3) - (4 + 0.5 \cdot 5) = 11.5 - 6.5 = 5$$
+
+The difference is now larger than the effect. A medicine with no effect at all, $t = 0$, would still win by
+
+$$(4 + 0.9 \cdot 5) - (4 + 0.5 \cdot 5) = 8.5 - 6.5 = 2$$
+
+In people the parts need not add up like this; [Exercise 3 of the exercise page](l28_exercises_intervention_neurotech_ethics.qmd#exercise-3-intermediate) has such a case.
+
+Run [Step 1 of the lab](l28_lab_intervention_neurotech_ethics.md#step-1-better-anyway): it enrolls people at their worst and splits an improvement into its parts.
+
+### What a placebo can do {#c2-placebo}
+
+*Read later.*
+
+A placebo can change something, mostly what people report. To see its effect you need a third group, given nothing. Without one, all you have is the placebo response.
+
+A review of 202 trials with such a group found no important clinical effect of placebos in general. It found possible effects on what patients report, above all pain and nausea, and these are hard to tell from biased answers [established]{.evidence key="c11"} ([Placebo interventions for all clinical conditions](https://doi.org/10.1002/14651858.CD003974.pub3)).
+
+Yet something can happen in the brain. In people with Parkinson's disease, a placebo was followed by a release of dopamine in the striatum [supported]{.evidence key="c12"} ([Expectation and dopamine release](https://doi.org/10.1126/science.1060937)).
+
+This page gives three verdicts on a claim, those of [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people):
+
+- it **fits the evidence**: it claims no more than the evidence shows;
+- it is **too strong**: the evidence at hand supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can";
+- it is **not supported**: the evidence goes against it or there is none, and no such version is left.
+
+Judge this one: *"It was only a placebo, so he was not in pain."* It is **not supported**. That a report changes with a placebo says nothing against the pain. Pain is an experience, and [Lesson 8](../u02_perception/l08_concept_multisensory_integration_pain.qmd#c3-pain) told it apart from the detection of harm.
+
+## 3. A fair comparison
+
+### A trial with a sham {#c3-trial}
+
+In a trial, read the difference, not the improvement. Here is a real one.
+
+**Who and what.** 108 people had had a weak arm for nine months or more after a stroke. All had a stimulator of the vagus nerve implanted, and all did the same exercises. By lot, some had pulses with each exercise and the others none. To keep the blind, each session began for everyone with five real pulses of falling strength. Neither the patients, nor their therapists, nor the assessors knew who was who [supported]{.evidence key="c06"} ([the VNS-REHAB trial](https://doi.org/10.1016/S0140-6736%2821%2900475-X)).
+
+**The means.** The arm's score rose by 5.0 points with the pulses and by 2.4 with the sham [supported]{.evidence key="c07"} ([the same trial](https://doi.org/10.1016/S0140-6736%2821%2900475-X)). Those 2.4 points hold the own course, the exercises and the belief. The pulses, paired with the exercises, add
+
+$$5.0 - 2.4 = 2.6$$
+
+**Did the blind hold?** They were asked. With the pulses, 9 of 49 people (18%) believed that they had them; with the sham, 9 of 54 (17%). Five of the 108 did not say [supported]{.evidence key="c09"} ([the same trial](https://doi.org/10.1016/S0140-6736%2821%2900475-X)). The two shares are about the same, so belief does not explain the 2.6 points.
+
+**The shares.** Three months later, 47% of the group with the pulses had a *response*, six points or more, against 24% with the sham [supported]{.evidence key="c08"} ([the same trial](https://doi.org/10.1016/S0140-6736%2821%2900475-X)). Subtract: 23 points, that is, 23 more responses in 100 people treated. For how many people treated is there one more? The **number needed to treat** is one over the difference between the shares who respond:
+
+$$\text{number needed to treat} = \frac{1}{p_1 - p_0}$$
+
+Here $p_1$ is the share with the treatment and $p_0$ the share without it, both as decimals:
+
+$$\frac{1}{0.47 - 0.24} \approx 4.3$$
+
+On average, one more person responds for every 4.3 treated.
+
+This is one trial. A review of ten trials of stimulating this nerve, seven of them through the skin, most at a high risk of bias, finds the evidence on the arm very uncertain [established]{.evidence key="c55"} ([a Cochrane review](https://doi.org/10.1002/14651858.cd015859.pub2)).
+
+### Deal the results again {#c3-deal}
+
+A trial makes its groups by lot. Even if the treatment does nothing, the lot can put the people who do well in one group. So ask: **how often would the lot alone do this?**
+
+You can count it. If the treatment did nothing, each person would have had the same result in either group. So leave the results as they are, and deal the names of the groups again, in every way. By lot, every **deal** was equally likely. The answer is the share of the deals in which the treated do at least as well as they really did.
+
+**By hand.** Six invented people, by lot, in points of relief:
+
+- **the treated:** 8, 6 and 4, with a mean of 6;
+- **the others:** 5, 2 and 1, with a mean of about 2.7.
+
+*How many deals?* There are 20 ways to choose three people of six:
+
+$$\frac{6 \cdot 5 \cdot 4}{3 \cdot 2 \cdot 1} = 20$$
+
+*How many are at least as good for the treated?* The six results always add up to the same total. So a larger sum for the treated is also a larger difference, and it is enough to compare sums. The real one is $8 + 6 + 4 = 18$. Two deals reach 18 or more:
+
+- 8, 6 and 5, with a sum of 19;
+- 8, 6 and 4, with a sum of 18, the real one.
+
+The next best, 8, 5 and 4, has only 17. The share is
+
+$$\frac{2}{20} = 0.10$$
+
+So the lot alone gives a difference at least as large, in favor of the treated, in 10% of the deals. Call *rare* 5% of the deals or fewer, the 5% of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-repeat). This is not rare.
+
+**Some trials are too small to tell.** With three people against three, at most the very best result is rare, and only just: 1 deal of 20 is 5%. With two against two there are only 6 deals, and 1 of 6 is 16.7%. No result of such a trial can be rare. With more people, the lot gives the same difference less often; Step 2 of the lab shows it.
+
+::: {.callout-warning title="What the 10% is not"}
+It is not the probability that the treatment does nothing. The share is worked out *as if* the treatment did nothing. How probable that is depends also on the odds before, as in Lesson 4.
+:::
+
+Run [Step 2 of the lab](l28_lab_intervention_neurotech_ethics.md#step-2-deal-again): it deals the results of larger trials.
+
+### One medicine, two comparisons {#c3-three}
+
+The lot is what makes a comparison fair. Watch what happens to the same medicine, in nearly all the same people, when something else forms the groups.
+
+In the International Stroke Trial, 19,435 people with a stroke were assigned by lot to aspirin or not [supported]{.evidence key="c24"} ([the trial's database](https://doi.org/10.1186/1745-6215-12-101)). The outcome is bad here: being dead or dependent on others six months later. It is known for all but 150 of them. When what is counted is bad, take the difference the other way, $p_0 - p_1$. The number needed to treat is then of people treated for one *fewer*.
+
+**By lot.** Of those assigned to aspirin, 6,000 of the 9,639 were dead or dependent, 62.2%. Of the others, 6,125 of the 9,646, 63.5%. The difference is 1.3 points. From the counts, before rounding to one decimal:
+
+$$\frac{1}{0.6350 - 0.6225} = \frac{1}{0.0125} = 80$$
+
+About 80 people treated for one fewer dead or dependent. Would the lot alone do this? A difference at least this large, counting both directions, for aspirin or against it, comes about 7 times in 100 [supported]{.evidence key="c25"} ([the trial's report](https://doi.org/10.1016/S0140-6736%2897%2904011-7)). In favor of aspirin alone, as we counted above, the trial's counts give about 4% of the deals. And all the trials together find about the same, a number needed to treat of 79 [established]{.evidence key="c26"} ([a Cochrane review](https://doi.org/10.1002/14651858.CD000029.pub4)).
+
+**Sent home on aspirin, or not.** Now form the groups by what happened later. Of the people sent home on aspirin, 54.3% were dead or dependent at six months; of those not sent home on it, 75.2%. That is 20.9 points.
+
+![The same medicine and nearly all the same people: the percent who were dead or dependent on others six months after a stroke. Data: the [International Stroke Trial database](https://doi.org/10.1186/1745-6215-12-101) (Sandercock and others, 2011), CC BY.](assets/l28_three.svg){#fig-l28-three width="100%" fig-alt="Two pairs of bars on an axis from 0 to 100 percent, with aspirin in blue and without in gray. By lot: 62.2 with and 63.5 without. Sent home on it, or not: 54.3 with and 75.2 without."}
+
+In @fig-l28-three the left pair is almost level and the right pair is not. Did aspirin do more for those who went home on it? Look at how the groups started:
+
+| | With aspirin | Without |
+|---|---|---|
+| **By lot:** not fully alert at the start | 23.2% | 23.2% |
+| **Sent home on it, or not:** not fully alert at the start | 16.3% | 33.3% |
+
+In this the lot made two groups that started alike, and the second pair did not start alike. Besides, 25.2% of those not sent home on aspirin had died in hospital, and nobody who dies there is sent home on anything. So being well leads to aspirin, not only aspirin to being well.
+
+::: {.callout-important title="Count people where the lot put them"}
+The lot is fair to the groups *as they were assigned*, whatever people took later. Regroup them by who got or kept the medicine, and health chooses the groups again.
+:::
+
+The trial has a weakness of its own. People and doctors knew the treatment. The article says that the outcome at six months was assessed blind, as far as practicable [supported]{.evidence key="c24"} ([the trial's database](https://doi.org/10.1186/1745-6215-12-101)). But whether a survivor was dependent came from the patient's own answers, by post or, in Italy, by telephone, so belief may differ between the two groups.
+
+### What was left untold {#c3-untold}
+
+*Read later.*
+
+Ask for the trials that you cannot see. Take 10 invented trials of one medicine: 5 find it better and 5 do not. The journals print the 5 good ones and one of the others. A reader finds six trials, and
+
+$$\frac{5}{6} \approx 0.833$$
+
+of them, 83.3%, are good. Of all ten it is 50%. Each trial may be honest. The choice of what to print is enough.
+
+The remedy is to say in advance that a trial exists. By the Declaration of Helsinki, the World Medical Association's principles for research with people, in its 2013 revision, a trial is registered in a public database before the first participant is recruited, and bad and unclear results are made public as good ones are [established]{.evidence key="c21"} ([The Research Registry](https://doi.org/10.1016/j.amsu.2015.03.001)).
+
+### What would count against each? {#c3-apart}
+
+Back to Ada, with two explanations: (i) the band acts; (ii) only her own course does. Her six days cannot tell them apart, because both allow them. You need a case on which the two expect different results. And you write down what would count against each *before* you know the result, as in the contest of [Lesson 27](l27_concept_consciousness_identity_ai.qmd#c4-contest).
+
+**The case.** People are enrolled in their worst month. By lot, half get the band, and half get one that looks and feels the same and gives no current. Nobody knows which.
+
+| Explanation | What it expects | What counts against it |
+|---|----|----|
+| **(i) The band acts** | the band's group falls more | about the same fall in both, in a trial large enough to show a difference that matters |
+| **(ii) Only the own course** | about the same fall in both: 3 days in the model of section 2, or more if belief adds something, the same in both | the band's group falls more, by a difference that the lot alone rarely gives |
+
+Both groups may get better. That counts for neither explanation. Only the difference between the groups does.
+
+Three things are written down before the result: what is counted, how large a difference matters, and how many people take part. Afterwards a reason can be found for almost any result.
+
+## 4. Reading an attempted movement
+
+### A sum that reads a movement {#c4-decoder}
+
+Some losses cannot be mended yet. In a paralyzed person the command may still start in the cortex and never reach the muscle, because the chain of [Lesson 22](../u05_disorders/l22_concept_motor_autonomic_movement.qmd#c1-way) is broken. A **brain-computer interface** goes round the break: it turns a recording of the brain into a command without the muscles. The part that turns rates into a movement is the **decoder**.
+
+How can spikes give a direction? In monkeys, cells of the motor cortex fire most for one direction of movement, and less the further the movement is from it. The sum of many cells, each along its own direction, points where the arm goes [supported]{.evidence key="c28"} ([Neuronal population coding of movement direction](https://doi.org/10.1126/science.3749885)). Each cell votes for its direction, by how far it is from its rest.
+
+The lesson's decoder is invented and small: four cells named after their directions. A real one reads many more cells and learns its weights. Each cell has a rest of $r$ spikes a second. The person attempts a movement $(x, y)$, with each number from $-1$ to $1$: $x$ is 1 for right and $-1$ for left, $y$ is 1 for up and $-1$ for down. A full attempt in a cell's own direction adds $k$ spikes a second to its rest, and one in the opposite direction takes $k$ away. We take $r = 10$ and $k = 8$:
+
+| Cell | Its rate | Attempts right, $(1, 0)$ | At rest, $(0, 0)$ |
+|---|---|---|---|
+| `right` | $r + kx$ | 18 | 10 |
+| `left` | $r - kx$ | 2 | 10 |
+| `up` | $r + ky$ | 10 | 10 |
+| `down` | $r - ky$ | 10 | 10 |
+
+The decoder sees only the rates. From the rates $R$ and $L$ of `right` and `left` it reads
+
+$$x = \frac{(R - r) - (L - r)}{2k}$$
+
+and it reads $y$ in the same way from `up` and `down`.
+
+**Attempting right.** `right` is 8 over its rest and `left` is 8 under:
+
+$$x = \frac{8 - (-8)}{16} = 1$$
+
+`up` and `down` are at rest, so $y = 0$. The reading is $(1, 0)$, the attempted movement.
+
+**At rest.** All four cells fire at 10, every distance is 0, and the reading is $(0, 0)$. The cursor stays.
+
+This is the sum of [Lesson 4's unit](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c2-unit): each input times a weight, then added. Here the inputs are the distances from rest, and the weights for $x$ are $\frac{1}{16}$ for `right` and $-\frac{1}{16}$ for `left`.
+
+### A cell falls silent {#c4-silent}
+
+The cell `right` is lost. A **silent** cell has a rate of 0 whatever is attempted. The person is the same, and the reading is not. Before you read on: where does the cursor go when the person attempts nothing?
+
+**At rest, with the old weights.** `right` is now 10 under its rest, and `left` is at rest:
+
+$$x = \frac{-10 - 0}{16} = -0.625$$
+
+The cursor drifts left though nothing is attempted.
+
+**Attempting right, with the old weights.** `left` fires at 2, which is 8 under its rest:
+
+$$x = \frac{-10 - (-8)}{16} = \frac{-10 + 8}{16} = -0.125$$
+
+Still left. The decoder does not know that the cell is lost. It takes the silence as a strong vote for the other side.
+
+![What the decoder reads when the person attempts right, in blue, and at rest, in orange. The gray cross is the center. In the right panel both readings lie on the line y = 0; one is drawn just above it and the other just below, so that both can be seen.](assets/l28_decoder.svg){#fig-l28-decoder width="100%" fig-alt="Two panels with axes a little past -1 and 1 and a gray cross at the center. Left, all cells: attempting right is a blue arrow from the center to 1 on the x axis; at rest is an orange dot at the center. Right, the cell right is silent and the weights are old: attempting right is a short blue arrow to the left, to -0.125; at rest is a longer orange arrow to the left, to -0.625."}
+
+The left panel of @fig-l28-decoder has the two readings with all the cells, 1 and 0. The right panel has the two just computed: both arrows point left, and the longer one is the reading at rest.
+
+**New weights.** Leave `right` out, and read `left` alone, with its weight doubled:
+
+$$x = -\frac{L - r}{k}$$
+
+Attempting right, `left` fires at 2, and at rest at 10:
+
+$$-\frac{2 - 10}{8} = 1, \qquad -\frac{10 - 10}{8} = 0$$
+
+Both readings are right again. It works because `left` too carries right and left: it slows down when the person attempts right.
+
+And if both were lost? Then no weights could bring $x$ back. The cells `up` and `down` fire at 10 for right, for left and at rest alike, so nothing in their rates tells these apart. New weights use what the remaining cells still carry. They cannot add what none of them carries.
+
+Run [Step 3 of the lab](l28_lab_intervention_neurotech_ethics.md#step-3-read-break-mend): it reads, breaks and mends the decoder.
+
+### What people have done with one {#c4-people}
+
+*Read later.*
+
+One person's record is a proof that it can be done, not how often. Here are two men.
+
+**Writing.** One had a paralyzed hand and attempted to write by hand. The interface wrote 90 characters a minute. From the brain signals alone 5.9% of them were wrong; after a language model had corrected the text, 0.89% [supported]{.evidence key="c31"} ([High-performance brain-to-text communication via handwriting](https://doi.org/10.1038/s41586-021-03506-2)). So a part of a clean sentence can come from the corrector: ask for the raw rate. His decoder was trained again each day, because the recordings change over time [supported]{.evidence key="c32"} ([the same study](https://doi.org/10.1038/s41586-021-03506-2)). For him, new weights were daily work, not only a repair.
+
+**Speaking.** The other had amyotrophic lateral sclerosis and very unclear speech. He talked through a decoder of attempted speech, with an accuracy of 97.5%, counted in words, at about 32 words a minute, over 8.4 months [supported]{.evidence key="c30"} ([An accurate and rapidly calibrating speech neuroprosthesis](https://doi.org/10.1056/NEJMoa2314132)).
+
+Judge this claim: *"Such interfaces give people who cannot speak their speech back."* It is **too strong**. Rewritten: *"One gave one man a way to talk."* How many people it would help, these two records cannot say.
+
+Nor do these interfaces read thoughts. They read an attempted movement, of a hand or of the mouth.
+
+## 5. What is owed
+
+### Holes in the skull, and no treatment {#c5-sham}
+
+The sham protects those who come later. Who protects the person who gets it?
+
+**The trial.** Transplants of dopamine cells for Parkinson's disease had looked good in trials without a comparison. Then 40 people got by lot a transplant or a sham operation: holes drilled in the skull, and nothing put in [supported]{.evidence key="c15"} ([the transplant trial](https://doi.org/10.1056/NEJM200103083441002)).
+
+**What came out.**
+
+- *A rating.* A year later a subjective rating of the change, from $-3$, worse, to 3, better, was 0.0 on average with the transplant and $-0.4$ with the sham [supported]{.evidence key="c53"} ([the same trial](https://doi.org/10.1056/NEJM200103083441002)).
+- *Tests and harm.* The authors find some benefit, on standard tests, in patients of 60 or younger and not in older ones. After the first year, involuntary movements came back in 15% of those with the transplant, even with less levodopa or none [supported]{.evidence key="c54"} ([the same trial](https://doi.org/10.1056/NEJM200103083441002)).
+- *Belief.* In 30 of the 40 people, those who *thought* that they had the transplant reported a better quality of life, and raters who did not know the group saw much the same [supported]{.evidence key="c16"} ([Effects of perceived treatment](https://doi.org/10.1001/archpsyc.61.4.412)). Without the sham, what belief gives would have passed for an effect.
+
+**Was it right?** Ask with the three principles of the Belmont Report, from [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c5-judge) [established]{.evidence key="c22"} ([a history of the report](https://doi.org/10.1007/s40592-022-00165-5)):
+
+- **Respect for persons:** who knows what? People have to be told beforehand that they may get the sham.
+- **Beneficence:** who risks what? A real risk, for no benefit of their own, stands against an operation offered to many before anyone knows what it does.
+- **Justice:** who bears the risk, and who gains?
+
+There is also a rule. In its 2013 revision the Declaration of Helsinki, the World Medical Association's principles for research with people, accepts a placebo where no proven treatment exists. Where one exists, it asks for compelling scientific reasons, and nobody may run an added risk of serious or irreversible harm by going without the best proven one [established]{.evidence key="c19"} ([Ethical principles and placebo-controlled trials](https://doi.org/10.1186/s12910-018-0262-9)).
+
+The dispute is open. Whether a sham operation is right is contested: one review finds it unnecessary for new operations in Parkinson's disease, and so unethical [contested]{.evidence key="c17"} ([Evidence-based evaluation of the ethics of sham surgery](https://doi.org/10.3233/jpd-191577)).
+
+### When the trial ends {#c5-device}
+
+*Read later.*
+
+A pill is swallowed and gone. An implant stays in the body when the trial ends, and it can record the brain. So three questions have to be settled before it goes in, and the answers belong in the consent: who maintains it, who holds the recordings, and what may they be used for?
+
+**Upkeep.** 350 people who are blind lost the maintenance of the artificial vision device in their body. This can happen when a maker changes its plans or closes, or when a trial has no plan for afterwards [supported]{.evidence key="c33"} ([Post-trial access in implanted neural device research](https://doi.org/10.1016/j.brs.2022.07.051)). The Declaration of Helsinki, in its 2024 revision, asks that provision be arranged, before a trial begins, for participants who will still need a treatment that the trial finds helpful and reasonably safe [established]{.evidence key="c20"} ([The 2024 revision of the Declaration of Helsinki](https://doi.org/10.3346/jkms.2025.40.e99)). Respect for persons asks that they be told beforehand what is arranged.
+
+**Recordings.** They are of a person's brain, and part of what they hold the person does not control. Two authors propose a right to mental privacy for them [supported]{.evidence key="c35"} ([Towards new human rights in the age of neuroscience and neurotechnology](https://doi.org/10.1186/s40504-017-0050-1)). The three principles ask: who may read them, for what, and can the person say no later?
+
+**Data shared for good.** The authors of the stroke table of section 3 published it, made anonymous, and say that consent for that was not obtained [supported]{.evidence key="c27"} ([the trial's database](https://doi.org/10.1186/1745-6215-12-101)). You have just learned from it. On one side is help for later patients, on the other a missing consent. How do you weigh them?
+
+### An episode, one line {#c5-screen}
+
+*Read later.*
+
+*Defective*, an episode of *Perception*, is about a stimulator in the brain. We leave the crime out. Asked about nine units that failed, the maker answers that almost 500 were sold: "less than 2%" [fictional]{.evidence key="c44"} ([transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s02e06)).
+
+Judge this claim: *"Less than 2% failed, so the stimulator is safe."* It is **not supported**. The percent is right:
+
+$$\frac{9}{500} = 0.018$$
+
+That is 1.8%. But less than 2% of what, compared with what? How often do other stimulators fail, and how badly does it go when this one does? The number answers neither.
+
+## To read later {#to-read-later}
+
+Say what would prove you wrong.
+
+**Capstone** (the report is due in week 15, and you present it in the last meeting). Under the strongest claim of your report, write three answers: compared with whom? Who was counted? What would count against it?
+
+**For your dossier.** Find a trial of a treatment in your topic. Note its two shares, the number needed to treat, how it was blinded, and whether it was registered beforehand.
+
+## Common errors {#common-errors}
+
+- **"The number needed to treat is 4.3, so one person in 4.3 responds."** Not supported. The number counts *extra* responses. In the trial of section 3, 47% of the people with the pulses responded, almost one in two. One *more* person responds than without the pulses for every 4.3 treated.
+
+## Exercises
+
+- **Analyze an improvement:** [Exercise 1 of the exercise page](l28_exercises_intervention_neurotech_ethics.qmd#exercise-1-basic), where does it act; [Exercise 2 of the exercise page](l28_exercises_intervention_neurotech_ethics.qmd#exercise-2-basic), a bracelet for the worst weeks; [Exercise 3 of the exercise page](l28_exercises_intervention_neurotech_ethics.qmd#exercise-3-intermediate), parts that do not add; and [Step 1 of the lab](l28_lab_intervention_neurotech_ethics.md#step-1-better-anyway).
+- **Compute from a trial:** [Exercise 4 of the exercise page](l28_exercises_intervention_neurotech_ethics.qmd#exercise-4-basic), two medicines and two numbers; [Exercise 5 of the exercise page](l28_exercises_intervention_neurotech_ethics.qmd#exercise-5-intermediate), fifteen deals; [Step 2 of the lab](l28_lab_intervention_neurotech_ethics.md#step-2-deal-again); and [Exercise 1 of the lab](l28_lab_intervention_neurotech_ethics.md#exercise-1-a-third-comparison-and-small-trials), a third comparison and small trials.
+- **Compute with the decoder:** [Exercise 7 of the exercise page](l28_exercises_intervention_neurotech_ethics.qmd#exercise-7-intermediate), a decoder by hand; and [Step 3 of the lab](l28_lab_intervention_neurotech_ethics.md#step-3-read-break-mend).
+- **Evaluate a claim, design a test:** [Exercise 6 of the exercise page](l28_exercises_intervention_neurotech_ethics.qmd#exercise-6-intermediate), seventy-four trials; [Exercise 9 of the exercise page](l28_exercises_intervention_neurotech_ethics.qmd#exercise-9-advanced), the case file: nearly ten years; and [Exercise 10 of the exercise page](l28_exercises_intervention_neurotech_ethics.qmd#exercise-10-advanced), who is writing?
+- **Evaluate what is asked of people:** [Exercise 8 of the exercise page](l28_exercises_intervention_neurotech_ethics.qmd#exercise-8-intermediate), a plan with five clauses.
+
+## Summary
+
+| Question | What answers it | Formula |
+|----|-----|---|
+| **Where does it act?** | etiology, mechanism, symptoms and signs, or round the loss | |
+| **Would it have got better anyway?** | the own course; people chosen at their worst are, on average, nearer their usual the next time, if what is measured swings | month = usual month + swing |
+| **What is in an improvement?** | course, belief times expectation, effect | $c+b\,e+t$ |
+| **Placebo response, or placebo effect?** | all the change with a placebo; what it gains over a group given nothing | $c+b\,e$, and $b\,e$ |
+| **How large is the effect?** | the difference between the groups, with the same course and belief in both | $p_1-p_0$ |
+| **How many are treated for one more response?** | the number needed to treat | $\frac{1}{p_1-p_0}$ |
+| **And for one fewer bad outcome?** | the difference the other way | $\frac{1}{p_0-p_1}$ |
+| **Would the lot alone do it?** | deal the results again in every way; rare is 5% or fewer | the deals with a sum at least as large, over all the deals |
+| **Who is counted?** | everyone, where the lot put them | |
+| **What does the decoder read?** | the cells' distances from rest | $x=\frac{(R-r)-(L-r)}{2k}$ |
+| **And with `right` silent?** | new weights, while `left` still carries the direction | $x=-\frac{L-r}{k}$ |
+| **Which of two explanations?** | a case on which they expect different results, written down first | |
+| **Is it right to ask this of people?** | respect for persons, beneficence, justice | |
+
+## Key points {#key-points}
+
+- Someone who gets better after a treatment may owe it to the course the condition would have taken anyway, to the belief of being treated, or to the treatment. A group chosen at its worst is, on average, nearer its usual the next time, if what is measured swings. A placebo group's change holds the course too; the placebo effect is what it gains over a group given nothing.
+- A trial's effect is a difference: the number needed to treat is one over the difference between the shares who respond. If the groups were made by lot, deal the results again in every way: the share of the deals with a difference at least as large in favor of the treated says how often the lot alone does it, not how probable it is that the treatment works.
+- A decoder weighs how far each cell is from its rest and reads the movement that a person attempts. A silent cell read with the old weights pushes the cursor even at rest; new weights mend it only while another cell still carries the direction.
+- Ask of a claim: compared with whom, who was counted, what was left untold? The lot is fair to the groups as they were assigned, not to those who later kept a medicine. Two explanations are told apart by a case on which they expect different results, written down beforehand.
+- Respect for persons, beneficence and justice ask who knows what, who risks what and who gains. A sham needs a reason and must be told beforehand. For an implant, its upkeep after the trial and the use of its recordings are settled before it goes in.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **Better anyway:** [Regression to the mean: what it is and how to deal with it](https://doi.org/10.1093/ije/dyh299).
+- **Placebos:** [Placebo interventions for all clinical conditions](https://doi.org/10.1002/14651858.CD003974.pub3), the review of 202 trials.
+- **An interface:** [High-performance brain-to-text communication via handwriting](https://doi.org/10.1038/s41586-021-03506-2), the study of section 4.
+- **When a placebo is acceptable:** [Ethical principles and placebo-controlled trials](https://doi.org/10.1186/s12910-018-0262-9), on the Declaration of Helsinki.

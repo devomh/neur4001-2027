@@ -85,7 +85,7 @@
 - [L24 · Exercises](https://devomh.github.io/neur4001-2027/u05_disorders/l24_exercises_infectious_autoimmune_encephalitis.md)
 - [L24 · Lab](https://devomh.github.io/neur4001-2027/u05_disorders/l24_lab_infectious_autoimmune_encephalitis.md)
 
-## Unit VI — Sleep, Consciousness, and Intervention (L25–L27)
+## Unit VI — Sleep, Consciousness, and Intervention (L25–L28)
 
 - [L25 · Sleep and parasomnias](https://devomh.github.io/neur4001-2027/u06_consciousness/l25_concept_sleep_parasomnias.md)
 - [L25 · Exercises](https://devomh.github.io/neur4001-2027/u06_consciousness/l25_exercises_sleep_parasomnias.md)
@@ -96,3 +96,6 @@
 - [L27 · Consciousness, identity and AI](https://devomh.github.io/neur4001-2027/u06_consciousness/l27_concept_consciousness_identity_ai.md)
 - [L27 · Exercises](https://devomh.github.io/neur4001-2027/u06_consciousness/l27_exercises_consciousness_identity_ai.md)
 - [L27 · Lab](https://devomh.github.io/neur4001-2027/u06_consciousness/l27_lab_consciousness_identity_ai.md)
+- [L28 · Intervention and neurotechnology](https://devomh.github.io/neur4001-2027/u06_consciousness/l28_concept_intervention_neurotech_ethics.md)
+- [L28 · Exercises](https://devomh.github.io/neur4001-2027/u06_consciousness/l28_exercises_intervention_neurotech_ethics.md)
+- [L28 · Lab](https://devomh.github.io/neur4001-2027/u06_consciousness/l28_lab_intervention_neurotech_ethics.md)
