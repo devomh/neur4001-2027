@@ -1,0 +1,495 @@
+---
+title: "Consciousness, Identity and Artificial Intelligence: Four Theories, and What Would Tell Them Apart"
+unit: "VI"
+lesson: 27
+type: concept
+tags: [consciousness, blindsight, global workspace, recurrent processing, higher-order theories, integrated information, rubber hand illusion, split brain, artificial intelligence]
+difficulty: introductory
+duration: "75 mins"
+---
+
+This page compares four theories of consciousness and asks what would count as evidence for each. It does not say which is right, nor that a machine is conscious, nor that none can be. The models and their numbers, the states of section 2, the probabilities given to theories and machines, and the person and the app of the opening are invented. The studies, and the record of experiments in section 4, are real.
+
+The key claims carry a label, such as *established* or *contested*. The labels are defined in [section 4 of Lesson 1's concept page](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Learning objectives
+
+By the end of this lesson you will be able to:
+
+- **Analyze** what is claimed when something is called conscious: (a) tell a state, a content, an experience, its use and a self apart; (b) separate the symptoms and signs, syndrome, etiology and mechanism of blindsight, and the two readings of a "no". *(Analyze)*
+- **Compare** four theories of consciousness: (a) say what each asks of a system; (b) find the cases that separate one from another. *(Analyze)*
+- **Compute** with two models: (a) whether a signal is broadcast in the workspace model, and what single trials and their mean show; (b) the integration of a small network by its weakest cut. *(Apply)*
+- **Evaluate** the evidence for a theory: (a) how far a result moves the odds between two theories; (b) what a count of supporting experiments does and does not show. *(Evaluate)*
+- **Evaluate** claims about consciousness in machines: (a) weigh what a system says or does by how likely that would be without experience; (b) judge a claim and rewrite it when it claims too much. *(Evaluate)*
+
+> **Where this sits:** in Lesson 26 someone at the bedside had to find out whether a silent person was aware. This lesson asks what "aware" claims in the first place, and what could count as evidence for it, in a person or in a machine.
+
+> **Practice:** [Lab — Consciousness, Identity and Artificial Intelligence](l27_lab_consciousness_identity_ai.md) ·
+> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/{{< var repo.org >}}/{{< var repo.name >}}/blob/{{< var repo.branch >}}/u06_consciousness/l27_lab_consciousness_identity_ai.ipynb) ·
+> [Exercises with solutions](l27_exercises_consciousness_identity_ai.qmd)
+
+> **In class and afterwards.** Open the lab and run its Setup at the start. The class goes through sections 1 to 5, with the worked runs and part (a) of Steps 1, 2 and 3 of the lab where the page calls for them, and closes with the
+> **Key points**. The parts marked *Read later*, the closing sections from **To read later** on, the rest of the lab and the exercise page are for studying on your own.
+> This page works every small example by hand, so you can follow it without the lab.
+
+## Before you start {#before-you-start}
+
+What is not reported may still be there, and may not. Answer before you open the box.
+
+1. From [Lesson 26](l26_concept_brain_injury_awareness.qmd#c1-two): an examiner writes "eyes open, no response". Which of these three has she seen: awake, aware, able to answer?
+2. From [Lesson 24](../u05_disorders/l24_concept_infectious_autoimmune_encephalitis.qmd#c4-blood): a sign was used to form two groups. Can the same sign then show that the groups differ?
+
+::: {.callout-note collapse="true" title="Answers"}
+
+1. Awake only. The person may be aware and unable to answer.
+2. No. That is circular evidence: the groups differ in the sign because they were formed with it.
+:::
+
+## Three voices {#why-this-matters}
+
+- **Nora**, 44, an invented person, after a stroke: "There is nothing on my right." Asked to guess where a light is on that side, she is right again and again.
+- **An app**, invented too: "I feel lonely when you close me."
+- **And you:** until this sentence, were you conscious of the pressure of the chair?
+
+One voice says no, one says yes, and one had not been asked.
+
+Commit first. For each of the three, write down: **who has an experience here, of what, and what would show it?** Nora returns in section 1, the chair in section 2 and the app in section 5.
+
+## 1. What is being asked
+
+### One word, five questions {#c1-what}
+
+"Is it conscious?" is not one question. Before you answer it, ask: in which sense?
+
+| Sense | The question | An example |
+|--|----|----|
+| **State** | Is anyone awake and aware? | the patients of [Lesson 26](l26_concept_brain_injury_awareness.qmd#c1-two) |
+| **Content** | Conscious of what? | the chair, now |
+| **Experience** | What is it like? | the taste of coffee |
+| **Use** | Is it ready for thought, speech and action? | a phone number that you can say |
+| **Self** | Does it know of itself? | your face in a mirror |
+
+The senses can come apart. In a dream there is experience, and the sleeper is not awake ([Lesson 25](l25_concept_sleep_parasomnias.qmd#c3-dreams)).
+
+Two of them are often confused: experience, also called *phenomenal* consciousness, and use, also called *access* consciousness [supported]{.evidence key="c01"} ([On a confusion about a function of consciousness](https://doi.org/10.1017/S0140525X00038188)). The confusion is easy to make. We learn of other people's experience by what they say and do, and that is use.
+
+So this page asks one thing of every sign: **would it be there without the experience?** If it would be there just as often, it is no evidence of the experience.
+
+### Nothing there, and a good guess {#c1-blindsight}
+
+Nora says that she sees nothing on her right, and she guesses well what is there. Her condition has a name, **blindsight**. Its four levels:
+
+| Level | In Nora |
+|--|------|
+| **Symptoms and signs** | she reports nothing in a part of the field; tested there, she guesses better than chance |
+| **Syndrome** | blindsight, within a field defect ([Lesson 5](../u02_perception/l05_concept_visual_pathways_perception.qmd#c2-cuts)) |
+| **Etiology** | a stroke |
+| **Mechanism** | the primary visual cortex is damaged |
+
+A brain injury can do it too. Some of the people with such damage, not all, can still detect things in the blind part [established]{.evidence key="c16"} ([Blindsight and Unconscious Vision](https://doi.org/10.1177/1073858416673817)). How? Signals may still reach other visual areas from the thalamus or from the superior colliculus [supported]{.evidence key="c17"} ([On the bright side of blindsight](https://doi.org/10.1093/cercor/bhae456)).
+
+**What does her "no" mean?** Two questions were put to her, and they are not alike. "Did you see it?" has a **criterion**, as the detector of [Lesson 5](../u02_perception/l05_concept_visual_pathways_perception.qmd#c3-faces) had: how strong must a signal be before she says yes? "Which of the two?" has none: she takes the stronger one.
+
+Here is an invented case, with four pairs. In each pair one trial has a light and the other has none.
+
+| Pair | Signal with the light | Signal without it | The stronger one |
+|---|---|---|---|
+| 1 | 4 | 2 | the light: right |
+| 2 | 5 | 1 | the light: right |
+| 3 | 2 | 3 | the blank: wrong |
+| 4 | 6 | 2 | the light: right |
+
+- **"Did you see it?"** With a criterion of 7 she says yes 0 times: no signal reaches it.
+- **"Which of the two had the light?"** She is right in 3 of the 4 pairs.
+- **The same signals, a lower criterion.** With a criterion of 3.5 she would say yes to 3 of the lights and to 0 of the blanks.
+
+So a "no" with good guesses fits two stories:
+
+- the signal sways the guess, and nothing is experienced;
+- something faint is experienced, and the criterion is strict.
+
+The first is the usual view. One author argues for the second: blindsight would be conscious vision, badly degraded, that a cautious criterion keeps people from acknowledging [contested]{.evidence key="c18"} ([Blindsight is qualitatively degraded conscious vision](https://doi.org/10.1037/rev0000254)). The exercise page has a real case to weigh.
+
+## 2. Four theories
+
+### The workspace: all or none {#c2-workspace}
+
+Many specialized systems work side by side in a brain: one for faces, one for words, one for reaching. The **global workspace theory** holds that a content is conscious when a workspace of limited capacity makes it available to many of them at once. The content is then **broadcast** [established]{.evidence key="c04"} ([Consciousness in Artificial Intelligence](https://doi.org/10.48550/arXiv.2308.08708), a report that reviews the theories).
+
+How does a content get in? By **ignition**, a step and not a matter of degree [established]{.evidence key="c05"} ([the same report](https://doi.org/10.48550/arXiv.2308.08708)). Activity that is strong enough feeds itself and spreads to all.
+
+::: {.callout-note title="What a label says here"}
+A label on "the theory holds that ..." is about what the theory says. It does not say that the theory is true.
+:::
+
+**A model.** It is the loop of [Lesson 21](../u05_disorders/l21_concept_epilepsy_neural_dynamics.qmd#c1-loop) with other numbers, invented ones. A signal gives a first **kick**, the activity at the start. At each step the activity is multiplied by the gain $g$, and the brake $b$ is taken away:
+
+$$A_{\text{next}} = gA - b$$
+
+The result is kept between 0 and 100. For a gain over 1 there is a **line**, the activity at which nothing changes:
+
+$$A_{\text{line}} = \frac{b}{g - 1}$$
+
+Here $g = 2$ and $b = 30$, so the line is at $\frac{30}{2 - 1} = 30$. Follow three kicks by hand:
+
+- **A kick of 20,** under the line. Twice 20 is 40, minus 30 is 10. Twice 10 is 20, minus 30 is under 0, so 0. The activity goes 20, 10, 0.
+- **A kick of 28,** just under it: 28, 26, 22, 14, 0. It takes longer, and it fades too.
+- **A kick of 35,** over it: 35, 40, 50, 70, 100. It is broadcast.
+
+Each step doubles the distance to the line, until the activity meets 0 or 100. So a kick over the line ends at 100, and one under it ends at 0. Only a kick exactly on the line stays where it is.
+
+**Now add chance.** A signal has a strength, and on each trial chance takes 10 from the kick, leaves it or adds 10, equally often. At strength 25 the three kicks are 15, 25 and 35, and the three trials end at 0, 0 and 100. Their mean is
+
+$$\frac{0 + 0 + 100}{3} \approx 33$$
+
+| Strength | The three trials end at | Mean |
+|---|---|---|
+| 15 | 0, 0, 0 | 0 |
+| 25 | 0, 0, 100 | 33 |
+| 35 | 0, 100, 100 | 67 |
+| 45 | 100, 100, 100 | 100 |
+
+![The workspace model. Left: the activity after three kicks. Right: where each trial ends, and the mean of the three trials.](assets/l27_ignition.svg){#fig-l27-ignition width="100%" fig-alt="Two panels with activity from 0 to 100. Left, against the step from 0 to 5: a kick of 20, in blue, falls to 0 in two steps; a kick of 28, in orange, falls slowly and is at 0 at step 4; a kick of 35, in red, climbs to 100 at step 4. A gray dashed line marks the line at 30. Right, against the strengths 15, 25, 35 and 45: three red dots at each strength, all of them at 0 or at 100, with none, one, two and three of them at 100. A black line joins the means and rises steadily from 0 to 100."}
+
+On the left, the orange and the red run start close together and end far apart. On the right, the black line rises smoothly, and no red dot lies between the bottom and the top. The mean only counts how many trials ended at 100.
+
+A graded rule could give the same mean. Suppose that seeing came in degrees, and that at strength 25 three trials gave 23, 33 and 43. Their mean is 33 too. So the mean cannot decide between all or none and graded.
+
+::: {.callout-important title="Look at the trials, not at their mean"}
+A mean that rises smoothly fits both stories. Only the single trials tell them apart.
+:::
+
+**And in people?** In one study a word was flashed just after another target, and people rated how well they saw it on a continuous scale. They used the scale in an all-or-none fashion [supported]{.evidence key="c14"} ([Is consciousness a gradual phenomenon?](https://doi.org/10.1111/j.0956-7976.2004.00748.x)). Later experiments also showed one target just after another. There the loss of the second was graded in one kind of task and all or none in another [supported]{.evidence key="c15"} ([Conscious perception can be both graded and discrete](https://doi.org/10.1037/xge0001009)).
+
+Run [Step 1 of the lab](l27_lab_consciousness_identity_ai.md#step-1-all-or-none): it follows other kicks and prints the trials beside their mean.
+
+### Three more theories {#c2-four}
+
+The workspace theory asks what a content does in the system. Others ask something else. They disagree on what *kind of thing* consciousness is.
+
+To compare them, this lesson describes a state by the **marks** it has. Each theory reads one mark.
+
+| Theory | What it asks for | Where it looks | Its mark |
+|--|-----|----|--|
+| **Workspace** | the content is broadcast to the whole system | a wide network that starts from the frontal and parietal lobes ([the report](https://doi.org/10.48550/arXiv.2308.08708)) | `shared` |
+| **Recurrent processing** | higher (later) visual areas send signals back to lower (earlier) ones; a first sweep forward is not enough [established]{.evidence key="c03"} ([the report](https://doi.org/10.48550/arXiv.2308.08708)) | visual areas; it needs neither the frontal lobe nor attention | `loops` |
+| **Higher-order** | the state is itself monitored or represented by another: a minimal inner awareness of it [established]{.evidence key="c06"} ([the report](https://doi.org/10.48550/arXiv.2308.08708)) | some versions give the frontal lobe a large part [established]{.evidence key="c07"} ([the report](https://doi.org/10.48550/arXiv.2308.08708)) | `noted` |
+| **Integrated information** | a network that acts on itself as a whole, which cannot be reduced to its parts [supported]{.evidence key="c08"} ([a test of two theories](https://doi.org/10.1038/s41586-025-08888-1)) | mostly the back of the cortex | `whole` |
+
+The higher and lower areas are those of the visual streams of [Lesson 5](../u02_perception/l05_concept_visual_pathways_perception.qmd#c2-streams).
+
+How do the four relate? A review finds this unclear, and also whether experiments can tell them apart [established]{.evidence key="c02"} ([Theories of consciousness](https://doi.org/10.1038/s41583-022-00587-4)).
+
+::::: {#brain-l27-places .brain-explorer regions="frontal-lobe:debated parietal-lobe:debated temporal-lobe:debated cerebellum occipital-lobe:debated" side=left view=left others=12 zoom=1.0}
+![The left side of the brain, with its front at the left: the frontal, parietal, temporal and occipital lobes in one color, each marked as debated, and the cerebellum in another, below the back of the cortex.](figures/l27_places.png)
+
+All four lobes are marked *debated*: which of them consciousness depends on is the open question. The *frontal lobe* is where some higher-order theories look, and the workspace theory too; the workspace's network also starts from the *parietal lobe*. The *parietal*, *temporal* and *occipital lobes*, at the back of the cortex, are where integrated information looks; recurrent processing looks at the visual areas among them. The *cerebellum*, below, in purple, has no role marked.
+:::::
+
+The number of cells is not what counts. The cerebellum has several times more neurons than the cortex. By integrated information theory it adds nothing to consciousness, because it is highly modular: built of parts that work apart [supported]{.evidence key="c09"} ([Integrated information theory (IIT) 4.0](https://doi.org/10.1371/journal.pcbi.1011465)).
+
+### Cases that separate {#c2-split}
+
+Suppose that you see a word, you can say it, and all four theories call this conscious. Which theory did it support against the others? None. A yes on which theories agree is no evidence between them.
+
+A case **separates** two theories if one says yes and the other says no. Here are five invented states:
+
+- **Seen and told:** you see a word, and you say it.
+- **Masked:** a word is flashed and covered at once, and you report nothing.
+- **Attention elsewhere:** the chair, before you were asked. Compare the unreported gorilla of [Lesson 7](../u02_perception/l07_concept_attention_bottlenecks.qmd#c3-unseen).
+- **Lost in a film:** you follow every scene, with no thought that you are seeing.
+- **An idle grid:** units linked both ways that do nothing.
+
+| State | Marks | Recurrent | Workspace | Higher-order | Integrated | Pairs separated |
+|---|----|--|--|--|--|--|
+| Seen and told | `loops`, `shared`, `noted`, `whole` | yes | yes | yes | yes | 0 |
+| Masked | none | no | no | no | no | 0 |
+| Attention elsewhere | `loops`, `whole` | yes | no | no | yes | 4 |
+| Lost in a film | `loops`, `shared`, `whole` | yes | yes | no | yes | 3 |
+| An idle grid | `whole` | no | no | no | yes | 3 |
+
+Four theories make 6 pairs. To count the pairs that a state separates, pair each yes with each no:
+
+- **Attention elsewhere:** 2 yes and 2 no give $2 \cdot 2 = 4$ pairs.
+- **Lost in a film:** 3 yes and 1 no give $3 \cdot 1 = 3$. Only the higher-order theory says no.
+- **An idle grid:** 1 yes and 3 no give $1 \cdot 3 = 3$. Only integrated information says yes. Its mark is about how the units are linked, not about what they do.
+- **Seen and told** and **masked** separate no pair. What the theories predict *in the brain* for these states can still differ, and section 4 uses that.
+
+**The catch.** Of the five states, attention elsewhere separates the most pairs, and there no report can decide. A report needs the content to be shared, and here it is not. If someone asks "were you conscious of the chair?", your attention goes to the chair, and the state is another one.
+
+The marks are ours. Whether an unattended thing is experienced is what the theories dispute; a table cannot settle it.
+
+Run [Step 2 of the lab](l27_lab_consciousness_identity_ai.md#step-2-which-case-separates): it counts the pairs, and asks you for a state that completes the test.
+
+## 3. Wiring and answers
+
+### The weakest cut {#c3-cut}
+
+Integrated information theory looks at how a network is wired. What could "cannot be reduced to its parts" mean for a wiring? This lesson uses a simple stand-in, a count of links. It is ours, not the theory's measure.
+
+Take a group of units and divide it in two parts. A **cut** takes away the links from the first part to the second. The links that go back stay.
+
+- The **weakest cut** of a group is the one that breaks the fewest links.
+- The **integration** of a network is the highest weakest cut of any group of two or more of its units.
+
+`AB` is a link from A to B. Four units have 14 one-way cuts: each unit goes in the first part or in the second, $2^4 = 16$ ways, less the two that leave a part empty. Four networks, by hand:
+
+**One way:** `AB, BC, CD`. Take D as the first part. No link leaves it, so this cut breaks 0. In every smaller group the last unit does the same. The integration is 0.
+
+**Ring:** `AB, BC, CD, DA`. Now every cut of the four breaks at least one link, because the ring always leads out of the first part. Taking A first breaks only `AB`. In every smaller group some unit has no link to the others in it, so those give 0. The integration is 1.
+
+**Two pairs:** `AB, BA, BC, CD, DC`. Take C and D as the first part. Nothing goes back from them to A and B, so the weakest cut of the four is 0. But A and B alone lose one link whichever goes first. The highest is 1, so the integration is 1.
+
+**All to all:** `AB, AC, AD, BA, BC, BD, CA, CB, CD, DA, DB, DC`. One unit against the other three breaks 3 links, and two against two breaks 4. The weakest cut parts one unit from the rest. Smaller groups give less: 2 for three units, 1 for two. The integration is 3.
+
+![The four networks. In each, a weakest cut of the four: a red dashed line, with an arrow that points out of its first part.](assets/l27_wirings.svg){#fig-l27-wirings width="100%" fig-alt="Four networks of four circles, A, B, C and D, joined by arrows. One way: A to B to C to D; the cut parts D from the rest; weakest cut of the four 0, integration 0. Ring: the same and D to A; the cut parts A; 1 and 1. Two pairs: A and B linked both ways, B to C, C and D linked both ways; the cut parts C and D from A and B; 0 and 1. All to all: every unit linked both ways with every other; the cut parts A; 3 and 3."}
+
+Count the black arrows that cross a red line in the direction of the red arrow: none, one, none and three. A link that crosses it the other way is not broken.
+
+**No way back, no integration.** This the stand-in shares with the theory: the wiring counts, and links that never lead back give zero.
+
+The theory's own measure, written $\Phi$, asks more. For a realistic system it cannot be computed in full, because the cuts and the systems to try are too many [supported]{.evidence key="c10"} ([the theory's own authors](https://doi.org/10.1371/journal.pcbi.1011465)).
+
+**A test that grew from the idea.** Simpler measures of complexity, inspired by the theory, have been used to sort people into conscious and unconscious [supported]{.evidence key="c36"} ([the same paper](https://doi.org/10.1371/journal.pcbi.1011465)). One sends a magnetic pulse to the brain and measures how complex the EEG's answer is [supported]{.evidence key="c30"} ([Stratification of unresponsive patients](https://doi.org/10.1002/ana.24779)):
+
+- In 150 people who could say whether they had been conscious, one line on the scale parted conscious from unconscious without an error. The line was drawn on these same people, so part of that success is circular ([Lesson 24](../u05_disorders/l24_concept_infectious_autoimmune_encephalitis.qmd#c4-blood)).
+- Then 9 of 43 patients with a diagnosis of vegetative state, the older name of [Lesson 26](l26_concept_brain_injury_awareness.qmd#c1-two)'s unresponsive wakefulness, had high values, like those of conscious people.
+
+A test that works does not prove the theory that inspired it.
+
+### Same answers, other wiring {#c3-twins}
+
+Two invented networks do one task: they tell whether the number of 1s among four bits is odd.
+
+- **Looped:** an input X, a unit N ("now") and a unit K ("kept"), with the links `XN, NK, KN`. The bits come in one at a time, and N adds each to what K kept. K starts at 0 and then keeps what N was.
+- **Unrolled:** four inputs a, b, c, d and three sums P, Q, R: P is a plus b, Q is P plus c, and R is Q plus d. The links are `aP, bP, PQ, cQ, QR, dR`. All four bits are there at once, and nothing goes back.
+
+In both, a sum of 2 counts as 0. Follow the bits 1, 0, 1, 1:
+
+| Bit | K kept | N: the bit plus K | The same value in the unrolled one |
+|---|---|---|---|
+| 1 | 0 | 1 | a = 1 |
+| 0 | 1 | 1 | P = 1 |
+| 1 | 1 | 2, so 0 | Q = 0 |
+| 1 | 0 | 1 | R = 1 |
+
+Both answer 1: odd. There are three 1s, so this is right. The two networks agree on all 16 inputs of four bits.
+
+Now cut them.
+
+- **Looped:** N and K alone lose one link whichever goes first. With X the three give 0, since no link leads back to X. The integration is 1.
+- **Unrolled:** every link leads forward. The integration is 0.
+
+By integrated information theory, then, one network has a trace of what matters and the other has none. No question of four bits could show it, since the answers are the same. A longer question needs a longer unrolled network, and then the two agree again.
+
+What follows from this? Two answers, and the matter is open.
+
+- **The theory's authors accept it.** A machine on one-way hardware would experience nothing, or nearly nothing, however well it behaves [established]{.evidence key="c11"} ([the authors' paper](https://doi.org/10.1371/journal.pcbi.1011465)).
+- **Critics turn it round.** If no behavior could ever show the difference, then a theory of this kind is either false or outside science [contested]{.evidence key="c12"} ([The unfolding argument](https://doi.org/10.1016/j.concog.2019.04.002)).
+
+The workspace theory does not escape the problem altogether. It looks at how contents are shared inside, and the answers do not show that either. It is the lesson of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c2-brain) again: a match is not a mechanism.
+
+Run [Step 3 of the lab](l27_lab_consciousness_identity_ai.md#step-3-cuts-and-twins): it tries every cut, and compares the two networks on all their inputs.
+
+## 4. Theories on trial
+
+### Two theories, one experiment {#c4-contest}
+
+Write the prediction down before you look. That is what defenders of two theories did, together with a neutral group. They agreed beforehand on an experiment and on what each theory predicted. Then 256 people looked at pictures while their brains were measured [supported]{.evidence key="c21"} ([Adversarial testing of two theories](https://doi.org/10.1038/s41586-025-08888-1)).
+
+Two of the predictions [supported]{.evidence key="c22"} ([the same study](https://doi.org/10.1038/s41586-025-08888-1)):
+
+- **Integrated information:** areas at the back of the cortex stay linked as long as the picture is seen.
+- **Workspace:** a second ignition in the frontal lobe when the picture goes away.
+
+Neither came as predicted, though some other predictions of both did [supported]{.evidence key="c25"} ([the same study](https://doi.org/10.1038/s41586-025-08888-1)).
+
+How far should such results move us? A result moves the odds between two theories by a ratio:
+
+$$\text{ratio} = \frac{\text{probability of what came, by theory 1}}{\text{probability of it, by theory 2}}$$
+
+$$\text{odds after} = \text{odds before} \cdot \text{ratio}, \qquad \text{odds} = \frac{P}{1 - P}$$
+
+These are the odds of [Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes). For a result that did *not* come, use one minus the probability that the theory gave it. Theory 1 is integrated information, and we start at 50%, which is odds of 1. All the probabilities are invented:
+
+| Predicted result | By integrated information | By the workspace | Did it come? |
+|---|---|---|---|
+| the first: the back stays linked | 0.8 | 0.3 | no |
+| the second: a second ignition | 0.2 | 0.8 | no |
+
+**The first alone.** Its absence had probability $1 - 0.8 = 0.2$ by one theory and $1 - 0.3 = 0.7$ by the other:
+
+$$\frac{0.2}{0.7} = \frac{2}{7} \approx 0.29$$
+
+Odds of $\frac{2}{7}$ are a probability of $\frac{2}{2 + 7} \approx 0.222$. Integrated information falls from 50% to 22.2%.
+
+**The second alone.** Now the ratio is
+
+$$\frac{1 - 0.2}{1 - 0.8} = \frac{0.8}{0.2} = 4$$
+
+Odds of 4 are a probability of $\frac{4}{4 + 1} = 0.8$. The theory climbs from 50% to 80%.
+
+**Both.** If each result is a separate chance under either theory, the ratios multiply:
+
+$$\frac{2}{7} \cdot 4 = \frac{8}{7} \approx 1.14$$
+
+That is a probability of $\frac{8}{8 + 7} \approx 0.533$, or 53.3%. With these invented numbers, the two theories are almost where they were. Someone who tells only one of the two results can make either theory look like the winner.
+
+And something else happened. Each theory gave a low probability to what came:
+
+- integrated information, $0.2 \cdot 0.8 = 0.16$;
+- the workspace, $0.7 \cdot 0.2 = 0.14$.
+
+A third theory that had given a high probability to what came, no lasting link and no second ignition, would gain on the two.
+
+### A record of support {#c4-record}
+
+*Read later.*
+
+Could we count instead? The ConTraSt database collects published experiments and shows each as supporting or challenging the theories that it bears on [supported]{.evidence key="c24"} ([the texts of the site's charts](https://raw.githubusercontent.com/Mudrik-Lab/ContrastFront/main/src/Utils/GraphsDetails.jsx)). "Recurrent" stands here for its family of *first order and predictive processing* theories. The counts were read from [the site](https://contrastdb.tau.ac.il) on 2026-12-25:
+
+| Theory | Supporting | Challenging | Share supporting |
+|---|---|---|---|
+| Workspace | 244 | 57 | 81.1% |
+| Recurrent | 145 | 24 | 85.8% |
+| Integrated information | 129 | 10 | 92.8% |
+| Higher-order | 14 | 11 | 56% |
+
+![Experiments that support and that challenge each theory. Data: the [ConTraSt database](https://contrastdb.tau.ac.il) (Yaron and others, 2022), CC BY-SA 4.0.](assets/l27_record.svg){#fig-l27-record width="100%" fig-alt="Horizontal bars for four theories, supporting experiments in green and challenging ones in gray. Workspace: 244 and 57. Recurrent: 145 and 24. Integrated information: 129 and 10. Higher-order: 14 and 11. In each theory the green bar is the longer one."}
+
+In every pair of bars the green one is longer. All four theories are supported more often than they are challenged, and yet they contradict one another. So being supported more often than challenged does not make a theory true.
+
+Ask how the experiments were chosen, planned and read. The authors of the database did [supported]{.evidence key="c23"} ([The ConTraSt database](https://doi.org/10.1038/s41562-021-01284-5)):
+
+- which theory an experiment supports can be predicted from its method alone, whatever it found;
+- most of the studies that they read did not set out to test a theory's predictions: they brought the theory in afterwards.
+
+In the lab's table, too, most of the counts are not planned tests. An experiment counts once for each theory it bears on, which makes 634 counts. Of these, 253 come from experiments that were planned to test a prediction: 39.9%, fewer than half.
+
+The license of the data is CC BY-SA 4.0 [supported]{.evidence key="c41"} ([the database's code page](https://github.com/Mudrik-Lab/Contrast2)).
+
+Run [Exercise 1 of the lab](l27_lab_consciousness_identity_ai.md#exercise-1-a-record-of-support): it compares the experiments planned to test a theory with those that bring it in afterwards.
+
+## 5. Selves and machines
+
+### Whose hand is this? {#c5-self}
+
+*Read later.*
+
+That this hand is yours seems too plain to be worked out. It is worked out all the same: "mine" is a percept too.
+
+**The rubber hand.** Your hand is hidden and brushed, while a fake hand in view is brushed at the same time. People report that the fake hand feels like theirs, and that their own seems to have moved [supported]{.evidence key="c26"} ([a study of the illusion](https://doi.org/10.1038/s41467-020-18591-6)). In the words of [Lesson 8](../u02_perception/l08_concept_multisensory_integration_pain.qmd#c1-common), touch, sight and position are combined as if they had one source.
+
+How much of it comes from what people expect? One group found that the illusion goes with how strongly a person responds to suggestion [contested]{.evidence key="c27"} ([the same study](https://doi.org/10.1038/s41467-020-18591-6)). Others took the same data with another comparison, and found no such link [contested]{.evidence key="c42"} ([No specific relationship](https://doi.org/10.1038/s41467-022-28177-z)).
+
+**One self or two?** The corpus callosum is the bridge between the two halves of the cortex. In some people it was cut to treat epilepsy. What they perceive is then largely split, while the control of action seems to stay one. Are there two consciousnesses? The evidence cannot say [supported]{.evidence key="c13"} ([Split-Brain: What We Know Now](https://doi.org/10.1007/s11065-020-09439-3)).
+
+**The same person?** Identity is about time: what makes you the one who went to school years ago? Suppose that a copy has someone's memories. That does not show that it is that person. Nor does it show that it feels anything. The episode at the end of this section turns on this.
+
+### A machine that says "I feel" {#c5-machine}
+
+"I feel lonely when you close me," says the app. Ask of it what this page asks of every sign: **would it have said so anyway?**
+
+A **language model** is a program trained on much text to continue it. The text is what people write, and people write that they feel. So such a program may say it too, with an experience or without one.
+
+Put it in numbers. Let $s$ be the probability that a system says so if it has the experience, and $f$ the probability if it has not. What it says moves the odds by the ratio $\frac{s}{f}$. In an invented case you begin with a suspicion of 10% that a system has experiences: odds of $\frac{0.1}{0.9} = \frac{1}{9}$. With experiences it says "I feel lonely" with probability $s = 0.9$. Without them, it depends on what it learned from:
+
+- **Trained on what people write,** $f = 0.9$. The ratio is $\frac{0.9}{0.9} = 1$. The odds stay, and so does the suspicion: 10%.
+- **Never having met talk of experience,** $f = 0.05$. The ratio is $\frac{0.9}{0.05} = 18$. The odds become $\frac{1}{9} \cdot 18 = 2$, a probability of $\frac{2}{2 + 1} \approx 0.667$: 66.7%.
+
+The words are the same. What they are worth depends on whether they would have come anyway.
+
+**A denial is no better.** A system trained to say "I have no feelings" says so either way, and its ratio is 1 too. So behavior is an unreliable test for machines that can be trained to imitate people [supported]{.evidence key="c28"} ([Consciousness in Artificial Intelligence](https://doi.org/10.48550/arXiv.2308.08708)).
+
+**Ask the theories instead?** The same report, of 2023, turned several theories into a list of properties to look for: loops, a shared workspace, monitoring of one's own states. It did not find any system of the time a strong candidate. It found no obvious technical barrier to building one with these properties either [supported]{.evidence key="c29"} ([the report](https://doi.org/10.48550/arXiv.2308.08708)). By integrated information theory such a list misses the point: the wiring of the hardware counts, not the program ([its authors](https://doi.org/10.1371/journal.pcbi.1011465)).
+
+**Judge a claim.** The verdicts are those of [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd#c2-people):
+
+- it **fits the evidence**: it claims no more than the evidence shows;
+- it is **too strong**: the evidence at hand supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can";
+- it is **not supported**: the evidence goes against it or there is none, and no such version is left.
+
+"People think that chatbots are conscious." *Too strong.* A version that holds: "67% of 300 people in the United States gave one some possibility of experience" [supported]{.evidence key="c31"} ([Folk psychological attributions of consciousness](https://doi.org/10.1093/nc/niae013)). And it is a fact about people, not about the chatbot.
+
+::: {.callout-important title="Able is not conscious"}
+That a machine can write, plan or win is a *capability*. It is evidence of consciousness only by a theory that says so.
+:::
+
+### An episode, four lines {#c5-screen}
+
+*Read later.*
+
+You do not need the episode, *Eternity*, of the series *Perception*. A laboratory shows L-Dub, a talking hologram. It was built from two years of a scientist's recorded thoughts, ideas and memories [fictional]{.evidence key="c35"} ([script of Eternity](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e05)). The story also has an illness and a death, which this page leaves out. The verdicts are those of the last part.
+
+**1. The promise.** "technology which will allow human consciousness to be uploaded to a computer, where it can live forever" [fictional]{.evidence key="c34"} ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e05)).
+
+*Not supported.* What is shown is a record that answers. No theory of this lesson says that a record of a person carries the person's experience.
+
+**2. The line into life.** "If we load L-Dub with enough data, we believe that he will eventually cross that line into life" [fictional]{.evidence key="c37"} ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e05)).
+
+*Not supported.* The four theories ask for a kind of processing or a kind of wiring. None asks for an amount of data.
+
+**3. The answer.** "It's still not consciousness. It's not even close" ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e05)).
+
+*Not supported,* although it sounds like the careful side. Words that come with the record count neither for nor against: their ratio is 1. And how close it is, nobody can say without saying by which theory.
+
+**4. The glitch.** L-Dub calls a morning "a bad day", and its arm jerks at the phrase. "Probably just a glitch from one of his motion-capture sessions" [fictional]{.evidence key="c38"} ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e05)).
+
+*Fits the evidence.* In a recording the scientist says the same phrase [fictional]{.evidence key="c39"} ([the same script](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=perception&episode=s03e05)). If the jerk was recorded with the phrase, it would be there without any feeling about that day.
+
+A record of a person is not yet the person.
+
+## To read later {#to-read-later}
+
+Say in advance what would count against you.
+
+**Capstone** (the report is due in week 15). Take the two explanations that you compare. For each, write down one result that it makes unlikely, *before* you look for that result.
+
+**For your dossier.** In your topic, find two studies: one planned to test a theory, and one that brings the theory in afterwards. What would each have said if the result had been the opposite?
+
+## Common errors {#common-errors}
+
+- **"The ring has four links, so its integration is 4."** Not supported. The weakest cut counts, not the number of links. Taking A as the first part breaks only `AB`, so the integration of the ring is 1.
+
+## Exercises
+
+- **Analyze what is claimed:** [Exercise 1 of the exercise page](l27_exercises_consciousness_identity_ai.qmd#exercise-1-basic), which sense; and [Exercise 9 of the exercise page](l27_exercises_consciousness_identity_ai.qmd#exercise-9-advanced), the case file: twelve right guesses.
+- **Compare four theories:** [Exercise 4 of the exercise page](l27_exercises_consciousness_identity_ai.qmd#exercise-4-intermediate), three more states; and [Step 2 of the lab](l27_lab_consciousness_identity_ai.md#step-2-which-case-separates).
+- **Compute with the two models:** [Exercise 2 of the exercise page](l27_exercises_consciousness_identity_ai.qmd#exercise-2-basic), another workspace; [Exercise 3 of the exercise page](l27_exercises_consciousness_identity_ai.qmd#exercise-3-intermediate), the same mean; [Exercise 5 of the exercise page](l27_exercises_consciousness_identity_ai.qmd#exercise-5-basic), cuts by hand; and [Step 1 of the lab](l27_lab_consciousness_identity_ai.md#step-1-all-or-none) and [Step 3 of the lab](l27_lab_consciousness_identity_ai.md#step-3-cuts-and-twins).
+- **Evaluate the evidence for a theory:** [Exercise 6 of the exercise page](l27_exercises_consciousness_identity_ai.qmd#exercise-6-intermediate), two results and two theories; [Exercise 7 of the exercise page](l27_exercises_consciousness_identity_ai.qmd#exercise-7-intermediate), with and without a report; and [Exercise 1 of the lab](l27_lab_consciousness_identity_ai.md#exercise-1-a-record-of-support).
+- **Evaluate claims about machines:** [Exercise 8 of the exercise page](l27_exercises_consciousness_identity_ai.qmd#exercise-8-intermediate), two machines in pain; [Exercise 10 of the exercise page](l27_exercises_consciousness_identity_ai.qmd#exercise-10-advanced), a fish and a mirror, the same question put to an animal; and a claim to judge in the other exercises and in every step of the lab.
+
+## Summary
+
+| Theory or idea | What it asks | Its mark, or its formula |
+|---|-----|-----|
+| **Workspace** | is the content broadcast to the whole system? | `shared` |
+| **Recurrent processing** | do later sensory areas answer back to earlier ones? | `loops` |
+| **Higher-order** | does the system represent that it is in this state? | `noted` |
+| **Integrated information** | is it a whole that cannot be reduced to parts? | `whole` |
+| **Separating case** | does one theory say yes and the other no? | the number of yes times the number of no, in pairs |
+| **Two questions** | is there a criterion? | "did you see it?" has one; "which of the two?" has none |
+| **Workspace model** | is the kick over the line? | $A_{\text{next}}=gA-b$, kept from 0 to 100; for $g>1$ the line is $\frac{b}{g-1}$ |
+| **All or none, or graded** | where do single trials end? | the mean cannot tell |
+| **Weakest cut** | which cut of the group breaks the fewest links? | only links from the first part to the second |
+| **Integration** | do the links lead back? | the highest weakest cut of any group of two or more units |
+| **Two theories, a result** | how probable was it by each? | ratio = its probability by theory 1 over its probability by theory 2; the odds after are the odds before times the ratio; $\text{odds}=\frac{P}{1-P}$ |
+| **A result that did not come** | what had each theory given it? | one minus the prediction's probability |
+| **What a system says** | would it have said so anyway? | $\frac{s}{f}$ |
+
+## Key points {#key-points}
+
+- "Conscious" can mean a state, a content, an experience, its use or a self: ask which. A person with blindsight says "I see nothing there" and guesses well. Whether there is no experience, or a faint one under a strict criterion, is contested.
+- Four theories read four different things: loops between sensory areas, sharing with the whole system, a representation of one's own state, wiring that no cut leaves as it was. Whether something is conscious separates two of them only where one says yes and the other no, and in some such cases no report is to be had; where they agree, they can still predict different things in the brain.
+- In the workspace model each trial is all or none (but for a kick exactly on the line) although the mean rises smoothly, so look at single trials. In the cut model links that never lead back give zero integration, whatever the network answers: two networks can agree on every input of a given length and differ in it.
+- A result moves the odds between two theories by the ratio of the probabilities they gave it beforehand. When both fail predictions, the odds between them may hardly move. A count of supporting experiments also reflects how they were planned and read.
+- What a system says about its experience is evidence only as far as its probability differs with and without the experience. A system trained on what people write may say "I feel" either way, and "I do not feel" too. What a machine can do does not by itself settle whether it is conscious.
+
+## Where to go deeper
+
+All of these are optional: what the exercises need is on this page and on theirs.
+
+- **The theories:** [Theories of consciousness](https://doi.org/10.1038/s41583-022-00587-4), a review of the four.
+- **A contest:** [Adversarial testing of global neuronal workspace and integrated information theories of consciousness](https://doi.org/10.1038/s41586-025-08888-1), the experiment of section 4.
+- **One self or two:** [Split-Brain: What We Know Now and Why This is Important for Understanding Consciousness](https://doi.org/10.1007/s11065-020-09439-3), a review.
+- **Machines:** [Consciousness in Artificial Intelligence: Insights from the Science of Consciousness](https://doi.org/10.48550/arXiv.2308.08708), the report of 2023, with its list of properties.

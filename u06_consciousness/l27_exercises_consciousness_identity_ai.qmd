@@ -1,0 +1,662 @@
+---
+title: "Consciousness, Identity and Artificial Intelligence: exercises"
+unit: "VI"
+lesson: 27
+type: exercises
+tags: [consciousness, blindsight, global-workspace, integrated-information, theories-of-consciousness, artificial-intelligence, self-recognition]
+difficulty: intermediate
+---
+
+# Consciousness, Identity and Artificial Intelligence: exercises
+
+> **Concept page:** [Consciousness, Identity and Artificial Intelligence: Four Theories, and What Would Tell Them Apart](l27_concept_consciousness_identity_ai.qmd). Read it first.
+
+Do the exercises by hand, with a calculator, and try each one before you open its solution. The models are invented, and so are the marks of every state, the probabilities given to theories and machines, and the people and systems of Exercises 1 to 6 and 8. Exercise 7 uses published counts, and Exercise 10 a published experiment. The patient of Exercise 9 is real.
+
+**Workspace** ([section 2 of the concept page](l27_concept_consciousness_identity_ai.qmd#c2-workspace)). This is the loop of [section 1 of the concept page of Lesson 21](../u05_disorders/l21_concept_epilepsy_neural_dynamics.qmd#c1-loop), with other numbers. A signal gives a first **kick**, the activity at the start. The next activity is the gain $g$ times the activity, minus the brake $b$, kept between 0 and 100. For a gain over 1 there is a **line**:
+
+$$
+\text{line} = \frac{b}{g - 1}
+$$
+
+A kick over the line ends at 100, and the signal is *broadcast*. A kick under it ends at 0. A kick on it stays there.
+
+**Four theories** ([section 2 of the concept page](l27_concept_consciousness_identity_ai.qmd#c2-four)). A state is described by the marks it has. Each theory reads one mark, and says "conscious" if the state has it:
+
+| Mark | What it says of the state | Theory that reads it |
+|---|------|---|
+| `loops` | later sensory areas answer back to earlier ones | recurrent processing |
+| `shared` | the content is broadcast | global workspace |
+| `noted` | the system represents that it is in this state | higher-order |
+| `whole` | it belongs to a group of units that cannot be reduced to parts | integrated information |
+
+A case **separates** two theories if one says yes and the other says no.
+
+**Cut** ([section 3 of the concept page](l27_concept_consciousness_identity_ai.qmd#c3-cut)). `AB` is a link from A to B. A cut divides a group of units in two parts and takes away the links from the first part to the second, not those that go back. The **weakest cut** of a group is the one that breaks the fewest links. The **integration** of a network is the highest weakest cut of any group of two or more of its units. It is this lesson's count of links, a stand-in for the theory's own measure.
+
+**Two theories and a result** ([section 4 of the concept page](l27_concept_consciousness_identity_ai.qmd#c4-contest)). The ratio compares what the two theories said before the result was known:
+
+$$
+\text{ratio} = \frac{\text{probability of what came, by theory 1}}{\text{probability of it, by theory 2}}
+$$
+
+For a result that was predicted and did not come, use one minus the probability of the prediction. The odds are $\frac{P}{1 - P}$, as in [section 1 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c1-bayes), and the odds after a result are the odds before times its ratio. The ratios of several results can be multiplied if the results are separate chances under each theory.
+
+**Words** ([section 5 of the concept page](l27_concept_consciousness_identity_ai.qmd#c5-machine)). $s$ is the probability that a system says something if it has the experience, and $f$ the probability that it says so if it has not. The ratio of its words is $\frac{s}{f}$.
+
+Give activities and percents with at most one decimal, and ratios with two.
+
+Some exercises ask you to judge a sentence, with three verdicts, as in [Lesson 3](../u01_foundations/l03_concept_brain_networks_methods.qmd):
+
+- **Fits the evidence:** the claim says no more than the evidence shows.
+- **Too strong:** the evidence supports a weaker version of the claim itself, with the same subject and direction, and a smaller size, a narrower condition or a "can".
+- **Not supported:** the evidence goes against it, or there is none, and no such version is left.
+
+When a sentence is too strong, rewrite it so that it fits the evidence.
+
+A label such as *supported* or *contested* says how firm the evidence for a claim is; the four labels are defined in [section 4 of the concept page of Lesson 1](../u01_foundations/l01_concept_functional_neuroanatomy.qmd#c4-center).
+
+## Which sense?
+
+#### Exercise 1 (Basic)
+
+**Which sense?** Five sentences, all invented:
+
+- **(A)** "By six he was conscious again, and asked for water."
+- **(B)** "I became conscious of the clock only when it stopped."
+- **(C)** "I cannot tell you what this pain is like."
+- **(D)** "Looking in the mirror, she wiped the paint off her own nose."
+- **(E)** "The code was in his mind, ready to say, to type or to add up."
+
+**(a)** [Section 1 of the concept page](l27_concept_consciousness_identity_ai.qmd#c1-what) tells five senses of "conscious" apart: a state, a content, an experience, its use and a self. Which one is each sentence about?
+
+**(b)** Judge each sentence:
+
+- **(1)** "To be conscious is to be awake."
+- **(2)** "Whatever sways a person's answers, the person experiences."
+
+::: {.solucion}
+**Answer:** (a) A is about a state, B a content, C an experience, D a self and E a use; (b) both sentences are too strong.
+
+**(a)** Ask what the sentence would be false without:
+
+| Sentence | Sense | What gives it away |
+|---|---|------|
+| A | state | he is awake and aware again, whatever he is aware of |
+| B | content | she is conscious *of* something, the clock |
+| C | experience | what the pain is like |
+| D | self | she takes the face in the mirror for her own |
+| E | use | the code is ready for speech, action and thought |
+
+**(b)**
+
+**(1) Too strong.** A version that fits: "To be conscious, as a state, one has to be awake." Being awake is not enough: a person can have the eyes open and show no sign of awareness ([section 1 of the concept page of Lesson 26](l26_concept_brain_injury_awareness.qmd#c1-two)). And for an experience, being awake is not even needed: a dream is an experience during sleep ([section 3 of the concept page of Lesson 25](l25_concept_sleep_parasomnias.qmd#c3-dreams)).
+
+**(2) Too strong.** A version that fits: "What sways a person's answers, the person often experiences." In blindsight something sways the guesses and is not reported. Whether nothing is experienced there is another question: the usual view says so, and [one author argues](https://doi.org/10.1037/rev0000254) that it is a very degraded conscious vision, held back by a cautious criterion [contested]{.evidence key="c18"}. "Not reported" does not yet mean "not experienced".
+:::
+
+## The workspace
+
+#### Exercise 2 (Basic)
+
+**Another workspace.** In an invented workspace the gain is $g = 3$ and the brake is $b = 40$.
+
+**(a)** Where is the line?
+
+**(b)** Follow kicks of 18, 21 and 24 until they stop changing.
+
+**(c)** The gain falls to 1 and the brake stays at 40. Follow the largest kick, 100. Is any kick broadcast now?
+
+**(d)** Judge: "In the model a strong signal is always broadcast."
+
+::: {.solucion}
+**Answer:** (a) 20; (b) the kick of 18 ends at 0, and those of 21 and 24 at 100; (c) it goes 100, 60, 20, 0, and no kick is broadcast; (d) too strong.
+
+**(a)** The gain is over 1, so there is a line:
+
+$$
+\begin{aligned}
+\frac{b}{g - 1} &= \frac{40}{3 - 1} \\[6pt]
+&= 20
+\end{aligned}
+$$
+
+The brake alone, 40, is not the line. The two are equal when the gain is 2, as in the workspace of the concept page.
+
+**(b)** Multiply by 3, take away 40, and keep the result between 0 and 100. The kick of 18:
+
+$$
+\begin{aligned}
+3 \cdot 18 - 40 &= 14 \\
+3 \cdot 14 - 40 &= 2 \\
+3 \cdot 2 - 40 &= -34 && \text{under 0, so it is kept at 0}
+\end{aligned}
+$$
+
+The kick of 21:
+
+$$
+\begin{aligned}
+3 \cdot 21 - 40 &= 23 \\
+3 \cdot 23 - 40 &= 29 \\
+3 \cdot 29 - 40 &= 47 \\
+3 \cdot 47 - 40 &= 101 && \text{over 100, so it is kept at 100}
+\end{aligned}
+$$
+
+The kick of 24:
+
+$$
+\begin{aligned}
+3 \cdot 24 - 40 &= 32 \\
+3 \cdot 32 - 40 &= 56 \\
+3 \cdot 56 - 40 &= 128 && \text{over 100, so it is kept at 100}
+\end{aligned}
+$$
+
+| Kick | Activity, step by step | End |
+|---|---|---|
+| 18 | 18, 14, 2, 0 | nothing |
+| 21 | 21, 23, 29, 47, 100 | broadcast |
+| 24 | 24, 32, 56, 100 | broadcast |
+
+At 0 and at 100 nothing changes any more: the next value would be under 0, or over 100, and it is kept there.
+
+**(c)** With a gain of 1 the loop adds nothing, and each step takes the brake away:
+
+$$
+\begin{aligned}
+1 \cdot 100 - 40 &= 60 \\
+1 \cdot 60 - 40 &= 20 \\
+1 \cdot 20 - 40 &= -20 && \text{under 0, so it is kept at 0}
+\end{aligned}
+$$
+
+The activity goes 100, 60, 20, 0. A smaller kick starts lower and falls by the same steps, so no kick is broadcast.
+
+**(d) Too strong.** A version that fits: "In the model a signal is broadcast if the gain is over 1 and the kick is over the line." In (c) the strongest kick of all fades.
+:::
+
+#### Exercise 3 (Intermediate)
+
+**The same mean.** In two invented tasks a signal of one strength is shown on eight trials each. After each trial the person rates how clearly it was seen, from 0 to 100.
+
+| Task | Ratings |
+|---|---|
+| 1 | 0, 2, 98, 100, 1, 97, 3, 99 |
+| 2 | 45, 50, 55, 48, 52, 60, 40, 50 |
+
+**(a)** Find the mean rating of each task.
+
+**(b)** How many ratings of each task lie between 20 and 80?
+
+**(c)** Which task is as the workspace model says?
+
+**(d)** Judge each sentence:
+
+- **(1)** "In task 1 the signal was half seen on each trial."
+- **(2)** "Task 2 shows that conscious seeing is always graded."
+
+::: {.solucion}
+**Answer:** (a) 50 in both; (b) 0 in task 1 and 8 in task 2; (c) task 1; (d) (1) is not supported and (2) is too strong.
+
+**(a)**
+
+$$
+\begin{aligned}
+\frac{0 + 2 + 98 + 100 + 1 + 97 + 3 + 99}{8} &= \frac{400}{8} \\[6pt]
+&= 50
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\frac{45 + 50 + 55 + 48 + 52 + 60 + 40 + 50}{8} &= \frac{400}{8} \\[6pt]
+&= 50
+\end{aligned}
+$$
+
+**(b)** In task 1 no rating lies between 20 and 80: the nearest are 3 and 97. In task 2 all 8 do, from 40 to 60.
+
+**(c)** Task 1. In the model a single trial ends at nothing or at full activity, unless its kick is exactly on the line, and here every rating is near one end. The means are equal, so they cannot tell the two tasks apart. The single trials can.
+
+**(d)**
+
+**(1) Not supported.** On four trials the signal was seen clearly, and on the other four hardly at all. The mean of 50 describes no trial of task 1.
+
+**(2) Too strong.** A version that fits: "In task 2 conscious seeing was graded." Task 1 is not graded. Published tasks have given both: people who rated words during the attentional blink, a short gap in seeing after a first target, used the scale [in an all-or-none fashion](https://doi.org/10.1111/j.0956-7976.2004.00748.x) [supported]{.evidence key="c14"}, and in later experiments the loss was [graded in one kind of task and all or none in another](https://doi.org/10.1037/xge0001009) [supported]{.evidence key="c15"}.
+:::
+
+## Four theories
+
+#### Exercise 4 (Intermediate)
+
+**Three more states.** All three are invented.
+
+- **(A)** A machine wired one way that sends its contents on to many parts and monitors its own states. Its marks are `shared` and `noted`.
+- **(B)** A camera's program, run on a chip wired one way, in which later stages answer back to the earlier ones, and nothing more. Its mark is `loops`.
+- **(C)** A program on such a chip that represents "I am seeing red", with no processing of red anywhere. Its mark is `noted`.
+
+**(a)** For each state, which theories say yes? What does each of those theories ask, in words?
+
+**(b)** Four theories make 6 pairs. How many of them does each state separate?
+
+**(c)** Are two of the three states enough to separate all the pairs? Name what each choice of two leaves together.
+
+**(d)** Judge: "All four theories call a person who sees and tells conscious, so such people confirm each of them against the others."
+
+::: {.solucion}
+**Answer:** (a) A: workspace and higher-order; B: recurrent; C: higher-order; (b) 4, 3 and 3; (c) no, each choice of two leaves one pair together; (d) not supported.
+
+**(a)**
+
+| State | Says yes | What that theory asks |
+|---|---|------|
+| A | workspace | that the content is broadcast to many parts |
+| A | higher-order | that the system represents its own state |
+| B | recurrent | that later stages send signals back to earlier ones |
+| C | higher-order | that the system represents its own state |
+
+For B, integrated information says no. It looks at the chip, which is wired one way, and not at the program that runs on it. In A, `shared` and `noted` are two different marks: sending a content to many parts is not yet representing that one is in that state. A state with `shared` alone would get a yes from the workspace theory and a no from higher-order theory.
+
+**(b)** A pair is separated when one of its theories says yes and the other says no, so multiply the number of yeses by the number of noes:
+
+$$
+\begin{aligned}
+2 \cdot 2 &= 4 && \text{state A} \\
+1 \cdot 3 &= 3 && \text{state B} \\
+1 \cdot 3 &= 3 && \text{state C}
+\end{aligned}
+$$
+
+**(c)** No. Two theories stay together when they give the same answer to both states:
+
+| States used | Pair left together | Their answers |
+|---|---|---|
+| A and B | workspace, higher-order | yes to A, no to B |
+| A and C | recurrent, integrated information | no to A, no to C |
+| B and C | workspace, integrated information | no to B, no to C |
+
+All three states together separate the 6 pairs.
+
+**(d) Not supported.** All four theories say yes about such a person, so the case favors none of them over another. They could still differ in what they predict in that person's brain, and only a result about those predictions could favor one.
+:::
+
+## Wiring
+
+#### Exercise 5 (Basic)
+
+**Cuts by hand.** Three networks:
+
+| Network | Units | Links |
+|---|---|---|
+| 1 | A, B, C, D | AB, BC, CA, CD |
+| 2 | A, B, C | AB, BA, BC, CB, CA, AC |
+| 3 | A, B, C, D | AB, BA, BC, CB, CA, AC, AD |
+
+**(a)** For each network, find the weakest cut of the whole and the integration. Name the group that gives the integration.
+
+**(b)** A group of $n$ units has $2^n - 2$ one-way cuts. How many are there for 3, 10 and 20 units?
+
+**(c)** Judge: "The more units, the more integration."
+
+::: {.solucion}
+**Answer:** (a) network 1: weakest cut 0, integration 1, from A, B, C; network 2: weakest cut 2, integration 2, from all three units; network 3: weakest cut 0, integration 2, from A, B, C; (b) 6, 1,022 and 1,048,574; (c) not supported.
+
+**(a)**
+
+**Network 1, the whole.** Look for a part that sends nothing to the rest. D has no link going out, so the cut from D to A, B, C breaks 0 links. No cut breaks fewer, so the weakest cut of the whole is 0.
+
+**Network 1, its groups.** Any group with D in it has a weakest cut of 0, for the same reason. That leaves the groups of A, B and C. These are the six cuts of the three together:
+
+| From | To | Links broken | How many |
+|---|---|---|---|
+| A | B, C | AB | 1 |
+| B | A, C | BC | 1 |
+| C | A, B | CA | 1 |
+| A, B | C | BC | 1 |
+| A, C | B | AB | 1 |
+| B, C | A | CA | 1 |
+
+The weakest cut of A, B, C is 1. A pair of them has a link in one direction and none back, so its weakest cut is 0. The highest of all these is 1, and that is the integration.
+
+Count the links of a cut in one direction. The cut from A to B, C breaks AB, and it leaves CA, which goes back.
+
+**Network 2.** Each unit sends 2 links to the other two, and any two units send 2 links to the third. All six cuts of the whole break 2 links, so its weakest cut is 2. A pair has one link each way, and a weakest cut of 1. The integration is 2, from all three units.
+
+**Network 3.** Nothing comes back from D, so the cut from D to the rest breaks 0 links, and so it does in any group with D. The units A, B, C are linked as in network 2. The integration is 2, from A, B, C.
+
+**(b)**
+
+$$
+\begin{aligned}
+2^{3} - 2 &= 6 \\
+2^{10} - 2 &= 1022 \\
+2^{20} - 2 &= 1048574
+\end{aligned}
+$$
+
+That is 6, 1,022 and 1,048,574 cuts.
+
+**(c) Not supported.** Network 1 has one unit more than network 2 and less integration, 1 against 2. How the units are linked decides.
+:::
+
+## Theories on trial
+
+#### Exercise 6 (Intermediate)
+
+**Two results, two theories.** Before two invented experiments, each theory gives the results a probability. Each result is a separate chance under either theory.
+
+| Result | By theory A | By theory B |
+|---|---|---|
+| first | 0.9 | 0.6 |
+| second | 0.2 | 0.5 |
+
+Both results come. Start from 50% for A against B.
+
+**(a)** Find the ratio of A to B for each result, and for both together.
+
+**(b)** What is the probability of A against B if only the first result is told? If only the second is? With both?
+
+**(c)** Judge each sentence:
+
+- **(1)** "The first result proves A."
+- **(2)** "After both results B is the true theory."
+
+::: {.solucion}
+**Answer:** (a) 1.5, 0.4 and 0.6; (b) 60%, 28.6% and 37.5%; (c) both sentences are too strong.
+
+**(a)**
+
+$$
+\begin{aligned}
+\frac{0.9}{0.6} &= 1.5 && \text{first result} \\[6pt]
+\frac{0.2}{0.5} &= 0.4 && \text{second result} \\[6pt]
+1.5 \cdot 0.4 &= 0.6 && \text{both, as separate chances}
+\end{aligned}
+$$
+
+**(b)** A probability of 50% is odds of 1, so the odds after are the ratio itself. A probability is the odds divided by one plus the odds:
+
+$$
+\begin{aligned}
+\frac{1.5}{1 + 1.5} &= 0.6 && \text{only the first} \\[6pt]
+\frac{0.4}{1 + 0.4} &\approx 0.286 && \text{only the second} \\[6pt]
+\frac{0.6}{1 + 0.6} &= 0.375 && \text{both}
+\end{aligned}
+$$
+
+These are 60%, 28.6% and 37.5%. Told alone, the first result lifts A. With the second beside it, A ends under the 50% it started from.
+
+The 0.9 of the table is the probability that A gave the result, not the probability of A. After the first result alone, A stands at 60%, not at 90%.
+
+**(c)**
+
+**(1) Too strong.** A version that fits: "The first result favors A a little over B." Theory B expected that result too, with 0.6.
+
+**(2) Too strong.** A version that fits: "After both results B is favored over A." A still has 37.5% against B. And a comparison of two theories says nothing of a third.
+:::
+
+#### Exercise 7 (Intermediate)
+
+**With and without a report.** The [ConTraSt database](https://contrastdb.tau.ac.il) (data under CC BY-SA 4.0), presented in [an article by Yaron and others](https://doi.org/10.1038/s41562-021-01284-5) (2022), shows published experiments as supporting or challenging theories of consciousness ([its charts' texts](https://raw.githubusercontent.com/Mudrik-Lab/ContrastFront/main/src/Utils/GraphsDetails.jsx)) [supported]{.evidence key="c24"}. These counts were read from its public queries on 2026-12-25. They are the supporting experiments, split by whether the people had to report what they perceived. The few experiments that did both are left out. "Recurrent" stands for the family that the database calls "first order and predictive processing".
+
+| Theory supported | With a report | Without a report |
+|---|---|---|
+| workspace | 139 | 99 |
+| recurrent | 113 | 31 |
+| integrated information | 20 | 104 |
+| higher-order | 9 | 3 |
+| **all supports** | 281 | 237 |
+
+**(a)** Of all the supports with a report, what share goes to integrated information? And of all those without one?
+
+**(b)** Judge each sentence:
+
+- **(1)** "In this record, whether a report was asked for goes with the theory that comes out supported."
+- **(2)** "Leaving out the report makes the brain look integrated."
+
+::: {.solucion}
+**Answer:** (a) 7.1% with a report and 43.9% without one; (b) (1) fits the evidence and (2) is not supported.
+
+**(a)** The question is about the supports of each method, so divide by the total of its column:
+
+$$
+\begin{aligned}
+\frac{20}{281} &\approx 0.071 && \text{with a report} \\[6pt]
+\frac{104}{237} &\approx 0.439 && \text{without one}
+\end{aligned}
+$$
+
+Dividing 104 by the 124 supports of integrated information answers another question: how much of that theory's support comes without a report.
+
+**(b)**
+
+**(1) Fits the evidence.** The share of integrated information is 7.1% in one column and 43.9% in the other. The sentence says that two things go together in this record, and no more.
+
+**(2) Not supported.** "Makes" is a claim about a cause. Nobody drew the methods by lot, so a third cause can choose both the method and the theory, such as what a researcher is interested in ([section 4 of the concept page of Lesson 4](../u01_foundations/l04_concept_neural_coding_evidence.qmd#c4-cause)). "Goes with" is no weaker form of "makes": it is sentence (1), another claim.
+:::
+
+## Machines
+
+#### Exercise 8 (Intermediate)
+
+**Two machines in pain.** This is invented. You start with a suspicion of 5% that a system can feel pain. Two machines are damaged, and each writes "This hurts". If a machine feels pain, it writes that with probability 0.8. If it does not:
+
+- machine 1, trained on what people write, still writes it with probability 0.8
+- machine 2, which never met talk of pain or feelings, writes it with probability 0.02
+
+**(a)** For each machine, what is the probability that it feels pain, after the words?
+
+**(b)** Machine 1 runs on a chip wired one way. It sends its contents on to many parts, and it has no mark but `shared`. What does each of the four theories say of it?
+
+**(c)** Judge each sentence:
+
+- **(1)** "Machine 1 says that it hurts, so it does."
+- **(2)** "Machine 1 only repeats what people write, so it feels nothing."
+- **(3)** "A machine that does whatever a person does is conscious."
+
+::: {.solucion}
+**Answer:** (a) 5% for machine 1 and 67.8% for machine 2; (b) the workspace theory says yes and the other three say no; (c) (1) and (2) are not supported and (3) is too strong.
+
+**(a)** The ratio of the words is $\frac{s}{f}$:
+
+$$
+\begin{aligned}
+\frac{0.8}{0.8} &= 1 && \text{machine 1} \\[6pt]
+\frac{0.8}{0.02} &= 40 && \text{machine 2}
+\end{aligned}
+$$
+
+A ratio of 1 leaves the odds as they were, so machine 1 stays at 5%. For machine 2, multiply the odds and go back to a probability:
+
+$$
+\begin{aligned}
+\frac{0.05}{1 - 0.05} \cdot 40 &\approx 2.105 && \text{the odds after} \\[6pt]
+\frac{2.105}{1 + 2.105} &\approx 0.678 && \text{the probability after}
+\end{aligned}
+$$
+
+The same two words leave one suspicion at 5% and take the other to 67.8%. The 0.8 is the probability of the words if the machine feels, not the probability that it feels.
+
+**(b)** Its one mark is `shared`, and the workspace theory reads that one: yes. The recurrent theory looks for `loops`, higher-order theory for `noted` and integrated information for `whole`: no, three times.
+
+**(c)**
+
+**(1) Not supported.** Machine 1 would write "This hurts" just as often if it felt nothing.
+
+**(2) Not supported.** The same ratio of 1 answers this sentence. Its words count neither for nor against a feeling, so they cannot show that there is none. What is left is the suspicion there was before.
+
+**(3) Too strong.** A version that fits: "By a theory that looks only at a system's answers, a machine that does whatever a person does is conscious." The four theories look inside: at the wiring, or at how contents are used. By integrated information theory, a system on hardware wired one way would experience nothing, or nearly nothing, [even if its behavior could not be told from a person's](https://doi.org/10.1371/journal.pcbi.1011465) [established]{.evidence key="c11"}.
+:::
+
+## Case file
+
+#### Exercise 9 (Advanced)
+
+**Case file: twelve right guesses.** This is a published case, retold and shortened from [a case study](https://doi.org/10.1371/journal.pone.0003028) by Overgaard and others (2008), CC BY. Parts of it are left out here. Its title gives part of the answer away, so open it last.
+
+A woman of 31 has had headaches for months. One day a sudden strong one comes, and she sees nothing on the right. A scan shows a bleeding in the left occipital lobe. It comes from malformed vessels, which are treated. Later the upper right quarter of her field is still blind, and her eyes are healthy [supported]{.evidence key="c19"} ([the case study](https://doi.org/10.1371/journal.pone.0003028)).
+
+In a test, a triangle, a circle or a square is flashed in that quarter. Each time she says whether she saw it, and which figure it was.
+
+**(1)** Give the four levels for this woman: symptoms and signs, syndrome, etiology and mechanism. Then commit, in writing: when she says "not seen", which is it? Say what would change your choice.
+
+- **(i)** nothing is experienced
+- **(ii)** something faint is experienced, and her criterion is strict
+
+Then open the three results one at a time. After each one, decide whether it speaks for (i), for (ii) or for neither.
+
+::: {.solucion title="Result 1: seen or not seen"}
+The test has 33 figures in the blind quarter.
+
+| She says | Figures | Named rightly |
+|---|---|---|
+| "not seen" | 26 | 12 |
+| "seen" | 7 | 6 |
+
+These are the counts of the study [supported]{.evidence key="c20"} ([its second experiment](https://doi.org/10.1371/journal.pone.0003028)).
+
+**Does it speak for (i), for (ii) or for neither?** Decide before you go on.
+:::
+
+::: {.solucion title="Result 2: four answers in place of two"}
+In a new round she has four answers to choose from. In the blind quarter:
+
+| She says | Figures | Named rightly |
+|---|---|---|
+| "clear" | 7 | 7 |
+| "almost clear" | 11 | 8 |
+| "weak glimpse" | 12 | 3 |
+| "not seen" | 3 | 0 |
+
+In the healthy part of her field too, the clearer the answer, the more often it was right [supported]{.evidence key="c32"} ([its third experiment](https://doi.org/10.1371/journal.pone.0003028)).
+
+**Does it speak for (i), for (ii) or for neither?** Decide before you go on.
+:::
+
+::: {.solucion title="Result 3: the two rounds side by side"}
+Her old "seen" closely matches her new "clear" ([the same experiment](https://doi.org/10.1371/journal.pone.0003028)).
+
+**Does it speak for (i), for (ii) or for neither?** Decide before you go on.
+:::
+
+::: {.solucion title="Questions 2 to 4: open them after the results"}
+**(2)** How many of the 26 figures "not seen" would be named rightly by chance? Chance alone gives 12 or more of those 26 in 12.1% of such tests, and 18 or more of all 33 in 1%. What may be said?
+
+**(3)** Which results tell (i) from (ii), and why?
+
+**(4)** Judge: "She guesses well without any experience."
+:::
+
+::: {.solucion}
+**Answer:** (1) blindsight in a field defect, after a bleeding from malformed vessels that damaged the left visual cortex; (2) about 8.7, and only the 33 together are more than chance easily gives; (3) results 2 and 3, and together they favor (ii); (4) not supported.
+
+**(1)**
+
+| Level | This woman |
+|---|------|
+| **Symptoms and signs** | nothing reported in a quarter of the field; some right names |
+| **Syndrome** | blindsight in a field defect |
+| **Etiology** | a bleeding from malformed vessels |
+| **Mechanism** | damage to the left visual cortex; other routes perhaps left |
+
+The right names come with Result 1, and with them the word "blindsight". Before it, "a field defect" was a full answer. The left visual cortex receives the right half of the field ([section 2 of the concept page of Lesson 5](../u02_perception/l05_concept_visual_pathways_perception.qmd#c2-cuts)). Either choice, (i) or (ii), was a fair start.
+
+**(2)** There are three figures, so a guess is right one time in three:
+
+$$
+\begin{aligned}
+\frac{26}{3} &\approx 8.7 && \text{right by chance} \\[6pt]
+\frac{12}{26} &\approx 0.462 && \text{the share she had right}
+\end{aligned}
+$$
+
+Compare her 46.2% with a third, not with a half. Two things may be said:
+
+- All 33 together, 18 right, are more than chance easily gives: it does so in 1% of such tests.
+- The 26 "not seen" alone are not clearly so. Chance gives 12 or more in 12.1% of such tests, and 26 are few trials.
+
+**(3)** Results 2 and 3. Result 1 fits both readings: a right name after "not seen" can come with no experience, or with a faint one that she does not call seeing.
+
+- **Result 2.** Reading (i) expects right names where she reports nothing. With four answers there were 0 of 3 such, which is few trials. The right names came mostly with clearer answers: 15 of the 18 figures called "clear" or "almost clear" were right, and only 3 of the 12 glimpses, no more than chance gives, a third.
+- **Result 3.** Her old "seen" closely matches her new "clear". So her old "not seen" probably also covered glimpses and almost clear images, which speaks for a strict criterion.
+
+Together they favor (ii).
+
+**(4) Not supported.** In this one person, results 2 and 3 go against it. In general the question is contested, as in [Exercise 1](#exercise-1-basic).
+:::
+
+## A fish and a mirror
+
+#### Exercise 10 (Advanced)
+
+**A fish and a mirror.** A colored mark is put where an animal can see it only in a mirror. If the animal tries to remove the mark, it is said to recognize itself. [One study](https://doi.org/10.1371/journal.pbio.3001529) gave this test to cleaner wrasse, fish that eat parasites off other fish [supported]{.evidence key="c43"}. It found this [supported]{.evidence key="c33"} ([the same study](https://doi.org/10.1371/journal.pbio.3001529)):
+
+- **(R1)** 14 of 14 fish scraped their throat when it had a brown mark, and only with a mirror there.
+- **(R2)** With blue and green marks there was no scraping.
+- **(R3)** With a mark deeper under the skin, the fish scraped without a mirror.
+- **(R4)** With another fish in view that had the same mark, there was no scraping.
+
+**(a)** Which result speaks against each of these rival explanations?
+
+- "It feels the mark on its skin."
+- "The sight of any marked fish makes it scrape."
+
+**(b)** By R2, what may a failed test mean, in this or another animal?
+
+**(c)** Here are two explanations of the scraping. For each, name a result that would count against it, or say why you can find none.
+
+- **(i)** The fish connects the body in the mirror with its own.
+- **(ii)** The fish has an experience of being someone.
+
+**(d)** Judge each sentence:
+
+- **(1)** "These fish use the mirror to find a mark on their own body."
+- **(2)** "So these fish are aware of themselves as we are."
+
+::: {.solucion}
+**Answer:** (a) R1 speaks against the first and R4 against the second; (b) that the mark does not matter to the animal; (c) scraping as often at another fish's mark would count against (i), and there is none to name for (ii); (d) (1) fits the evidence and (2) is not supported.
+
+**(a)** If the fish felt the brown mark, it would scrape without a mirror too. In R1 it did not. R3 shows what happens with a mark that is felt: the fish scrapes with no mirror there. If the sight of any marked fish were enough, the fish in R4 would have scraped, and they did not.
+
+**(b)** That the mark does not matter to the animal, not that the animal has no self. The same kind of fish passes with a brown mark and fails with a blue or a green one.
+
+**(c)** Against (i): scraping as often at another fish's mark as at its own in the mirror. R4 looked for that and did not find it, so (i) took a risk and came through.
+
+Against (ii): none here. Nobody can say how likely the scraping is with the experience and how likely without it. Its ratio is unknown, so the scraping cannot move the odds of (ii) by any amount we could name.
+
+**(d)**
+
+**(1) Fits the evidence.** They scrape their own throat, with a mirror there, and not at the sight of another fish's mark.
+
+**(2) Not supported.** The test shows a use of the mirror. A passed test is not yet a self like ours. The authors themselves conclude that either self-awareness in animals or the validity of the test has to be thought through again ([the same study](https://doi.org/10.1371/journal.pbio.3001529)).
+:::
+
+## Special cases and common errors
+
+::: {.error-comun}
+The line of [Exercise 2](#exercise-2-basic), with a gain of 3 and a brake of 40:
+
+$$
+\begin{aligned}
+\text{line} = b &= 40 && \text{Incorrect: this is the brake, which is the line only for a gain of 2}
+\end{aligned}
+$$
+
+Divide the brake by the gain minus one:
+
+$$
+\begin{aligned}
+\frac{40}{3 - 1} &= 20
+\end{aligned}
+$$
+
+With the wrong line, the kicks of 21 and 24 would seem to fade, and both are broadcast.
+:::
+
+Three special cases:
+
+- **A kick on the line itself stays there.** In Exercise 2, $3 \cdot 20 - 40 = 20$, step after step: it is not broadcast, and it does not fade.
+- **A result that both theories expected equally.** If both gave it the same probability, above 0, the ratio is 1 and the odds stay where they were.
+- **A theory that gave probability 0 to what came is out.** If the other theory gave it more than 0, the odds of the first are 0 after the result, whatever they were before.

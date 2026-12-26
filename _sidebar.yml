@@ -146,7 +146,7 @@ website:
         href: u05_disorders/l24_exercises_infectious_autoimmune_encephalitis.qmd
       - text: <span class="nav-lnum">L24 · </span>Lab
         href: u05_disorders/l24_lab_infectious_autoimmune_encephalitis.md
-    - section: Unit VI — Sleep, Consciousness, and Intervention (L25–L26)
+    - section: Unit VI — Sleep, Consciousness, and Intervention (L25–L27)
       contents:
       - text: L25 · Sleep and parasomnias
         href: u06_consciousness/l25_concept_sleep_parasomnias.qmd
@@ -160,3 +160,9 @@ website:
         href: u06_consciousness/l26_exercises_brain_injury_awareness.qmd
       - text: <span class="nav-lnum">L26 · </span>Lab
         href: u06_consciousness/l26_lab_brain_injury_awareness.md
+      - text: L27 · Consciousness, identity and AI
+        href: u06_consciousness/l27_concept_consciousness_identity_ai.qmd
+      - text: <span class="nav-lnum">L27 · </span>Exercises
+        href: u06_consciousness/l27_exercises_consciousness_identity_ai.qmd
+      - text: <span class="nav-lnum">L27 · </span>Lab
+        href: u06_consciousness/l27_lab_consciousness_identity_ai.md
